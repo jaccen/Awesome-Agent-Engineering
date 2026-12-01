@@ -19,6 +19,8 @@
 
 [English](README.md) | [中文](README_CN.md)
 
+<img src="./%E8%AF%81%E4%B9%A6.png" alt="证书" width="360">
+
 </div>
 
 ## 关于
