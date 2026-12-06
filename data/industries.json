@@ -1,19 +1,19 @@
 {
  "generated_at": "2026-10-28",
  "generator": "scripts/seed_kb.py",
- "count": 106,
+ "count": 109,
  "domain_count": 17,
  "domains": {
-  "Finance": 11,
+  "Finance": 12,
   "Healthcare": 10,
-  "Government": 9,
-  "Manufacturing": 8,
+  "Government": 8,
+  "Manufacturing": 9,
   "Customer Service": 7,
   "Education": 7,
   "Legal": 7,
   "RPA & Automation": 6,
   "Research & Development": 6,
-  "IT Operations": 5,
+  "IT Operations": 6,
   "Logistics": 5,
   "Media & Content": 5,
   "Retail & E-commerce": 5,
@@ -1728,6 +1728,60 @@
     "checked_at": "2026-10-28",
     "source_url": "industry-known",
     "status": "seed-verified"
+   }
+  },
+  {
+   "domain": "Finance",
+   "project": "DBS Corporate Credit Assessment Agents",
+   "organization": "DBS Bank",
+   "desc": "Agents assemble corporate credit memo drafts from internal and public sources for human review.",
+   "desc_cn": "智能体整合内部和公开资料，生成由信贷人员审阅的企业授信备忘录草稿。",
+   "status": "production",
+   "url": "https://www.dbs.com/newsroom/DBS_scales_agentic_AI_to_transform_way_of_working_for_corporate_bankers_freeing_up_time_for_more_strategic_client_engagements",
+   "sources": [
+    "https://www.dbs.com/newsroom/DBS_scales_agentic_AI_to_transform_way_of_working_for_corporate_bankers_freeing_up_time_for_more_strategic_client_engagements"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-06",
+    "source_url": "https://www.dbs.com/newsroom/DBS_scales_agentic_AI_to_transform_way_of_working_for_corporate_bankers_freeing_up_time_for_more_strategic_client_engagements",
+    "status": "first-party-deployment-reviewed",
+    "scope": "Deploying organization or technology partner describes operational rollout. Reported performance was not independently audited."
+   }
+  },
+  {
+   "domain": "IT Operations",
+   "project": "Ingram Micro Xvantage Virtual DBA",
+   "organization": "Ingram Micro",
+   "desc": "Cloud Run agents call Virtual DBA to diagnose database issues and optimize SQL in Xvantage.",
+   "desc_cn": "Cloud Run 智能体调用 Virtual DBA，诊断 Xvantage 的数据库问题并优化 SQL。",
+   "status": "production",
+   "url": "https://cloud.google.com/customers/ingrammicro-alloydb",
+   "sources": [
+    "https://cloud.google.com/customers/ingrammicro-alloydb"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-06",
+    "source_url": "https://cloud.google.com/customers/ingrammicro-alloydb",
+    "status": "first-party-deployment-reviewed",
+    "scope": "Deploying organization or technology partner describes operational rollout. Reported performance was not independently audited."
+   }
+  },
+  {
+   "domain": "Manufacturing",
+   "project": "AskBosch Gemini Enterprise",
+   "organization": "Bosch",
+   "desc": "Bosch staff deploy Gemini Enterprise agents through the internal AskBosch platform.",
+   "desc_cn": "博世员工通过内部 AskBosch 平台部署 Gemini Enterprise 智能体。",
+   "status": "production",
+   "url": "https://cloud.google.com/blog/topics/google-cloud-next/welcome-to-google-cloud-next26",
+   "sources": [
+    "https://cloud.google.com/blog/topics/google-cloud-next/welcome-to-google-cloud-next26"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-06",
+    "source_url": "https://cloud.google.com/blog/topics/google-cloud-next/welcome-to-google-cloud-next26",
+    "status": "first-party-deployment-reviewed",
+    "scope": "Deploying organization or technology partner describes operational rollout. Reported performance was not independently audited."
    }
   }
  ]

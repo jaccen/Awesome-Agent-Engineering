@@ -2,8 +2,8 @@
 
 > 编制日期：2026-10-28 · 用途：agent-research-pipeline skill 的论文检索底座
 > 核实说明：`[核实]` 本轮检索到明确 venue/官方来源；`[公认]` 学界长期公认，正式引用前以 arXiv/会议官网核对
-> 与 `data/methods.json`（280 条方法实例）互补：本文件聚焦"检索时该查哪些标志论文"
-> 双层结构：本文件为**精选层**（人工筛选 + 7 个 GitHub 策展项目共收的高影响力论文）；**全量层** 995 篇已验证论文（arXiv API 批量核验）见 `data/papers.json`
+> 与 `data/methods.json` 互补：本文件聚焦"检索时该查哪些标志论文"
+> 双层结构：本文件为**精选层**（人工筛选 + 7 个 GitHub 策展项目共收的高影响力论文）；**全量层** 论文题录与来源核实状态见 `data/papers.json`
 > 策展来源：zjunlp/LLMAgentPapers、hyp1231/awesome-llm-powered-agent、yxf203/Awesome-Efficient-Agents、tsinghua-fib-lab/Awesome-Embodied-World-Model、FeishuLuo/Evolving-LLM-Agent-Memory-Survey、Meirtz/Awesome-Context-Engineering、LantaoYu/MARL-Papers
 
 ---
@@ -396,5 +396,5 @@
 1. **`[核实]`**：2026-10-28 经多源检索确认 venue/官方来源，可直接引用，仍建议附 arXiv/DOI 核对
 2. **`[公认]`**：学界长期公认的标志性工作，venue 稳定；正式投稿前以 arXiv/会议官网核对页码与作者顺序
 3. 本库不包含任何编造引用；凡无法核实的一律不列入
-4. 与 `data/methods.json` 互补：方法库给 280 条方法实例的机器可读数据，本库给"检索入口该查哪些标志论文"
+4. 与 `data/methods.json` 互补：方法库给出机器可读的方法实例，本库给"检索入口该查哪些标志论文"
 5. 检索受限说明：基于公开网络检索，部分最新工作可能未覆盖，后续通过 `scripts/` 自动化扫描补充

@@ -1,91 +1,139 @@
 #!/usr/bin/env python3
-"""Validate knowledge base integrity across all five JSON files.
+"""Validate knowledge-base data and its current public Markdown catalogs."""
 
-Checks: valid JSON, required fields, no duplicates, category counts consistent,
-no empty critical fields, evidence present.
-
-Exit 0: all pass; 1: errors found.
-"""
 import json
-import sys
-from pathlib import Path
+import re
+from collections import Counter
 
-ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "data"
+from sync_carriers import GROUPS, LIBRARIES, ROOT, counts_by, sync_markdown
 
-REQUIRED_METHOD = {"name", "category", "desc", "year"}
-REQUIRED_FRAMEWORK = {"name", "repo_url", "desc"}
-REQUIRED_INDUSTRY = {"domain", "project", "organization", "desc"}
-REQUIRED_STARTUP = {"name", "category", "desc", "url"}
-REQUIRED_BENCHMARK = {"name", "domain", "desc"}
+REQUIRED = {
+    "methods": ("name", "category", "desc", "year"),
+    "papers": ("title", "categories", "verification", "sources"),
+    "frameworks": ("name", "repo_url", "desc"),
+    "industries": ("project", "domain", "organization", "desc"),
+    "startups": ("name", "category", "desc", "url"),
+    "benchmarks": ("name", "domain", "desc"),
+}
 
-errors = []
 
-
-def check_json(fname, required_fields, list_key, name_field="name"):
-    path = DATA / fname
-    if not path.exists():
-        errors.append(f"{fname}: file missing")
-        return
+def read_library(name, errors):
+    path = ROOT / "data" / f"{name}.json"
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
-    except json.JSONDecodeError as exc:
-        errors.append(f"{fname}: invalid JSON — {exc}")
-        return
-    entries = data.get(list_key, [])
+    except (OSError, ValueError) as exc:
+        errors.append(f"{path.name}: {exc}")
+        return None
+    if not isinstance(data, dict) or not isinstance(data.get(name), list):
+        errors.append(f"{path.name}: expected a '{name}' list")
+        return None
+    if not all(isinstance(row, dict) for row in data[name]):
+        errors.append(f"{path.name}: entries must be objects")
+        return None
+    return data
+
+
+def validate_library(name, data, errors):
+    rows = data[name]
+    file = f"{name}.json"
+    if type(data.get("count")) is not int or data["count"] != len(rows):
+        errors.append(f"{file}: count is {data.get('count')!r}; expected {len(rows)}")
+
     seen = set()
-    for i, e in enumerate(entries):
-        missing = required_fields - set(e.keys())
-        if missing:
-            errors.append(f"{fname}[{i}] {e.get(name_field, '?')}: missing fields {missing}")
-        name = e.get(name_field, "")
-        if not name:
-            errors.append(f"{fname}[{i}]: empty {name_field}")
-        elif name in seen:
-            errors.append(f"{fname}: duplicate '{name}'")
-        seen.add(name)
-        if not e.get("desc", "").strip():
-            errors.append(f"{fname}[{i}] {name}: empty desc")
-    # Check count consistency
-    stated = data.get("count", 0)
-    actual = len(entries)
-    if stated != actual:
-        errors.append(f"{fname}: count mismatch — stated {stated}, actual {actual}")
-    print(f"  {fname}: {actual} entries, {len(seen)} unique names")
+    seen_arxiv = set()
+    for index, row in enumerate(rows):
+        for field in REQUIRED[name]:
+            value = row.get(field)
+            if value is None or not value or (isinstance(value, str) and not value.strip()):
+                errors.append(f"{file}[{index}]: missing or empty {field}")
+        key = row.get(REQUIRED[name][0])
+        if isinstance(key, str) and key.strip():
+            identity = key.strip().casefold()
+            if identity in seen:
+                errors.append(f"{file}: duplicate '{key}'")
+            seen.add(identity)
+        else:
+            errors.append(f"{file}[{index}]: expected a nonempty string identity")
+        if name == "papers":
+            for field in ("sources", "categories"):
+                values = row.get(field)
+                if not isinstance(values, list) or not all(isinstance(v, str) and v.strip() for v in values):
+                    errors.append(f"{file}[{index}]: expected a list of strings for {field}")
+            arxiv = row.get("arxiv_id")
+            if arxiv:
+                if not isinstance(arxiv, str):
+                    errors.append(f"{file}[{index}]: expected a string arXiv ID")
+                    continue
+                arxiv = re.sub(r"v\d+$", "", arxiv.strip().rsplit("/abs/", 1)[-1])
+                if arxiv in seen_arxiv:
+                    errors.append(f"{file}: duplicate arXiv ID '{arxiv}'")
+                seen_arxiv.add(arxiv)
+
+    if name in GROUPS:
+        field, mapping, total = GROUPS[name]
+        if all(isinstance(row.get(field), str) and row[field].strip() for row in rows):
+            actual = counts_by(rows, field)
+            if data.get(mapping) != dict(actual):
+                errors.append(f"{file}: {mapping} does not match entry classifications")
+            if type(data.get(total)) is not int or data[total] != len(actual):
+                errors.append(f"{file}: {total} is {data.get(total)!r}; expected {len(actual)}")
+        else:
+            errors.append(f"{file}: all entries need a string {field}")
+    print(f"  {file}: {len(rows)} entries, {len(seen)} unique names or titles")
 
 
-def check_categories():
-    path = DATA / "methods.json"
-    if not path.exists():
-        return
-    data = json.loads(path.read_text(encoding="utf-8"))
-    cats_stated = data.get("categories", {})
-    cats_actual = {}
-    for m in data.get("methods", []):
-        c = m.get("category", "")
-        cats_actual[c] = cats_actual.get(c, 0) + 1
-    for c, n in cats_actual.items():
-        if cats_stated.get(c, 0) != n:
-            errors.append(f"methods.json: category '{c}' count mismatch — stated {cats_stated.get(c)}, actual {n}")
-    stated_total = data.get("category_count", 0)
-    if stated_total != len(cats_actual):
-        errors.append(f"methods.json: category_count mismatch — stated {stated_total}, actual {len(cats_actual)}")
+def validate_catalog(name, rows, errors):
+    field = GROUPS[name][0]
+    identity = REQUIRED[name][0]
+    path = ROOT / "docs" / f"{name}.md"
+    content = path.read_text(encoding="utf-8")
+    catalog = {}
+    for link, group in re.findall(
+        rf"^- \[[^\n\]]+\]\(#([^\n)]+)\) \(<!-- kb:{name}/([^\n]+?) -->\d+<!-- /kb -->\)$",
+        content, re.M
+    ):
+        if group in catalog:
+            errors.append(f"{path.name}: duplicate catalog group {group}")
+        catalog[group] = link
+    expected_groups = counts_by(rows, field).keys()
+    if catalog.keys() != expected_groups:
+        errors.append(f"{path.name}: catalog groups differ from {name}.json")
+    for group, link in catalog.items():
+        anchor = f'<a name="{link}"></a>'
+        if content.count(anchor) != 1:
+            errors.append(f"{path.name}: expected one anchor for {group}")
+            continue
+        section = content.split(anchor, 1)[1].split('<a name="', 1)[0]
+        heading = re.search(r"^## (.+)$", section, re.M)
+        if not heading or not heading[1].endswith(group):
+            errors.append(f"{path.name}: heading and category differ at #{link}")
+        cells = re.findall(r"^\| (.*?) \|", section, re.M)[1:]
+        actual = Counter(re.sub(r"^\[(.+)\]\(.+\)$", r"\1", cell) for cell in cells)
+        expected = Counter(row[identity] for row in rows if row[field] == group)
+        if actual != expected:
+            errors.append(
+                f"{path.name}: {group} rows differ from {name}.json "
+                f"(missing {dict(expected - actual)}, extra {dict(actual - expected)})"
+            )
 
 
 def main():
     print("Validating knowledge bases...")
-    check_json("methods.json", REQUIRED_METHOD, "methods")
-    check_json("frameworks.json", REQUIRED_FRAMEWORK, "frameworks")
-    check_json("industries.json", REQUIRED_INDUSTRY, "industries", name_field="project")
-    check_json("startups.json", REQUIRED_STARTUP, "startups")
-    check_json("benchmarks.json", REQUIRED_BENCHMARK, "benchmarks")
-    check_categories()
+    errors = []
+    libraries = {name: read_library(name, errors) for name in LIBRARIES}
+    for name, data in libraries.items():
+        if data is not None:
+            validate_library(name, data, errors)
+    if not errors:
+        errors.extend(sync_markdown(libraries, check=True))
+        for name in ("industries", "startups"):
+            validate_catalog(name, libraries[name][name], errors)
     if errors:
         print(f"\n[FAIL] {len(errors)} error(s):")
-        for e in errors:
-            print(f"  - {e}")
+        for error in errors:
+            print(f"  - {error}")
         return 1
-    print("\n[PASS] All knowledge bases valid.")
+    print(f"\n[PASS] {sum(len(libraries[n][n]) for n in LIBRARIES)} records and current Markdown counts agree.")
     return 0
 
 

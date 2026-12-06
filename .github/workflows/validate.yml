@@ -5,10 +5,20 @@ on:
     paths:
       - "data/*.json"
       - "scripts/validate_kb.py"
+      - "scripts/sync_carriers.py"
+      - ".github/workflows/validate.yml"
+      - "README*.md"
+      - "docs/industries.md"
+      - "docs/startups.md"
   pull_request:
     paths:
       - "data/*.json"
       - "scripts/validate_kb.py"
+      - "scripts/sync_carriers.py"
+      - ".github/workflows/validate.yml"
+      - "README*.md"
+      - "docs/industries.md"
+      - "docs/startups.md"
 
 permissions:
   contents: read
@@ -33,8 +43,11 @@ jobs:
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "| Knowledge Base | Entries | Status |" >> $GITHUB_STEP_SUMMARY
           echo "|----------------|---------|--------|" >> $GITHUB_STEP_SUMMARY
+          total=0
           for f in data/*.json; do
             name=$(basename "$f" .json)
             count=$(python -c "import json; print(json.load(open('$f'))['count'])")
+            total=$((total + count))
             echo "| $name | $count | ✅ Pass |" >> $GITHUB_STEP_SUMMARY
           done
+          echo "| Total records | $total | ✅ Pass |" >> $GITHUB_STEP_SUMMARY

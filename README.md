@@ -3,17 +3,17 @@
 
 # Awesome Agent Engineering
 
-### The AI Agent Knowledge Hub — 2150 Entries, Auto-Updated Daily with Latest Papers & Projects
+### The AI Agent Knowledge Hub — <!-- kb:total -->2197<!-- /kb --> Entries, Daily Paper Discovery and Weekly Project Scans
 
-**From research papers to production deployment. From startup ideas to industry playbooks. One repo, the entire Agent ecosystem — refreshed every day.**
+**From research papers to production deployment. From startup ideas to industry playbooks. A curated Agent knowledge base with scheduled discovery.**
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-[![Methods](https://img.shields.io/badge/Methods-295-9cf.svg)](data/methods.json)
-[![Frameworks](https://img.shields.io/badge/Frameworks-59-green.svg)](data/frameworks.json)
-[![Industries](https://img.shields.io/badge/Industries-106-orange.svg)](data/industries.json)
-[![Startups](https://img.shields.io/badge/Startups-57-red.svg)](data/startups.json)
-[![Benchmarks](https://img.shields.io/badge/Benchmarks-51-purple.svg)](data/benchmarks.json)
-[![Papers](https://img.shields.io/badge/Papers-1582-ff69b4.svg)](data/papers.json)
+[![Methods](https://img.shields.io/badge/Methods-309-9cf.svg)](data/methods.json) <!-- kb-badge:methods -->
+[![Frameworks](https://img.shields.io/badge/Frameworks-62-green.svg)](data/frameworks.json) <!-- kb-badge:frameworks -->
+[![Industries](https://img.shields.io/badge/Industries-109-orange.svg)](data/industries.json) <!-- kb-badge:industries -->
+[![Startups](https://img.shields.io/badge/Startups-60-red.svg)](data/startups.json) <!-- kb-badge:startups -->
+[![Benchmarks](https://img.shields.io/badge/Benchmarks-54-purple.svg)](data/benchmarks.json) <!-- kb-badge:benchmarks -->
+[![Papers](https://img.shields.io/badge/Papers-1603-ff69b4.svg)](data/papers.json) <!-- kb-badge:papers -->
 [![Auto-Update](https://img.shields.io/badge/Auto_Update-Daily-brightgreen.svg)](reports/arxiv-daily/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -47,17 +47,17 @@
 
 **Awesome Agent Engineering** is a living, auto-updated knowledge hub for the AI Agent ecosystem — covering LLM agents, multi-agent systems, autonomous agents, embodied AI (VLA), agent memory, tool use, agent evaluation & benchmarks, and agent safety.
 
-Unlike static awesome-lists, this repo **automatically discovers new papers and projects every day** via scheduled GitHub Actions: a daily arXiv scan (8 query families) and a weekly GitHub / HuggingFace trending scan surface the latest research, frameworks and tools, so the knowledge base stays current without manual curation.
+Scheduled GitHub Actions discover candidates through eight daily arXiv query families and weekly GitHub and Hugging Face scans. Curated admissions require source review.
 
-**What's inside (auto-updated):**
-- 📚 295 academic Agent methods across 12 categories
-- 📝 1,582 verified papers with official arXiv titles (717 from 2026, batch-verified via arXiv API)
-- 🏗️ 59 open-source agent frameworks
-- 🏭 106 real-world industry deployments across 17+ domains
-- 🚀 57 funded agent startups
-- 📊 51 evaluation benchmarks (SWE-bench, GAIA, WebArena, OSWorld, AgentBench, LITMUS, EvoMemBench …)
+**What’s inside**
+- 📚 <!-- kb:methods -->309<!-- /kb --> academic Agent methods across <!-- kb:methods-categories -->12<!-- /kb --> categories
+- 📝 <!-- kb:papers -->1,603<!-- /kb --> paper records (<!-- kb:papers-published-2026 -->738<!-- /kb --> with a 2026 publication date)
+- 🏗️ <!-- kb:frameworks -->62<!-- /kb --> agent frameworks and deployment tools
+- 🏭 <!-- kb:industries -->109<!-- /kb --> industry cases across <!-- kb:industries-domains -->17<!-- /kb --> domains
+- 🚀 <!-- kb:startups -->60<!-- /kb --> startup and product records
+- 📊 <!-- kb:benchmarks -->54<!-- /kb --> evaluation benchmarks (SWE-bench, GAIA, WebArena, OSWorld, AgentBench, LITMUS, EvoMemBench …)
 
-Every entry is machine-readable JSON with an evidence trail — no fabrication, no dead links. A built-in **research pipeline skill** guides the full paper lifecycle: idea evaluation → skeleton → literature → figures → experiments → analysis → review → rebuttal.
+The knowledge bases store machine-readable JSON and source metadata. A built-in **research pipeline skill** guides the full paper lifecycle: idea evaluation → skeleton → literature → figures → experiments → analysis → review → rebuttal.
 
 ⭐ **Star** to bookmark. 👁️ **Watch** to receive daily Agent updates.
 
@@ -69,53 +69,34 @@ The Agent ecosystem moves fast — new papers daily, new frameworks weekly, new 
 
 | What You Need | Static Lists | This Repo |
 |---------------|-------------|-----------|
-| Latest Agent papers | Last updated 3 months ago | **Daily arXiv scan** — 8 query families, auto-discovered |
-| Compare frameworks | Open 10 tabs | 59 frameworks with stars, license, language, one-line description |
-| Find industry cases | Blog posts | 106 real deployments across 17 industries, with status and org |
-| Track startups | Crunchbase subscription | 57 funded companies with funding, category, and description |
-| Pick a benchmark | Guess | 51 benchmarks with domain, venue, and what they test |
+| Latest Agent papers | Maintained manually | **Daily arXiv scan** — 8 query families, auto-discovered |
+| Compare frameworks | Open 10 tabs | <!-- kb:frameworks -->62<!-- /kb --> frameworks with stars, license, language, one-line description |
+| Find industry cases | Blog posts | <!-- kb:industries -->109<!-- /kb --> industry cases across <!-- kb:industries-domains -->17<!-- /kb --> domains, with status and org |
+| Track startups | Crunchbase subscription | <!-- kb:startups -->60<!-- /kb --> startup and product records with published funding where available |
+| Pick a benchmark | Guess | <!-- kb:benchmarks -->54<!-- /kb --> benchmarks with domain, venue, and what they test |
 | Keep it current | Manual PRs | **GitHub Actions CI** runs daily, commits automatically |
 
-**2150 verified entries** with a 1582-paper database, each with an evidence trail. No fabricated names, no dead links, no marketing fluff.
+**<!-- kb:total -->2197<!-- /kb --> records** summed across the six knowledge bases. A project or paper can appear in more than one database.
 
 ## The Four Domains
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                  AWESOME AGENT ENGINEERING                    │
-│                                                              │
-│  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌──────────┐    │
-│  │ RESEARCH │  │ INDUSTRY │  │ STARTUP  │  │DEPLOYMENT│    │
-│  │          │  │          │  │          │  │          │    │
-│  │ 280      │  │ 106      │  │ 57       │  │ 59       │    │
-│  │ methods  │  │ cases    │  │ companies│  │frameworks│    │
-│  │ 12 cats  │  │ 17 doms  │  │ 18 cats  │  │ + 41     │    │
-│  │          │  │          │  │          │  │benchmarks│    │
-│  └────┬─────┘  └────┬─────┘  └────┬─────┘  └────┬─────┘    │
-│       │             │             │             │           │
-│       └─────────────┴─────────────┴─────────────┘           │
-│                         │                                    │
-│                  ┌──────┴──────┐                             │
-│                  │  AUTO-UPDATE │                             │
-│                  │   PIPELINE   │                             │
-│                  │             │                             │
-│                  │ Daily arXiv │                             │
-│                  │ Weekly GH   │                             │
-│                  │ Weekly HF   │                             │
-│                  └─────────────┘                             │
-└─────────────────────────────────────────────────────────────┘
-```
+| Domain | Records | Coverage |
+|--------|---------|----------|
+| Research | <!-- kb:methods -->309<!-- /kb --> methods + <!-- kb:papers -->1603<!-- /kb --> papers | Agent research methods and bibliography |
+| Industry | <!-- kb:industries -->109<!-- /kb --> cases | Deployments, pilots, and research cases |
+| Startup | <!-- kb:startups -->60<!-- /kb --> startup and product records | Agent products and funding announcements |
+| Deployment | <!-- kb:frameworks -->62<!-- /kb --> frameworks and tools + <!-- kb:benchmarks -->54<!-- /kb --> benchmarks | Agent implementation and evaluation |
 
 ## Knowledge Base at a Glance
 
 | Knowledge Base | Count | Source File | Description |
 |----------------|-------|-------------|-------------|
-| **Methods** | 295 | `data/methods.json` | Academic Agent papers — 12 categories from Foundation to Safety |
-| **Papers** | 1582 | `data/papers.json` | Verified papers with official arXiv titles — 717 from 2026, batch-verified |
-| **Frameworks** | 59 | `data/frameworks.json` | OSS agent frameworks — orchestration, memory, tools, observability |
-| **Industries** | 106 | `data/industries.json` | Real-world deployments — 17 domains from Finance to Energy · [📖 Browse](docs/industries.md) |
-| **Startups** | 57 | `data/startups.json` | Funded companies — 18 categories from Foundation Models to Robotics · [📖 Browse](docs/startups.md) |
-| **Benchmarks** | 51 | `data/benchmarks.json` | Evaluation suites — SWE-bench, GAIA, WebArena, OSWorld, and more |
+| **Methods** | <!-- kb:methods -->309<!-- /kb --> | `data/methods.json` | Academic Agent papers — <!-- kb:methods-categories -->12<!-- /kb --> categories from Foundation to Safety |
+| **Papers** | <!-- kb:papers -->1603<!-- /kb --> | `data/papers.json` | Paper records with source and verification status — <!-- kb:papers-published-2026 -->738<!-- /kb --> with a 2026 publication date |
+| **Frameworks** | <!-- kb:frameworks -->62<!-- /kb --> | `data/frameworks.json` | Agent frameworks and deployment tools — orchestration, memory, tools, observability |
+| **Industries** | <!-- kb:industries -->109<!-- /kb --> | `data/industries.json` | Industry cases — <!-- kb:industries-domains -->17<!-- /kb --> domains from Finance to Energy · [📖 Browse](docs/industries.md) |
+| **Startups** | <!-- kb:startups -->60<!-- /kb --> | `data/startups.json` | Agent companies and products — <!-- kb:startups-categories -->18<!-- /kb --> categories from Foundation Models to Robotics · [📖 Browse](docs/startups.md) |
+| **Benchmarks** | <!-- kb:benchmarks -->54<!-- /kb --> | `data/benchmarks.json` | Evaluation suites — SWE-bench, GAIA, WebArena, OSWorld, and more |
 
 **Every entry is machine-readable JSON** — not just markdown tables. Build tools, dashboards, and agents that consume this knowledge directly.
 
@@ -123,10 +104,8 @@ The Agent ecosystem moves fast — new papers daily, new frameworks weekly, new 
 
 Full browsable lists with intros and links — no need to open the JSON:
 
-- 🏭 **[Industry Deployments](docs/industries.md)** — 106 cases across 17 domains, each with organization, one-line intro, status badge, and official website
-- 🚀 **[Startup Radar](docs/startups.md)** — 57 funded companies, each with founding year, funding, one-line intro, and website
-
-Sample of what you'll find:
+- 🏭 **[Industry Deployments](docs/industries.md)** — <!-- kb:industries -->109<!-- /kb --> cases across <!-- kb:industries-domains -->17<!-- /kb --> domains, with organization, description, status, and website where available
+- 🚀 **[Startup Radar](docs/startups.md)** — <!-- kb:startups -->60<!-- /kb --> startup and product records, with founding year when sourced, funding, one-line intro, and website
 
 Sample of what you'll find:
 
@@ -150,12 +129,12 @@ Sample of what you'll find:
 
 ## Auto-Update Pipeline
 
-This repo never goes stale. Three automated scans keep it current:
+Three scheduled scans surface candidates for review.
 
 | Scan | Frequency | Sources | Output |
 |------|-----------|---------|--------|
-| **arXiv Discovery** | Daily (UTC 06:00) | 8 arXiv query families covering the full Agent landscape | `reports/arxiv-daily/YYYY-MM-DD.md` |
-| **GitHub Trending** | Weekly (Mon UTC 06:00) | GitHub Search API — 7 agent-related queries, stars > 50 | `reports/weekly-trending/YYYY-MM-DD.md` |
+| **arXiv Discovery** | Daily (UTC 22:00) | 8 arXiv query families covering the full Agent landscape | `reports/arxiv-daily/YYYY-MM-DD.md` |
+| **GitHub Trending** | Weekly (Mon UTC 06:00) | GitHub Search API — 7 agent-related queries with thresholds of >30, >50, or >100 stars | `reports/weekly-trending/YYYY-MM-DD.md` |
 | **HuggingFace Trending** | Weekly (Mon UTC 06:00) | HF API — agent/tool-use/VLA/RAG models sorted by weekly likes | `reports/weekly-trending/YYYY-MM-DD.md` |
 
 All scans run via **GitHub Actions CI** and commit reports automatically. Candidates are flagged for review before admission to the knowledge base — no auto-admission without verification.
@@ -164,13 +143,13 @@ All scans run via **GitHub Actions CI** and commit reports automatically. Candid
 # Run scans manually
 python scripts/daily_arxiv_scan.py 3        # scan last 3 days of arXiv
 python scripts/weekly_industry_scan.py      # scan GitHub + HuggingFace trending
-python scripts/validate_kb.py               # validate all 5 knowledge bases
+python scripts/validate_kb.py               # validate all six knowledge bases
 ```
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/your-username/Awesome-Agent-Engineering.git
+git clone https://github.com/jaccen/Awesome-Agent-Engineering.git
 cd Awesome-Agent-Engineering
 
 # Explore the knowledge bases
@@ -191,25 +170,25 @@ cat reports/weekly-trending/latest.json | python -m json.tool
 
 ## Research — Academic Methods
 
-**295 verified methods** across 12 categories, covering the full Agent research stack:
+**<!-- kb:methods -->309<!-- /kb --> verified methods** across <!-- kb:methods-categories -->12<!-- /kb --> categories, covering the full Agent research stack:
 
 | Category | Count | Key Methods |
 |----------|-------|-------------|
-| Foundation & Architecture | 33 | ReAct, Reflexion, AutoGPT, Toolformer, Voyager, MetaGPT, AutoGen |
-| Planning & Reasoning | 18 | Chain-of-Thought, Tree of Thoughts, LLM+P, Self-Refine, AdaPlanner |
-| Tool Use & Function Calling | 22 | Gorilla, ToolLLM, ToolkenGPT, AnyTool, ToolACE |
-| Memory & Context | 18 | MemGPT, Mem0, Letta, A-MEM, CoALA, Infini-attention |
-| Multi-Agent Systems | 23 | ChatDev, AgentVerse, MoA, AgentScope, EvoAgent, Camel-AI OWL |
-| Code & Software Agents | 34 | SWE-agent, Devin, OpenHands, Agentless, SWE-bench, CodeAct |
-| Embodied & Robotics Agents | 34 | RT-1/2, OpenVLA, π0, GR00T N1, RDT-1B, DiffusionPolicy |
-| World Models & Simulation | 22 | DreamerV3, Genie, DIAMOND, Sora, Oasis, GameNGen |
-| Web & GUI Agents | 38 | Mind2Web, WebArena, OSWorld, Browser Use, OmniParser, SeeClick |
-| Knowledge & RAG Agents | 15 | RAG, Self-RAG, GraphRAG, RAPTOR, LightRAG, MemoRAG |
-| Safety, Alignment & Evaluation | 19 | GAIA, AgentBench, ToolEmu, InjecAgent, Agent-SafetyBench |
-| Agent Frameworks & Infrastructure | 19 | LangChain, LangGraph, AutoGen, Swarm, Smolagents, A2A-Protocol |
+| Foundation & Architecture | <!-- kb:methods/Foundation & Architecture -->34<!-- /kb --> | ReAct, Reflexion, AutoGPT, Toolformer, Voyager, MetaGPT, AutoGen |
+| Planning & Reasoning | <!-- kb:methods/Planning & Reasoning -->19<!-- /kb --> | Chain-of-Thought, Tree of Thoughts, LLM+P, Self-Refine, AdaPlanner |
+| Tool Use & Function Calling | <!-- kb:methods/Tool Use & Function Calling -->24<!-- /kb --> | Gorilla, ToolLLM, ToolkenGPT, AnyTool, ToolACE |
+| Memory & Context | <!-- kb:methods/Memory & Context -->19<!-- /kb --> | MemGPT, Mem0, Letta, A-MEM, CoALA, Infini-attention |
+| Multi-Agent Systems | <!-- kb:methods/Multi-Agent Systems -->24<!-- /kb --> | ChatDev, AgentVerse, MoA, AgentScope, EvoAgent, Camel-AI OWL |
+| Code & Software Agents | <!-- kb:methods/Code & Software Agents -->35<!-- /kb --> | SWE-agent, Devin, OpenHands, Agentless, SWE-bench, CodeAct |
+| Embodied & Robotics Agents | <!-- kb:methods/Embodied & Robotics Agents -->35<!-- /kb --> | RT-1/2, OpenVLA, π0, GR00T N1, RDT-1B, DiffusionPolicy |
+| World Models & Simulation | <!-- kb:methods/World Models & Simulation -->23<!-- /kb --> | DreamerV3, Genie, DIAMOND, Sora, Oasis, GameNGen |
+| Web & GUI Agents | <!-- kb:methods/Web & GUI Agents -->40<!-- /kb --> | Mind2Web, WebArena, OSWorld, Browser Use, OmniParser, SeeClick |
+| Knowledge & RAG Agents | <!-- kb:methods/Knowledge & RAG Agents -->16<!-- /kb --> | RAG, Self-RAG, GraphRAG, RAPTOR, LightRAG, MemoRAG |
+| Safety, Alignment & Evaluation | <!-- kb:methods/Safety, Alignment & Evaluation -->20<!-- /kb --> | GAIA, AgentBench, ToolEmu, InjecAgent, Agent-SafetyBench |
+| Agent Frameworks & Infrastructure | <!-- kb:methods/Agent Frameworks & Infrastructure -->20<!-- /kb --> | LangChain, LangGraph, AutoGen, Swarm, Smolagents, A2A-Protocol |
 
 <details>
-<summary><b>Browse all 295 methods →</b></summary>
+<summary><b>Browse all <!-- kb:methods -->309<!-- /kb --> methods →</b></summary>
 
 See [`data/methods.json`](data/methods.json) for the full machine-readable database, or [`references/agent-research-areas.md`](references/agent-research-areas.md) for a browsable markdown table.
 
@@ -225,30 +204,30 @@ See [`data/methods.json`](data/methods.json) for the full machine-readable datab
 
 ## Industry — Real-World Applications
 
-**106 real-world deployments** across 17 industries — not demos, not concepts, but production systems:
+**<!-- kb:industries -->109<!-- /kb --> industry cases** across <!-- kb:industries-domains -->17<!-- /kb --> domains, including <!-- kb:industries-production -->101<!-- /kb --> marked as production.
 
 | Domain | Count | Highlights |
 |--------|-------|------------|
-| Finance | 11 | JPMorgan COiN, Klarna AI (2.3M conversations/month), BloombergGPT |
-| Healthcare | 12 | Nuance DAX, Epic AI Hub, Hippocratic AI, Nabla Copilot |
-| Government | 8 | Singapore GovGPT, UK GOV.UK Chat, Estonia Burokratt |
-| Manufacturing | 8 | Siemens Industrial Copilot, NVIDIA Omniverse, BMW AI Production |
-| Legal | 7 | Harvey AI, Lexis+ AI, Casetext CoCounsel, Robin AI |
-| Education | 8 | Khanmigo, Duolingo Max, Squirrel AI, BYJU'S |
-| Customer Service | 8 | Salesforce Einstein, Zendesk AI, Intercom Fin, Sierra AI |
-| RPA & Automation | 6 | UiPath AI Center, Automation Anywhere, Microsoft Copilot Studio |
-| Retail & E-commerce | 5 | Amazon Rufus, Shopify Sidekick, Alibaba Tongyi Qianwen |
-| Research & Development | 6 | DeepMind AlphaFold, Sakana AI Scientist, OpenAI o-series |
-| Human Resources | 4 | Workday AI, Eightfold AI, Paradox Olivia |
-| IT Operations | 5 | PagerDuty AIOps, Datadog AI, New Relic AI |
-| Logistics | 5 | Maersk AI Route, Flexport AI, Amazon Logistics, DHL AI |
-| Real Estate | 4 | Zillow AI, Redfin AI, Compass AI, JLL AI |
-| Media & Content | 6 | Adobe Firefly, Jasper AI, Synthesia, Canva Magic Studio |
-| Telecommunications | 5 | 中国电信 TeleAgent, SK Telecom, BT, AT&T, Deutsche Telekom |
-| Energy | 3 | Google DeepMind Grid (40% energy reduction), Shell, Enel |
+| Finance | <!-- kb:industries/Finance -->12<!-- /kb --> | JPMorgan COiN, Klarna AI, DBS Corporate Credit Assessment Agents |
+| Healthcare | <!-- kb:industries/Healthcare -->10<!-- /kb --> | Nuance DAX, Epic AI Hub, Hippocratic AI, Nabla Copilot |
+| Government | <!-- kb:industries/Government -->8<!-- /kb --> | Singapore GovGPT, UK GOV.UK Chat, Estonia Burokratt |
+| Manufacturing | <!-- kb:industries/Manufacturing -->9<!-- /kb --> | Siemens Industrial Copilot, NVIDIA Omniverse, AskBosch Gemini Enterprise |
+| Legal | <!-- kb:industries/Legal -->7<!-- /kb --> | Harvey AI, Lexis+ AI, Casetext CoCounsel, Robin AI |
+| Education | <!-- kb:industries/Education -->7<!-- /kb --> | Khanmigo, Duolingo Max, Squirrel AI, BYJU'S |
+| Customer Service | <!-- kb:industries/Customer Service -->7<!-- /kb --> | Salesforce Einstein, Zendesk AI, Intercom Fin, Sierra AI |
+| RPA & Automation | <!-- kb:industries/RPA & Automation -->6<!-- /kb --> | UiPath AI Center, Automation Anywhere, Microsoft Copilot Studio |
+| Retail & E-commerce | <!-- kb:industries/Retail & E-commerce -->5<!-- /kb --> | Amazon Rufus, Shopify Sidekick, Alibaba Tongyi Qianwen |
+| Research & Development | <!-- kb:industries/Research & Development -->6<!-- /kb --> | DeepMind AlphaFold, Sakana AI Scientist, OpenAI o-series |
+| Human Resources | <!-- kb:industries/Human Resources -->4<!-- /kb --> | Workday AI, Eightfold AI, Paradox Olivia |
+| IT Operations | <!-- kb:industries/IT Operations -->6<!-- /kb --> | PagerDuty AIOps, Datadog AI, Ingram Micro Xvantage Virtual DBA |
+| Logistics | <!-- kb:industries/Logistics -->5<!-- /kb --> | Maersk AI Route, Flexport AI, Amazon Logistics, DHL AI |
+| Real Estate | <!-- kb:industries/Real Estate -->4<!-- /kb --> | Zillow AI, Redfin AI, Compass AI, JLL AI |
+| Media & Content | <!-- kb:industries/Media & Content -->5<!-- /kb --> | Adobe Firefly, Jasper AI, Synthesia, Canva Magic Studio |
+| Telecommunications | <!-- kb:industries/Telecommunications -->5<!-- /kb --> | 中国电信 TeleAgent, SK Telecom, BT, AT&T, Deutsche Telekom |
+| Energy | <!-- kb:industries/Energy -->3<!-- /kb --> | Google DeepMind Grid (40% energy reduction), Shell, Enel |
 
 <details>
-<summary><b>Browse all 106 industry cases →</b></summary>
+<summary><b>Browse all <!-- kb:industries -->109<!-- /kb --> industry cases →</b></summary>
 
 See [`data/industries.json`](data/industries.json) for the full database.
 
@@ -256,34 +235,34 @@ See [`data/industries.json`](data/industries.json) for the full database.
 
 ## Startup — Innovation & Business
 
-**57 funded companies** building the Agent economy — from foundation models to robotics:
+**<!-- kb:startups -->60<!-- /kb --> startup and product records** — selected categories below, with a [complete catalog](docs/startups.md).
 
 | Category | Count | Notable Companies |
 |----------|-------|-------------------|
-| Foundation Models | 7 | OpenAI, Anthropic, xAI, Mistral AI, DeepSeek, Cohere, AI21 Labs |
-| Code Agents | 7 | Cognition (Devin), Anysphere (Cursor), Magic.dev, Codeium, Replit |
-| Customer Service Agents | 4 | Sierra AI, Decagon, Forethought, Aisera |
-| Action Agents | 3 | Adept AI, MultiOn AI, Imbue |
-| Agent Memory | 3 | Mem0, Zep, Letta |
-| Agent Infrastructure | 3 | LangChain, CrewAI, LlamaIndex |
-| Robotics Agents | 5 | Physical Intelligence, Skild AI, Figure AI, 1X, Sanctuary AI |
-| Autonomous Agents | 2 | Wayve, Waabi |
-| Character Agents | 3 | Inworld AI, Replika, Character.AI |
-| Healthcare Agents | 2 | Hippocratic AI, Glass Health |
-| Legal Agents | 1 | Harvey |
-| Web Agents | 2 | Browser Use, Crawl4AI |
+| Foundation Models | <!-- kb:startups/Foundation Models -->12<!-- /kb --> | OpenAI, Anthropic, xAI, Mistral AI, DeepSeek, Cohere, AI21 Labs |
+| Code Agents | <!-- kb:startups/Code Agents -->7<!-- /kb --> | Cognition (Devin), Anysphere (Cursor), Magic.dev, Codeium, Replit |
+| Customer Service Agents | <!-- kb:startups/Customer Service Agents -->4<!-- /kb --> | Sierra AI, Decagon, Forethought, Aisera |
+| Action Agents | <!-- kb:startups/Action Agents -->3<!-- /kb --> | Adept AI, MultiOn AI, Imbue |
+| Agent Memory | <!-- kb:startups/Agent Memory -->3<!-- /kb --> | Mem0, Zep, Letta |
+| Agent Infrastructure | <!-- kb:startups/Agent Infrastructure -->6<!-- /kb --> | LangChain, CrewAI, LlamaIndex, Nebuly |
+| Robotics Agents | <!-- kb:startups/Robotics Agents -->6<!-- /kb --> | Physical Intelligence, Skild AI, Figure AI, 1X, Sanctuary AI |
+| Autonomous Agents | <!-- kb:startups/Autonomous Agents -->3<!-- /kb --> | Wayve, Waabi |
+| Character Agents | <!-- kb:startups/Character Agents -->2<!-- /kb --> | Inworld AI, Replika, Character.AI |
+| Healthcare Agents | <!-- kb:startups/Healthcare Agents -->3<!-- /kb --> | Hippocratic AI, Glass Health |
+| Legal Agents | <!-- kb:startups/Legal Agents -->1<!-- /kb --> | Harvey |
+| Web Agents | <!-- kb:startups/Web Agents -->2<!-- /kb --> | Browser Use, Crawl4AI |
 
 See [`data/startups.json`](data/startups.json) for funding details and descriptions.
 
 ## Deployment — Frameworks & Infrastructure
 
-**59 open-source frameworks** for building, deploying, and monitoring Agent systems:
+**<!-- kb:frameworks -->62<!-- /kb --> frameworks and tools** for building, deploying, and monitoring Agent systems:
 
 | Layer | Frameworks |
 |-------|-----------|
-| **Orchestration** | LangChain, LangGraph, AutoGen, CrewAI, Semantic Kernel, DSPy, Swarm, Smolagents |
+| **Orchestration** | LangChain, LangGraph, AutoGen, CrewAI, Semantic Kernel, DSPy, Swarm, Smolagents, Pydantic AI, Strands Harness SDK, Paperclip |
 | **RAG & Data** | LlamaIndex, Haystack, RAGFlow, Dify, FastGPT, AnythingLLM, Unstructured |
-| **Coding Agents** | OpenHands, SWE-agent, Aider, Cursor, Replit, Cline, DeerFlow |
+| **Coding Agents** | OpenHands, SWE-agent, Aider, Cline, DeerFlow |
 | **Web Automation** | Browser Use, Playwright, Crawl4AI, Firecrawl, SearXNG, Tavily |
 | **Memory** | Mem0, Letta, Zep |
 | **Tools & MCP** | MCP, MCP Server Registry, Composio, CrewAI Tools |
@@ -297,7 +276,7 @@ See [`data/frameworks.json`](data/frameworks.json) for stars, license, and langu
 
 ## Benchmarks — Evaluation
 
-**51 benchmarks** for evaluating Agent capabilities across domains:
+**<!-- kb:benchmarks -->54<!-- /kb --> benchmarks** for evaluating Agent capabilities across domains:
 
 | Domain | Benchmarks |
 |--------|-----------|
@@ -308,34 +287,29 @@ See [`data/frameworks.json`](data/frameworks.json) for stars, license, and langu
 | Embodied Agent | VLABench, CALVIN, RoboCasa, LIBERO, ALFRED |
 | Safety | Agent-SafetyBench, AdvBench, HarmBench, InjecAgent, GreyZone |
 | Research Agent | MLAgentBench, DS-1000, TheAgentCompany |
+| Multi-Agent Orchestration | WorkflowArena |
+| Tool-User Interaction | AudioAgentBench |
+| Professional Workflows | Agents’ Last Exam |
 | Multimodal Knowledge Work | MKA (Multimodal Knowledge Agent) |
 
 See [`data/benchmarks.json`](data/benchmarks.json) for venue and URL details.
 
 ## What's New
 
+### December 6, 2026
+
+The latest review covers all six knowledge bases, including methods in every research category. See the [admission record and sources](docs/reviewed-updates-2026-12-06.md).
+
 ### v0.1.0 — Initial Release (Oct 2026)
 
-**526 verified entries** across 5 knowledge bases:
-
-- **280 academic methods** in 12 categories — from ReAct (2022) to GR00T N1 and π0.5 (2025)
-- **59 open-source frameworks** — orchestration, RAG, memory, tools, serving, observability
-- **106 industry deployments** across 17 domains — production systems from JPMorgan to Dubai AI Government
-- **57 funded startups** — $200B+ in combined funding, from foundation models to robotics
-- **34 evaluation benchmarks** — SWE-bench, GAIA, WebArena, OSWorld, and beyond
-
-**Auto-update pipeline operational:**
-- Daily arXiv scan (8 query families, Agent-paper discovery)
-- Weekly GitHub Trending scan (7 agent-related queries)
-- Weekly HuggingFace Trending scan (agent/tool-use/VLA models)
-- Knowledge base validation CI (5 JSON files, field + count consistency)
+The initial release introduced the knowledge bases and scheduled discovery workflows.
 
 See [`changelog/`](changelog/) for the full history.
 
 ## Roadmap
 
-- [x] **Phase 1** — Knowledge base skeleton + 526 seed entries + auto-update scripts
-- [ ] **Phase 2** — Interactive web explorer (search, filter, sort 526 entries)
+- [x] **Phase 1** — Knowledge base skeleton + auto-update scripts
+- [ ] **Phase 2** — Interactive web explorer (search, filter, sort entries)
 - [x] **Phase 2** — AI-powered Skills: agent-research-pipeline (full 8-stage research lifecycle) → [`skills/agent-research-pipeline/`](skills/agent-research-pipeline/)
 - [ ] **Phase 3** — Online book: "Agent Engineering — From Research to Production"
 - [ ] **Phase 3** — MCP server (let any AI agent consume this knowledge base)
@@ -358,7 +332,7 @@ The book's "Knowledge Engineering" arc (ontology → RAG → GraphRAG) directly 
 
 ```bash
 # Clone with the submodule
-git clone --recurse-submodules https://github.com/jaccen2007/Awesome-Agent-Engineering.git
+git clone --recurse-submodules https://github.com/jaccen/Awesome-Agent-Engineering.git
 
 # If already cloned, fetch the submodule
 git submodule update --init --recursive
@@ -388,15 +362,15 @@ A one-stop research assistant for AI/Agent papers, covering the full 8-stage pip
 | 7b. Self-Review | Three-role cross-review (reviewer/researcher/expert) + 33 rejection patterns |
 | 8. Rebuttal | Per-comment response strategy + cover letter + marked manuscript |
 
-**Knowledge base integration:** queries `data/methods.json` (295), `data/frameworks.json` (59), `data/benchmarks.json` (51), `data/papers.json` (1582 papers), and `references/agent-research-areas.md` (16 areas) to ground every answer in verified data.
+**Knowledge base integration:** queries `data/methods.json` (<!-- kb:methods -->309<!-- /kb -->), `data/frameworks.json` (<!-- kb:frameworks -->62<!-- /kb -->), `data/benchmarks.json` (<!-- kb:benchmarks -->54<!-- /kb -->), `data/papers.json` (<!-- kb:papers -->1603<!-- /kb --> papers), and `references/agent-research-areas.md` (16 areas) to ground every answer in verified data.
 
 **Bundled references:**
 - [`references/writing-style-guide.md`](skills/agent-research-pipeline/references/writing-style-guide.md) — Top-venue writing style guide (distilled from source-level analysis of 6 high-impact papers: abstract template, intro logic chains, contribution formats, type-specific templates)
 - [`references/top-paper-samples/`](skills/agent-research-pipeline/references/top-paper-samples/) — 6 exemplar papers (PDF + LaTeX source; Transformer/CoT/ReAct/Toolformer/3DGS/Generative Agents, all arXiv-verified)
-- [`references/paper-database.md`](skills/agent-research-pipeline/references/paper-database.md) — curated papers across 16 sub-areas (featured 133 co-cited by 7 GitHub curation lists; NeurIPS 2026 EvoMemBench/LITMUS, ICLR 2026 LightMem, AAMAS 2026 μACP, and more)
+- [`paper-database.md`](skills/agent-research-pipeline/references/paper-database.md) — curated papers across 16 sub-areas (featured 133 co-cited by 7 GitHub curation lists; NeurIPS 2026 EvoMemBench/LITMUS, ICLR 2026 LightMem, AAMAS 2026 μACP, and more)
 - [`references/venues.md`](skills/agent-research-pipeline/references/venues.md) — 15 top conferences + 20 journals with CCF ranking, page limits, deadlines, and review preferences
 - [`references/experiment-template.md`](skills/agent-research-pipeline/references/experiment-template.md) — Fill-in experiment template (contribution-experiment mapping, ablation design, multi-seed statistics, negative results, pre-submission checklist)
-- [`data/papers.json`](data/papers.json) — Machine-readable paper database (1582 papers with official arXiv titles/venue/verification status/categories)
+- [`data/papers.json`](data/papers.json) — Machine-readable paper database (<!-- kb:papers -->1603<!-- /kb --> papers with titles, venues, verification status, and categories)
 
 **Editor integration:** [`CLAUDE.md`](CLAUDE.md) (Claude Code / generic AI project instructions) and [`.cursor/rules/agent-research.mdc`](.cursor/rules/agent-research.mdc) (Cursor auto-activate rule) are configured to load this skill automatically when editing paper-related files in VS Code/Cursor.
 
@@ -425,7 +399,7 @@ Built with the same philosophy as [Awesome-Gaussian-Skills](https://github.com/j
 
 </div>
 
-Reviewed additions: [2026-10-29](docs/reviewed-updates-2026-10-29.md) | [2026-10-30](docs/reviewed-updates-2026-10-30.md) | [2026-11-06](docs/reviewed-updates-2026-11-06.md) | [2026-11-15](docs/reviewed-updates-2026-11-15.md).
+Reviewed additions: [2026-10-30](docs/reviewed-updates-2026-10-30.md) | [2026-11-06](changelog/2026-11-06.md) | [2026-11-15](docs/reviewed-updates-2026-11-15.md) | [2026-12-06](docs/reviewed-updates-2026-12-06.md).
 
 ## Research retrieval tools / 科研检索工具
 

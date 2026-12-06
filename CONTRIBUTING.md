@@ -26,8 +26,10 @@ Every entry must be **verifiable** — we follow an evidence protocol (adapted f
 ### 3. Submission Checklist
 
 - [ ] Entry added to the correct `data/*.json` (the single source of truth)
-- [ ] `scripts/validate_kb.py` passes with no errors
-- [ ] Carrier files (`references/*-overview.md`) regenerated via `scripts/sync_carriers.py`
+- [ ] JSON counts and category totals match the actual rows
+- [ ] Industry or startup additions are also listed under their category in `docs/industries.md` or `docs/startups.md`
+- [ ] `python scripts/sync_carriers.py` refreshes the current counts in both READMEs and catalogs
+- [ ] `python scripts/validate_kb.py` passes for all six libraries and both catalogs
 - [ ] No AIGC watermark or AI-trace words in descriptions
 - [ ] PR description states the source URL for each new entry
 
@@ -38,7 +40,7 @@ Daily arXiv scans and weekly industry trend scans run automatically. If you want
 ```bash
 python scripts/daily_arxiv_scan.py          # discover new Agent papers
 python scripts/weekly_industry_scan.py      # discover new frameworks/cases/startups
-python scripts/sync_carriers.py             # regenerate markdown overviews
+python scripts/sync_carriers.py             # refresh current Markdown counts
 python scripts/validate_kb.py               # validate knowledge base integrity
 ```
 

@@ -3,17 +3,17 @@
 
 # Awesome Agent Engineering
 
-### AI Agent 知识中枢 — 2150 条目，每日自动更新最新论文与项目
+### AI Agent 知识中枢 — <!-- kb:total -->2197<!-- /kb --> 条目，每日扫描论文，每周发现项目
 
 **从研究论文到生产部署，从创业项目到行业落地。一个仓库，整个 Agent 生态，每日自动刷新。**
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-[![方法数](https://img.shields.io/badge/方法-295-9cf.svg)](data/methods.json)
-[![框架数](https://img.shields.io/badge/框架-59-green.svg)](data/frameworks.json)
-[![行业案例](https://img.shields.io/badge/行业案例-106-orange.svg)](data/industries.json)
-[![创业公司](https://img.shields.io/badge/创业公司-57-red.svg)](data/startups.json)
-[![基准测试](https://img.shields.io/badge/基准测试-51-purple.svg)](data/benchmarks.json)
-[![论文库](https://img.shields.io/badge/论文-1582-ff69b4.svg)](data/papers.json)
+[![方法数](https://img.shields.io/badge/方法-309-9cf.svg)](data/methods.json) <!-- kb-badge:methods -->
+[![框架数](https://img.shields.io/badge/框架-62-green.svg)](data/frameworks.json) <!-- kb-badge:frameworks -->
+[![行业案例](https://img.shields.io/badge/行业案例-109-orange.svg)](data/industries.json) <!-- kb-badge:industries -->
+[![创业公司](https://img.shields.io/badge/创业公司-60-red.svg)](data/startups.json) <!-- kb-badge:startups -->
+[![基准测试](https://img.shields.io/badge/基准测试-54-purple.svg)](data/benchmarks.json) <!-- kb-badge:benchmarks -->
+[![论文库](https://img.shields.io/badge/论文-1603-ff69b4.svg)](data/papers.json) <!-- kb-badge:papers -->
 [![自动更新](https://img.shields.io/badge/自动更新-每日-brightgreen.svg)](reports/arxiv-daily/)
 [![欢迎PR](https://img.shields.io/badge/欢迎PR-Contributing-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -27,15 +27,15 @@
 
 **Awesome Agent Engineering** 是一个会自己更新的 AI Agent 生态知识中枢，覆盖 LLM 智能体、多智能体系统、自主智能体、具身智能（VLA）、智能体记忆、工具调用、智能体评测与基准、智能体安全等方向。
 
-与静态 awesome-list 不同，本仓库**每日自动发现新论文与新项目**：通过定时 GitHub Actions，每日 arXiv 扫描（8 个查询族）与每周 GitHub / HuggingFace 趋势扫描，自动抓取最新研究、框架与工具，知识库无需人工维护即可保持前沿。
+GitHub Actions 每日通过 8 组 arXiv 查询发现论文，每周扫描 GitHub 与 Hugging Face 的趋势项目。候选经过来源核验后纳入知识库。
 
-**仓库内容（自动更新）：**
-- 📚 295 个学术 Agent 方法，覆盖 12 个类别
-- 📝 1,582 篇已验证论文（官方 arXiv 标题，含 2026 年 717 篇，arXiv API 批量核验）
-- 🏗️ 59 个开源智能体框架
-- 🏭 106 个真实行业落地案例，覆盖 17+ 领域
-- 🚀 57 家已融资智能体创业公司
-- 📊 51 个评测基准（SWE-bench、GAIA、WebArena、OSWorld、AgentBench、LITMUS、EvoMemBench 等）
+**仓库内容**
+- 📚 <!-- kb:methods -->309<!-- /kb --> 个学术 Agent 方法，覆盖 <!-- kb:methods-categories -->12<!-- /kb --> 个类别
+- 📝 <!-- kb:papers -->1,603<!-- /kb --> 篇论文记录（其中 <!-- kb:papers-published-2026 -->738<!-- /kb --> 篇标有 2026 年发布日期）
+- 🏗️ <!-- kb:frameworks -->62<!-- /kb --> 个智能体框架与部署工具
+- 🏭 <!-- kb:industries -->109<!-- /kb --> 个行业案例，覆盖 <!-- kb:industries-domains -->17<!-- /kb --> 个领域
+- 🚀 <!-- kb:startups -->60<!-- /kb --> 条智能体创业公司与产品记录
+- 📊 <!-- kb:benchmarks -->54<!-- /kb --> 个评测基准（SWE-bench、GAIA、WebArena、OSWorld、AgentBench、LITMUS、EvoMemBench 等）
 
 所有条目均为机器可读 JSON，含证据链——不编造名称，不放死链。内置**科研全流程技能**，覆盖论文全生命周期：选题评估 → 骨架 → 文献 → 绘图 → 实验 → 分析 → 审稿 → 返修。
 
@@ -49,34 +49,36 @@ Agent 生态发展极快——每天都有新论文，每周都有新框架，�
 
 | 你的需求 | 静态列表 | 本仓库 |
 |----------|---------|--------|
-| 最新 Agent 论文 | 三个月前最后更新 | **每日 arXiv 扫描** — 8 个查询族自动发现 |
-| 对比框架 | 开 10 个标签页 | 59 个框架，含 star 数、许可证、语言、一句话描述 |
-| 找行业案例 | 博客文章 | 106 个真实部署，覆盖 17+ 行业，含状态和组织 |
-| 追踪创业公司 | Crunchbase 订阅 | 57 家融资公司，含融资额、分类和描述 |
-| 选基准测试 | 靠猜 | 51 个基准，含领域、会议和测试内容 |
+| 最新 Agent 论文 | 依赖人工维护 | **每日 arXiv 扫描** — 8 个查询族自动发现 |
+| 对比框架 | 开 10 个标签页 | <!-- kb:frameworks -->62<!-- /kb --> 个框架，含 star 数、许可证、语言、一句话描述 |
+| 找行业案例 | 博客文章 | <!-- kb:industries -->109<!-- /kb --> 个行业案例，覆盖 <!-- kb:industries-domains -->17<!-- /kb --> 个行业，含状态和组织 |
+| 追踪创业公司 | Crunchbase 订阅 | <!-- kb:startups -->60<!-- /kb --> 条创业公司与产品记录，含分类与可核实的融资信息 |
+| 选基准测试 | 靠猜 | <!-- kb:benchmarks -->54<!-- /kb --> 个基准，含领域、会议和测试内容 |
 | 保持最新 | 手动提 PR | **GitHub Actions CI** 每日运行，自动提交 |
 
-**2150 个可验证条目**，横跨 5 个知识库 + 1 个 1582 篇论文库，每个条目都有证据链。不编造名称，不放死链，不写营销话术。
+**<!-- kb:total -->2197<!-- /kb --> 条记录**为六个知识库的记录数之和。同一项目或论文可出现在多个库中。
 
 ## 四大板块
 
 | 板块 | 条目数 | 内容 |
 |------|--------|------|
-| **学术研究** | 295 + 1582 | Agent 论文方法库（12 类别）+ 已验证论文库 |
-| **行业应用** | 106 | 真实生产部署，17 个领域 · [📖 浏览全部案例](docs/industries.md) |
-| **创意创业** | 57 | 融资公司库，18 个分类 · [📖 浏览全部公司](docs/startups.md) |
-| **产业落地** | 59 + 51 | 开源框架 + 评测基准，从编排到可观测性 |
+| **学术研究** | <!-- kb:methods -->309<!-- /kb --> + <!-- kb:papers -->1603<!-- /kb --> | Agent 论文方法库（<!-- kb:methods-categories -->12<!-- /kb --> 类别）+ 论文题录 |
+| **行业应用** | <!-- kb:industries -->109<!-- /kb --> | 行业案例，<!-- kb:industries-domains -->17<!-- /kb --> 个领域 · [📖 浏览全部案例](docs/industries.md) |
+| **创意创业** | <!-- kb:startups -->60<!-- /kb --> | 创业公司与产品库，<!-- kb:startups-categories -->18<!-- /kb --> 个分类 · [📖 浏览全部公司](docs/startups.md) |
+| **产业落地** | <!-- kb:frameworks -->62<!-- /kb --> + <!-- kb:benchmarks -->54<!-- /kb --> | 框架工具 + 评测基准，从编排到可观测性 |
 
 ## 知识库一览
 
+[2026-12-06 审核记录](docs/reviewed-updates-2026-12-06.md)汇总六库新增内容、原始来源和核验范围。
+
 | 知识库 | 数量 | 数据文件 | 说明 |
 |--------|------|----------|------|
-| **方法库** | 295 | `data/methods.json` | 学术 Agent 论文 — 12 个类别 |
-| **论文库** | 1582 | `data/papers.json` | 已验证论文 — 官方标题，含 2026 年 717 篇，arXiv API 批量核验 |
-| **框架库** | 59 | `data/frameworks.json` | 开源 Agent 框架 — 编排/记忆/工具/可观测性 |
-| **行业库** | 106 | `data/industries.json` | 真实部署案例 — 17 个领域 · [📖 浏览](docs/industries.md) |
-| **创业库** | 57 | `data/startups.json` | 融资公司 — 18 个分类 · [📖 浏览](docs/startups.md) |
-| **基准库** | 51 | `data/benchmarks.json` | 评测基准 — SWE-bench/GAIA/WebArena 等 |
+| **方法库** | <!-- kb:methods -->309<!-- /kb --> | `data/methods.json` | 学术 Agent 论文 — <!-- kb:methods-categories -->12<!-- /kb --> 个类别 |
+| **论文库** | <!-- kb:papers -->1603<!-- /kb --> | `data/papers.json` | 论文记录，包含来源与核实状态，<!-- kb:papers-published-2026 -->738<!-- /kb --> 篇标有 2026 年发布日期 |
+| **框架库** | <!-- kb:frameworks -->62<!-- /kb --> | `data/frameworks.json` | Agent 框架与部署工具 — 编排/记忆/工具/可观测性 |
+| **行业库** | <!-- kb:industries -->109<!-- /kb --> | `data/industries.json` | 行业案例 — <!-- kb:industries-domains -->17<!-- /kb --> 个领域 · [📖 浏览](docs/industries.md) |
+| **创业库** | <!-- kb:startups -->60<!-- /kb --> | `data/startups.json` | 创业公司与产品 — <!-- kb:startups-categories -->18<!-- /kb --> 个分类 · [📖 浏览](docs/startups.md) |
+| **基准库** | <!-- kb:benchmarks -->54<!-- /kb --> | `data/benchmarks.json` | 评测基准 — SWE-bench/GAIA/WebArena 等 |
 
 **所有条目均为机器可读 JSON**，而非单纯的 Markdown 表格。可以直接构建工具、仪表盘和 Agent 来消费这些知识。
 
@@ -84,8 +86,8 @@ Agent 生态发展极快——每天都有新论文，每周都有新框架，�
 
 无需打开 JSON，直接看介绍和链接：
 
-- 🏭 **[行业应用案例库](docs/industries.md)** — 106 个案例横跨 17 个领域，每条含组织、一句话介绍、状态标识与官网链接
-- 🚀 **[创业公司雷达](docs/startups.md)** — 57 家融资公司，每条含成立年份、融资额、一句话介绍与官网
+- 🏭 **[行业应用案例库](docs/industries.md)** — <!-- kb:industries -->109<!-- /kb --> 个案例横跨 <!-- kb:industries-domains -->17<!-- /kb --> 个领域，含组织、简介、状态和可用的官网链接
+- 🚀 **[创业公司雷达](docs/startups.md)** — <!-- kb:startups -->60<!-- /kb --> 条创业公司与产品记录，含可核实的成立年份、融资信息、介绍与官网
 
 精选预览：
 
@@ -113,8 +115,8 @@ Agent 生态发展极快——每天都有新论文，每周都有新框架，�
 
 | 扫描 | 频率 | 数据源 | 输出 |
 |------|------|--------|------|
-| **arXiv 发现** | 每日（UTC 06:00） | 8 个 arXiv 查询族，覆盖 Agent 全景 | `reports/arxiv-daily/` |
-| **GitHub 趋势** | 每周一（UTC 06:00） | GitHub Search API，7 个 Agent 相关查询 | `reports/weekly-trending/` |
+| **arXiv 发现** | 每日（北京时间 06:00 / UTC 22:00） | 8 个 arXiv 查询族，覆盖 Agent 全景 | `reports/arxiv-daily/` |
+| **GitHub 趋势** | 每周一（UTC 06:00） | GitHub Search API，7 个 Agent 相关查询，star 门槛按查询分别为 >30、>50 或 >100 | `reports/weekly-trending/` |
 | **HuggingFace 趋势** | 每周一（UTC 06:00） | HF API，按周点赞排序的 Agent/VLA/RAG 模型 | `reports/weekly-trending/` |
 
 所有扫描通过 **GitHub Actions CI** 运行，自动提交报告。候选条目需审核后方可纳入知识库——不自动收录未经验证的条目。
@@ -123,13 +125,13 @@ Agent 生态发展极快——每天都有新论文，每周都有新框架，�
 # 手动运行扫描
 python scripts/daily_arxiv_scan.py 3        # 扫描最近 3 天的 arXiv
 python scripts/weekly_industry_scan.py      # 扫描 GitHub + HuggingFace 趋势
-python scripts/validate_kb.py               # 校验全部 5 个知识库
+python scripts/validate_kb.py               # 校验全部六个知识库
 ```
 
 ## 快速开始
 
 ```bash
-git clone https://github.com/your-username/Awesome-Agent-Engineering.git
+git clone https://github.com/jaccen/Awesome-Agent-Engineering.git
 cd Awesome-Agent-Engineering
 
 # 查看知识库
@@ -147,22 +149,22 @@ cat reports/weekly-trending/latest.json | python -m json.tool
 
 ## 学术研究 — 方法库
 
-**295 个已验证方法**，12 个类别，覆盖 Agent 研究全栈：
+**<!-- kb:methods -->309<!-- /kb --> 个已验证方法**，<!-- kb:methods-categories -->12<!-- /kb --> 个类别，覆盖 Agent 研究全栈：
 
 | 类别 | 数量 | 代表方法 |
 |------|------|----------|
-| 基础架构 | 33 | ReAct、Reflexion、AutoGPT、Toolformer、Voyager、MetaGPT、AutoGen |
-| 规划与推理 | 18 | Chain-of-Thought、Tree of Thoughts、LLM+P、Self-Refine |
-| 工具使用 | 22 | Gorilla、ToolLLM、ToolkenGPT、AnyTool |
-| 记忆与上下文 | 18 | MemGPT、Mem0、Letta、A-MEM、CoALA |
-| 多智能体系统 | 23 | ChatDev、AgentVerse、MoA、AgentScope、Camel-AI OWL |
-| 代码与软件 Agent | 34 | SWE-agent、Devin、OpenHands、Agentless、SWE-bench |
-| 具身与机器人 Agent | 34 | RT-1/2、OpenVLA、π0、GR00T N1、RDT-1B |
-| 世界模型与仿真 | 22 | DreamerV3、Genie、DIAMOND、Sora、Oasis |
-| Web 与 GUI Agent | 38 | Mind2Web、WebArena、OSWorld、Browser Use、OmniParser |
-| 知识与 RAG Agent | 15 | RAG、Self-RAG、GraphRAG、RAPTOR、LightRAG |
-| 安全对齐与评估 | 19 | GAIA、AgentBench、ToolEmu、InjecAgent |
-| 框架与基础设施 | 19 | LangChain、LangGraph、AutoGen、Swarm、Smolagents |
+| 基础架构 | <!-- kb:methods/Foundation & Architecture -->34<!-- /kb --> | ReAct、Reflexion、AutoGPT、Toolformer、Voyager、MetaGPT、AutoGen |
+| 规划与推理 | <!-- kb:methods/Planning & Reasoning -->19<!-- /kb --> | Chain-of-Thought、Tree of Thoughts、LLM+P、Self-Refine |
+| 工具使用 | <!-- kb:methods/Tool Use & Function Calling -->24<!-- /kb --> | Gorilla、ToolLLM、ToolkenGPT、AnyTool |
+| 记忆与上下文 | <!-- kb:methods/Memory & Context -->19<!-- /kb --> | MemGPT、Mem0、Letta、A-MEM、CoALA |
+| 多智能体系统 | <!-- kb:methods/Multi-Agent Systems -->24<!-- /kb --> | ChatDev、AgentVerse、MoA、AgentScope、Camel-AI OWL |
+| 代码与软件 Agent | <!-- kb:methods/Code & Software Agents -->35<!-- /kb --> | SWE-agent、Devin、OpenHands、Agentless、SWE-bench |
+| 具身与机器人 Agent | <!-- kb:methods/Embodied & Robotics Agents -->35<!-- /kb --> | RT-1/2、OpenVLA、π0、GR00T N1、RDT-1B |
+| 世界模型与仿真 | <!-- kb:methods/World Models & Simulation -->23<!-- /kb --> | DreamerV3、Genie、DIAMOND、Sora、Oasis |
+| Web 与 GUI Agent | <!-- kb:methods/Web & GUI Agents -->40<!-- /kb --> | Mind2Web、WebArena、OSWorld、Browser Use、OmniParser |
+| 知识与 RAG Agent | <!-- kb:methods/Knowledge & RAG Agents -->16<!-- /kb --> | RAG、Self-RAG、GraphRAG、RAPTOR、LightRAG |
+| 安全对齐与评估 | <!-- kb:methods/Safety, Alignment & Evaluation -->20<!-- /kb --> | GAIA、AgentBench、ToolEmu、InjecAgent |
+| 框架与基础设施 | <!-- kb:methods/Agent Frameworks & Infrastructure -->20<!-- /kb --> | LangChain、LangGraph、AutoGen、Swarm、Smolagents, Pydantic AI, Strands Harness SDK, Paperclip |
 
 完整数据见 [`data/methods.json`](data/methods.json)。
 
@@ -176,55 +178,55 @@ cat reports/weekly-trending/latest.json | python -m json.tool
 
 ## 行业应用 — 真实部署
 
-**106 个真实生产系统**，覆盖 17+ 行业——不是 demo，不是概念，是生产级系统：
+**<!-- kb:industries -->109<!-- /kb --> 个行业案例**，覆盖 <!-- kb:industries-domains -->17<!-- /kb --> 个领域，其中 <!-- kb:industries-production -->101<!-- /kb --> 个标记为生产部署。
 
 | 领域 | 数量 | 亮点 |
 |------|------|------|
-| 金融 | 11 | 摩根大通 COiN、Klarna AI（月230万对话）、彭博 BloombergGPT |
-| 医疗 | 12 | Nuance DAX、Epic AI Hub、Hippocratic AI、Nabla |
-| 政务 | 8 | 新加坡 GovGPT、英国 GOV.UK Chat、爱沙尼亚 Burokratt |
-| 制造 | 8 | 西门子 Industrial Copilot、NVIDIA Omniverse、宝马 AI |
-| 法律 | 7 | Harvey AI、Lexis+ AI、Casetext CoCounsel |
-| 教育 | 8 | Khanmigo、Duolingo Max、松鼠 AI |
-| 客服 | 8 | Salesforce Einstein、Zendesk AI、Sierra AI |
-| RPA | 6 | UiPath AI Center、Automation Anywhere、微软 Copilot Studio |
-| 零售电商 | 5 | Amazon Rufus、Shopify Sidekick、阿里通义千问 |
-| 研发 | 6 | DeepMind AlphaFold、Sakana AI Scientist、OpenAI o 系列 |
-| 人力 | 4 | Workday AI、Eightfold AI |
-| IT 运维 | 5 | PagerDuty AIOps、Datadog AI、Splunk AI |
-| 物流 | 5 | 马士基 AI、Flexport AI、DHL AI |
-| 房地产 | 4 | Zillow AI、Redfin AI、Compass AI |
-| 媒体内容 | 6 | Adobe Firefly、Jasper AI、Synthesia、Canva |
-| 电信 | 5 | 中国电信 TeleAgent、SK Telecom、BT、AT&T |
-| 能源 | 3 | Google DeepMind 电网（降耗40%）、壳牌、Enel |
+| 金融 | <!-- kb:industries/Finance -->12<!-- /kb --> | 摩根大通 COiN、Klarna AI、DBS 企业授信评估智能体 |
+| 医疗 | <!-- kb:industries/Healthcare -->10<!-- /kb --> | Nuance DAX、Epic AI Hub、Hippocratic AI、Nabla |
+| 政务 | <!-- kb:industries/Government -->8<!-- /kb --> | 新加坡 GovGPT、英国 GOV.UK Chat、爱沙尼亚 Burokratt |
+| 制造 | <!-- kb:industries/Manufacturing -->9<!-- /kb --> | 西门子 Industrial Copilot、NVIDIA Omniverse、AskBosch Gemini Enterprise |
+| 法律 | <!-- kb:industries/Legal -->7<!-- /kb --> | Harvey AI、Lexis+ AI、Casetext CoCounsel |
+| 教育 | <!-- kb:industries/Education -->7<!-- /kb --> | Khanmigo、Duolingo Max、松鼠 AI |
+| 客服 | <!-- kb:industries/Customer Service -->7<!-- /kb --> | Salesforce Einstein、Zendesk AI、Sierra AI |
+| RPA | <!-- kb:industries/RPA & Automation -->6<!-- /kb --> | UiPath AI Center、Automation Anywhere、微软 Copilot Studio |
+| 零售电商 | <!-- kb:industries/Retail & E-commerce -->5<!-- /kb --> | Amazon Rufus、Shopify Sidekick、阿里通义千问 |
+| 研发 | <!-- kb:industries/Research & Development -->6<!-- /kb --> | DeepMind AlphaFold、Sakana AI Scientist、OpenAI o 系列 |
+| 人力 | <!-- kb:industries/Human Resources -->4<!-- /kb --> | Workday AI、Eightfold AI |
+| IT 运维 | <!-- kb:industries/IT Operations -->6<!-- /kb --> | PagerDuty AIOps、Datadog AI、Ingram Micro Xvantage Virtual DBA |
+| 物流 | <!-- kb:industries/Logistics -->5<!-- /kb --> | 马士基 AI、Flexport AI、DHL AI |
+| 房地产 | <!-- kb:industries/Real Estate -->4<!-- /kb --> | Zillow AI、Redfin AI、Compass AI |
+| 媒体内容 | <!-- kb:industries/Media & Content -->5<!-- /kb --> | Adobe Firefly、Jasper AI、Synthesia、Canva |
+| 电信 | <!-- kb:industries/Telecommunications -->5<!-- /kb --> | 中国电信 TeleAgent、SK Telecom、BT、AT&T |
+| 能源 | <!-- kb:industries/Energy -->3<!-- /kb --> | Google DeepMind 电网（降耗40%）、壳牌、Enel |
 
 完整数据见 [`data/industries.json`](data/industries.json)。
 
 ## 创意创业 — 创业公司库
 
-**57 家融资公司**，构建 Agent 经济——从基础模型到机器人：
+**<!-- kb:startups -->60<!-- /kb --> 条创业公司与产品记录**，涵盖基础模型到机器人。以下为部分分类，[完整目录](docs/startups.md)列出全部分类。
 
 | 分类 | 数量 | 代表公司 |
 |------|------|----------|
-| 基础模型 | 7 | OpenAI、Anthropic、xAI、Mistral AI、DeepSeek |
-| 代码 Agent | 7 | Cognition（Devin）、Anysphere（Cursor）、Magic.dev |
-| 客服 Agent | 4 | Sierra AI、Decagon、Forethought |
-| 行动 Agent | 3 | Adept AI、MultiOn AI、Imbue |
-| Agent 记忆 | 3 | Mem0、Zep、Letta |
-| 基础设施 | 3 | LangChain、CrewAI、LlamaIndex |
-| 机器人 Agent | 5 | Physical Intelligence、Figure AI、1X |
-| 自动驾驶 | 2 | Wayve、Waabi |
-| 角色 Agent | 3 | Inworld AI、Replika、Character.AI |
+| 基础模型 | <!-- kb:startups/Foundation Models -->12<!-- /kb --> | OpenAI、Anthropic、xAI、Mistral AI、DeepSeek |
+| 代码 Agent | <!-- kb:startups/Code Agents -->7<!-- /kb --> | Cognition（Devin）、Anysphere（Cursor）、Magic.dev |
+| 客服 Agent | <!-- kb:startups/Customer Service Agents -->4<!-- /kb --> | Sierra AI、Decagon、Forethought |
+| 行动 Agent | <!-- kb:startups/Action Agents -->3<!-- /kb --> | Adept AI、MultiOn AI、Imbue |
+| Agent 记忆 | <!-- kb:startups/Agent Memory -->3<!-- /kb --> | Mem0、Zep、Letta |
+| 基础设施 | <!-- kb:startups/Agent Infrastructure -->6<!-- /kb --> | LangChain、CrewAI、LlamaIndex、Nebuly |
+| 机器人 Agent | <!-- kb:startups/Robotics Agents -->6<!-- /kb --> | Physical Intelligence、Figure AI、1X |
+| 自动驾驶 | <!-- kb:startups/Autonomous Agents -->3<!-- /kb --> | Wayve、Waabi |
+| 角色 Agent | <!-- kb:startups/Character Agents -->2<!-- /kb --> | Inworld AI、Replika、Character.AI |
 
 完整数据见 [`data/startups.json`](data/startups.json)。
 
 ## 产业落地 — 框架与基准
 
-**59 个开源框架** + **41 个评测基准**：
+**<!-- kb:frameworks -->62<!-- /kb --> 个框架与工具** + **<!-- kb:benchmarks -->54<!-- /kb --> 个评测基准**：
 
 | 层级 | 框架 |
 |------|------|
-| 编排 | LangChain、LangGraph、AutoGen、CrewAI、DSPy、Swarm |
+| 编排 | LangChain、LangGraph、AutoGen、CrewAI、DSPy、Swarm、Pydantic AI、Strands Harness SDK、Paperclip |
 | RAG | LlamaIndex、Haystack、RAGFlow、Dify、AnythingLLM |
 | 代码 Agent | OpenHands、SWE-agent、Aider、Cline、DeerFlow |
 | Web 自动化 | Browser Use、Playwright、Crawl4AI、Firecrawl |
@@ -252,7 +254,7 @@ cat reports/weekly-trending/latest.json | python -m json.tool
 
 ```bash
 # 克隆时一并拉取子模块
-git clone --recurse-submodules https://github.com/jaccen2007/Awesome-Agent-Engineering.git
+git clone --recurse-submodules https://github.com/jaccen/Awesome-Agent-Engineering.git
 
 # 已克隆的仓库，单独拉取子模块
 git submodule update --init --recursive
@@ -282,15 +284,15 @@ git submodule update --init --recursive
 | 7b. 审稿自查 | 三身份交叉审查 + 33条拒稿规律 |
 | 8. 返修改稿 | 逐条回复策略 + Cover Letter + Marked Manuscript |
 
-**知识库挂接：** 查询 `data/methods.json`（295）、`data/frameworks.json`（59）、`data/benchmarks.json`（51）、`data/papers.json`（1582 篇论文）及 `references/agent-research-areas.md`（16 领域），确保每个回答有据可查。
+**知识库挂接：** 查询 `data/methods.json`（<!-- kb:methods -->309<!-- /kb -->）、`data/frameworks.json`（<!-- kb:frameworks -->62<!-- /kb -->）、`data/benchmarks.json`（<!-- kb:benchmarks -->54<!-- /kb -->）、`data/papers.json`（<!-- kb:papers -->1603<!-- /kb --> 篇论文）及 `references/agent-research-areas.md`（16 领域），确保每个回答有据可查。
 
 **内置参考文件：**
 - [`references/writing-style-guide.md`](skills/agent-research-pipeline/references/writing-style-guide.md) — 顶刊写作风格指南（基于 6 篇高影响论文源码逐篇分析：Abstract 五句模板、引言三驱动、贡献声明三格式、四类论文模板速查）
 - [`references/top-paper-samples/`](skills/agent-research-pipeline/references/top-paper-samples/) — 6 篇典范论文 PDF + LaTeX 源码（Transformer/CoT/ReAct/Toolformer/3DGS/Generative Agents，均经 arXiv 官方核实）
-- [`references/paper-database.md`](skills/agent-research-pipeline/references/paper-database.md) — 16 子领域精选论文（含 7 个 GitHub 策展项目共收的 133 篇高影响力论文；NeurIPS 2026 EvoMemBench/LITMUS、ICLR 2026 LightMem、AAMAS 2026 μACP 等）
+- [`paper-database.md`](skills/agent-research-pipeline/references/paper-database.md) — 16 子领域精选论文（含 7 个 GitHub 策展项目共收的 133 篇高影响力论文；NeurIPS 2026 EvoMemBench/LITMUS、ICLR 2026 LightMem、AAMAS 2026 μACP 等）
 - [`references/venues.md`](skills/agent-research-pipeline/references/venues.md) — 15 顶会 + 20 期刊，含 CCF 分级、页数、截稿、审稿偏好
 - [`references/experiment-template.md`](skills/agent-research-pipeline/references/experiment-template.md) — 可直接填充的实验模板（贡献-实验映射、消融设计、多种子统计、negative results、投稿前自检清单）
-- [`data/papers.json`](data/papers.json) — 机器可读论文库（1582 篇，官方 arXiv 标题/venue/核实状态/分类）
+- [`data/papers.json`](data/papers.json) — 机器可读论文库（<!-- kb:papers -->1603<!-- /kb --> 篇，标题、出处、核实状态和分类）
 
 **编辑器集成：** [`CLAUDE.md`](CLAUDE.md)（Claude Code/通用 AI 项目指令）与 [`.cursor/rules/agent-research.mdc`](.cursor/rules/agent-research.mdc)（Cursor 自动激活规则）已配置，在 VS Code/Cursor 中编辑论文相关文件时自动加载本技能指引。
 
@@ -314,7 +316,7 @@ git submodule update --init --recursive
 
 </div>
 
-本次审核收录明细：[2026-10-29](docs/reviewed-updates-2026-10-29.md) | [2026-10-30](docs/reviewed-updates-2026-10-30.md) | [2026-11-06](docs/reviewed-updates-2026-11-06.md) | [2026-11-15](docs/reviewed-updates-2026-11-15.md).
+审核收录记录：[2026-10-30](docs/reviewed-updates-2026-10-30.md) | [2026-11-06](changelog/2026-11-06.md) | [2026-11-15](docs/reviewed-updates-2026-11-15.md) | [2026-12-06](docs/reviewed-updates-2026-12-06.md).
 
 ## Research retrieval tools / 科研检索工具
 

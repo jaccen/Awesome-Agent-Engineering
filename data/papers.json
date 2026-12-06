@@ -1,5 +1,5 @@
 {
-  "count": 1582,
+  "count": 1603,
   "papers": [
     {
       "title": "Gym-Anything for Robotics: Scaling physical simulations with digital agents",
@@ -28789,6 +28789,489 @@
         "source_url": "https://arxiv.org/abs/2611.21607",
         "status": "official-api-metadata-verified",
         "scope": "Bibliographic metadata and abstract relevance only; claims, artifacts and peer review not independently verified."
+      }
+    },
+    {
+      "title": "A Subgoal-driven RL Framework for Improving Long-Horizon Web Agents",
+      "venue": "arXiv 2026-11",
+      "arxiv_id": "2611.39550",
+      "verification": "verified",
+      "categories": [
+        "Web/GUI Agent",
+        "Self-Evolution & Learning"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2611.39550"
+      ],
+      "featured": false,
+      "published": "2026-11-29",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2611.39550",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "EmbodiedBrain: 3D Visual Harness for Embodied Agents",
+      "venue": "arXiv 2026-11",
+      "arxiv_id": "2611.39655",
+      "verification": "verified",
+      "categories": [
+        "Embodied AI",
+        "Memory Systems"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2611.39655"
+      ],
+      "featured": false,
+      "published": "2026-11-29",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2611.39655",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "TutorialGUI: Towards Generalizable GUI Agents via Tutorial-Driven Skill Learning",
+      "venue": "arXiv 2026-11",
+      "arxiv_id": "2611.41263",
+      "verification": "verified",
+      "categories": [
+        "Web/GUI Agent",
+        "Self-Evolution & Learning"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2611.41263"
+      ],
+      "featured": false,
+      "published": "2026-11-30",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2611.41263",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.01134",
+      "verification": "verified",
+      "categories": [
+        "Multi-Agent Systems",
+        "Knowledge & RAG"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.01134"
+      ],
+      "featured": false,
+      "published": "2026-12-01",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.01134",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "RectifyFlow: Plan Upfront, Rectify Selectively for Cost-Efficient Edge-Cloud Tool-Using Agents",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.01860",
+      "verification": "verified",
+      "categories": [
+        "Tool Use",
+        "Planning & Reasoning"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.01860"
+      ],
+      "featured": false,
+      "published": "2026-12-01",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.01860",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.02762",
+      "verification": "verified",
+      "categories": [
+        "Web/GUI Agent",
+        "Efficiency & Compression"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.02762"
+      ],
+      "featured": false,
+      "published": "2026-12-01",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.02762",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "RACE: Rule-evolving Agentic Context Engineering",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.03366",
+      "verification": "verified",
+      "categories": [
+        "Self-Evolution & Learning",
+        "Memory Systems"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.03366"
+      ],
+      "featured": false,
+      "published": "2026-12-02",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.03366",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.03945",
+      "verification": "verified",
+      "categories": [
+        "World Models & Simulation",
+        "Planning & Reasoning"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.03945"
+      ],
+      "featured": false,
+      "published": "2026-12-02",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.03945",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.04158",
+      "verification": "verified",
+      "categories": [
+        "Planning & Reasoning",
+        "World Models & Simulation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.04158"
+      ],
+      "featured": false,
+      "published": "2026-12-02",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.04158",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.04598",
+      "verification": "verified",
+      "categories": [
+        "Evaluation & Benchmarks",
+        "Tool Use"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.04598"
+      ],
+      "featured": false,
+      "published": "2026-12-02",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.04598",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.04946",
+      "verification": "verified",
+      "categories": [
+        "World Models & Simulation",
+        "Code Agent"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.04946"
+      ],
+      "featured": false,
+      "published": "2026-12-03",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.04946",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.05071",
+      "verification": "verified",
+      "categories": [
+        "Multi-Agent Systems",
+        "General Agent Studies"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.05071"
+      ],
+      "featured": false,
+      "published": "2026-12-03",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.05071",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.05148",
+      "verification": "verified",
+      "categories": [
+        "Knowledge & RAG",
+        "Embodied AI"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.05148"
+      ],
+      "featured": false,
+      "published": "2026-12-03",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.05148",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "SHARK: A Sequential Head for Agentic Roadmaps over Evolving ToolKits",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.05225",
+      "verification": "verified",
+      "categories": [
+        "Tool Use",
+        "Planning & Reasoning"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.05225"
+      ],
+      "featured": false,
+      "published": "2026-12-03",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.05225",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.05657",
+      "verification": "verified",
+      "categories": [
+        "Code Agent",
+        "Evaluation & Benchmarks"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.05657"
+      ],
+      "featured": false,
+      "published": "2026-12-03",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.05657",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.05702",
+      "verification": "verified",
+      "categories": [
+        "Survey & Foundation",
+        "General Agent Studies"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.05702"
+      ],
+      "featured": false,
+      "published": "2026-12-03",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.05702",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.05939",
+      "verification": "verified",
+      "categories": [
+        "Multi-Agent Systems",
+        "Memory Systems"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.05939"
+      ],
+      "featured": false,
+      "published": "2026-12-03",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.05939",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.05971",
+      "verification": "verified",
+      "categories": [
+        "Embodied AI",
+        "World Models & Simulation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.05971"
+      ],
+      "featured": false,
+      "published": "2026-12-03",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.05971",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.06133",
+      "verification": "verified",
+      "categories": [
+        "Memory Systems",
+        "Embodied AI"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.06133"
+      ],
+      "featured": false,
+      "published": "2026-12-03",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.06133",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.06137",
+      "verification": "verified",
+      "categories": [
+        "Safety & Alignment",
+        "Tool Use"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.06137"
+      ],
+      "featured": false,
+      "published": "2026-12-03",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.06137",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations",
+      "venue": "arXiv 2026-12",
+      "arxiv_id": "2612.06202",
+      "verification": "verified",
+      "categories": [
+        "Code Agent",
+        "Multi-Agent Systems"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.06202"
+      ],
+      "featured": false,
+      "published": "2026-12-03",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-06",
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.06202",
+        "status": "official-api-metadata-verified",
+        "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
       }
     }
   ],

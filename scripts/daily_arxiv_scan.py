@@ -161,8 +161,13 @@ def main():
     since = (now - timedelta(days=args.days)).strftime('%Y%m%d%H%M')
     until = now.strftime('%Y%m%d%H%M')
     queries = build_queries(since, until)
-    data = json.loads((ROOT / 'data/methods.json').read_text(encoding='utf-8'))
-    known = {re.sub(r'v\d+$', '', row['arxiv_id']) for row in data['methods'] if row.get('arxiv_id')}
+    known = set()
+    for name in ('methods', 'papers'):
+        data = json.loads((ROOT / f'data/{name}.json').read_text(encoding='utf-8'))
+        for row in data[name]:
+            aid = re.sub(r'v\d+$', '', (row.get('arxiv_id') or '').strip().rsplit('/abs/', 1)[-1])
+            if re.fullmatch(r'\d{4}\.\d{4,5}', aid):
+                known.add(aid)
     papers, searches = scan(queries, known)
     complete = all(item['status'] == 'complete' for item in searches)
     for p in papers:

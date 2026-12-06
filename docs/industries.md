@@ -1,29 +1,31 @@
-# 🏭 Industry Deployments — 106 Real-World Production Cases
+# 🏭 Industry Deployments — <!-- kb:industries -->109<!-- /kb --> Cases
 
-> From research papers to production: 106 real deployments across 17 domains, with organization, status, and official website. Each English introduction includes a Chinese translation. 每条英文介绍均附中文翻译。
+> From research papers to production: <!-- kb:industries -->109<!-- /kb --> cases across <!-- kb:industries-domains -->17<!-- /kb --> domains, including <!-- kb:industries-production -->101<!-- /kb --> marked as production. The catalog lists organizations, case status, and available source links. English descriptions include Chinese translations.
 > Data source: [`data/industries.json`](../data/industries.json) · Back to [README](../README.md)
 
 ## Catalog
 
-- [🎧 Customer Service](#customer-service) (7)
-- [🎓 Education](#education) (7)
-- [⚡ Energy](#energy) (3)
-- [🏦 Finance](#finance) (11)
-- [🏛️ Government](#government) (9)
-- [🏥 Healthcare](#healthcare) (10)
-- [👥 Human Resources](#human-resources) (4)
-- [🖥️ IT Operations](#it-operations) (5)
-- [⚖️ Legal](#legal) (7)
-- [🚚 Logistics](#logistics) (5)
-- [🏭 Manufacturing](#manufacturing) (8)
-- [🎬 Media & Content](#media--content) (5)
-- [🤖 RPA & Automation](#rpa--automation) (6)
-- [🏠 Real Estate](#real-estate) (4)
-- [🔬 Research & Development](#research--development) (6)
-- [🛒 Retail & E-commerce](#retail--e-commerce) (5)
-- [📡 Telecommunications](#telecommunications) (5)
+- [🎧 Customer Service](#customer-service) (<!-- kb:industries/Customer Service -->7<!-- /kb -->)
+- [🎓 Education](#education) (<!-- kb:industries/Education -->7<!-- /kb -->)
+- [⚡ Energy](#energy) (<!-- kb:industries/Energy -->3<!-- /kb -->)
+- [🏦 Finance](#finance) (<!-- kb:industries/Finance -->12<!-- /kb -->)
+- [🏛️ Government](#government) (<!-- kb:industries/Government -->8<!-- /kb -->)
+- [🏥 Healthcare](#healthcare) (<!-- kb:industries/Healthcare -->10<!-- /kb -->)
+- [👥 Human Resources](#human-resources) (<!-- kb:industries/Human Resources -->4<!-- /kb -->)
+- [🖥️ IT Operations](#it-operations) (<!-- kb:industries/IT Operations -->6<!-- /kb -->)
+- [⚖️ Legal](#legal) (<!-- kb:industries/Legal -->7<!-- /kb -->)
+- [🚚 Logistics](#logistics) (<!-- kb:industries/Logistics -->5<!-- /kb -->)
+- [🏭 Manufacturing](#manufacturing) (<!-- kb:industries/Manufacturing -->9<!-- /kb -->)
+- [🎬 Media & Content](#media--content) (<!-- kb:industries/Media & Content -->5<!-- /kb -->)
+- [🤖 RPA & Automation](#rpa--automation) (<!-- kb:industries/RPA & Automation -->6<!-- /kb -->)
+- [🏠 Real Estate](#real-estate) (<!-- kb:industries/Real Estate -->4<!-- /kb -->)
+- [🔬 Research & Development](#research--development) (<!-- kb:industries/Research & Development -->6<!-- /kb -->)
+- [🛒 Retail & E-commerce](#retail--e-commerce) (<!-- kb:industries/Retail & E-commerce -->5<!-- /kb -->)
+- [📡 Telecommunications](#telecommunications) (<!-- kb:industries/Telecommunications -->5<!-- /kb -->)
 
-## 🎧 Customer Service (7)
+<a name="customer-service"></a>
+
+## 🎧 Customer Service
 
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
@@ -35,7 +37,9 @@
 | [Sierra AI](https://sierra.ai/) | Sierra | Conversational AI platform: enterprise customer service agents with voice and empathy<br>中文：对话式 AI 平台：提供支持语音交互、注重共情的企业客服智能体 | ✅ Production |
 | [Zendesk AI Agents](https://www.zendesk.com/ai/) | Zendesk | Autonomous resolution agent: resolves tickets without human intervention, intent detection at 95%+<br>中文：自主问题解决智能体：无需人工介入即可处理工单，意图识别率超过 95% | ✅ Production |
 
-## 🎓 Education (7)
+<a name="education"></a>
+
+## 🎓 Education
 
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
@@ -47,7 +51,9 @@
 | [Khanmigo](https://www.khanmigo.ai/) | Khan Academy | AI tutor: Socratic-method tutoring, personalized practice, and teacher lesson planning assistant<br>中文：AI 家教：采用苏格拉底式教学，提供个性化练习，并辅助教师备课 | ✅ Production |
 | [Squirrel AI](https://squirrelai.com/) | Squirrel Ai Learning | Adaptive learning system: knowledge-point-level personalization for K-12 education across 2000+ centers<br>中文：自适应学习系统：在 2000 多个学习中心为基础教育提供知识点级个性化学习 | ✅ Production |
 
-## ⚡ Energy (3)
+<a name="energy"></a>
+
+## ⚡ Energy
 
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
@@ -55,7 +61,9 @@
 | [Google DeepMind Grid](https://deepmind.google/discover/blog/safety-first-ai-for-autonomous-data-centre-cooling-and-industrial-control/) | Google DeepMind/Google | Data center cooling agent: 40% energy reduction via ML-optimized HVAC control<br>中文：数据中心制冷智能体：通过机器学习优化暖通空调控制，使能耗降低 40% | ✅ Production |
 | Shell AI Refinery | Shell | Refinery optimization agent: process control, predictive maintenance, and emissions reduction<br>中文：炼油优化智能体：提供过程控制、预测性维护和减排支持 | ✅ Production |
 
-## 🏦 Finance (11)
+<a name="finance"></a>
+
+## 🏦 Finance
 
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
@@ -70,8 +78,11 @@
 | [Morgan Stanley AI @ Morgan Stanley](https://www.morganstanley.com/press-releases/morgan-stanley-and-openai-announce-announcement) | Morgan Stanley | GPT-4-powered assistant for 16k+ wealth advisors: research retrieval and document Q&A<br>中文：基于 GPT-4 的助手：为超过 1.6 万名财富顾问提供研究资料检索和文档问答 | ✅ Production |
 | Robo-Advisor Agents | Wealthfront/Betterment | Automated investment management: risk assessment, portfolio rebalancing, and tax-loss harvesting<br>中文：自动化投资管理：提供风险评估、投资组合再平衡和税损收割 | ✅ Production |
 | Truist AI Assistant | Truist Financial | Internal employee AI assistant for operations, compliance lookup, and process automation<br>中文：内部员工 AI 助手：支持日常运营、合规信息查询和流程自动化 | ✅ Production |
+| [DBS Corporate Credit Assessment Agents](https://www.dbs.com/newsroom/DBS_scales_agentic_AI_to_transform_way_of_working_for_corporate_bankers_freeing_up_time_for_more_strategic_client_engagements) | DBS Bank | Agents assemble corporate credit memo drafts from internal and public sources for human review.<br>中文：智能体整合内部和公开资料，生成由信贷人员审阅的企业授信备忘录草稿。 | ✅ Production |
 
-## 🏛️ Government (9)
+<a name="government"></a>
+
+## 🏛️ Government
 
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
@@ -84,7 +95,9 @@
 | 智e办 | 中国多地政务 | 智能审批助手：材料预审、流程引导、一网通办智能问答 | ✅ Production |
 | 智慧政务客服 | 中国电信 | 政务AI客服：12345热线智能分流、政策问答、工单自动派发 | ✅ Production |
 
-## 🏥 Healthcare (10)
+<a name="healthcare"></a>
+
+## 🏥 Healthcare
 
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
@@ -99,7 +112,9 @@
 | [Qventus AI](https://qventus.com/) | Qventus | Hospital operations agent: OR scheduling, discharge planning, and length-of-stay optimization<br>中文：医院运营智能体：优化手术室排程、出院计划和住院时长 | ✅ Production |
 | [Suki AI](https://suki.ai/) | Suki | Voice AI assistant for clinicians: ambient note generation, dictation, and coding<br>中文：面向临床人员的语音 AI 助手：支持环境感知式病历生成、语音听写和医疗编码 | ✅ Production |
 
-## 👥 Human Resources (4)
+<a name="human-resources"></a>
+
+## 👥 Human Resources
 
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
@@ -108,7 +123,9 @@
 | [Paradox Olivia](https://paradox.ai/) | Paradox | Conversational recruiting agent: schedules interviews, screens candidates, 100M+ interactions<br>中文：对话式招聘智能体：安排面试、筛选候选人，累计交互超过 1 亿次 | ✅ Production |
 | [Workday AI](https://www.workday.com/en-us/products/ai-platform.html) | Workday | HR agent: resume screening, interview scheduling, employee Q&A, and workforce planning insights<br>中文：人力资源智能体：提供简历筛选、面试安排、员工问答和人力规划洞察 | ✅ Production |
 
-## 🖥️ IT Operations (5)
+<a name="it-operations"></a>
+
+## 🖥️ IT Operations
 
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
@@ -117,8 +134,11 @@
 | [PagerDuty AIOps](https://www.pagerduty.com/platform/aiops/) | PagerDuty | AI agent for incident response: auto-grouping, noise reduction, and runbook automation<br>中文：事件响应 AI 智能体：支持事件自动归组、降噪和运维手册执行自动化 | ✅ Production |
 | SRE Agent | Google | Site reliability engineering agent: automated incident triage, rollback decisions, and postmortem drafting<br>中文：站点可靠性工程智能体：自动开展事件分诊、回滚决策和事后复盘报告起草 | 🧪 Pilot |
 | [Splunk AI Assistant](https://www.splunk.com/) | Splunk | SPL Copilot: natural language to SPL queries, anomaly investigation, and automated alerting<br>中文：SPL 编程助手：将自然语言转为 SPL 查询，并支持异常调查和自动告警 | ✅ Production |
+| [Ingram Micro Xvantage Virtual DBA](https://cloud.google.com/customers/ingrammicro-alloydb) | Ingram Micro | Cloud Run agents call Virtual DBA to diagnose database issues and optimize SQL in Xvantage.<br>中文：Cloud Run 智能体调用 Virtual DBA，诊断 Xvantage 的数据库问题并优化 SQL。 | ✅ Production |
 
-## ⚖️ Legal (7)
+<a name="legal"></a>
+
+## ⚖️ Legal
 
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
@@ -130,7 +150,9 @@
 | [Robin AI](https://robinai.com/) | Robin AI | Contract review agent: 12k+ contracts/month automated review at 2x speed, 30% cost reduction<br>中文：合同审查智能体：每月自动审查超过 1.2 万份合同，审查速度提升至两倍，成本降低 30% | ✅ Production |
 | [vLex Vincent AI](https://vlex.com/vincent) | vLex | Legal research agent: cross-jurisdiction case search, argument generation, citation verification<br>中文：法律研究智能体：支持跨司法辖区案例检索、论证生成和引文核验 | ✅ Production |
 
-## 🚚 Logistics (5)
+<a name="logistics"></a>
+
+## 🚚 Logistics
 
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
@@ -140,7 +162,9 @@
 | [Flexport AI](https://www.flexport.com/ai/) | Flexport | Freight forwarding agent: quote generation, customs documentation, and shipment tracking automation<br>中文：货运代理智能体：自动生成报价、处理报关文件并跟踪货物运输 | ✅ Production |
 | Maersk AI Route | Maersk | Shipping route optimization agent: weather, fuel, and port congestion prediction for global fleet<br>中文：航运路线优化智能体：为全球船队预测天气、燃油需求和港口拥堵情况 | ✅ Production |
 
-## 🏭 Manufacturing (8)
+<a name="manufacturing"></a>
+
+## 🏭 Manufacturing
 
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
@@ -152,8 +176,11 @@
 | [NVIDIA Omniverse + Metropolis](https://www.nvidia.com/en-us/omniverse/) | NVIDIA | Digital twin agents: factory floor monitoring, defect detection, and autonomous quality inspection<br>中文：数字孪生智能体：支持工厂车间监测、缺陷检测和自主质量检验 | ✅ Production |
 | [Schneider EcoStruxure AI](https://www.se.com/ecostruxure/) | Schneider Electric | Plant asset performance agent: predictive maintenance and energy optimization across 50k+ sites<br>中文：工厂资产绩效智能体：在 5 万多个站点开展预测性维护和能源优化 | ✅ Production |
 | [Siemens Industrial Copilot](https://www.siemens.com/en/products/automation/industrial-copilot) | Siemens/Microsoft | Industrial AI assistant: PLC code generation, maintenance guidance, and fault diagnosis for factories<br>中文：工业 AI 助手：为工厂提供 PLC 代码生成、维护指导和故障诊断 | ✅ Production |
+| [AskBosch Gemini Enterprise](https://cloud.google.com/blog/topics/google-cloud-next/welcome-to-google-cloud-next26) | Bosch | Bosch staff deploy Gemini Enterprise agents through the internal AskBosch platform.<br>中文：博世员工通过内部 AskBosch 平台部署 Gemini Enterprise 智能体。 | ✅ Production |
 
-## 🎬 Media & Content (5)
+<a name="media--content"></a>
+
+## 🎬 Media & Content
 
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
@@ -163,7 +190,9 @@
 | [Sudowrite AI](https://www.sudowrite.com/) | Sudowrite | Fiction writing agent: plot generation, character development, and prose expansion for novelists<br>中文：小说写作智能体：为小说作者提供情节生成、角色塑造和文字扩写 | ✅ Production |
 | [Synthesia AI](https://www.synthesia.io/) | Synthesia | Video generation agent: text-to-video with AI avatars for training, marketing, and corporate comms<br>中文：视频生成智能体：通过 AI 数字人将文本转为视频，用于培训、营销和企业沟通 | ✅ Production |
 
-## 🤖 RPA & Automation (6)
+<a name="rpa--automation"></a>
+
+## 🤖 RPA & Automation
 
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
@@ -174,7 +203,9 @@
 | [Power Automate AI](https://powerautomate.microsoft.com/) | Microsoft | AI-powered workflows: natural language to automation, document processing, and task mining<br>中文：AI 驱动的工作流：将自然语言转为自动化流程，并支持文档处理和任务挖掘 | ✅ Production |
 | [UiPath AI Center](https://www.uipath.com/platform/ai-center) | UiPath | RPA + AI: document understanding, intent analysis, and ML model orchestration in automation workflows<br>中文：RPA 与 AI 平台：在自动化工作流中支持文档理解、意图分析和机器学习模型编排 | ✅ Production |
 
-## 🏠 Real Estate (4)
+<a name="real-estate"></a>
+
+## 🏠 Real Estate
 
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
@@ -183,7 +214,9 @@
 | [Redfin AI](https://www.redfin.com/ai) | Redfin | Home search assistant: natural language queries, market analysis, and personalized recommendations<br>中文：找房助手：支持自然语言查询、市场分析和个性化推荐 | ✅ Production |
 | [Zillow AI](https://www.zillow.com/zestimate/) | Zillow | Property valuation agent: Zestimate model + natural language search and neighborhood insights<br>中文：房产估值智能体：结合 Zestimate 模型、自然语言搜索和社区信息分析 | ✅ Production |
 
-## 🔬 Research & Development (6)
+<a name="research--development"></a>
+
+## 🔬 Research & Development
 
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
@@ -194,7 +227,9 @@
 | OpenAI o-series Research | OpenAI | Reasoning models for scientific discovery: math olympiad, theorem proving, and research-level problem solving<br>中文：用于科学发现的推理模型：支持数学奥赛、定理证明和研究级问题求解 | ✅ Production |
 | [Sakana AI Scientist](https://github.com/SakanaAI/AI-Scientist) | Sakana AI | Autonomous research agent: conducts literature review, proposes hypotheses, runs experiments, writes papers<br>中文：自主科研智能体：开展文献综述、提出假设、运行实验并撰写论文 | 🔬 Research |
 
-## 🛒 Retail & E-commerce (5)
+<a name="retail--e-commerce"></a>
+
+## 🛒 Retail & E-commerce
 
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
@@ -204,7 +239,9 @@
 | [Shopify Sidekick](https://www.shopify.com/magic) | Shopify | Merchant AI assistant: store setup, campaign creation, and data-driven business advice<br>中文：商家 AI 助手：支持店铺搭建、营销活动创建和数据驱动的经营建议 | ✅ Production |
 | [eBay AI Listing](https://www.ebay.com/) | eBay | Seller AI agent: auto-generates listing descriptions, pricing suggestions, and image enhancement<br>中文：卖家 AI 智能体：自动生成商品刊登描述、提供定价建议并增强图片 | ✅ Production |
 
-## 📡 Telecommunications (5)
+<a name="telecommunications"></a>
+
+## 📡 Telecommunications
 
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
@@ -216,4 +253,4 @@
 
 ---
 
-**106 cases** · Every entry has an evidence trail (`evidence.checked_at` / `source_url`) · Machine-readable JSON: [`data/industries.json`](../data/industries.json)
+**<!-- kb:industries -->109<!-- /kb --> cases** · Every entry has an evidence trail (`evidence.checked_at` / `source_url`) · Machine-readable JSON: [`data/industries.json`](../data/industries.json)

@@ -1,6 +1,6 @@
 # Awesome-Agent-Engineering — AI 协作指令
 
-本仓库是 AI/Agent 领域的科研基础设施库，含 5 个知识库、1 个科研全流程技能。当 AI 助手在本仓库或基于本仓库资源协助用户做 AI/Agent 论文写作时，按以下规则工作。
+本仓库是 AI/Agent 领域的科研基础设施库，含六个知识库、1 个科研全流程技能。当 AI 助手在本仓库或基于本仓库资源协助用户做 AI/Agent 论文写作时，按以下规则工作。
 
 ## 科研全流程技能：agent-research-pipeline
 
@@ -12,7 +12,7 @@
 |---|---|---|---|
 | 1·选题评估 | "这个 idea 行不行" | 五维评估 + 致命伤审计 | — |
 | 2·论文骨架 | "帮我搭论文结构" | 思维模板七格 + 四点自洽 | — |
-| 3·文献检索 | "帮我找相关论文" | 论文清单 + BibTeX | `references/paper-database.md`、`data/papers.json` |
+| 3·文献检索 | "帮我找相关论文" | 论文清单 + BibTeX | `skills/agent-research-pipeline/references/paper-database.md`、`data/papers.json` |
 | 4·绘图 | "画架构图/实验图" | 三核心图设计 + 代码模板 | — |
 | 5·实验设计 | "帮我设计实验/消融" | 实验计划表 | `references/experiment-template.md`、`data/benchmarks.json` |
 | 6·数据分析 | "实验结果怎么分析" | 统计报告（独立单位、效应与适当不确定性） | — |
@@ -27,12 +27,12 @@
 
 ## 关键资源路径
 
-- 论文库（机器可读）：`data/papers.json`（1582 篇，官方 arXiv 标题/venue/核实状态）
-- 论文库（人工可读）：`references/paper-database.md`（16 子领域）
+- 论文库（机器可读）：`data/papers.json`
+- 论文库（人工可读）：`skills/agent-research-pipeline/references/paper-database.md`（16 子领域）
 - 投稿速查：`references/venues.md`（15 顶会 + 20 期刊，CCF/页数/截稿）
 - 实验模板：`references/experiment-template.md`（可直接复制填充）
-- 基准清单：`data/benchmarks.json`（51 个 Agent 评测基准）
-- 方法库：`data/methods.json`（295 方法，12 类别）
+- 基准清单：`data/benchmarks.json`
+- 方法库：`data/methods.json`
 - 研究图谱：`references/agent-research-areas.md`（16 核心领域）
 - 科研专家团：`references/agent-research-expert-team.md`（R1-R9 角色）
 

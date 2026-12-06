@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-10-28",
   "generator": "scripts/seed_kb.py",
-  "count": 51,
+  "count": 54,
   "benchmarks": [
     {
       "name": "B³ (Breaking Agent Backbones)",
@@ -787,6 +787,65 @@
         "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/",
         "status": "official-announcement-verified",
         "scope": "Public announcement verified; private evaluation set and performance not independently reproduced."
+      }
+    },
+    {
+      "name": "AudioAgentBench",
+      "domain": "Tool-User Interaction",
+      "desc": "Fixed audio traces assess tool calls, state tracking, and recovery in multi-turn voice tasks.",
+      "desc_cn": "使用固定音频轨迹评估多轮语音任务中的工具调用、状态跟踪与纠错。",
+      "venue": "arXiv 2026-12",
+      "url": "https://arxiv.org/abs/2612.04598",
+      "arxiv_id": "2612.04598",
+      "published": "2026-12-02",
+      "discovered_at": "2026-12-06",
+      "sources": [
+        "https://arxiv.org/abs/2612.04598"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.04598",
+        "status": "official-paper-reviewed",
+        "scope": "Benchmark scope verified against the paper. Reported scores were not independently reproduced."
+      }
+    },
+    {
+      "name": "WorkflowArena",
+      "domain": "Multi-Agent",
+      "desc": "Evaluates deliverable quality and runtime delegation in executable multi-agent workflows.",
+      "desc_cn": "评估可执行多智能体工作流的交付成果和运行时任务委派。",
+      "venue": "arXiv 2026-11",
+      "url": "https://lab.einsia.ai/workflowarena/",
+      "arxiv_id": "2611.12856",
+      "published": "2026-11-09",
+      "discovered_at": "2026-12-06",
+      "sources": [
+        "https://arxiv.org/abs/2611.12856",
+        "https://lab.einsia.ai/workflowarena/"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2611.12856",
+        "status": "official-paper-reviewed",
+        "scope": "Benchmark scope verified against the paper. Reported scores were not independently reproduced."
+      }
+    },
+    {
+      "name": "Agents' Last Exam",
+      "domain": "Workplace Agent",
+      "desc": "Evaluates AI agents on professional workflows with verifiable success criteria.",
+      "desc_cn": "使用可核查的成功标准评估智能体完成专业工作流的能力。",
+      "venue": "UC Berkeley RDI",
+      "url": "https://agents-last-exam.org/",
+      "discovered_at": "2026-12-06",
+      "sources": [
+        "https://agents-last-exam.org/"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://agents-last-exam.org/",
+        "status": "official-benchmark-reviewed",
+        "scope": "Official task and leaderboard pages are linked by the benchmark site."
       }
     }
   ]

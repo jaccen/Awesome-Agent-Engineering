@@ -1,7 +1,7 @@
 {
  "generated_at": "2026-10-28",
  "generator": "scripts/seed_kb.py",
- "count": 59,
+ "count": 62,
  "frameworks": [
   {
    "name": "Arthur Deckard",
@@ -1041,6 +1041,60 @@
     "source_url": "https://github.com/HKUDS/nanobot",
     "status": "official-repository-and-readme-reviewed",
     "note": "Existing public project verified via official GitHub repository; stars are a dated snapshot."
+   }
+  },
+  {
+   "name": "Paperclip",
+   "repo_url": "https://github.com/paperclipai/paperclip",
+   "license": "MIT",
+   "language": "TypeScript",
+   "desc": "Self-hosted control plane for agent task assignment, spend tracking, and approval gates.",
+   "stars": "119883",
+   "active_since": "2026-",
+   "sources": [
+    "https://github.com/paperclipai/paperclip"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-06",
+    "source_url": "https://github.com/paperclipai/paperclip",
+    "status": "official-repository-reviewed",
+    "scope": "Project scope and license checked against the repository. Stars are a dated GitHub API snapshot."
+   }
+  },
+  {
+   "name": "Strands Harness SDK",
+   "repo_url": "https://github.com/strands-agents/harness-sdk",
+   "license": "Apache-2.0",
+   "language": "TypeScript",
+   "desc": "Python and TypeScript SDK for building agent harnesses with a provider-independent runtime.",
+   "stars": "9407",
+   "active_since": "2025-",
+   "sources": [
+    "https://github.com/strands-agents/harness-sdk"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-06",
+    "source_url": "https://github.com/strands-agents/harness-sdk",
+    "status": "official-repository-reviewed",
+    "scope": "Project scope and license checked against the repository. Stars are a dated GitHub API snapshot."
+   }
+  },
+  {
+   "name": "Pydantic AI",
+   "repo_url": "https://github.com/pydantic/pydantic-ai",
+   "license": "MIT",
+   "language": "Python",
+   "desc": "Python agent framework with typed tools, output validation, and multiple model providers.",
+   "stars": "21553",
+   "active_since": "2024-",
+   "sources": [
+    "https://github.com/pydantic/pydantic-ai"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-06",
+    "source_url": "https://github.com/pydantic/pydantic-ai",
+    "status": "official-repository-reviewed",
+    "scope": "Project scope and license checked against the repository. Stars are a dated GitHub API snapshot."
    }
   }
  ]

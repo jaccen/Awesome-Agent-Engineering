@@ -1,11 +1,11 @@
 {
  "generated_at": "2026-10-28",
  "generator": "scripts/seed_kb.py",
- "count": 57,
+ "count": 60,
  "category_count": 18,
  "categories": {
   "Action Agents": 3,
-  "Agent Infrastructure": 5,
+  "Agent Infrastructure": 6,
   "Agent Memory": 3,
   "Agent Tools": 1,
   "Autonomous Agents": 3,
@@ -14,7 +14,7 @@
   "Companion Agents": 1,
   "Compliance Agents": 1,
   "Customer Service Agents": 4,
-  "Enterprise Agents": 1,
+  "Enterprise Agents": 3,
   "Enterprise Search & RAG": 1,
   "Foundation Models": 12,
   "Healthcare Agents": 3,
@@ -1002,6 +1002,75 @@
     "checked_at": "2026-11-13",
     "source_url": "https://www.globenewswire.com/news-release/2026/11/05/3396499/0/en/firmly-raises-15-million-series-a-and-launches-ask-agent-to-help-merchants-more-easily-adopt-agentic-commerce.html",
     "status": "issuer-announcement-reviewed"
+   }
+  },
+  {
+   "name": "Traversal",
+   "category": "Enterprise Agents",
+   "funding": "$120M Series B (announced 2026-11-03)",
+   "funding_round": {
+    "amount_usd": 120000000,
+    "stage": "Series B",
+    "announced_at": "2026-11-03",
+    "lead_investor": "Kleiner Perkins, Redpoint Ventures and Khosla Ventures"
+   },
+   "desc": "AI SRE for incident investigation, root-cause analysis, and remediation workflows.",
+   "desc_cn": "面向故障调查、根因分析和修复流程的 AI 站点可靠性工程智能体。",
+   "url": "https://www.traversal.com/",
+   "sources": [
+    "https://www.traversal.com/blog/traversal-series-b-120-million-ai-sre"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-06",
+    "source_url": "https://www.traversal.com/blog/traversal-series-b-120-million-ai-sre",
+    "status": "issuer-announcement-reviewed",
+    "scope": "Announced round amount, announcement date, and stated product scope."
+   }
+  },
+  {
+   "name": "Finpilot",
+   "category": "Enterprise Agents",
+   "funding": "$10M Series A (announced 2026-11-04)",
+   "funding_round": {
+    "amount_usd": 10000000,
+    "stage": "Series A",
+    "announced_at": "2026-11-04",
+    "lead_investor": "Lobby Capital"
+   },
+   "desc": "AI agents for institutional investment research, document analysis, and recurring workflows.",
+   "desc_cn": "用于机构投资研究、文档分析与周期性工作流的智能体。",
+   "url": "https://finpilot.ai/",
+   "sources": [
+    "https://finpilot.ai/blog/finpilot-raises-10m-series-a"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-06",
+    "source_url": "https://finpilot.ai/blog/finpilot-raises-10m-series-a",
+    "status": "issuer-announcement-reviewed",
+    "scope": "Announced round amount, announcement date, and stated product scope."
+   }
+  },
+  {
+   "name": "Nebuly",
+   "category": "Agent Infrastructure",
+   "funding": "$21M Series A (announced 2026-11-12)",
+   "funding_round": {
+    "amount_usd": 21000000,
+    "stage": "Series A",
+    "announced_at": "2026-11-12",
+    "lead_investor": "Planven"
+   },
+   "desc": "Analyzes enterprise AI agent activity, task outcomes, and economic value across providers.",
+   "desc_cn": "跨供应商分析企业 AI 智能体的使用情况、任务结果和经济价值。",
+   "url": "https://www.nebuly.com/",
+   "sources": [
+    "https://www.nebuly.com/blog/nebuly-raises-21m-series-a"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-06",
+    "source_url": "https://www.nebuly.com/blog/nebuly-raises-21m-series-a",
+    "status": "issuer-announcement-reviewed",
+    "scope": "Announced round amount, announcement date, and stated product scope."
    }
   }
  ],

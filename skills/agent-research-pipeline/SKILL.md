@@ -3,7 +3,7 @@ name: agent-research-pipeline
 description: >-
   AI/Agent 领域科研全流程辅导技能：选题评估、论文骨架、文献检索、实验设计、
   绘图制表、数据分析、润色去AI味、审稿自查、返修改稿。覆盖论文全生命周期8阶段，
-  挂接 Awesome-Agent-Engineering 知识库（295方法+59框架+50基准+1582论文）。
+  挂接 Awesome-Agent-Engineering 知识库（方法、论文、框架、行业案例、创业公司与评测基准）。
   用于 AI/Agent 论文写作辅导、研究规划、实验设计、审稿预审、idea生成。
 license: Apache-2.0
 metadata:
@@ -11,7 +11,7 @@ metadata:
   created: '2026-10-28'
   updated: '2026-11-18'
   domain: AI/Agent
-  knowledge_base: data/methods.json (295), data/frameworks.json (59), data/benchmarks.json (51), data/papers.json (1582)
+  knowledge_base: data/methods.json, data/frameworks.json, data/benchmarks.json, data/papers.json
 ---
 
 # Agent Research Pipeline — AI/Agent 科研全流程辅导
@@ -113,9 +113,9 @@ metadata:
    - GitHub（代码与项目）
    - HuggingFace（模型与数据集）
 3. **本仓库知识库查询**：
-   - `data/methods.json`（295 条 Agent 方法，12 类别）
-   - `data/frameworks.json`（59 个框架）
-   - `data/benchmarks.json`（51 个基准）
+   - `data/methods.json`
+   - `data/frameworks.json`
+   - `data/benchmarks.json`
    - [`../../references/agent-research-areas.md`](../../references/agent-research-areas.md)（16 领域图谱，位于项目根）
 4. **核实纪律**（红线）：
    - arXiv ID 必须能 resolve（用 arXiv API 或 https://arxiv.org/abs/XXXX.XXXXX 验证）

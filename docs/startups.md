@@ -1,30 +1,32 @@
-# 🚀 Startup Radar — 57 Funded Agent Companies
+# 🚀 Startup Radar — <!-- kb:startups -->60<!-- /kb --> Agent Companies and Products
 
-> Track the capital flow of the Agent ecosystem: 57 funded companies with founding year, funding, website, and one-line intro (EN + 中文). 中文说明见 [README_CN](../README_CN.md).
+> Track the capital flow of the Agent ecosystem: <!-- kb:startups -->60<!-- /kb --> company and product records with founding year when sourced, funding, website, and one-line intro (EN + 中文). 中文说明见 [README_CN](../README_CN.md).
 > Data source: [`data/startups.json`](../data/startups.json) · Back to [README](../README.md)
 
 ## Catalog
 
-- [Foundation Models](#foundation-models) (12)
-- [Code Agents](#code-agents) (7)
-- [Robotics Agents](#robotics-agents) (6)
-- [Agent Infrastructure](#agent-infrastructure) (4)
-- [Customer Service Agents](#customer-service-agents) (4)
-- [Action Agents](#action-agents) (3)
-- [Agent Memory](#agent-memory) (3)
-- [Autonomous Agents](#autonomous-agents) (3)
-- [Healthcare Agents](#healthcare-agents) (3)
-- [Character Agents](#character-agents) (2)
-- [Web Agents](#web-agents) (2)
-- [Agent Tools](#agent-tools) (1)
-- [Companion Agents](#companion-agents) (1)
-- [Compliance Agents](#compliance-agents) (1)
-- [Enterprise Agents](#enterprise-agents) (1)
-- [Enterprise Search & RAG](#enterprise-search-rag) (1)
-- [Legal Agents](#legal-agents) (1)
-- [Research Agents](#research-agents) (1)
+- [Foundation Models](#foundation-models) (<!-- kb:startups/Foundation Models -->12<!-- /kb -->)
+- [Code Agents](#code-agents) (<!-- kb:startups/Code Agents -->7<!-- /kb -->)
+- [Robotics Agents](#robotics-agents) (<!-- kb:startups/Robotics Agents -->6<!-- /kb -->)
+- [Agent Infrastructure](#agent-infrastructure) (<!-- kb:startups/Agent Infrastructure -->6<!-- /kb -->)
+- [Customer Service Agents](#customer-service-agents) (<!-- kb:startups/Customer Service Agents -->4<!-- /kb -->)
+- [Action Agents](#action-agents) (<!-- kb:startups/Action Agents -->3<!-- /kb -->)
+- [Agent Memory](#agent-memory) (<!-- kb:startups/Agent Memory -->3<!-- /kb -->)
+- [Autonomous Agents](#autonomous-agents) (<!-- kb:startups/Autonomous Agents -->3<!-- /kb -->)
+- [Healthcare Agents](#healthcare-agents) (<!-- kb:startups/Healthcare Agents -->3<!-- /kb -->)
+- [Character Agents](#character-agents) (<!-- kb:startups/Character Agents -->2<!-- /kb -->)
+- [Web Agents](#web-agents) (<!-- kb:startups/Web Agents -->2<!-- /kb -->)
+- [Agent Tools](#agent-tools) (<!-- kb:startups/Agent Tools -->1<!-- /kb -->)
+- [Companion Agents](#companion-agents) (<!-- kb:startups/Companion Agents -->1<!-- /kb -->)
+- [Compliance Agents](#compliance-agents) (<!-- kb:startups/Compliance Agents -->1<!-- /kb -->)
+- [Enterprise Agents](#enterprise-agents) (<!-- kb:startups/Enterprise Agents -->3<!-- /kb -->)
+- [Enterprise Search & RAG](#enterprise-search--rag) (<!-- kb:startups/Enterprise Search & RAG -->1<!-- /kb -->)
+- [Legal Agents](#legal-agents) (<!-- kb:startups/Legal Agents -->1<!-- /kb -->)
+- [Research Agents](#research-agents) (<!-- kb:startups/Research Agents -->1<!-- /kb -->)
 
-## Foundation Models (12)
+<a name="foundation-models"></a>
+
+## Foundation Models
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
@@ -41,7 +43,9 @@
 | [阶跃星辰 (StepFun)](https://www.stepfun.com/) | 2023 | $7B+（B+轮超50亿元，估值约100亿美元） | Step 3.7 Flash MoE model designed for production Agent: 196B params, sparse MoE, 400 tokens/s<br>Step 3.7 Flash MoE 模型，专为生产级 Agent 设计：196B 参数，稀疏 MoE，400 tokens/s | www.stepfun.com |
 | [零一万物 (01.AI)](https://www.01.ai/) | 2023 | $1B+（估值超10亿美元） | Yi series open models + enterprise Agent platform: Li Kai-fu's LLM startup, focus on To-B services<br>Yi 系列开源模型 + 企业级 Agent 平台：李开复创立的大模型公司，聚焦 To B 服务 | www.01.ai |
 
-## Code Agents (7)
+<a name="code-agents"></a>
+
+## Code Agents
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
@@ -53,7 +57,9 @@
 | [Replit](https://replit.com/) | 2016 | $1.2B+ | Cloud IDE with AI Agent: natural language to full applications, deploy from browser<br>云端 IDE + AI 智能体：自然语言生成完整应用，浏览器内部署 | replit.com |
 | [Sourcegraph](https://sourcegraph.com/) | 2013 | $230M+ | Cody: enterprise code intelligence and agent for large codebase navigation and fixes<br>Cody：企业级代码智能与智能体，支持大型代码库导航与修复 | sourcegraph.com |
 
-## Robotics Agents (6)
+<a name="robotics-agents"></a>
+
+## Robotics Agents
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
@@ -64,7 +70,9 @@
 | [Skild AI](https://skild.ai/) | 2023 | $30M+ | Scalable foundation model for robotics: single model across tasks and embodiments<br>可扩展机器人基础模型：单一模型跨任务与跨本体 | skild.ai |
 | [宇树科技 (Unitree)](https://www.unitree.com/) | 2016 | 上市（科创板688836，市值约2700亿元） | G1/H2 humanoid robots: electric-driven actuators, 5500+ units shipped, global #1 in humanoid shipments<br>G1/H2 人形机器人：电驱动方案，出货超5500台，全球人形机器人出货量第一 | www.unitree.com |
 
-## Agent Infrastructure (4)
+<a name="agent-infrastructure"></a>
+
+## Agent Infrastructure
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
@@ -72,8 +80,12 @@
 | [LangChain](https://www.langchain.com/) | 2023 | $460M total (2026-11-13) | Company behind LangChain/LangGraph/LangSmith: the LLM app development stack<br>LangChain/LangGraph/LangSmith 背后的公司：LLM 应用开发全栈 | www.langchain.com |
 | [LlamaIndex](https://www.llamaindex.ai/) | 2023 | $8.5M+ | Data framework company: RAG pipelines, agents, and enterprise data connectors<br>数据框架公司：RAG 管线、智能体与企业数据连接器 | www.llamaindex.ai |
 | [Coze (扣子)](https://www.coze.cn/) | 2023 | 字节跳动旗下 | Agent building platform by ByteDance: no-code/low-code agent creation, workflow orchestration, plugin ecosystem<br>字节跳动旗下智能体搭建平台：无代码/低代码创建智能体，工作流编排与插件生态 | www.coze.cn |
+| [firmly](https://www.firmly.ai/) | — | [$15M Series A, ~$20M total (announced 2026-11-05)](https://www.globenewswire.com/news-release/2026/11/05/3396499/0/en/firmly-raises-15-million-series-a-and-launches-ask-agent-to-help-merchants-more-easily-adopt-agentic-commerce.html) | Agentic commerce infrastructure connecting merchant catalogs and checkout to AI shopping channels, with the Ask Agent conversational shopping product.<br>连接商家商品目录、结账系统与 AI 购物渠道，并提供 Ask Agent 对话式购物。 | www.firmly.ai |
+| [Nebuly](https://www.nebuly.com/) | — | [$21M Series A (announced 2026-11-12)](https://www.nebuly.com/blog/nebuly-raises-21m-series-a) | Analyzes enterprise AI agent activity, task outcomes, and economic value across providers.<br>跨供应商分析企业 AI 智能体的使用情况、任务结果和经济价值。 | www.nebuly.com |
 
-## Customer Service Agents (4)
+<a name="customer-service-agents"></a>
+
+## Customer Service Agents
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
@@ -82,7 +94,9 @@
 | [Forethought](https://forethought.ai/) | 2017 | $90M+ | AI agent for support: auto-resolution, agent assist, and workflow automation<br>客服 AI 智能体：自动解决、坐席辅助与工作流自动化 | forethought.ai |
 | [Sierra AI](https://sierra.ai/) | 2022 | $1B+ | Conversational AI for enterprise CX: voice + text agents with empathy and guardrails<br>企业级对话式 AI：语音+文本智能体，含共情与护栏机制 | sierra.ai |
 
-## Action Agents (3)
+<a name="action-agents"></a>
+
+## Action Agents
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
@@ -90,7 +104,9 @@
 | [Imbue](https://imbue.com/) | 2021 | $220M+ | Building autonomous agents with reasoning and simulation for complex real-world tasks<br>面向复杂现实任务，构建具备推理与仿真能力的自主智能体 | imbue.com |
 | [MultiOn AI](https://multion.ai/) | 2023 | $20M+ | Browser agent: autonomous web task completion via natural language commands<br>浏览器智能体：用自然语言指令自主完成网页任务 | multion.ai |
 
-## Agent Memory (3)
+<a name="agent-memory"></a>
+
+## Agent Memory
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
@@ -98,7 +114,9 @@
 | [Mem0](https://mem0.ai/) | 2024 | $30M+ | Production memory layer for LLM apps: personalized, evolving memory across sessions<br>LLM 应用的生产级记忆层：跨会话的个性化、可演化记忆 | mem0.ai |
 | [Zep](https://getzep.com/) | 2022 | $5M+ | Long-term memory service for AI assistants: temporal knowledge graph and recall<br>AI 助手的长期记忆服务：时序知识图谱与召回 | getzep.com |
 
-## Autonomous Agents (3)
+<a name="autonomous-agents"></a>
+
+## Autonomous Agents
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
@@ -106,7 +124,9 @@
 | [Wayve](https://wayve.ai/) | 2017 | $1B+ | End-to-end autonomous driving: LINGO-2 language-driving model for AV explanation and control<br>端到端自动驾驶：LINGO-2 语言-驾驶模型，支持 AV 解释与控制 | wayve.ai |
 | [Manus (蝴蝶效应)](https://manus.im/) | 2022 | $500M+（B+轮，估值约40亿美元） | World's first general-purpose AI agent: autonomous task planning and multi-model orchestration for complex workflows<br>全球首款通用 AI 智能体：自主任务规划与多模型编排，完成复杂工作流 | manus.im |
 
-## Healthcare Agents (3)
+<a name="healthcare-agents"></a>
+
+## Healthcare Agents
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
@@ -114,57 +134,77 @@
 | [Hippocratic AI](https://www.hippocraticai.com/) | 2022 | $278M+ | Healthcare safety-focused LLM: non-diagnostic patient interactions, longitudinal care<br>医疗安全 LLM：非诊断性患者交互与纵向护理 | www.hippocraticai.com |
 | [百川智能 (Baichuan AI)](https://www.baichuan-ai.com/) | 2023 | $700M+（估值超50亿元） | Baichuan series LLM pivoted to medical AI: AI doctor with clinical reasoning and diagnosis support<br>百川系列 LLM，全面转向医疗 AI：AI 医生，含临床推理与诊断辅助 | www.baichuan-ai.com |
 
-## Character Agents (2)
+<a name="character-agents"></a>
+
+## Character Agents
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
 | [Character.AI](https://character.ai/) | 2021 | $2.7B+ | Platform for creating and chatting with AI characters: 18M+ users, personalized models<br>AI 角色创建与对话平台：1800万+ 用户，个性化模型 | character.ai |
 | [Inworld AI](https://inworld.ai/) | 2021 | $125M+ | AI NPCs for games and virtual worlds: character engine with personality and memory<br>面向游戏与虚拟世界的 AI NPC：含人格与记忆的角色引擎 | inworld.ai |
 
-## Web Agents (2)
+<a name="web-agents"></a>
+
+## Web Agents
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
 | [Browser Use](https://browser-use.com/) | 2024 | Open Source | Open-source web automation: LLM-driven browser control, 60k+ GitHub stars<br>开源网页自动化：LLM 驱动的浏览器控制，GitHub 6万+ Star | browser-use.com |
 | [Crawl4AI](https://github.com/unclecode/crawl4ai) | 2024 | Open Source | LLM-friendly web crawler optimized for RAG and agent data ingestion<br>面向 LLM 的网页爬虫：为 RAG 与智能体数据摄入优化 | github.com/unclecode/crawl4ai |
 
-## Agent Tools (1)
+<a name="agent-tools"></a>
+
+## Agent Tools
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
 | [Composio](https://composio.dev/) | 2024 | $8M+ | Tool platform: 250+ app integrations with auth management for agent tool-use<br>工具平台：250+ 应用集成，含智能体工具调用的鉴权管理 | composio.dev |
 
-## Companion Agents (1)
+<a name="companion-agents"></a>
+
+## Companion Agents
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
 | [Replika](https://replika.com/) | 2017 | $10M+ | AI companion app: empathetic chatbot with 10M+ users and long-term memory<br>AI 伴侣应用：共情聊天机器人，1000万+ 用户，含长期记忆 | replika.com |
 
-## Compliance Agents (1)
+<a name="compliance-agents"></a>
+
+## Compliance Agents
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
 | [Norm AI](https://norm.ai/) | 2023 | $27M+ | Regulatory compliance AI agents: automate compliance checks and reporting<br>监管合规 AI 智能体：自动化合规检查与报告 | norm.ai |
 
-## Enterprise Agents (1)
+<a name="enterprise-agents"></a>
+
+## Enterprise Agents
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
 | [Sema4.ai](https://sema4.ai/) | 2021 | $30M+ | Enterprise AI agents built on open-source frameworks: automation with control<br>基于开源框架构建的企业 AI 智能体：可控的自动化 | sema4.ai |
+| [Traversal](https://www.traversal.com/) | — | [$120M Series B (announced 2026-11-03)](https://www.traversal.com/blog/traversal-series-b-120-million-ai-sre) | AI SRE for incident investigation, root-cause analysis, and remediation workflows.<br>面向故障调查、根因分析和修复流程的 AI 站点可靠性工程智能体。 | www.traversal.com |
+| [Finpilot](https://finpilot.ai/) | — | [$10M Series A (announced 2026-11-04)](https://finpilot.ai/blog/finpilot-raises-10m-series-a) | AI agents for institutional investment research, document analysis, and recurring workflows.<br>用于机构投资研究、文档分析与周期性工作流的智能体。 | finpilot.ai |
 
-## Enterprise Search & RAG (1)
+<a name="enterprise-search--rag"></a>
+
+## Enterprise Search & RAG
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
 | [Glean](https://www.glean.com/) | 2019 | $4.6B+ | Enterprise AI search: connects all company apps with LLM-powered search and agents<br>企业 AI 搜索：连接所有公司应用，LLM 驱动的搜索与智能体 | www.glean.com |
 
-## Legal Agents (1)
+<a name="legal-agents"></a>
+
+## Legal Agents
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
 | [Harvey](https://www.harvey.ai/) | 2022 | $1B+ | AI for Big Law: contract analysis, due diligence — used by Allen & Overy, PwC, KPMG<br>面向大律所的 AI：合同分析、尽调——Allen & Overy、PwC、KPMG 在用 | www.harvey.ai |
 
-## Research Agents (1)
+<a name="research-agents"></a>
+
+## Research Agents
 
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
@@ -172,15 +212,7 @@
 
 ---
 
-**57 companies** · Funding figures are public-reported · Machine-readable JSON: [`data/startups.json`](../data/startups.json)
-## 2026-11-13 verified addition / 核实补录
-
-[firmly](https://www.firmly.ai/) connects merchant catalogs and checkout to AI shopping channels and offers Ask Agent conversational shopping.
-
-中文介绍为商家商品目录、结账系统与 AI 购物渠道提供连接基础设施，并提供 Ask Agent 对话式购物产品。
-
-Announced 2026-11-05, discovered 2026-11-13. Series A funding is $15M, with approximately $20M total funding. 2026年11月5日公告，11月13日核实，A轮融资1500万美元，累计融资约2000万美元。[公司发布的融资公告](https://www.globenewswire.com/news-release/2026/11/05/3396499/0/en/firmly-raises-15-million-series-a-and-launches-ask-agent-to-help-merchants-more-easily-adopt-agentic-commerce.html)
-
+**<!-- kb:startups -->60<!-- /kb --> records** · Funding figures reflect cited announcements or historical records · Machine-readable JSON: [`data/startups.json`](../data/startups.json)
 ## LangChain funding update · 2026-11-14
 
 LangChain announced $300M in new funding led by CapitalG on 2026-11-13, bringing total funding to $460M at a $3B valuation.

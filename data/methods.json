@@ -1,21 +1,21 @@
 {
   "generated_at": "2026-10-28",
   "generator": "scripts/seed_kb.py",
-  "count": 295,
+  "count": 309,
   "category_count": 12,
   "categories": {
-    "Web & GUI Agents": 38,
-    "Code & Software Agents": 34,
-    "Foundation & Architecture": 33,
-    "Embodied & Robotics Agents": 34,
-    "Tool Use & Function Calling": 22,
-    "Multi-Agent Systems": 23,
-    "Agent Frameworks & Infrastructure": 19,
-    "Safety, Alignment & Evaluation": 19,
-    "Planning & Reasoning": 18,
-    "Memory & Context": 18,
-    "World Models & Simulation": 22,
-    "Knowledge & RAG Agents": 15
+    "Web & GUI Agents": 40,
+    "Code & Software Agents": 35,
+    "Foundation & Architecture": 34,
+    "Embodied & Robotics Agents": 35,
+    "Tool Use & Function Calling": 24,
+    "Multi-Agent Systems": 24,
+    "Agent Frameworks & Infrastructure": 20,
+    "Safety, Alignment & Evaluation": 20,
+    "Planning & Reasoning": 19,
+    "Memory & Context": 19,
+    "World Models & Simulation": 23,
+    "Knowledge & RAG Agents": 16
   },
   "methods": [
     {
@@ -5916,6 +5916,258 @@
         "venue": "abs-page-verified",
         "technical_claims": "abs-summary",
         "numerical_results": "not-audited"
+      }
+    },
+    {
+      "name": "EmbodiedBrain",
+      "arxiv_id": "2611.39655",
+      "venue": "arXiv 2026-11",
+      "year": 2026,
+      "category": "Foundation & Architecture",
+      "desc": "A 3D visual harness with model-managed memory, a joint action space, and pluggable task interfaces.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2611.39655"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2611.39655",
+        "status": "official-api-metadata-verified",
+        "scope": "Method name and description checked against the official abstract."
+      }
+    },
+    {
+      "name": "LAPA",
+      "arxiv_id": "2612.04158",
+      "venue": "arXiv 2026-12",
+      "year": 2026,
+      "category": "Planning & Reasoning",
+      "desc": "Adapts hierarchical world-model planning to predict where its own low-level controller will land.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.04158"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.04158",
+        "status": "official-api-metadata-verified",
+        "scope": "Method name and description checked against the official abstract."
+      }
+    },
+    {
+      "name": "RectifyFlow",
+      "arxiv_id": "2612.01860",
+      "venue": "arXiv 2026-12",
+      "year": 2026,
+      "category": "Tool Use & Function Calling",
+      "desc": "Plans tool workflows in the cloud and selectively revises plans during local execution.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.01860"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.01860",
+        "status": "official-api-metadata-verified",
+        "scope": "Method name and description checked against the official abstract."
+      }
+    },
+    {
+      "name": "SHARK",
+      "arxiv_id": "2612.05225",
+      "venue": "arXiv 2026-12",
+      "year": 2026,
+      "category": "Tool Use & Function Calling",
+      "desc": "A sequential head shares the executor backbone to propose roadmaps for evolving toolkits.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.05225"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.05225",
+        "status": "official-api-metadata-verified",
+        "scope": "Method name and description checked against the official abstract."
+      }
+    },
+    {
+      "name": "S²Mem",
+      "arxiv_id": "2612.06133",
+      "venue": "arXiv 2026-12",
+      "year": 2026,
+      "category": "Memory & Context",
+      "desc": "Retains fleeting visual cues in multi-scale event memory for vision-language-action policies.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.06133"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.06133",
+        "status": "official-api-metadata-verified",
+        "scope": "Method name and description checked against the official abstract."
+      }
+    },
+    {
+      "name": "ESTA-Mem",
+      "arxiv_id": "2612.05939",
+      "venue": "arXiv 2026-12",
+      "year": 2026,
+      "category": "Multi-Agent Systems",
+      "desc": "Compiles multi-agent visual reasoning trajectories into typed, auditable evidence records.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.05939"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.05939",
+        "status": "official-api-metadata-verified",
+        "scope": "Method name and description checked against the official abstract."
+      }
+    },
+    {
+      "name": "Compose",
+      "arxiv_id": "2612.06202",
+      "venue": "arXiv 2026-12",
+      "year": 2026,
+      "category": "Code & Software Agents",
+      "desc": "Coordinates repository-specific coding agents and groups migration diffs and validation evidence for review.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.06202"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.06202",
+        "status": "official-api-metadata-verified",
+        "scope": "Method name and description checked against the official abstract."
+      }
+    },
+    {
+      "name": "Next-WAM",
+      "arxiv_id": "2612.05971",
+      "venue": "arXiv 2026-12",
+      "year": 2026,
+      "category": "Embodied & Robotics Agents",
+      "desc": "Combines subtask guidance, future-view prediction, and continuous action generation for manipulation.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.05971"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.05971",
+        "status": "official-api-metadata-verified",
+        "scope": "Method name and description checked against the official abstract."
+      }
+    },
+    {
+      "name": "CALICO",
+      "arxiv_id": "2612.03945",
+      "venue": "arXiv 2026-12",
+      "year": 2026,
+      "category": "World Models & Simulation",
+      "desc": "Propagates pairwise-calibrated errors when composing world models for risk-aware planning.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.03945"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.03945",
+        "status": "official-api-metadata-verified",
+        "scope": "Method name and description checked against the official abstract."
+      }
+    },
+    {
+      "name": "SparseGUI",
+      "arxiv_id": "2612.02762",
+      "venue": "arXiv 2026-12",
+      "year": 2026,
+      "category": "Web & GUI Agents",
+      "desc": "Selects relevant screenshot tokens at decode time while retaining full-resolution interaction history.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.02762"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.02762",
+        "status": "official-api-metadata-verified",
+        "scope": "Method name and description checked against the official abstract."
+      }
+    },
+    {
+      "name": "TutorialGUI",
+      "arxiv_id": "2611.41263",
+      "venue": "arXiv 2026-11",
+      "year": 2026,
+      "category": "Web & GUI Agents",
+      "desc": "Converts official software tutorials into reusable GUI skills through replay and exploration.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2611.41263"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2611.41263",
+        "status": "official-api-metadata-verified",
+        "scope": "Method name and description checked against the official abstract."
+      }
+    },
+    {
+      "name": "CARE-VLA",
+      "arxiv_id": "2612.05148",
+      "venue": "arXiv 2026-12",
+      "year": 2026,
+      "category": "Knowledge & RAG Agents",
+      "desc": "Retrieves context-matched execution records as evidence for a frozen robot planner.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.05148"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.05148",
+        "status": "official-api-metadata-verified",
+        "scope": "Method name and description checked against the official abstract."
+      }
+    },
+    {
+      "name": "PrismGuard",
+      "arxiv_id": "2612.06137",
+      "venue": "arXiv 2026-12",
+      "year": 2026,
+      "category": "Safety, Alignment & Evaluation",
+      "desc": "Tracks agent task state and scores structured risk signals before tool execution.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.06137"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.06137",
+        "status": "official-api-metadata-verified",
+        "scope": "Method name and description checked against the official abstract."
+      }
+    },
+    {
+      "name": "RACE",
+      "arxiv_id": "2612.03366",
+      "venue": "arXiv 2026-12",
+      "year": 2026,
+      "category": "Agent Frameworks & Infrastructure",
+      "desc": "Maintains agent playbooks through rule-level utility estimation and gated edits.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.03366"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-06",
+        "source_url": "https://arxiv.org/abs/2612.03366",
+        "status": "official-api-metadata-verified",
+        "scope": "Method name and description checked against the official abstract."
       }
     }
   ]
