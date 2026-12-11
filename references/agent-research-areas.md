@@ -5,7 +5,7 @@
 
 ## 0. 为什么 Agent 是一个独立的研究体系
 
-一个常被低估的事实是：Agent 研究并不等于"给大模型套一个调用循环"。从研究视角看，Agent 是一个横跨**感知—认知—行动—学习—治理**的全栈问题。超级智能体（Super Agent）的研究，必须在若干核心研究点上有专门的设计与论证，而非依赖单一基座模型的能力外溢。
+这份图谱按系统组件和研究问题组织文献。研究一个智能体系统时，可以先从决定任务成败的部分入手，如观察环境、选择动作或跨步骤保留状态，再据此找对照方法和评测任务。
 
 老板关心的**意图识别**与**记忆（memory）**正是其中两个关键研究点，但它们远不是全部。下面把 Agent 研究拆成 **16 个核心研究领域**，每个领域给出定义、核心研究子问题与代表性论文。论文标注两种来源：`[核实]` 表示本轮检索到明确 venue/官方来源；`[公认]` 表示学界长期公认的标志性工作，venue 信息稳定，正式引用前以 arXiv/会议官网核对为准。
 
@@ -23,7 +23,7 @@
 
 **代表性论文**：
 - ReAct: Synergizing Reasoning and Acting in Language Models. Yao et al. ICLR 2023. `[核实]`
-- A Survey on LLM-based Multi-Agent System: Recent Advances and New Frontiers. 哈工大 SCIR. arXiv:2412.17481, 2024. `[核实]`
+- A Survey on LLM-based Multi-Agent System: Recent Advances and New Frontiers in Application. 哈工大 SCIR. arXiv:2412.17481, 2024. `[核实]`
 - Harness for Large Language Model Agents: A Survey. 2026. `[核实]`
 - Generative Agents: Interactive Simulacra of Human Behavior. Park et al. UIST 2023 (Best Paper). `[公认]`
 - MetaGPT: Meta Programming for Multi-Agent Collaborative Framework. Hong et al. ICLR 2024. `[公认]`
@@ -250,8 +250,8 @@
 
 **代表性协议**：
 - MCP: Model Context Protocol. Anthropic, 2024-11（已移交 Linux 基金会 Agentic AI 基金会）. `[核实]`
-- A2A Protocol: Agent-to-Agent 开放标准. Google, arXiv:2504.08218, 2025. `[核实]`
-- A2UI Protocol: Agent-to-UI 标准化. arXiv:2503.07666, 2025. `[核实]`
+- A2A Protocol。智能体之间的通信协议。[官方规范](https://a2a-protocol.org/latest/)
+- A2UI Protocol。由消息描述并呈现用户界面的协议。[官方规范](https://a2ui.org/)
 
 ---
 
@@ -341,7 +341,7 @@
 | **Neural Networks** | Elsevier | 世界模型/学习 |
 | **Pattern Recognition** | Elsevier | 感知/具身 |
 
-### 中文核心期刊（老板常投方向）
+### 中文核心期刊
 - 计算机学报、软件学报、计算机研究与发展、自动化学报、图形学学报、中国图象图形学报（3DGS/具身/Agent 交叉）
 
 ---

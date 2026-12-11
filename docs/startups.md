@@ -1,6 +1,6 @@
-# 🚀 Startup Radar — <!-- kb:startups -->60<!-- /kb --> Agent Companies and Products
+# Agent companies and products · <!-- kb:startups -->60<!-- /kb --> records
 
-> Track the capital flow of the Agent ecosystem: <!-- kb:startups -->60<!-- /kb --> company and product records with founding year when sourced, funding, website, and one-line intro (EN + 中文). 中文说明见 [README_CN](../README_CN.md).
+> <!-- kb:startups -->60<!-- /kb --> company and product records with founding year when sourced, funding snapshots, websites and product descriptions. Check source dates for financing figures. 中文说明见 [README_CN](../README_CN.md).
 > Data source: [`data/startups.json`](../data/startups.json) · Back to [README](../README.md)
 
 ## Catalog
@@ -90,7 +90,7 @@
 | 公司 | 成立 | 融资 | 一句话介绍 | 官网 |
 |---|---|---|---|---|
 | [Aisera](https://aisera.com/) | 2012 | $150M+ | Agentic AI for IT and customer service: auto-resolve, assist, and automate<br>面向 IT 与客服的智能体 AI：自动解决、辅助与自动化 | aisera.com |
-| [Decagon AI](https://decagon.ai/) | 2023 | $100M+ | Enterprise support agent: auto-resolves tickets, learns from every interaction<br>企业客服智能体：自动解决工单，从每次交互中学习 | decagon.ai |
+| [Decagon AI](https://decagon.ai/) | 2023 | $100M+ | Customer support agents can handle email through Zendesk and Intercom and hand off to staff.<br>企业客服：客服智能体可通过 Zendesk 和 Intercom 处理邮件，并转交人工。 | decagon.ai |
 | [Forethought](https://forethought.ai/) | 2017 | $90M+ | AI agent for support: auto-resolution, agent assist, and workflow automation<br>客服 AI 智能体：自动解决、坐席辅助与工作流自动化 | forethought.ai |
 | [Sierra AI](https://sierra.ai/) | 2022 | $1B+ | Conversational AI for enterprise CX: voice + text agents with empathy and guardrails<br>企业级对话式 AI：语音+文本智能体，含共情与护栏机制 | sierra.ai |
 

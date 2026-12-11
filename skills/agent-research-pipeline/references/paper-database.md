@@ -1,4 +1,4 @@
-# AI/Agent 已核实论文库
+# AI 智能体论文与技术资料索引
 
 > 编制日期：2026-10-28 · 用途：agent-research-pipeline skill 的论文检索底座
 > 核实说明：`[核实]` 本轮检索到明确 venue/官方来源；`[公认]` 学界长期公认，正式引用前以 arXiv/会议官网核对
@@ -13,7 +13,7 @@
 | 论文 | venue | 核实 |
 |---|---|---|
 | A Survey on 3D Gaussian Splatting Applications: Segmentation, Editing, and Generation | TPAMI 2026（复旦大数据研究院） | `[核实]` |
-| A Survey on LLM-based Multi-Agent System: Recent Advances and New Frontiers | 哈工大 SCIR, arXiv:2412.17481, 2024 | `[核实]` |
+| A Survey on LLM-based Multi-Agent System: Recent Advances and New Frontiers in Application | 哈工大 SCIR, arXiv:2412.17481, 2024 | `[核实]` |
 | Memory in the Age of AI Agents: A Survey | NUS & 人大 & 复旦 & 北大, 2025 | `[核实]` |
 | Adaptation of Agentic AI: A Survey of Post-Training, Memory, and Skills | UIUC, 2026-03 | `[核实]` |
 | Harness for Large Language Model Agents: A Survey | 2026 | `[核实]` |
@@ -81,8 +81,8 @@
 |---|---|---|
 | ReAct | ICLR 2023 | `[核实]` |
 | Tree of Thoughts | NeurIPS 2023 | `[公认]` |
-| Voyager: An Open-Ended Embodied Agent with LLMs | NVIDIA, arXiv:2305.16291, 2023 | `[公认]` |
-| LLM+P: Empowering LLMs with Optimal Planning Proficiency | arXiv:2304.11477, 2023 | `[公认]` |
+| Voyager: An Open-Ended Embodied Agent with Large Language Models | NVIDIA, arXiv:2305.16291, 2023 | `[公认]` |
+| LLM+P: Empowering Large Language Models with Optimal Planning Proficiency | arXiv:2304.11477, 2023 | `[公认]` |
 | HuggingGPT: Solving AI Tasks with ChatGPT and its Friends | NeurIPS 2023 | `[公认]` |
 | Intelligent Go-Explore: Standing on the Shoulders of Giant Foundation Models | arXiv:2405.15143, 2024-05 | `[核实]` |
 | An Embodied Generalist Agent in 3D World | arXiv:2311.12871, 2023-11 | `[核实]` |
@@ -108,11 +108,11 @@
 | EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective | NeurIPS 2026（创邻科技 & 港科大广州） | `[核实]` |
 | 十大主流记忆架构综述（A-MEM/MemoryBank/MemGPT/Memθ/Memθᵍ/MemoChat/Zep/MemTree/MemoryOS/MemOS） | 2026 | `[核实]` |
 | LightMem: Lightweight and Efficient Memory-Augmented Generation | ICLR 2026, arXiv:2510.18866 | `[核实]` |
-| ZenBrain: A Neuroscience-Inspired 7-Layer Memory Architecture | arXiv:2604.23878, 2026 | `[核实]` |
-| Spatial Memory Intelligence: World Models with Long-Term Memory | arXiv:2610.02521, 2026 | `[核实]` |
-| When Can Agents Forget Their Reasoning? Context Compression | arXiv:2609.29875, 2026 | `[核实]` |
+| ZenBrain: A Neuroscience-Inspired 7-Layer Memory Architecture for Autonomous AI Systems | arXiv:2604.23878, 2026 | `[核实]` |
+| Spatial Memory Intelligence: Endowing World Models with Understanding-Driven Long-Term Memory | arXiv:2610.02521, 2026 | `[核实]` |
+| When Can Agents Forget Their Reasoning? ICLR for Long-Horizon Agent Context Compression | arXiv:2609.29875, 2026 | `[核实]` |
 | Capability-Driven Self-Evolution of Agent Memory | arXiv:2610.06361, 2026 | `[核实]` |
-| ProactEgoMem: Proactive Memory in Streaming Egocentric Video | arXiv:2610.30089, 2026 | `[核实]` |
+| ProactEgoMem: Benchmarking Proactive Memory in Streaming Egocentric Video | arXiv:2610.30089, 2026 | `[核实]` |
 | WorldMemArena: 多模态 Agent 记忆评测基准 | NeurIPS 2026（UCSB/Stanford/ETH） | `[核实]` |
 | Evoking User Memory: Personalizing LLM via Recollection-Familiarity Adaptive Retrieval | arXiv:2603.09250, 2026-03 | `[核实]` |
 | Beyond a Million Tokens: Benchmarking and Enhancing Long-Term Memory in LLMs | arXiv:2510.27246, 2025-10 | `[核实]` |
@@ -147,13 +147,13 @@
 | Gorilla: Large Language Model Connected with Massive APIs | UC Berkeley, arXiv:2305.15334, 2023 | `[公认]` |
 | ToolLLM: Facilitating LLMs to Master 16000+ Real-world APIs | ICLR 2024 | `[公认]` |
 | HuggingGPT | NeurIPS 2023 | `[公认]` |
-| Tools Are Under-Documented: Document Expansion Boosts Tool Retrieval | ICLR 2026, arXiv:2510.22670 | `[核实]` |
+| Tools are under-documented: Simple Document Expansion Boosts Tool Retrieval | ICLR 2026, arXiv:2510.22670 | `[核实]` |
 | OrchestrationBench: Agentic Planning and Tool Use in Multi-Domain | ICLR 2026 Poster（Kakao） | `[核实]` |
-| CoHyDE: Iterative Co-Training of LLM Rewriter & Retriever | arXiv:2605.29271, 2026 | `[核实]` |
-| Agent Tools Orchestration Leaks More | arXiv:2512.16310, 2026 | `[核实]` |
-| ChromaFlow: Orchestration Overhead in Tool-Augmented Agent | arXiv:2605.14102, 2026 | `[核实]` |
-| Utility-Guided Agent Orchestration for Efficient Tool Use | arXiv:2603.19896, 2026 | `[核实]` |
-| TRIAGE: Three-level Routing for Efficient Execution | arXiv:2609.01428, 2026 | `[核实]` |
+| CoHyDE: Iterative Co-Training of LLM Rewriter & Dense Encoder for Tool Retrieval | arXiv:2605.29271, 2026 | `[核实]` |
+| Agent Tools Orchestration Leaks More: Dataset, Benchmark, and Mitigation | arXiv:2512.16310, 2026 | `[核实]` |
+| ChromaFlow: A Negative Ablation Study of Orchestration Overhead in Tool-Augmented Agent Evaluation | arXiv:2605.14102, 2026 | `[核实]` |
+| Utility-Guided Agent Orchestration for Efficient LLM Tool Use | arXiv:2603.19896, 2026 | `[核实]` |
+| TRIAGE: Three-level Routing and Intelligent Agent Guidance for Efficient Execution | arXiv:2609.01428, 2026 | `[核实]` |
 | Can Graph Learning Improve Planning in LLM-based Agents? | arXiv:2405.19119, 2024-05 | `[核实]` |
 | Agent-FLAN: Designing Data and Methods of Effective Agent Tuning for Large Language Models | arXiv:2403.12881, 2024-03 | `[核实]` |
 | T-Eval: Evaluating the Tool Utilization Capability of Large Language Models Step by Step | arXiv:2312.14033, 2023-12 | `[核实]` |
@@ -215,15 +215,15 @@
 | AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation | Microsoft, arXiv:2308.08155, 2023 | `[公认]` |
 | CAMEL: Communicative Agents for "Mind" Exploration | NeurIPS 2023 | `[核实]` |
 | μACP: Formal Calculus for Resource-Constrained Agent Communication | AAMAS 2026, arXiv:2601.00219 | `[核实]` |
-| Mapping Human Anti-collusion Mechanisms to Multi-agent AI | ICML 2026 Workshop, arXiv:2601.00360 | `[核实]` |
-| LLM-Enabled MAS: Empirical Evaluation & Design Patterns | arXiv:2601.03328, 2026 | `[核实]` |
-| DarwinTOD: Lifelong Self-evolution for Task-oriented Dialog | ACL 2026, arXiv:2601.07248 | `[核实]` |
-| MACRO-LLM: Collaborative Reasoning under Partial Observability | arXiv:2601.09295, 2026 | `[核实]` |
-| SC-MAS: Cost-Efficient Multi-Agent with Edge Heterogeneity | arXiv:2601.09434, 2026 | `[核实]` |
-| Can Small Agents Collaborate to Beat a Single LLM? | arXiv:2601.11327, 2026 | `[核实]` |
-| Rethinking Multi-Agent Workflow: Strong Single Agent Baseline | arXiv:2601.12307, 2026 | `[核实]` |
-| TopoDIM: One-shot Topology Generation for Multi-Agent | ACL Findings 2026, arXiv:2601.10120 | `[核实]` |
-| Semantic Fusion: Verifiable Alignment in Decentralized MAS | ACM TAAS 2026, arXiv:2601.12580 | `[核实]` |
+| Mapping Human Anti-collusion Mechanisms to Multi-agent AI Systems | ICML 2026 Workshop, arXiv:2601.00360 | `[核实]` |
+| LLM-Enabled Multi-Agent Systems: Empirical Evaluation and Insights into Emerging Design Patterns & Paradigms | arXiv:2601.03328, 2026 | `[核实]` |
+| DarwinTOD: LLM-driven Lifelong Self-evolution for Task-oriented Dialog Systems | ACL 2026, arXiv:2601.07248 | `[核实]` |
+| MACRO-LLM: LLM-Empowered Multi-Agent Collaborative Reasoning under Spatiotemporal Partial Observability | arXiv:2601.09295, 2026 | `[核实]` |
+| SC-MAS: Constructing Cost-Efficient Multi-Agent Systems with Edge-Level Heterogeneous Collaboration | arXiv:2601.09434, 2026 | `[核实]` |
+| Can Small Agents Collaborate to Beat a Single Large Language Model? | arXiv:2601.11327, 2026 | `[核实]` |
+| Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline | arXiv:2601.12307, 2026 | `[核实]` |
+| TopoDIM: One-shot Topology Generation of Diverse Interaction Modes for Multi-Agent Systems | ACL Findings 2026, arXiv:2601.10120 | `[核实]` |
+| Semantic Fusion: Verifiable Alignment in Decentralized Multi-Agent Systems | ACM TAAS 2026, arXiv:2601.12580 | `[核实]` |
 | Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy | arXiv:2606.24177, 2026-06 | `[核实]` |
 | CoMAS: Co-Evolving Multi-Agent Systems via Interaction Rewards | arXiv:2510.08529, 2025-10 | `[核实]` |
 | GenoMAS: Guided Multi-Agent Programming for Scientific Discovery from Genomic Data | arXiv:2507.21035, 2025-07 | `[核实]` |
@@ -283,10 +283,10 @@
 | PaLM-E: An Embodied Multimodal Language Model | Google, 2023 | `[公认]` |
 | SayCan: Do As I Can, Not As I Say | Google, 2022 | `[公认]` |
 | Voyager | NVIDIA, arXiv:2305.16291, 2023 | `[公认]` |
-| ManipArena: Real-world Evaluation of Generalist Robot Manipulation | CVPR 2026 Workshop, arXiv:2603.28545 | `[核实]` |
+| ManipArena: Comprehensive Real-world Evaluation of Reasoning-Oriented Generalist Robot Manipulation | CVPR 2026 Workshop, arXiv:2603.28545 | `[核实]` |
 | NavSpace: Navigation Agents Follow Spatial Intelligence Instructions | ICRA 2026（北大董豪课题组） | `[核实]` |
 | CausGround: Causal Interaction Grounding for Adaptive Embodied Planning | arXiv:2610.29702, 2026 | `[核实]` |
-| MobiAgent: Dual-Loop Recursive Policy Self-Improvement | arXiv:2610.03476, 2026 | `[核实]` |
+| MobiAgent: Dual-Loop Recursive Policy Self-Improvement for Long-Horizon Mobile Manipulation | arXiv:2610.03476, 2026 | `[核实]` |
 
 ---
 
@@ -310,13 +310,13 @@
 | LITMUS: 智能体行为越狱评测基准 | NeurIPS 2026 Oral（南航） | `[核实]` |
 | 微软安全框架：将 AI Agent 视为内部威胁 | Microsoft, 2026-10 | `[核实]` |
 | InjecAgent / AgentDojo: 提示注入鲁棒性评测 | — | `[公认]` |
-| APEX-Harm: Agent Safety in Shared Professional Workspaces | arXiv:2610.13623, 2026 | `[核实]` |
-| MMA-SafetyBench: Multimodal Agent Safety Evaluation | arXiv:2610.19384, 2026 | `[核实]` |
-| The Misattribution Gap: Memory Poisoning vs Model Failure | arXiv:2605.22842, 2026 | `[核实]` |
+| APEX-Harm: Evaluating Agent Safety in Shared Professional Workspaces | arXiv:2610.13623, 2026 | `[核实]` |
+| MMA-SafetyBench: A Benchmark for Multimodal Agent Safety Evaluation | arXiv:2610.19384, 2026 | `[核实]` |
+| The Misattribution Gap: When Memory Poisoning Looks Like Model Failure in Agentic AI Systems | arXiv:2605.22842, 2026 | `[核实]` |
 | Learning from Mistakes: Can LLM Self-Recover after Misalignment? | arXiv:2606.00003, 2026 | `[核实]` |
-| Backdoor Persistency in LLM Agent Post-Training | arXiv:2610.07510, 2026 | `[核实]` |
-| Agentra: Supervisable Multi-Agent for Enterprise Intrusion Response | arXiv:2606.18325, 2026 | `[核实]` |
-| Identify, Classify, Act: Per-Instruction Controlled Compliance | arXiv:2610.22874, 2026 | `[核实]` |
+| Understanding and Enhancing Backdoor Persistency in LLM Agent Post-Training | arXiv:2610.07510, 2026 | `[核实]` |
+| Agentra: A Supervisable Multi-Agent Framework for Enterprise Intrusion Response | arXiv:2606.18325, 2026 | `[核实]` |
+| Identify, Classify, Act: Per-Instruction Controlled Compliance for LLMs over External Data | arXiv:2610.22874, 2026 | `[核实]` |
 
 ---
 
@@ -332,12 +332,12 @@
 | LITMUS | NeurIPS 2026 | `[核实]` |
 | EvoMemBench | NeurIPS 2026 | `[核实]` |
 | AA-AgentPerf（智能体推理评测） | Artificial Analysis, 2026-10 | `[核实]` |
-| ResT: Token-Level Policy Gradients for Tool-Use LLMs | ICLR 2026, arXiv:2509.21826（美团） | `[核实]` |
+| ResT: Reshaping Token-Level Policy Gradients for Tool-Use Large Language Models | ICLR 2026, arXiv:2509.21826（美团） | `[核实]` |
 | Recognize Your Orchestrator: Entropy Dynamics for MAS | ICML 2026（南京大学 NLP） | `[核实]` |
-| AgentVQA: Unified Benchmark for Agentic Visual Understanding | arXiv:2610.31494, 2026 | `[核实]` |
-| LongSearchEval: Long-Horizon Web Search Capabilities of LLMs | arXiv:2610.35150, 2026 | `[核实]` |
-| OpenGameEval: Agentic Programming in Stateful Game Engine | arXiv:2610.02563, 2026 | `[核实]` |
-| Citation Faithfulness in Agentic Scientific Synthesis | arXiv:2607.20527, 2026 | `[核实]` |
+| AgentVQA: A Unified Benchmark for Agentic Visual Understanding | arXiv:2610.31494, 2026 | `[核实]` |
+| LongSearchEval: Evaluating Long-Horizon Web Search Capabilities of Large Language Models via a Trajectory-Aware Agent Framework with Failure-Node Localization | arXiv:2610.35150, 2026 | `[核实]` |
+| OpenGameEval: Benchmarking Agentic Programming and Exploration in a Stateful Game Engine | arXiv:2610.02563, 2026 | `[核实]` |
+| Evaluating and Guarding Citation Faithfulness in Agentic Scientific Synthesis | arXiv:2607.20527, 2026 | `[核实]` |
 
 ---
 
@@ -360,8 +360,8 @@
 | 协议 | 来源 | 核实 |
 |---|---|---|
 | MCP: Model Context Protocol | Anthropic, 2024-11（已移交 Linux 基金会） | `[核实]` |
-| A2A Protocol | Google, arXiv:2504.08218, 2025 | `[核实]` |
-| A2UI Protocol | arXiv:2503.07666, 2025 | `[核实]` |
+| A2A Protocol | [官方规范](https://a2a-protocol.org/latest/) | 技术规范 |
+| A2UI Protocol | [官方规范](https://a2ui.org/) | 技术规范 |
 
 ---
 

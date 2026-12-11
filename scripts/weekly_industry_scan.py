@@ -4,10 +4,10 @@
 Scans GitHub trending (LLM/agent repos), HuggingFace trending models, and
 generates a weekly trend report. Candidates need review before admission.
 
-Exit 0: complete, no new candidates; 10: candidates found.
+Exit 0: complete, no candidates; 10: candidates found; 2: incomplete.
 """
 import json
-import re
+import os
 import time
 import urllib.parse
 import urllib.request
@@ -24,17 +24,22 @@ def gh_search(query, sort='stars', per_page=30, fetcher=None):
     fetcher = fetcher or urllib.request.urlopen
     params = {'q': query, 'sort': sort, 'order': 'desc', 'per_page': str(per_page)}
     url = GH_API + '?' + urllib.parse.urlencode(params)
-    req = urllib.request.Request(url, headers={
+    headers = {
         'Accept': 'application/vnd.github+json',
         'User-Agent': 'Awesome-Agent-Engineering-scan/1.0',
-    })
+    }
+    if token := os.environ.get('GH_TOKEN'):
+        headers['Authorization'] = f'Bearer {token}'
+    req = urllib.request.Request(url, headers=headers)
     with fetcher(req, timeout=30) as resp:
         data = json.loads(resp.read())
-    return data.get('items', [])
+    if data.get('incomplete_results') or not isinstance(data.get('items'), list):
+        raise ValueError('GitHub did not return a complete search response')
+    return data['items']
 
 
 def scan_github_agent_repos(since_days=7, fetcher=None):
-    """Find recently-starred agent-related repos."""
+    """Find recently updated agent repositories above each star threshold."""
     since = (datetime.now(timezone.utc) - timedelta(days=since_days)).strftime('%Y-%m-%d')
     queries = [
         f'agent LLM pushed:>{since} stars:>50',
@@ -59,38 +64,42 @@ def scan_github_agent_repos(since_days=7, fetcher=None):
                     'pushed_at': item['pushed_at'][:10],
                     'topics': item.get('topics', [])[:8],
                 }
-        except Exception as exc:
-            print(f'  [WARN] GitHub query failed: {q[:50]}... — {exc}')
+        except (OSError, ValueError, KeyError) as exc:
+            raise ValueError(f'GitHub search failed: {q} ({exc})') from exc
         time.sleep(2)  # GitHub rate limit: 10 req/min for search
     return sorted(all_repos.values(), key=lambda r: r['stars'], reverse=True)
 
 
 # ── HuggingFace: trending models via API ────────────────────────────────────
 HF_API = 'https://huggingface.co/api/models'
+HF_TAGS = ('agent', 'tool-use', 'function-calling', 'vla', 'rag', 'reasoning')
 
 
 def scan_hf_trending(fetcher=None):
     fetcher = fetcher or urllib.request.urlopen
-    params = {'sort': 'likes7d', 'direction': '-1', 'limit': '30',
-              'filter': 'agent,tool-use,function-calling,vla,rag,reasoning'}
-    url = HF_API + '?' + urllib.parse.urlencode(params)
-    req = urllib.request.Request(url, headers={'User-Agent': 'Awesome-Agent-Engineering-scan/1.0'})
-    try:
-        with fetcher(req, timeout=30) as resp:
-            models = json.loads(resp.read())
-        out = []
+    models_by_id = {}
+    for tag in HF_TAGS:
+        params = {'sort': 'trendingScore', 'direction': '-1', 'limit': '30', 'filter': tag}
+        url = HF_API + '?' + urllib.parse.urlencode(params)
+        req = urllib.request.Request(url, headers={'User-Agent': 'Awesome-Agent-Engineering-scan/1.0'})
+        try:
+            with fetcher(req, timeout=30) as resp:
+                models = json.loads(resp.read())
+            if not isinstance(models, list):
+                raise ValueError('expected a list of models')
+        except (OSError, ValueError) as exc:
+            raise ValueError(f'Hugging Face search failed for tag {tag!r} ({exc})') from exc
         for m in models:
-            out.append({
-                'model_id': m.get('id', ''),
-                'url': f"https://huggingface.co/{m.get('id', '')}",
+            model_id = m['id']
+            models_by_id[model_id] = {
+                'model_id': model_id,
+                'url': f'https://huggingface.co/{model_id}',
                 'likes': m.get('likes', 0),
                 'downloads': m.get('downloads', 0),
+                'trending_score': m.get('trendingScore') or 0,
                 'tags': [t for t in m.get('tags', []) if not t.startswith('_')][:8],
-            })
-        return out
-    except Exception as exc:
-        print(f'  [WARN] HuggingFace scan failed: {exc}')
-        return []
+            }
+    return sorted(models_by_id.values(), key=lambda m: (-m['trending_score'], m['model_id']))
 
 
 def main():
@@ -98,13 +107,16 @@ def main():
     output_dir = ROOT / 'reports/weekly-trending'
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    print('[1/2] Scanning GitHub trending agent repos...')
-    gh_repos = scan_github_agent_repos(since_days=7)
-    print(f'  Found {len(gh_repos)} trending repos')
-
-    print('[2/2] Scanning HuggingFace trending models...')
-    hf_models = scan_hf_trending()
-    print(f'  Found {len(hf_models)} trending models')
+    try:
+        print('[1/2] Scanning recently updated GitHub repositories...')
+        gh_repos = scan_github_agent_repos(since_days=7)
+        print(f'  Found {len(gh_repos)} repositories')
+        print('[2/2] Scanning Hugging Face models by tag...')
+        hf_models = scan_hf_trending()
+        print(f'  Found {len(hf_models)} models')
+    except (OSError, ValueError, KeyError) as exc:
+        print(f'[INCOMPLETE] {exc}')
+        return 2
 
     report = {
         'date': report_date,
@@ -123,22 +135,25 @@ def main():
     # Write Markdown report
     lines = [
         f"# Weekly Industry Trend Report — {report_date}", '',
-        f'**GitHub trending repos:** {len(gh_repos)} | **HuggingFace trending models:** {len(hf_models)}',
+        f'**GitHub repositories:** {len(gh_repos)} | **Hugging Face models:** {len(hf_models)}',
         '',
         'Candidates need review before admission to frameworks.json / startups.json.', '',
-        '## GitHub Trending Agent Repos (Top 50 by stars)', '',
+        '## Recently updated repositories (top 50 by total stars)', '',
         '| Repo | Stars | Description | Language |',
         '|------|-------|-------------|----------|',
     ]
     for r in gh_repos[:50]:
         desc = r['description'].replace('|', '\\|')[:80]
         lines.append(f"| [{r['name']}]({r['url']}) | {r['stars']} | {desc} | {r['language']} |")
-    lines += ['', '## HuggingFace Trending Models (Top 30 by weekly likes)', '',
-              '| Model | Likes | Downloads | Tags |',
-              '|-------|-------|-----------|------|']
+    lines += ['', '## Hugging Face models (top 30 by Hub trending score)', '',
+              '| Model | Trending score | Total likes | Downloads | Tags |',
+              '|-------|----------------|-------------|-----------|------|']
     for m in hf_models[:30]:
         tags = ', '.join(m['tags'][:4])
-        lines.append(f"| [{m['model_id']}]({m['url']}) | {m['likes']} | {m['downloads']} | {tags} |")
+        lines.append(
+            f"| [{m['model_id']}]({m['url']}) | {m['trending_score']} | "
+            f"{m['likes']} | {m['downloads']} | {tags} |"
+        )
     lines.append('')
 
     (output_dir / (report_date + '.md')).write_text('\n'.join(lines) + '\n', encoding='utf-8')

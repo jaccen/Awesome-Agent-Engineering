@@ -444,17 +444,18 @@
    "category": "Customer Service Agents",
    "founded": 2023,
    "funding": "$100M+",
-   "desc": "Enterprise support agent: auto-resolves tickets, learns from every interaction",
+   "desc": "Customer support agents can handle email through Zendesk and Intercom and hand off to staff.",
    "url": "https://decagon.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://decagon.ai/product/integrations"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://decagon.ai/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-11",
+    "source_url": "https://decagon.ai/product/integrations",
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "企业客服智能体：自动解决工单，从每次交互中学习"
+   "desc_cn": "客服智能体可通过 Zendesk 和 Intercom 处理邮件，并转交人工。"
   },
   {
    "name": "Forethought",

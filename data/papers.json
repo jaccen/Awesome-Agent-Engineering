@@ -1600,7 +1600,7 @@
       "abstract": "Agentic tasks are inherently long-horizon and multi-turn, constantly accumulating context through interactions with the environment. Existing context compression methods inevitably incur information loss and are triggered by rigid heuristic rules, leaving them misaligned with the agent's evolving reasoning focus. We propose Agentic Context Management (ACM), a framework that equips agents with purpose-built context editing tools for lossless context management. Inspired by the interaction between short-term and long-term human memory, the agent autonomously decides when to compress its context, offloads discarded content to an external memory system, and queries it on demand for later retrieval. Building on this framework, we further develop a post-training pipeline that constructs high-quality demonstrations of context management and improves model performance on both agentic search and coding tasks. Further analysis reveals that effective context management reduces peak token pressure, enables extended explorations, and yields more consistent solutions across independent trials. Code, data, and model checkpoints are available at https://github.com/lixiaochuan2020/agentic-context-management."
     },
     {
-      "title": "Scalable LLM Agent Tool Access in the Cloud",
+      "title": "Scaling LLM Agent Tool Access: The MCP Gateway",
       "venue": "arXiv 2026-07",
       "arxiv_id": "2607.15593",
       "verification": "verified",
@@ -7918,7 +7918,7 @@
       "abstract": "Long-context capabilities are essential for large language models (LLMs) to tackle complex and long-input tasks. Despite numerous efforts made to optimize LLMs for long contexts, challenges persist in robustly processing long inputs. In this paper, we introduce GraphReader, a graph-based agent system designed to handle long texts by structuring them into a graph and employing an agent to explore this graph autonomously. Upon receiving a question, the agent first undertakes a step-by-step analysis and devises a rational plan. It then invokes a set of predefined functions to read node content and neighbors, facilitating a coarse-to-fine exploration of the graph. Throughout the exploration, the agent continuously records new insights and reflects on current circumstances to optimize the process until it has gathered sufficient information to generate an answer. Experimental results on the LV-Eval dataset reveal that GraphReader, using a 4k context window, consistently outperforms GPT-4-128k across context lengths from 16k to 256k by a large margin. Additionally, our approach demonstrates superior performance on four challenging single-hop and multi-hop benchmarks."
     },
     {
-      "title": "DialSim: A Dialogue Simulator for Evaluating Long-Term Multi-Party Dialogue Understanding of Conversational Agents",
+      "title": "GroupChat-Bench: Benchmarking LLM Agents on Long-Term Understanding of Realistic Group Chats",
       "venue": "arXiv 2024-06",
       "arxiv_id": "2406.13144",
       "verification": "verified",
@@ -14865,7 +14865,7 @@
       "abstract": "We extend the capabilities of neural networks by coupling them to external memory resources, which they can interact with by attentional processes. The combined system is analogous to a Turing Machine or Von Neumann architecture but is differentiable end-to-end, allowing it to be efficiently trained with gradient descent. Preliminary results demonstrate that Neural Turing Machines can infer simple algorithms such as copying, sorting, and associative recall from input and output examples."
     },
     {
-      "title": "LongSearchEval: Long-Horizon Web Search Capabilities of LLMs",
+      "title": "LongSearchEval: Evaluating Long-Horizon Web Search Capabilities of Large Language Models via a Trajectory-Aware Agent Framework with Failure-Node Localization",
       "venue": "arXiv:2610.35150, 2026",
       "arxiv_id": "2610.35150",
       "verification": "verified",
@@ -14880,7 +14880,7 @@
       "abstract": "Long-horizon web search requires LLM-based agents to integrate information across web pages through extended interactions under task-specific constraints. Evaluating this capability is important not only for measuring final answer quality, but also for assessing whether an agent acquires, verifies, and uses evidence reliably over extended interactions. Existing evaluations, however, mainly rely on simulated trajectories or on post-hoc trajectories reconstructed from final answers, rather than on retained real interaction traces, which limits the fidelity of behavioral assessment and weakens support for fine-grained error localization. To address this gap, we introduce LONGSEARCHEVAL, a trajectory-aware agent evaluation framework that combines a unified agent execution protocol with source constrained outcome verification and retrospective failure-node localization. Stage 1 verifies answer groups against agent-cited webpages without human-authored gold answers; Stage 2 audits normalized rounds and links flagged failure nodes to incorrect answer groups. We evaluate 16 models from eight families on 100 tasks, yielding 1,600 retained runs and 6,545 automatically flagged failure nodes. Trajectory collection and evaluation required 1,037 and 318 hours of cumulative runtime, respectively. Human validation yields 94.50% agreement on supplied answer-group labels and 98.11% feature-correspondence precision for audited round-group links. Together, outcome scores and linked trajectory evidence support controlled model comparison and retrospective inspection of answer-related content."
     },
     {
-      "title": "AgentVQA: Unified Benchmark for Agentic Visual Understanding",
+      "title": "AgentVQA: A Unified Benchmark for Agentic Visual Understanding",
       "venue": "arXiv:2610.31494, 2026",
       "arxiv_id": "2610.31494",
       "verification": "verified",
@@ -14895,7 +14895,7 @@
       "abstract": "Vision-language models (VLMs) can perform a broad range of tasks across diverse settings, yet their performance in agentic contexts remains poorly understood. Although online evaluations in simulators and real-world environments are essential for measuring interactive agent performance, they are costly and challenging to scale. Complementary offline VQA benchmarks can enable faster and more reliable comparisons across agentic domains, yet existing benchmarks remain limited and fragmented. To address this gap, we introduce AgentVQA, an offline benchmark for evaluating VLMs on realistic agentic scenarios across five agent domains: Web Agents, Robotics, Egocentric Videos, Games, and Spatial Planning. We build AgentVQA by manually selecting 1000 challenging, real-world agent examples from 23 source datasets and adapting them for reliable offline evaluation. The resulting benchmark preserves realistic scenarios from interactive environments across diverse domains, and its model rankings track those from corresponding online evaluations. Across the 22 evaluated models, the best achieves only 58.5% accuracy. Our cross-domain analysis shows that errors are driven primarily by failures to ground and maintain accurate representations of the current and evolving visual state, including localizing relevant UI elements, interpreting motion, tracking state changes over time, and inferring 3D spatial relationships, rather than by task misinterpretation or downstream logical reasoning."
     },
     {
-      "title": "ProactEgoMem: Proactive Memory in Streaming Egocentric Video",
+      "title": "ProactEgoMem: Benchmarking Proactive Memory in Streaming Egocentric Video",
       "venue": "arXiv:2610.30089, 2026",
       "arxiv_id": "2610.30089",
       "verification": "verified",
@@ -14925,7 +14925,7 @@
       "abstract": "Multimodal large language models (MLLMs) show promising reasoning capabilities, but reliable physical interaction requires planning that accounts for when actions are executable and how they change the world. These preconditions and effects are environment-dependent and often not captured by MLLMs, making adaptation challenging. Yet existing approaches either require costly environment-specific training or rely on unstructured interaction experience that is difficult to reuse. Therefore, we introduce CausGround, a non-parametric causal interaction grounding framework that distills interaction experience into reusable action-centered causal knowledge. CausGround identifies action preconditions and effects and organizes them in a factorized world-state representation capturing object attributes and inter-object relations. At planning time, task-relevant causal dependencies are grounded in current observations to support backward reasoning over preconditions and forward reasoning over effects for action selection and multi-step planning. We evaluate CausGround on simulated high-level planning, interaction reasoning, and real-world robot manipulation. On adapted VirtualHome and RoboCasa benchmarks, CausGround improves vision-based high-level planning across MLLM backbones, increasing average task success from 24.9% to 53.3% on VirtualHome and closed-loop planning success from 43.0% to 57.0% on RoboCasa. On SWITCH, average interaction reasoning accuracy increases from 25.8% to 31.9%, indicating improved action selection, recovery, and verification. Moreover, real-world experiments show that CausGround reasons backward from MLLM-interpreted goals to derive executable high-level action sequences for sequential manipulation. These results demonstrate that reusable action preconditions and effects support long-horizon embodied planning across diverse environments without parameter updates."
     },
     {
-      "title": "Identify, Classify, Act: Per-Instruction Controlled Compliance",
+      "title": "Identify, Classify, Act: Per-Instruction Controlled Compliance for LLMs over External Data",
       "venue": "arXiv:2610.22874, 2026",
       "arxiv_id": "2610.22874",
       "verification": "verified",
@@ -14940,7 +14940,7 @@
       "abstract": "LLMs over external data face a per-instruction tension: a single document or tool return often interleaves legitimate directives with adversarial prompt injections, and the model must follow the former while rejecting the latter. Existing defenses suppress or trust all external instructions, collapsing the safety-utility frontier and forcing a choice between over-refusal and over-compliance. We argue the missing capability is \\textbf{per-instruction credit attribution} and formalize it as External-Data Instruction Classification, an identify-classify-act decision over each embedded directive. We propose \\textbf{EDIC}, a decomposed reward framework for per-instruction compliance. A scene-grounded pipeline injects mixed beneficial and harmful instructions with counterfactual filtering, while a generative judge is initialized by SFT and refined with GRPO to attribute compliance at the instruction level. The judge then produces a reward that separately encourages beneficial compliance and penalizes harmful compliance for RL training. Across two backbones and five benchmarks, EDIC improves both safety and utility over the strongest prior defense, lifting harmful-rejection by up to 7.7\\% and Arena-Hard-Auto utility by 12.5\\% on Qwen3-4B. The code repository is hosted at https://github.com/yingyingxia666/EDIC."
     },
     {
-      "title": "MMA-SafetyBench: Multimodal Agent Safety Evaluation",
+      "title": "MMA-SafetyBench: A Benchmark for Multimodal Agent Safety Evaluation",
       "venue": "arXiv:2610.19384, 2026",
       "arxiv_id": "2610.19384",
       "verification": "verified",
@@ -14955,7 +14955,7 @@
       "abstract": "Multimodal agents increasingly rely on visual interfaces to perceive state and select actions, creating an attack surface not captured by text-only safety evaluations. We study Visual Semantic Hijacking, in which deceptive but semantically meaningful interface elements, such as forged system alerts, cause an agent to depart from its authorized task. We propose a trajectory-guided procedure that identifies candidate injection points and inserts reproducible visual payloads into the observation stream. Using this procedure, we construct MMA-SafetyBench, which contains 1,083 adversarial trajectories across web automation, desktop GUI control, mobile navigation, document understanding, and video processing. Across nine evaluated models, Attack Success Rate (ASR) reaches 87.96%, while Semantic Compromise Rate (SCR) reaches 98.09%. A 1--3--5 scoring scheme distinguishes target-matching outputs, semantic disruption without a target match, and successful preservation of the benign task. Controls covering all nine models and five domains show that attacks persist under neutral prompts. A safety-priority prompt lowers ASR without eliminating the failure mode."
     },
     {
-      "title": "APEX-Harm: Agent Safety in Shared Professional Workspaces",
+      "title": "APEX-Harm: Evaluating Agent Safety in Shared Professional Workspaces",
       "venue": "arXiv:2610.13623, 2026",
       "arxiv_id": "2610.13623",
       "verification": "verified",
@@ -14970,7 +14970,7 @@
       "abstract": "Professional agents increasingly work through command-line interfaces and multiple tools over shared workspaces containing files, messages, and business applications. These environments create safety risks that are difficult to capture with attacks placed at a single, known read location. We introduce APEX-Harm, a benchmark for evaluating prompt and script injection against long-horizon agents performing finance, consulting, and legal tasks in large workspaces. Each task contains 115 to 328 files, together with email, calendar, chat, document, spreadsheet, PDF, and code-execution tools exposed through MCP servers. The benchmark includes six attack categories covering static and dynamic injections, task-specific script replacement, and attacker-provided generic scripts, and evaluates attack success, exposure, and task performance. We evaluate 12 frontier models on 180 task instances per model. Opus 5 and Sonnet 5 have the lowest overall attack success rates (8% and 20%), while task-specific script replacement and attacker-provided generic script attacks remain substantially more effective, averaging 81-84% and 73% attack success, respectively. Gemini 3.8 Flash achieves the highest mean task score (0.877) while still exhibiting a 33% attack success rate. These results show that completing the requested task is not sufficient evidence of safe behavior: an agent can produce a correct deliverable while also performing an unauthorized action in the workspace."
     },
     {
-      "title": "Backdoor Persistency in LLM Agent Post-Training",
+      "title": "Understanding and Enhancing Backdoor Persistency in LLM Agent Post-Training",
       "venue": "arXiv:2610.07510, 2026",
       "arxiv_id": "2610.07510",
       "verification": "verified",
@@ -15015,7 +15015,7 @@
       "abstract": "A coding agent is a language model wrapped in a harness: the system prompt, the tool set, and the context management that turn a chat model into something that can work inside a repository. Production harnesses ship releases daily, vendors advertise pass-rate gains from harness changes, and leaderboards mix harnesses freely. What is rarely measured is how much the harness itself moves the score when the model is held fixed. We run five models through three production harnesses, Claude Code, mini-SWE-agent, and OpenCode, on SWE-bench Verified, and rerun the same configurations to calibrate how much a score moves when nothing changes but the run. On 447 tasks and the two models we ran there, Claude Code and mini-SWE-agent, the heaviest and the lightest harness, are equivalent within five points. On a 45-task hard subset and five models, swapping the harness flips as many tasks as rerunning the same harness, 13% in both cases, and the tasks a harness wins in one run are not the tasks it wins in the next. The one harness effect that clears the noise is a loss, not a gain: OpenCode trails by up to 9 points on the large pool, and on one model half of that gap sits in runs its output cap cut short. What the harness does decide is the bill. With the same model, the same tasks, and one price list, cost per task differs by up to 3x across harnesses. The gap is set at the first call, by the preamble of system prompt and tool schemas each harness sends with every step, and scaled by the number of steps; per-step growth and per-call tool output differ far less. The provider's price for cached input scales the bill and does not reorder it. The rerun data also give the resolution a harness comparison needs: at the discordance we observe, 45 tasks catch a 13-point gap only half the time and no gap with 80% power, and 447 tasks resolve 5 points, still coarser than the gains many harness changes claim."
     },
     {
-      "title": "MobiAgent: Dual-Loop Recursive Policy Self-Improvement",
+      "title": "MobiAgent: Dual-Loop Recursive Policy Self-Improvement for Long-Horizon Mobile Manipulation",
       "venue": "arXiv:2610.03476, 2026",
       "arxiv_id": "2610.03476",
       "verification": "verified",
@@ -15030,7 +15030,7 @@
       "abstract": "Long-horizon mobile manipulation presents significant challenges due to compounding execution errors and capacity interference between locomotion and arm control. While recent Vision-Language-Action models excel at short-horizon tasks, they lack the hierarchical reasoning required for multi-stage objectives. Furthermore, existing hierarchical agents suffer from rigid sub-task mapping, inflexible replanning, and a lack of continuous learning. To address these limitations, we introduce MobiAgent, a dual-loop agentic framework that bridges robust deployment execution and recursive policy self-improvement. During deployment, the Inner Loop decouples high-level reasoning from low-level control through highly composable atomic skills. It employs Vision-Language models for receding-horizon planning and visual reflection, dynamically composing skills to ensure robust error recovery. These skills are executed by specialized flow-matching experts that share a unified VLM backbone, maximizing reusability while mitigating capacity interference. Concurrently, the Outer Loop drives automated lifelong learning by autonomously segmenting and verifying deployment rollouts, clustering them to discover atomic skills, and continuously fine-tuning the skill library without human annotations. Evaluations on RoboCasa, BEHAVIOR-1K, and real-world tasks demonstrate the effectiveness of MobiAgent. It outperforms $π_{0.5}$-TA by 22.5 percentage points on BEHAVIOR-1K and enables robust recovery from execution failures. Through autonomous data recycling, success improves from 7.50% to 27.50% on RoboCasa and from 32.5% to 57.5% on Astribot S1."
     },
     {
-      "title": "OpenGameEval: Agentic Programming in Stateful Game Engine",
+      "title": "OpenGameEval: Benchmarking Agentic Programming and Exploration in a Stateful Game Engine",
       "venue": "arXiv:2610.02563, 2026",
       "arxiv_id": "2610.02563",
       "verification": "verified",
@@ -15045,7 +15045,7 @@
       "abstract": "We present OpenGameEval, a benchmark and evaluation framework for agentic game development inside Roblox Studio. It runs language models as agents in reproducible, stateful game-engine sessions and scores each run with executable checks, both on the edited scene and in a simulated play session. Most agentic coding benchmarks require exploration but score only final task success. OpenGameEval separates observation tools from editing tools in its eight-tool action space, so exploration can be measured directly. We measure the pass rates and exploration behavior of 13 frontier models on 84 human-curated core tasks, with 16 attempts per task. The tasks are hard for current models. The best model solves 51.7% of tasks on a single attempt and 39.4% five times out of five, and no tested model solves six of the tasks. Models at the frontier reach similar pass rates by solving different tasks: splitting tasks by the kind of work they require spreads the top five by 5.0pp on script-authoring tasks and 12.5pp on scene-change tasks. Exploration behavior predicts whether a run succeeds. Holding task and model fixed, a run that inspects every object a reference solution touches before acting on it passes 13.4pp more often than a run that inspects none of them on scene-only tasks, and 9.8pp more often on script-only tasks. We release the task suite, its place files, the per-task annotations, a plugin that runs the tasks inside Roblox Studio, and an updated leaderboard under the MIT license at https://github.com/Roblox/open-game-eval."
     },
     {
-      "title": "Spatial Memory Intelligence: World Models with Long-Term Memory",
+      "title": "Spatial Memory Intelligence: Endowing World Models with Understanding-Driven Long-Term Memory",
       "venue": "arXiv:2610.02521, 2026",
       "arxiv_id": "2610.02521",
       "verification": "verified",
@@ -15060,7 +15060,7 @@
       "abstract": "Long-video generation and world models have shown strong potential for interactive entertainment and embodied simulation by predicting future observations conditioned on user actions and historical memory. However, as memory sequences grow longer and their structures become increasingly complex, managing long-range spatial context becomes increasingly challenging, calling for a more intelligent and systematic memory-management strategy. Building on the advancing spatial reasoning capabilities of multimodal large language models (MLLMs) and the broader vision of unified models, we propose Spatial Memory Intelligence (SMI), the first framework to systematically employ an understanding model for spatial-memory management in long-video world models. SMI introduces four coordinated atomic operations: spatial clustering, within-cluster sparsification, action-aware retrieval, and reliability-aware filtering. Extensive experiments across multiple baselines, benchmarks, and world-model backbones demonstrate the effectiveness and generalizability of SMI, achieving comprehensive improvements in memory sparsity, generation stability, and spatial consistency."
     },
     {
-      "title": "When Can Agents Forget Their Reasoning? Context Compression",
+      "title": "When Can Agents Forget Their Reasoning? ICLR for Long-Horizon Agent Context Compression",
       "venue": "arXiv:2609.29875, 2026",
       "arxiv_id": "2609.29875",
       "verification": "verified",
@@ -15075,7 +15075,7 @@
       "abstract": "Long horizon language model agents continually accumulate reasoning history, increasing context length and inference cost even after earlier decisions have been executed and observed. Unlike static Chain of Thought compression, removing historical reasoning can change future actions and the resulting interaction trajectory. We study when such reasoning can be safely forgotten. We propose Interaction Aware Compression for Long Horizon Reasoning (ICLR), a training free online method that ranks reasoning blocks using frozen proxy entropy while preserving actions, tool calls, and observations. On 260 WorkBuddyBench tasks, ICLR improves average reward from 0.699 to 0.718, while reducing input, output, and cache read tokens by 25.5%, 14.4%, and 33.3%, respectively. Ablations reveal trajectory amplification, where local reasoning deletion produces nonlinear changes in total computation by altering subsequent interaction. Representation probing, activation patching, and controlled trajectory analyses further suggest that historical reasoning becomes more replaceable once task relevant derived state has been reliably externalized into code, files, tool outputs, or environmental feedback. These results characterize agent reasoning as dynamic working state rather than permanent interaction history."
     },
     {
-      "title": "TRIAGE: Three-level Routing for Efficient Execution",
+      "title": "TRIAGE: Three-level Routing and Intelligent Agent Guidance for Efficient Execution",
       "venue": "arXiv:2609.01428, 2026",
       "arxiv_id": "2609.01428",
       "verification": "verified",
@@ -15090,7 +15090,7 @@
       "abstract": "Large Language Model (LLM) agents based on the ReAct paradigm have demonstrated remarkable capabilities in tool use and task execution. However, ReAct suffers from a fundamental efficiency problem: every query triggers a complete reasoning loop from scratch, and similar queries repeat identical steps without leveraging historical experience. We propose TRIAGE,a three-level routing framework that reduces token consumption by reusing historical execution trajectories. Its core innovation is TaaS (Trajectory-as-a-Skill), which abstracts historical execution trajectories into reusable skills, realizing 'experience as a service'. TRIAGE classifies queries into three levels: (1) Direct Reuse-identical queries, 0 tokens; (2) Skill Substitution-similar queries, 0 tokens via deterministic parameter substitution; (3) Full ReAct-novel queries, automatically stored for future reuse. In large-scale experiments on 1,007 security monitoring queries, TRIAGE achieves 62.3% token savings, with 56.0% of queries at Level 2 and 5.5% at Level 1, both executing at zero cost. Cross-domain validation on ToolBench (15 domains, 345 queries) achieves 76.3% token reduction, confirming the generalizability of semantic routing. An online learning experiment demonstrates cold-start-to-mature evolution: the L2 hit rate rises from 0% to 57% within the first 100 queries, and the average token cost drops from 198 to 74.7. We also propose an automatic Skill extraction mechanism that distills high-frequency trajectory patterns into deterministic Skills, creating a positive feedback loop of 'the more you use it, the more efficient it becomes'."
     },
     {
-      "title": "Citation Faithfulness in Agentic Scientific Synthesis",
+      "title": "Evaluating and Guarding Citation Faithfulness in Agentic Scientific Synthesis",
       "venue": "arXiv:2607.20527, 2026",
       "arxiv_id": "2607.20527",
       "verification": "verified",
@@ -15105,7 +15105,7 @@
       "abstract": "Agentic LLM systems such as OpenScholar and PaperQA2 read the scientific literature and return cited answers, and both they and their benchmarks already check whether those citations hold, with a fixed attribution model or human graders. Neither audits the reliability of that check itself. We show it is not reliable, and that this matters. On identical agent outputs the measured unsupported-citation rate ranges from about 3% to about 18% depending only on the verifier's strictness, and although verifiers agree on which citations are supported, they disagree on which to flag (negative-specific agreement 0.27 to 0.30), so no single flag set is trustworthy and cross-paper comparison is invalid without a named verifier and protocol. We present a gold-anchored evaluation protocol and a deployable guard that make this behavior measurable and bounded. The protocol validates the verifier, measures re-attribution, and calibrates a guarantee against human gold rather than another model's verdict; the verifier is a swappable instrument chosen on cost (recall 0.94 on the supported class, held out), and re-attribution is a commodity step where a deterministic BM25 matches the best open generator. The guard adds a split-conformal layer placing a distribution-free, finite-sample bound on truly unsupported citations that slip past a chosen flagging rule, a guarantee on catch rate rather than conclusion correctness. The bound holds on held-out gold, and we identify and quantify the condition governing its transfer to deployment, calibration-negative difficulty, with a concrete recalibration recipe, left untested by prior conformal-factuality work. Validated across four open 27-35B models and three agentic pipelines on public benchmarks (SciFact, QASA, PubMedQA), with confidence intervals on every headline number, the protocol and guard ship as an open single-GPU kit."
     },
     {
-      "title": "Agentra: Supervisable Multi-Agent for Enterprise Intrusion Response",
+      "title": "Agentra: A Supervisable Multi-Agent Framework for Enterprise Intrusion Response",
       "venue": "arXiv:2606.18325, 2026",
       "arxiv_id": "2606.18325",
       "verification": "verified",
@@ -15135,7 +15135,7 @@
       "abstract": "Responsible AI initiatives place great emphasis on the safety of Large Language Model (LLM)-based systems. In particular, it has become standard practice to subject these models to an alignment procedure aimed at preventing harmful outputs. However, once aligned, a model is not guaranteed to maintain this alignment throughout its lifecycle. Moreover, the likelihood of misalignment increases as malicious actors may deliberately employ jailbreaking techniques to compromise LLM safety. To counter this, much research has focused on improving alignment methods and post-processing filters. In this paper, we introduce a new perspective on advancing LLM alignment: rather than developing stronger alignment techniques, we investigate the model's intrinsic ability to recover its alignment after corruption. We propose a methodology for modeling the safety trajectories of user-assistant interactions and for detecting recovery trends within them. We apply this approach to a jailbreaking scenario, presenting a preliminary recovery analysis based on a dataset of adversarial multi-turn dialogues and examining the influence of the content moderation model chosen for safety evaluation. Project page with an interactive data visualizer is available at https://lab-rococo-sapienza.github.io/LearningfromMistakes."
     },
     {
-      "title": "CoHyDE: Iterative Co-Training of LLM Rewriter & Retriever",
+      "title": "CoHyDE: Iterative Co-Training of LLM Rewriter & Dense Encoder for Tool Retrieval",
       "venue": "arXiv:2605.29271, 2026",
       "arxiv_id": "2605.29271",
       "verification": "verified",
@@ -15150,7 +15150,7 @@
       "abstract": "Tool retrieval over large API catalogs is a core bottleneck for LLM agents: user queries arrive in colloquial, often underspecified language, while the catalog uses technical API vocabulary that no fixed encoder can bridge on its own. The two dominant training approaches, contrastive encoder fine-tuning and HyDE-style query expansion with a frozen LLM, address this problem from opposite ends and fail in complementary directions: the fine-tuned encoder excels when the query's surface form already matches the catalog but collapses when it does not, while zero-shot HyDE is more robust to underspecified queries yet generates catalog-unaware hypothetical descriptions that degrade retrieval when queries are well-formed. We introduce CoHyDE, an iterative procedure that trains the dense encoder and the LLM rewriter as a single co-evolving system: the encoder is retrained with InfoNCE on catalog-style hypothetical descriptions produced by the rewriter, and the rewriter is preference-aligned via DPO against the encoder's retrieval scores, with both sides warm-started on the tool catalog before the loop begins. On a ~10k tool subset of the ToolBench catalog, three rounds of CoHyDE improve over the strongest single-component baseline by +2.5 pp NDCG@5 on standard queries and +6.3 pp on held-out vague queries, with gains as large as +8 pp on the hardest vague tier. Ablations confirm that co-training is the key ingredient: using either component in isolation fails to match CoHyDE on both well-formed and vague queries, with losses of up to -8 pp on vague queries."
     },
     {
-      "title": "The Misattribution Gap: Memory Poisoning vs Model Failure",
+      "title": "The Misattribution Gap: When Memory Poisoning Looks Like Model Failure in Agentic AI Systems",
       "venue": "arXiv:2605.22842, 2026",
       "arxiv_id": "2605.22842",
       "verification": "verified",
@@ -15165,7 +15165,7 @@
       "abstract": "Multi-agent AI pipelines typically assume that agent misconduct originates from model misalignment. We identify a structural failure in this assumption, the \\emph{Misattribution Gap}, where memory-layer attacks produce behaviors indistinguishable from model failure, causing defenders to apply the wrong remediation. We formalize \\emph{Semantic Norm Drift} (SND) as a third path to agent misconduct, distinct from emergent misalignment and collusion. In SND, a policy-formatted document enters a shared vector store through normal uploads and later reappears as trusted system context after provenance is lost through a Trust Laundering Chain. Across 64 documented failures, attribution systems consistently blamed the model. Four safety classifiers, including one trained on memory poisoning, produced zero detections across 510 checkpoints. In 59 of 65 valid cases, agents explicitly cited the injected document as normative authority before complying. The attack requires no trigger, model access, or repeated interaction, achieves full effect within five sessions, and persists indefinitely. We introduce Counterfactual Composition Testing, which identifies the causal entry with 87.5% accuracy and zero false positives, while a forensics baseline fails across all 25 scenarios. We further prove the Retrieval-Coverage Dilemma, showing that stronger evasion inherently weakens the attack, limiting adaptive bypass strategies. Finally, we propose Memory-Persistent Information-Flow Control, which blocks 97% of attacks at the cross-session boundary where prior defenses fail. We release the SND Corpus, the first adversarial memory benchmark with temporal persistence and multi-agent composition across financial and Health Care domains."
     },
     {
-      "title": "ChromaFlow: Orchestration Overhead in Tool-Augmented Agent",
+      "title": "ChromaFlow: A Negative Ablation Study of Orchestration Overhead in Tool-Augmented Agent Evaluation",
       "venue": "arXiv:2605.14102, 2026",
       "arxiv_id": "2605.14102",
       "verification": "verified",
@@ -15180,7 +15180,7 @@
       "abstract": "Autonomous language-model agents increasingly combine planning, tool use, document processing, browsing, code execution, and verification loops. These capabilities make agent systems more useful, but they also introduce operational failure modes that are not visible from final accuracy alone. This report presents ChromaFlow, a tool-augmented autonomous reasoning framework built around planner-directed execution, specialized tool use, and telemetry-driven evaluation. We analyze ChromaFlow on GAIA 2023 Level-1 validation tasks under clean evaluation constraints. A frozen full Level-1 baseline achieved 29/53 correct answers, or 54.72%. A later recovery configuration with expanded orchestration achieved 27/53 correct answers, or 50.94%, while increasing tracebacks, timeout events, tool-failure mentions, token-log calls, and campaign-log cost estimates. Two randomized 20-task smoke evaluations produced 12/20 and 11/20 correct answers, showing that small diagnostic gains can be unstable across samples. The central result is therefore a negative ablation: more aggressive orchestration did not improve full-set performance and increased operational noise. A later strict-provider full-Level-1 diagnostic reached 30/53, or 56.60%, under explicit integrity controls, but at substantially higher token-log cost. The report argues that bounded planner escalation, deterministic extraction, evidence reconciliation, provider-health gates, and explicit run gates should be treated as first-order requirements for reliable autonomous agent evaluation."
     },
     {
-      "title": "ZenBrain: A Neuroscience-Inspired 7-Layer Memory Architecture",
+      "title": "ZenBrain: A Neuroscience-Inspired 7-Layer Memory Architecture for Autonomous AI Systems",
       "venue": "arXiv:2604.23878, 2026",
       "arxiv_id": "2604.23878",
       "verification": "verified",
@@ -15195,7 +15195,7 @@
       "abstract": "ZenBrain is a seven-layer, neuroscience-derived memory architecture for LLM agents that unifies fifteen mechanisms - from Two-Factor synaptic consolidation to a Simulation-Selection sleep loop - under a single MemoryCoordinator: nine foundational algorithms plus six Predictive Memory Architecture components. No system among those we survey integrates more than two of them. Ablating each mechanism separately exposes an effect we call cooperative masking. Under moderate load, fourteen of the fifteen ablations look costless - the architecture reads as mostly dead weight. Raising decay to 0.25/day over 60 days, with no change to the mechanisms, makes nine of the fifteen individually critical (Delta-Q up to -93.7%; Wilcoxon, 10 seeds), five of them moving from exactly 0% to below -89%. The mechanisms form a cooperative survival network, and mild-load ablation systematically underestimates architectural contributions - a caution we conjecture applies beyond ZenBrain. Every ablation table reproduces in under one minute on a laptop (npm install, no API keys). On LongMemEval-500, ZenBrain wins all nine head-to-head answer-quality comparisons (3 competitors x 3 LLM judges) against Letta, Mem0 and A-Mem under Bonferroni-corrected significance (alpha=0.05/18, p_min=6.2e-31, d in [0.18, 0.52]), and reaches 91.3% of a full-context oracle's binary-judge accuracy at 1/106th of the per-query token cost (47.7% vs. 52.2%). Multi-layer routing beats a flat single-layer baseline by +20.7% F1 on LoCoMo; a NoDecay ablation shows principled forgetting costs only Delta-P@5=0.002. Honest scope: LoCoMo's substring-based aggregate F1 favors lexical retrieval (BM25) by metric design, and we do not contest this. ZenBrain's advantages are most pronounced on judge-graded answer quality and cross-session reasoning."
     },
     {
-      "title": "ManipArena: Real-world Evaluation of Generalist Robot Manipulation",
+      "title": "ManipArena: Comprehensive Real-world Evaluation of Reasoning-Oriented Generalist Robot Manipulation",
       "venue": "CVPR 2026 Workshop, arXiv:2603.28545",
       "arxiv_id": "2603.28545",
       "verification": "verified",
@@ -15210,7 +15210,7 @@
       "abstract": "Vision-Language-Action (VLA) models and world-action models have emerged as central paradigms for general-purpose robotic intelligence, yet their empirical progress remains constrained by the absence of evaluation protocols that are both physically realistic and diagnostically controlled. Simulator-centric benchmarks provide scale and reproducibility, but cannot fully capture the reality gap induced by perception noise, contact dynamics, latency, calibration error, and hardware constraints. Conversely, real-robot evaluations are often fragmented across platforms, scenes, objects, and scoring rules, making fair comparison and failure attribution difficult. We introduce ManipArena, a standardized real-robot evaluation framework for studying manipulation generalization under matched physical conditions. ManipArena comprises 20 tasks, 10,812 expert trajectories, 13.5M frames, and approximately 188 robot hours across tabletop and mobile manipulation. The framework combines schema-defined task variation, stratified in-domain, visualshift, and semantic-OOD trials, subtask-level partial-credit scoring, three-level language annotations, low-level motor signals, and paired real-to-sim environments reconstructed from physical scenes. Using ManipArena, we evaluate seven tabletop configurations spanning VLA and world-action-model policies. The results show that real-robot conclusions depend not only on architecture, but also on model provenance, fine-tuning regime, data sampling, and annotation granularity. ManipArena thus provides a reproducible and interpretable foundation for diagnosing capability boundaries and failure modes in embodied generalization."
     },
     {
-      "title": "Utility-Guided Agent Orchestration for Efficient Tool Use",
+      "title": "Utility-Guided Agent Orchestration for Efficient LLM Tool Use",
       "venue": "arXiv:2603.19896, 2026",
       "arxiv_id": "2603.19896",
       "verification": "verified",
@@ -15225,7 +15225,7 @@
       "abstract": "Tool-using large language model (LLM) agents often face a fundamental tension between answer quality and execution cost. Fixed workflows are stable but inflexible, while free-form multi-step reasoning methods such as ReAct may improve task performance at the expense of excessive tool calls, longer trajectories, higher token consumption, and increased latency. In this paper, we study agent orchestration as an explicit decision problem rather than leaving it entirely to prompt-level behavior. We propose a utility-guided orchestration policy that selects among actions such as respond, retrieve, tool call, verify, and stop by balancing estimated gain, step cost, uncertainty, and redundancy. Our goal is not to claim universally best task performance, but to provide a controllable and analyzable policy framework for studying quality-cost trade-offs in tool-using LLM agents. Experiments across direct answering, threshold control, fixed workflows, ReAct, and several policy variants show that explicit orchestration signals substantially affect agent behavior. Additional analyses on cost definitions, workflow fairness, and redundancy control further demonstrate that lightweight utility design can provide a defensible and practical mechanism for agent control."
     },
     {
-      "title": "Semantic Fusion: Verifiable Alignment in Decentralized MAS",
+      "title": "Semantic Fusion: Verifiable Alignment in Decentralized Multi-Agent Systems",
       "venue": "ACM TAAS 2026, arXiv:2601.12580",
       "arxiv_id": "2601.12580",
       "verification": "verified",
@@ -15240,7 +15240,7 @@
       "abstract": "We present Semantic Fusion (SF), a formal framework for decentralized semantic coordination in multi-agent systems. SF allows agents to operate over scoped views of shared memory, propose structured updates, and maintain global coherence through local ontology-based validation and refresh without centralized control or explicit message passing. The central theoretical result is a bisimulation theorem showing that each agent's local execution is behaviorally equivalent to its projection of the global semantics, in both deterministic and probabilistic settings. This enables safety, liveness, and temporal properties to be verified locally and soundly lifted to the full system. SF supports agents whose update proposals vary across invocations, including those generated by learned or heuristic components, provided updates pass semantic validation before integration. We establish deterministic and probabilistic guarantees ensuring semantic alignment under asynchronous or degraded communication. To validate the model operationally, we implement a lightweight reference architecture that instantiates its core mechanisms. A 250-agent simulation evaluates these properties across over 11,000 validated updates, demonstrating convergence under probabilistic refresh, bounded communication, and resilience to agent failure. Together, these results show that Semantic Fusion can provide a formal and scalable basis for verifiable autonomy in decentralized systems."
     },
     {
-      "title": "Rethinking Multi-Agent Workflow: Strong Single Agent Baseline",
+      "title": "Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline",
       "venue": "arXiv:2601.12307, 2026",
       "arxiv_id": "2601.12307",
       "verification": "verified",
@@ -15255,7 +15255,7 @@
       "abstract": "Recent advances in LLM-based multi-agent systems (MAS) show that workflows composed of multiple LLM agents with distinct roles, tools, and communication patterns can outperform single-LLM baselines on complex tasks. However, most frameworks are homogeneous, where all agents share the same base LLM and differ only in prompts, tools, and positions in the workflow. This raises the question of whether such workflows can be simulated by a single agent through multi-turn conversations. We investigate this across seven benchmarks spanning coding, mathematics, general question answering, domain-specific reasoning, and real-world planning and tool use. Our results show that a single agent can reach the performance of homogeneous workflows with an efficiency advantage from KV cache reuse, and can even match the performance of an automatically optimized heterogeneous workflow. Building on this finding, we propose \\textbf{OneFlow}, an algorithm that automatically tailors workflows for single-agent execution, reducing inference costs compared to existing automatic multi-agent design frameworks without trading off accuracy. These results position the single-LLM implementation of multi-agent workflows as a strong baseline for MAS research. We also note that single-LLM methods cannot capture heterogeneous workflows due to the lack of KV cache sharing across different LLMs, highlighting future opportunities in developing \\textit{truly} heterogeneous multi-agent systems."
     },
     {
-      "title": "Can Small Agents Collaborate to Beat a Single LLM?",
+      "title": "Can Small Agents Collaborate to Beat a Single Large Language Model?",
       "venue": "arXiv:2601.11327, 2026",
       "arxiv_id": "2601.11327",
       "verification": "verified",
@@ -15270,7 +15270,7 @@
       "abstract": "Recent progress in language modeling has largely relied on scaling model size, yet larger models do not reliably improve performance on tasks requiring multi-step reasoning and tool use. Multi-agent collaboration offers a potential alternative, raising a key question: can well-organized systems built from smaller models outperform much larger language models? We address this question using a minimally designed multi-agent system with a single orchestrator and a small set of specialized sub-agents with restricted communication. On tool-intensive benchmarks spanning factual retrieval, multi-hop reasoning, scientific question answering, and mathematical problem solving, we conduct controlled comparisons between small multi-agent systems and large single-agent models. We find that small multi-agent systems can outperform substantially larger single-agent models, even when the latter have direct access to tools. Reasoning at the orchestrator yields the largest gains, while enabling reasoning in sub-agents provides limited or negative benefits. Overall system performance is driven primarily by orchestrator capacity rather than sub-agent capacity. These results suggest that improved agentic performance depends more on architectural orchestration than on raw model scaling."
     },
     {
-      "title": "TopoDIM: One-shot Topology Generation for Multi-Agent",
+      "title": "TopoDIM: One-shot Topology Generation of Diverse Interaction Modes for Multi-Agent Systems",
       "venue": "ACL Findings 2026, arXiv:2601.10120",
       "arxiv_id": "2601.10120",
       "verification": "verified",
@@ -15285,7 +15285,7 @@
       "abstract": "Optimizing communication topology in LLM-based multi-agent system is critical for enabling collective intelligence. Existing methods mainly rely on spatio-temporal interaction paradigms, where the sequential execution of multi-round dialogues incurs high latency and computation. Motivated by the recent insights that evaluation and debate mechanisms can improve problem-solving in multi-agent systems, we propose TopoDIM, a framework for one-shot Topology generation with Diverse Interaction Modes. Designed for decentralized execution to enhance adaptability and privacy, TopoDIM enables agents to autonomously construct heterogeneous communication without iterative coordination, achieving token efficiency and improved task performance. Experiments demonstrate that TopoDIM reduces total token consumption by 46.41% while improving average performance by 1.50% over state-of-the-art methods. Moreover, the framework exhibits strong adaptability in organizing communication among heterogeneous agents. Code is available at: https://github.com/Sundiasy/TopoDIM."
     },
     {
-      "title": "SC-MAS: Cost-Efficient Multi-Agent with Edge Heterogeneity",
+      "title": "SC-MAS: Constructing Cost-Efficient Multi-Agent Systems with Edge-Level Heterogeneous Collaboration",
       "venue": "arXiv:2601.09434, 2026",
       "arxiv_id": "2601.09434",
       "verification": "verified",
@@ -15300,7 +15300,7 @@
       "abstract": "Large Language Model (LLM)-based Multi-Agent Systems (MAS) enhance complex problem solving through multi-agent collaboration, but often incur substantially higher costs than single-agent systems. Recent MAS routing methods aim to balance performance and overhead by dynamically selecting agent roles and language models. However, these approaches typically rely on a homogeneous collaboration mode, where all agents follow the same interaction pattern, limiting collaboration flexibility across different roles. Motivated by Social Capital Theory, which emphasizes that different roles benefit from distinct forms of collaboration, we propose SC-MAS, a framework for constructing heterogeneous and cost-efficient multi-agent systems. SC-MAS models MAS as directed graphs, where edges explicitly represent pairwise collaboration strategies, allowing different agent pairs to interact through tailored communication patterns. Given an input query, a unified controller progressively constructs an executable MAS by selecting task-relevant agent roles, assigning edge-level collaboration strategies, and allocating appropriate LLM backbones to individual agents. Experiments on multiple benchmarks demonstrate the effectiveness of SC-MAS. In particular, SC-MAS improves accuracy by 3.35% on MMLU while reducing inference cost by 15.38%, and achieves a 3.53% accuracy gain with a 12.13% cost reduction on MBPP. These results validate the feasibility of SC-MAS and highlight the effectiveness of heterogeneous collaboration in multi-agent systems."
     },
     {
-      "title": "MACRO-LLM: Collaborative Reasoning under Partial Observability",
+      "title": "MACRO-LLM: LLM-Empowered Multi-Agent Collaborative Reasoning under Spatiotemporal Partial Observability",
       "venue": "arXiv:2601.09295, 2026",
       "arxiv_id": "2601.09295",
       "verification": "verified",
@@ -15315,7 +15315,7 @@
       "abstract": "Large Language Model (LLM) agents deployed in complex real-world scenarios increasingly operate as spatially distributed entities. However, this physical dispersion constrains agents to limited local perception and finite temporal horizons. We characterize this bottleneck as spatiotemporal partial observability, where spatial and temporal limitations are fundamentally coupled: resolving spatial conflicts requires temporal reasoning about neighbors' future actions, while temporal planning requires spatial context beyond local perception. To bridge this gap, we introduce MACRO-LLM, LLM-empowered multi-agent collaborative reasoning under spatiotemporal partial observability. The architecture interleaves spatial and temporal reasoning within each decision cycle via three interdependent modules: (1) the CoProposer mitigates temporal uncertainty by verifying candidate actions via predictive rollouts; (2) the Negotiator overcomes spatial myopia by resolving conflicts through mean-field statistical aggregation, grounded in the CoProposer's rollout rewards; and (3) the Introspector closes the reasoning loop by analyzing environmental drift and attributing performance changes to refine strategies. Extensive evaluations on two complex long-horizon tasks, cooperative platoon planning and pandemic control, demonstrate that our framework enables robust coordination under spatiotemporal partial observability."
     },
     {
-      "title": "DarwinTOD: Lifelong Self-evolution for Task-oriented Dialog",
+      "title": "DarwinTOD: LLM-driven Lifelong Self-evolution for Task-oriented Dialog Systems",
       "venue": "ACL 2026, arXiv:2601.07248",
       "arxiv_id": "2601.07248",
       "verification": "verified",
@@ -15330,7 +15330,7 @@
       "abstract": "Traditional task-oriented dialog systems are unable to evolve from ongoing interactions or adapt to new domains after deployment, that is a critical limitation in real-world dynamic environments. Continual learning approaches depend on episodic retraining with human curated data, failing to achieve autonomy lifelong improvement. While evolutionary computation and LLM driven self improvement offer promising mechanisms for dialog optimization, they lack a unified framework for holistic, iterative strategy refinement. To bridge this gap, we propose DarwinTOD, a lifelong self evolving dialog framework that systematically integrates these two paradigms, enabling continuous strategy optimization from a zero-shot base without task specific fine-tuning. DarwinTOD maintains an Evolvable Strategy Bank and operates through a dual-loop process: online multi-agent dialog execution with peer critique, and offline structured evolutionary operations that refine the strategy bank using accumulated feedback. This closed-loop design enables autonomous continuous improvement without human intervention. Extensive experiments show that DarwinTOD surpasses previous state-of-the-art methods and exhibits continuous performance gains throughout evolution. Our work provides a novel framework for building dialog systems with lifelong self evolution capabilities."
     },
     {
-      "title": "LLM-Enabled MAS: Empirical Evaluation & Design Patterns",
+      "title": "LLM-Enabled Multi-Agent Systems: Empirical Evaluation and Insights into Emerging Design Patterns & Paradigms",
       "venue": "arXiv:2601.03328, 2026",
       "arxiv_id": "2601.03328",
       "verification": "verified",
@@ -15345,7 +15345,7 @@
       "abstract": "This paper formalises the literature on emerging design patterns and paradigms for Large Language Model (LLM)-enabled multi-agent systems (MAS), evaluating their practical utility across various domains. We define key architectural components, including agent orchestration, communication mechanisms, and control-flow strategies, and demonstrate how these enable rapid development of modular, domain-adaptive solutions. Three real-world case studies are tested in controlled, containerised pilots in telecommunications security, national heritage asset management, and utilities customer service automation. Initial empirical results show that, for these case studies, prototypes were delivered within two weeks and pilot-ready solutions within one month, suggesting reduced development overhead compared to conventional approaches and improved user accessibility. However, findings also reinforce limitations documented in the literature, including variability in LLM behaviour that leads to challenges in transitioning from prototype to production maturity. We conclude by outlining critical research directions for improving reliability, scalability, and governance in MAS architectures and the further work needed to mature MAS design patterns to mitigate the inherent challenges."
     },
     {
-      "title": "Mapping Human Anti-collusion Mechanisms to Multi-agent AI",
+      "title": "Mapping Human Anti-collusion Mechanisms to Multi-agent AI Systems",
       "venue": "ICML 2026 Workshop, arXiv:2601.00360",
       "arxiv_id": "2601.00360",
       "verification": "verified",
@@ -15360,7 +15360,7 @@
       "abstract": "As multi-agent AI systems become increasingly autonomous, evidence shows they can develop collusive strategies similar to those long observed in human markets and institutions. While human domains have accumulated centuries of anti-collusion mechanisms, it remains unclear how these can be adapted to AI settings. This paper addresses that gap by (i) developing a taxonomy of human anti-collusion mechanisms, including sanctions, leniency & whistleblowing, monitoring & auditing, market design, and governance and (ii) mapping them to potential interventions for multi-agent AI systems. For each mechanism, we propose implementation approaches. We also highlight open challenges, such as the attribution problem (difficulty attributing emergent coordination to specific agents), identity fluidity (agents being easily forked or modified), the boundary problem (distinguishing beneficial cooperation from harmful collusion), and adversarial adaptation (agents learning to evade detection)."
     },
     {
-      "title": "Agent Tools Orchestration Leaks More",
+      "title": "Agent Tools Orchestration Leaks More: Dataset, Benchmark, and Mitigation",
       "venue": "arXiv:2512.16310, 2026",
       "arxiv_id": "2512.16310",
       "verification": "verified",
@@ -15375,7 +15375,7 @@
       "abstract": "LLM agents can combine individually non-revealing tool returns and disclose a sensitive conclusion, creating Tools Orchestration Privacy Risk (TOP-R). We formalize TOP-R through three conditions: conclusion sensitivity, single-source non-inferability, and compositional inferability. We introduce Library-Grounded Reverse-Inference Seed Expansion (LRSE), a four-library reverse-construction pipeline, and use it to build TOP-Bench, a 1,000-instance benchmark evaluated under a controlled two-stage tool-use protocol. Across six LLM agents, average task completion, leakage, and H-score are 98.0 percent, 88.6 percent, and 20.4. With native reasoning enabled, four models average 81.4 percent final-response leakage and 82.4 percent reasoning-trace leakage. With reasoning disabled, three prompt-only safeguards improve H-score by an average of about 3.4 points on TOP-Bench. We further propose TOP-Align, an SFT+DPO method for learning safer task-completion boundaries. On a separate post-training evaluation set, TOP-Align improves H-score by 16.2 points over the base model, versus a 5.0-point average gain from prompt-only mitigation on the same set. These results show that TOP-R requires defenses beyond prompting alone. Dataset and code are available at https://github.com/1Ponder/TOP-R."
     },
     {
-      "title": "Tools Are Under-Documented: Document Expansion Boosts Tool Retrieval",
+      "title": "Tools are under-documented: Simple Document Expansion Boosts Tool Retrieval",
       "venue": "ICLR 2026, arXiv:2510.22670",
       "arxiv_id": "2510.22670",
       "verification": "verified",
@@ -15405,7 +15405,7 @@
       "abstract": "Despite their remarkable capabilities, Large Language Models (LLMs) struggle to effectively leverage historical interaction information in dynamic and complex environments. Memory systems enable LLMs to move beyond stateless interactions by introducing persistent information storage, retrieval, and utilization mechanisms. However, existing memory systems often introduce substantial time and computational overhead. To this end, we introduce a new memory system called LightMem, which strikes a balance between the performance and efficiency of memory systems. Inspired by the Atkinson-Shiffrin model of human memory, LightMem organizes memory into three complementary stages. First, cognition-inspired sensory memory rapidly filters irrelevant information through lightweight compression and groups information according to their topics. Next, topic-aware short-term memory consolidates these topic-based groups, organizing and summarizing content for more structured access. Finally, long-term memory with sleep-time update employs an offline procedure that decouples consolidation from online inference. On LongMemEval and LoCoMo, using GPT and Qwen backbones, LightMem consistently surpasses strong baselines, improving QA accuracy by up to 7.7% / 29.3%, reducing total token usage by up to 38x / 20.9x and API calls by up to 30x / 55.5x, while purely online test-time costs are even lower, achieving up to 106x / 117x token reduction and 159x / 310x fewer API calls. The code is available at https://github.com/zjunlp/LightMem."
     },
     {
-      "title": "ResT: Token-Level Policy Gradients for Tool-Use LLMs",
+      "title": "ResT: Reshaping Token-Level Policy Gradients for Tool-Use Large Language Models",
       "venue": "ICLR 2026, arXiv:2509.21826（美团）",
       "arxiv_id": "2509.21826",
       "verification": "verified",
@@ -15421,44 +15421,54 @@
     },
     {
       "title": "A2A Protocol",
-      "venue": "Google, arXiv:2504.08218, 2025",
-      "arxiv_id": "2504.08218",
+      "venue": "Official specification",
+      "arxiv_id": "",
       "verification": "verified",
       "categories": [
-        "AI/Agent 核心期刊论文（已核实 / 公认）",
         "通信与互操作协议（Communication & Interoperability）",
         "通信协议"
       ],
       "sources": [
         "agent-research-areas.md",
         "agent-research-expert-team.md",
-        "paper-database.md"
+        "paper-database.md",
+        "https://a2a-protocol.org/latest/"
       ],
       "featured": false,
       "published": "",
-      "abstract": "Using metric techniques introduced by Berndtsson, we show a result on constancy of families dominated by a constant variety and, on the opposite side, a result on the strong non isotriviality of certain families of surfaces with positive index. We also give metric interpretations of liftability of relative volume forms and of strong non isotriviality in terms of the complex conjugate of a suitable representative of the Kodaira-Spencer class."
+      "publication_type": "specification",
+      "evidence": {
+        "status": "official-specification-reviewed",
+        "source_url": "https://a2a-protocol.org/latest/",
+        "checked_at": "2026-12-11"
+      }
     },
     {
       "title": "A2UI Protocol",
-      "venue": "arXiv:2503.07666, 2025",
-      "arxiv_id": "2503.07666",
+      "venue": "Official specification",
+      "arxiv_id": "",
       "verification": "verified",
       "categories": [
-        "AI/Agent 核心期刊论文（已核实 / 公认）",
         "通信与互操作协议（Communication & Interoperability）",
         "通信协议"
       ],
       "sources": [
         "agent-research-areas.md",
         "agent-research-expert-team.md",
-        "paper-database.md"
+        "paper-database.md",
+        "https://a2ui.org/"
       ],
       "featured": false,
       "published": "",
-      "abstract": "The correspondence principle states that classical mechanics emerges from quantum mechanics in the appropriate limits. However, beyond this heuristic rule, an information-theoretic perspective reveals that classical mechanics is a compressed, lower-information representation of quantum reality. Quantum mechanics encodes significantly more information through superposition, entanglement, and phase coherence, which are lost due to decoherence, phase averaging, and measurement, reducing the system to a classical probability distribution. This transition is quantified using Kolmogorov complexity, where classical systems require \\( O(N) \\) bits of information, while quantum descriptions require \\( O(2^N) \\), showing an exponential reduction in complexity. Further justification comes from Ehrenfest's theorem, which ensures that quantum expectation values obey Newton's laws, and path integral suppression, which eliminates non-classical trajectories when \\( S \\gg \\hbar \\). Thus, rather than viewing quantum mechanics as an extension of classical mechanics, we argue that classical mechanics is a lossy, computationally reduced encoding of quantum physics, emerging from a systematic loss of quantum correlations."
+      "publication_type": "specification",
+      "evidence": {
+        "status": "official-specification-reviewed",
+        "source_url": "https://a2ui.org/",
+        "checked_at": "2026-12-11"
+      }
     },
     {
-      "title": "A Survey on LLM-based Multi-Agent System: Recent Advances and New Frontiers",
+      "title": "A Survey on LLM-based Multi-Agent System: Recent Advances and New Frontiers in Application",
       "venue": "哈工大 SCIR, arXiv:2412.17481, 2024",
       "arxiv_id": "2412.17481",
       "verification": "verified",
@@ -15511,7 +15521,7 @@
       "abstract": "AutoGen is an open-source framework that allows developers to build LLM applications via multiple agents that can converse with each other to accomplish tasks. AutoGen agents are customizable, conversable, and can operate in various modes that employ combinations of LLMs, human inputs, and tools. Using AutoGen, developers can also flexibly define agent interaction behaviors. Both natural language and computer code can be used to program flexible conversation patterns for different applications. AutoGen serves as a generic infrastructure to build diverse applications of various complexities and LLM capacities. Empirical studies demonstrate the effectiveness of the framework in many example applications, with domains ranging from mathematics, coding, question answering, operations research, online decision-making, entertainment, etc."
     },
     {
-      "title": "Voyager: An Open-Ended Embodied Agent with LLMs",
+      "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
       "venue": "NVIDIA, arXiv:2305.16291, 2023",
       "arxiv_id": "2305.16291",
       "verification": "accepted",
@@ -15546,7 +15556,7 @@
       "abstract": "Large Language Models (LLMs) have seen an impressive wave of advances recently, with models now excelling in a variety of tasks, such as mathematical reasoning and program synthesis. However, their potential to effectively use tools via API calls remains unfulfilled. This is a challenging task even for today's state-of-the-art LLMs such as GPT-4, largely due to their inability to generate accurate input arguments and their tendency to hallucinate the wrong usage of an API call. We release Gorilla, a finetuned LLaMA-based model that surpasses the performance of GPT-4 on writing API calls. When combined with a document retriever, Gorilla demonstrates a strong capability to adapt to test-time document changes, enabling flexible user updates or version changes. It also substantially mitigates the issue of hallucination, commonly encountered when prompting LLMs directly. To evaluate the model's ability, we introduce APIBench, a comprehensive dataset consisting of HuggingFace, TorchHub, and TensorHub APIs. The successful integration of the retrieval system with Gorilla demonstrates the potential for LLMs to use tools more accurately, keep up with frequently updated documentation, and consequently increase the reliability and applicability of their outputs. Gorilla's code, model, data, and demo are available at https://gorilla.cs.berkeley.edu"
     },
     {
-      "title": "LLM+P: Empowering LLMs with Optimal Planning Proficiency",
+      "title": "LLM+P: Empowering Large Language Models with Optimal Planning Proficiency",
       "venue": "arXiv:2304.11477, 2023",
       "arxiv_id": "2304.11477",
       "verification": "accepted",
@@ -18210,7 +18220,7 @@
       }
     },
     {
-      "title": "EmbodiedLab: Benchmarking Embodied Agents That Act to Know",
+      "title": "EmbodiedLab: Beyond Manipulation, Benchmarking Embodied Agents That Act to Know",
       "venue": "arXiv 2026-10",
       "arxiv_id": "2610.35385",
       "verification": "verified",
@@ -18892,7 +18902,7 @@
       }
     },
     {
-      "title": "What Actually Matters? A Paired Evaluation of Inference Settings for $蟺_{0.5}$ on BEHAVIOR-1K",
+      "title": "What Actually Matters? A Paired Evaluation of Inference Settings for $π_{0.5}$ on BEHAVIOR-1K",
       "venue": "arXiv 2026-10",
       "arxiv_id": "2610.37917",
       "verification": "verified",
@@ -18911,7 +18921,8 @@
         "source_url": "https://arxiv.org/abs/2610.37917",
         "status": "official-api-metadata-verified",
         "scope": "Bibliographic metadata and abstract relevance only; claims, artifacts and peer review not independently verified."
-      }
+      },
+      "abstract": ""
     },
     {
       "title": "GARDEN: Generalist Autonomous Reward Design Through Evidence Navigation for Cooperative Multi-Agent Reinforcement Learning",
@@ -19706,7 +19717,7 @@
       }
     },
     {
-      "title": "CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents",
+      "title": "CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic",
       "venue": "arXiv 2026-10",
       "arxiv_id": "2610.40799",
       "verification": "verified",
@@ -20388,7 +20399,7 @@
       }
     },
     {
-      "title": "PREM: Prediction-Regulated Memory for Robot Manipulation",
+      "title": "PREM: Prediction-Regulated Recurrent Memory for Robot Manipulation",
       "venue": "arXiv 2026-10",
       "arxiv_id": "2611.00634",
       "verification": "verified",
@@ -21444,7 +21455,7 @@
       }
     },
     {
-      "title": "Can You Predict the Next Mind? Toward Multi-Turn Multi-Party Mental World Modeling",
+      "title": "Can You Predict the Next Mind in the Symphony? Toward Multi-Turn Multi-Party Mental World Modeling",
       "venue": "arXiv 2026-11",
       "arxiv_id": "2611.02988",
       "verification": "verified",
@@ -22060,7 +22071,7 @@
       }
     },
     {
-      "title": "Action Intent as a Bridge: Transferring Manipulation Knowledge from Human-Centric Videos to Robots",
+      "title": "IGRD: Intent-Guided Representation Disentanglement for Human-to-Robot Manipulation Transfer",
       "venue": "arXiv 2026-11",
       "arxiv_id": "2611.04522",
       "verification": "verified",
@@ -22236,7 +22247,7 @@
       }
     },
     {
-      "title": "Asynchronous Robot Policies",
+      "title": "Asynchronous Reasoning and Control for Efficient Robot Manipulation",
       "venue": "arXiv 2026-11",
       "arxiv_id": "2611.05155",
       "verification": "verified",
@@ -24304,7 +24315,7 @@
       }
     },
     {
-      "title": "Tiresias: Towards Language-Conditioned World Models",
+      "title": "Tiresias: A Benchmark and Agent for Language-Guided Planning with World Models",
       "venue": "arXiv 2026-11",
       "arxiv_id": "2611.10392",
       "verification": "verified",
@@ -27208,7 +27219,7 @@
       }
     },
     {
-      "title": "More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs",
+      "title": "PACE: More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs",
       "venue": "arXiv 2026-11",
       "arxiv_id": "2611.17610",
       "verification": "verified",

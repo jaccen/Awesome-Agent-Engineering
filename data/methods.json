@@ -20,68 +20,71 @@
   "methods": [
     {
       "name": "A2A-Protocol",
-      "arxiv_id": "2504.08218",
-      "venue": "Google 2025",
+      "arxiv_id": "",
+      "venue": "Project documentation",
       "year": 2025,
       "category": "Agent Frameworks & Infrastructure",
-      "desc": "Agent-to-Agent protocol: open standard for inter-agent communication and task delegation",
+      "desc": "Open protocol for interoperability and task exchange between agents.",
       "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://a2a-protocol.org/latest/"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2504.08218",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "official-project-source-reviewed",
+        "checked_at": "2026-12-11",
+        "source_url": "https://a2a-protocol.org/latest/",
+        "venue": "project-documentation",
+        "technical_claims": "official-project-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "A2UI-Protocol",
-      "arxiv_id": "2503.07666",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Project documentation",
       "year": 2025,
       "category": "Agent Frameworks & Infrastructure",
-      "desc": "Agent-to-UI protocol: standardizing agent interaction with graphical user interfaces",
+      "desc": "Protocol for rendering interfaces from structured messages sent by an agent.",
       "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://a2ui.org/"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2503.07666",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "official-project-source-reviewed",
+        "checked_at": "2026-12-11",
+        "source_url": "https://a2ui.org/",
+        "venue": "project-documentation",
+        "technical_claims": "official-project-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Agent-Lab",
-      "arxiv_id": "2410.05639",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Project documentation",
       "year": 2024,
       "category": "Agent Frameworks & Infrastructure",
-      "desc": "General agent evaluation framework: standardized agent benchmarking across 6 tasks",
-      "code_url": "https://github.com/SalesforceAIResearch/AgentLab",
+      "desc": "Framework for developing browser agents and running benchmark experiments.",
+      "code_url": "https://github.com/ServiceNow/AgentLab",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://github.com/ServiceNow/AgentLab"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2410.05639",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "official-project-source-reviewed",
+        "checked_at": "2026-12-11",
+        "source_url": "https://github.com/ServiceNow/AgentLab",
+        "venue": "project-documentation",
+        "technical_claims": "official-project-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "AgentScope WorkBench",
-      "arxiv_id": "2402.14034",
-      "venue": "ICML 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Agent Frameworks & Infrastructure",
       "desc": "Distributed multi-agent runtime with message hub, GUI builder, and state management",
@@ -90,18 +93,18 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.14034",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Agients",
-      "arxiv_id": "2402.03599",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Agent Frameworks & Infrastructure",
       "desc": "Asynchronous multi-agent orchestration with cancellation, retry, and parallel execution",
@@ -110,31 +113,32 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.03599",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "AutoGen-MCP",
-      "arxiv_id": "2501.13661",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Project documentation",
       "year": 2025,
       "category": "Agent Frameworks & Infrastructure",
-      "desc": "MCP integration for AutoGen: tool server standard for multi-agent systems",
+      "desc": "AutoGen tools for connecting agents to MCP servers.",
       "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://microsoft.github.io/autogen/stable/reference/python/autogen_ext.tools.mcp.html"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2501.13661",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "official-project-source-reviewed",
+        "checked_at": "2026-12-11",
+        "source_url": "https://microsoft.github.io/autogen/stable/reference/python/autogen_ext.tools.mcp.html",
+        "venue": "project-documentation",
+        "technical_claims": "official-project-description",
         "numerical_results": "not-audited"
       }
     },
@@ -160,21 +164,22 @@
     },
     {
       "name": "CrewAI-Flow",
-      "arxiv_id": "2411.14347",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Project documentation",
       "year": 2024,
       "category": "Agent Frameworks & Infrastructure",
-      "desc": "CrewAI Flows: event-driven orchestration with conditional routing and state persistence",
+      "desc": "CrewAI workflow API with event routing and state management.",
       "code_url": "https://github.com/crewAIInc/crewAI",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://docs.crewai.com/en/concepts/flows"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2411.14347",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "official-project-source-reviewed",
+        "checked_at": "2026-12-11",
+        "source_url": "https://docs.crewai.com/en/concepts/flows",
+        "venue": "project-documentation",
+        "technical_claims": "official-project-description",
         "numerical_results": "not-audited"
       }
     },
@@ -200,21 +205,22 @@
     },
     {
       "name": "Dify-Agent",
-      "arxiv_id": "2501.13461",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Project documentation",
       "year": 2025,
       "category": "Agent Frameworks & Infrastructure",
-      "desc": "Dify agent builder: visual node-based agent workflow with 100+ tool nodes",
+      "desc": "Agent and workflow builder in the Dify application development platform.",
       "code_url": "https://github.com/langgenius/dify",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://docs.dify.ai/en/home"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2501.13461",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "official-project-source-reviewed",
+        "checked_at": "2026-12-11",
+        "source_url": "https://docs.dify.ai/en/home",
+        "venue": "project-documentation",
+        "technical_claims": "official-project-description",
         "numerical_results": "not-audited"
       }
     },
@@ -240,28 +246,29 @@
     },
     {
       "name": "LangGraph",
-      "arxiv_id": "2501.00024",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Project documentation",
       "year": 2025,
       "category": "Agent Frameworks & Infrastructure",
-      "desc": "Stateful multi-actor agent orchestration with graph-based control flow and persistence",
+      "desc": "Graph-based runtime for stateful agent workflows.",
       "code_url": "https://github.com/langchain-ai/langgraph",
       "sources": [
-        "seed"
+        "seed",
+        "https://github.com/langchain-ai/langgraph"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2501.00024",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "official-project-source-reviewed",
+        "checked_at": "2026-12-11",
+        "source_url": "https://github.com/langchain-ai/langgraph",
+        "venue": "project-documentation",
+        "technical_claims": "official-project-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Llama-Agents",
-      "arxiv_id": "2408.10827",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Agent Frameworks & Infrastructure",
       "desc": "LlamaIndex's agent framework: service-based agent orchestration with message queues",
@@ -270,11 +277,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2408.10827",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -300,21 +307,22 @@
     },
     {
       "name": "OpenManus",
-      "arxiv_id": "2503.01391",
-      "venue": "MetaGPT 2025",
+      "arxiv_id": "",
+      "venue": "Project documentation",
       "year": 2025,
       "category": "Agent Frameworks & Infrastructure",
-      "desc": "Open-source general agent: plan-execute-refine loop with tool and browser access",
-      "code_url": "https://github.com/FoundationAgents/OpenManus",
+      "desc": "Agent project with tool use and multi-step task execution.",
+      "code_url": "https://github.com/mannaandpoem/OpenManus",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://github.com/mannaandpoem/OpenManus"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2503.01391",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "official-project-source-reviewed",
+        "checked_at": "2026-12-11",
+        "source_url": "https://github.com/mannaandpoem/OpenManus",
+        "venue": "project-documentation",
+        "technical_claims": "official-project-description",
         "numerical_results": "not-audited"
       }
     },
@@ -360,41 +368,43 @@
     },
     {
       "name": "Smolagents",
-      "arxiv_id": "2501.07758",
-      "venue": "HuggingFace 2025",
+      "arxiv_id": "",
+      "venue": "Project documentation",
       "year": 2025,
       "category": "Agent Frameworks & Infrastructure",
-      "desc": "HF's minimal agent library: code-first agents with hub-hosted tools, <1000 LOC",
+      "desc": "Python library for agents that use code or structured tool calls.",
       "code_url": "https://github.com/huggingface/smolagents",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://github.com/huggingface/smolagents"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2501.07758",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "official-project-source-reviewed",
+        "checked_at": "2026-12-11",
+        "source_url": "https://github.com/huggingface/smolagents",
+        "venue": "project-documentation",
+        "technical_claims": "official-project-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Swarm",
-      "arxiv_id": "2410.05155",
-      "venue": "OpenAI 2024",
+      "arxiv_id": "",
+      "venue": "Project documentation",
       "year": 2024,
       "category": "Agent Frameworks & Infrastructure",
-      "desc": "OpenAI's lightweight multi-agent orchestration: routines and handoff primitives",
+      "desc": "OpenAI example framework for agent handoffs and routines.",
       "code_url": "https://github.com/openai/swarm",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://github.com/openai/swarm"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2410.05155",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "official-project-source-reviewed",
+        "checked_at": "2026-12-11",
+        "source_url": "https://github.com/openai/swarm",
+        "venue": "project-documentation",
+        "technical_claims": "official-project-description",
         "numerical_results": "not-audited"
       }
     },
@@ -440,40 +450,42 @@
     },
     {
       "name": "Aider-Edit",
-      "arxiv_id": "2402.15563",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Project documentation",
       "year": 2024,
       "category": "Code & Software Agents",
-      "desc": "AI pair programming: whole-function editing and repo-aware refactoring via LLM",
+      "desc": "Terminal-based coding assistant that edits files in a Git repository.",
       "code_url": "https://github.com/Aider-AI/aider",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://github.com/Aider-AI/aider"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.15563",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "official-project-source-reviewed",
+        "checked_at": "2026-12-11",
+        "source_url": "https://github.com/Aider-AI/aider",
+        "venue": "project-documentation",
+        "technical_claims": "official-project-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "AutoCodeRover",
-      "arxiv_id": "2404.05401",
-      "venue": "ISSTA 2024",
+      "arxiv_id": "2404.05427",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "Code & Software Agents",
       "desc": "Autonomous program improvement via LLM-based spectrum analysis and fault localization",
-      "code_url": "https://github.com/nus-apr/AutoCodeRover",
+      "code_url": "https://github.com/AutoCodeRoverSG/auto-code-rover",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2404.05427"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2404.05401",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2404.05427",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -580,8 +592,8 @@
     },
     {
       "name": "CodeR-2",
-      "arxiv_id": "2502.01309",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Code & Software Agents",
       "desc": "Multi-agent code repair: coordinator + reproducer + editor + verifier agents",
@@ -590,30 +602,31 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2502.01309",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "CodeT5+",
-      "arxiv_id": "2305.07976",
-      "venue": "EMNLP 2023",
+      "arxiv_id": "2305.07922",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2023,
       "category": "Code & Software Agents",
       "desc": "Code understanding and generation with encoder-decoder pretraining and instruction tuning",
-      "code_url": "https://github.com/salesforce/CodeT5Plus",
+      "code_url": "https://github.com/salesforce/CodeT5/tree/main/CodeT5+",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2305.07922"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2305.07976",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2305.07922",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -680,28 +693,29 @@
     },
     {
       "name": "DyVal",
-      "arxiv_id": "2310.08492",
-      "venue": "ICLR 2024",
+      "arxiv_id": "2309.17167",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2024,
       "category": "Code & Software Agents",
       "desc": "Dynamic evaluation of LLM reasoning: generates evaluation instances with controllable difficulty",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2309.17167"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2310.08492",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2309.17167",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "LATS-Code",
-      "arxiv_id": "2403.04254",
-      "venue": "ICLR 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Code & Software Agents",
       "desc": "Search-based code agent: Monte Carlo tree search with LLM value function for debugging",
@@ -710,11 +724,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2403.04254",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -760,8 +774,8 @@
     },
     {
       "name": "MetaGPT-Code",
-      "arxiv_id": "2402.10198",
-      "venue": "ICML 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Code & Software Agents",
       "desc": "CodeRAG: retrieval-augmented code generation with repository-aware context",
@@ -770,18 +784,18 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.10198",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Multi-SWE",
-      "arxiv_id": "2502.08057",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Code & Software Agents",
       "desc": "Multi-language SWE-bench: 10 programming languages, 2300 tasks for cross-lingual code agents",
@@ -790,11 +804,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2502.08057",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -805,7 +819,7 @@
       "year": 2024,
       "category": "Code & Software Agents",
       "desc": "Open-source autonomous coding agent with sandboxed execution and browser access",
-      "code_url": "https://github.com/OpenDevin/OpenDevin",
+      "code_url": "https://github.com/OpenHands/OpenHands",
       "sources": [
         "seed"
       ],
@@ -825,7 +839,7 @@
       "year": 2025,
       "category": "Code & Software Agents",
       "desc": "Platform for autonomous software agents with sandboxed code execution and multi-agent collaboration",
-      "code_url": "https://github.com/All-Hands-AI/OpenHands",
+      "code_url": "https://github.com/OpenHands/OpenHands",
       "sources": [
         "seed"
       ],
@@ -845,7 +859,7 @@
       "year": 2024,
       "category": "Code & Software Agents",
       "desc": "Alibaba code model: 32B trained on 5.5T tokens, strong on SWE-bench and HumanEval",
-      "code_url": "https://github.com/QwenLM/Qwen2.5-Coder",
+      "code_url": "",
       "sources": [
         "seed-expansion-3"
       ],
@@ -880,20 +894,21 @@
     },
     {
       "name": "RepoBench",
-      "arxiv_id": "2406.07091",
-      "venue": "NeurIPS 2024",
+      "arxiv_id": "2306.03091",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2024,
       "category": "Code & Software Agents",
       "desc": "Benchmark for repository-level code completion: 10k samples across 100 GitHub repos",
-      "code_url": "https://github.com/echo724/RepoBench",
+      "code_url": "https://github.com/Leolty/repobench",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2306.03091"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2406.07091",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2306.03091",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -905,7 +920,7 @@
       "year": 2023,
       "category": "Code & Software Agents",
       "desc": "Repository-level code completion via iterative retrieval-generation pipeline",
-      "code_url": "https://github.com/microsoft/repocoder",
+      "code_url": "https://github.com/microsoft/CodeT/tree/main/RepoCoder",
       "sources": [
         "seed-expansion"
       ],
@@ -940,28 +955,29 @@
     },
     {
       "name": "SWE-Gym",
-      "arxiv_id": "2410.10905",
-      "venue": "ICLR 2025",
+      "arxiv_id": "2412.21139",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2025,
       "category": "Code & Software Agents",
       "desc": "Environment for fine-tuning SWE agents on 2k real-world Python tasks with execution feedback",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2412.21139"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2410.10905",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2412.21139",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "SWE-Gym-2",
-      "arxiv_id": "2410.10905",
-      "venue": "ICLR 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Code & Software Agents",
       "desc": "SWE training gym: execution-feedback fine-tuning on 2k real Python issues",
@@ -970,11 +986,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2410.10905",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -1120,8 +1136,8 @@
     },
     {
       "name": "CogACT-1B",
-      "arxiv_id": "2403.09010",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Embodied & Robotics Agents",
       "desc": "Cognitive action model: 1B param VLA with token-level action prediction",
@@ -1130,38 +1146,39 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2403.09010",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Cosmos-Predict",
-      "arxiv_id": "2501.03591",
-      "venue": "NVIDIA 2025",
+      "arxiv_id": "2501.03575",
+      "venue": "arXiv 2025 (publication venue unverified)",
       "year": 2025,
       "category": "Embodied & Robotics Agents",
       "desc": "NVIDIA world foundation models: physical AI preview from text/image/video to world simulation",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2501.03575"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2501.03591",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2501.03575",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Dex-Net-Agent",
-      "arxiv_id": "2402.14511",
-      "venue": "RSS 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Embodied & Robotics Agents",
       "desc": "Dexterous grasping agent: grasp pose generation with collision-aware planning",
@@ -1170,11 +1187,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.14511",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -1200,20 +1217,21 @@
     },
     {
       "name": "Diffusion-VLA",
-      "arxiv_id": "2410.04787",
-      "venue": "NeurIPS 2024",
+      "arxiv_id": "2412.03293",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "Embodied & Robotics Agents",
       "desc": "Diffusion policy for VLA: continuous action generation via flow matching in VLA framework",
       "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://arxiv.org/abs/2412.03293"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2410.04787",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2412.03293",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -1240,20 +1258,21 @@
     },
     {
       "name": "EgoMimic",
-      "arxiv_id": "2410.07188",
-      "venue": "arXiv 2024",
+      "arxiv_id": "2410.24221",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "Embodied & Robotics Agents",
       "desc": "Bimanual manipulation via egocentric imitation learning with 4D hand representation",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2410.24221"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2410.07188",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2410.24221",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -1280,28 +1299,29 @@
     },
     {
       "name": "HPT",
-      "arxiv_id": "2409.20594",
-      "venue": "arXiv 2024",
+      "arxiv_id": "2409.20537",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "Embodied & Robotics Agents",
       "desc": "Heterogeneous pre-trained transformers: cross-embodiment policy via shared latent",
       "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://arxiv.org/abs/2409.20537"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2409.20594",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2409.20537",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Helix-World",
-      "arxiv_id": "2503.10967",
-      "venue": "Figure 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Embodied & Robotics Agents",
       "desc": "Figure's generalist robot brain: sub-10Hz vision-language-action for full-body humanoid control",
@@ -1310,11 +1330,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2503.10967",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -1340,8 +1360,8 @@
     },
     {
       "name": "NVIDIA GR00T-N1.5",
-      "arxiv_id": "2503.14734",
-      "venue": "NVIDIA 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Embodied & Robotics Agents",
       "desc": "Updated humanoid foundation model: 680k hours simulation + real data, bimanual tasks",
@@ -1350,30 +1370,31 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2503.14734",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "NaVILA",
-      "arxiv_id": "2407.06689",
-      "venue": "ICRA 2025",
+      "arxiv_id": "2412.04453",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2025,
       "category": "Embodied & Robotics Agents",
       "desc": "Navigational VLA: vision-language-action for embodied navigation with open-vocab goals",
-      "code_url": "https://github.com/Carlos-Wu/NaVILA",
+      "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://arxiv.org/abs/2412.04453"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2407.06689",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2412.04453",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -1420,20 +1441,21 @@
     },
     {
       "name": "RDT-1B",
-      "arxiv_id": "2410.07439",
-      "venue": "arXiv 2024",
+      "arxiv_id": "2410.07864",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "Embodied & Robotics Agents",
       "desc": "Diffusion Transformer for bimanual manipulation: 1B params, 6-layer diffusion, 720p visual input",
       "code_url": "https://github.com/thu-ml/RoboticsDiffusionTransformer",
       "sources": [
-        "seed"
+        "seed",
+        "https://arxiv.org/abs/2410.07864"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2410.07439",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2410.07864",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -1500,40 +1522,42 @@
     },
     {
       "name": "RT-X",
-      "arxiv_id": "2310.12761",
-      "venue": "ICRA 2024",
+      "arxiv_id": "2310.08864",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2024,
       "category": "Embodied & Robotics Agents",
       "desc": "Open large-scale robotics dataset: 1M+ trajectories from 22 robot embodiments across labs",
       "code_url": "",
       "sources": [
-        "seed"
+        "seed",
+        "https://arxiv.org/abs/2310.08864"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2310.12761",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2310.08864",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "RoboBrain",
-      "arxiv_id": "2502.18479",
-      "venue": "arXiv 2025",
+      "arxiv_id": "2502.21257",
+      "venue": "arXiv 2025 (publication venue unverified)",
       "year": 2025,
       "category": "Embodied & Robotics Agents",
       "desc": "Long-horizon embodied agent with spatial-temporal reasoning across 26 tasks",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2502.21257"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2502.18479",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2502.21257",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -1560,60 +1584,63 @@
     },
     {
       "name": "SpatialBot",
-      "arxiv_id": "2407.07465",
-      "venue": "arXiv 2024",
+      "arxiv_id": "2406.13642",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "Embodied & Robotics Agents",
       "desc": "Precise spatial understanding VLM: 3D coordinate reasoning for robot spatial tasks",
       "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://arxiv.org/abs/2406.13642"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2407.07465",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2406.13642",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "SpatialVLM",
-      "arxiv_id": "2401.23321",
-      "venue": "RSS 2024",
+      "arxiv_id": "2401.12168",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "Embodied & Robotics Agents",
       "desc": "Endowing VLMs with spatial reasoning: 3D chain-of-thought for robot spatial planning",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2401.12168"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2401.23321",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2401.12168",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "SuSIE",
-      "arxiv_id": "2306.07880",
-      "venue": "ICRA 2024",
+      "arxiv_id": "2310.10639",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2024,
       "category": "Embodied & Robotics Agents",
       "desc": "Subgoal generation for robot policy: video-language model predicts future states for planning",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2310.10639"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2306.07880",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2310.10639",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -1625,7 +1652,7 @@
       "year": 2025,
       "category": "Embodied & Robotics Agents",
       "desc": "Toward scalable, task-agnostic VLA: parameter-efficient transfer from VLMs to robot control",
-      "code_url": "https://github.com/TinyVLA/TinyVLA",
+      "code_url": "",
       "sources": [
         "seed-expansion"
       ],
@@ -1685,7 +1712,7 @@
       "year": 2024,
       "category": "Embodied & Robotics Agents",
       "desc": "Vision-language-action flow model for general robot control with pre-trained flow matching",
-      "code_url": "https://github.com/openpi/bootstack",
+      "code_url": "https://github.com/Physical-Intelligence/openpi",
       "sources": [
         "seed"
       ],
@@ -1720,8 +1747,8 @@
     },
     {
       "name": "Adaptable-LAM",
-      "arxiv_id": "2402.13793",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Foundation & Architecture",
       "desc": "Adaptable large action model: dynamic tool binding and context-aware action planning",
@@ -1730,11 +1757,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.13793",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -1780,8 +1807,8 @@
     },
     {
       "name": "Api-Assistant",
-      "arxiv_id": "2402.07827",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Foundation & Architecture",
       "desc": "LLM agent for API documentation understanding and endpoint recommendation",
@@ -1790,18 +1817,18 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.07827",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "AskPlanner",
-      "arxiv_id": "2310.12823",
-      "venue": "ACL 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Foundation & Architecture",
       "desc": "Ask-before-act: LLM asks clarifying questions to reduce planning ambiguity",
@@ -1810,11 +1837,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2310.12823",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -1900,28 +1927,29 @@
     },
     {
       "name": "CLIN",
-      "arxiv_id": "2404.02534",
-      "venue": "ICLR 2025",
+      "arxiv_id": "2310.10134",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2025,
       "category": "Foundation & Architecture",
       "desc": "Continual Learning from Interactions: parameter-free agent that curates lessons from past tasks",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2310.10134"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2404.02534",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2310.10134",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "ChimeraAgent",
-      "arxiv_id": "2402.08941",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Foundation & Architecture",
       "desc": "Hybrid agent combining neural and symbolic reasoning for robust task completion",
@@ -1930,11 +1958,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.08941",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -1960,8 +1988,8 @@
     },
     {
       "name": "EcoAgent",
-      "arxiv_id": "2409.18470",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Foundation & Architecture",
       "desc": "Edge-cloud collaborative agent: coarse-to-fine reasoning with local small models and cloud LLMs",
@@ -1970,11 +1998,11 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2409.18470",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -2045,7 +2073,7 @@
       "year": 2023,
       "category": "Foundation & Architecture",
       "desc": "LLM as controller orchestrating HuggingFace models for multi-modal tasks",
-      "code_url": "https://github.com/microsoft/TaskMatrix",
+      "code_url": "https://github.com/chenfei-wu/TaskMatrix",
       "sources": [
         "seed"
       ],
@@ -2100,8 +2128,8 @@
     },
     {
       "name": "Lemur-2",
-      "arxiv_id": "2310.04677",
-      "venue": "ICLR 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Foundation & Architecture",
       "desc": "Open tool-integrated LLM: tool retrieval + execution with 70B scale",
@@ -2110,11 +2138,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2310.04677",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -2125,7 +2153,7 @@
       "year": 2024,
       "category": "Foundation & Architecture",
       "desc": "Multi-agent framework with SOPs: agents collaborate as a software company (PM/architect/coder/QA)",
-      "code_url": "https://github.com/geekan/MetaGPT",
+      "code_url": "https://github.com/FoundationAgents/MetaGPT",
       "sources": [
         "seed"
       ],
@@ -2140,20 +2168,21 @@
     },
     {
       "name": "MindAgent",
-      "arxiv_id": "2401.05859",
-      "venue": "ACL 2024",
+      "arxiv_id": "2309.09971",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2024,
       "category": "Foundation & Architecture",
       "desc": "Emergent gaming interaction: multi-agent collaboration in Minecraft with theory of mind",
       "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://arxiv.org/abs/2309.09971"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2401.05859",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2309.09971",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -2180,8 +2209,8 @@
     },
     {
       "name": "PlanGPT",
-      "arxiv_id": "2402.02806",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Foundation & Architecture",
       "desc": "Customizing LLMs for planning: task decomposition and resource-aware scheduling",
@@ -2190,18 +2219,18 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.02806",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Planner-Act",
-      "arxiv_id": "2305.15710",
-      "venue": "ICLR 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Foundation & Architecture",
       "desc": "LLM planner with actuator: decoupled planning and execution for long-horizon tasks",
@@ -2210,30 +2239,31 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2305.15710",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "ProgPrompt",
-      "arxiv_id": "2211.11559",
-      "venue": "ICRA 2023",
+      "arxiv_id": "2209.11302",
+      "venue": "arXiv 2022 (publication venue unverified)",
       "year": 2023,
       "category": "Foundation & Architecture",
       "desc": "Programmatic LLM prompting for robot task planning: generates situation-aware Python code",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2209.11302"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2211.11559",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2209.11302",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -2320,8 +2350,8 @@
     },
     {
       "name": "Toolformer-V2",
-      "arxiv_id": "2407.12870",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Foundation & Architecture",
       "desc": "Extended tool learning: multi-tool chains with self-supervised tool-use trajectories",
@@ -2330,11 +2360,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2407.12870",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -2360,8 +2390,8 @@
     },
     {
       "name": "Yayi",
-      "arxiv_id": "2310.01527",
-      "venue": "arXiv 2023",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2023,
       "category": "Foundation & Architecture",
       "desc": "End-to-end conversational agent with multi-LLM orchestration and tool integration",
@@ -2370,11 +2400,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2310.01527",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -2400,20 +2430,21 @@
     },
     {
       "name": "CRAG",
-      "arxiv_id": "2401.02691",
-      "venue": "ICML 2024",
+      "arxiv_id": "2401.15884",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "Knowledge & RAG Agents",
       "desc": "Corrective RAG: lightweight retrieval evaluator triggers knowledge refinement or web search",
       "code_url": "",
       "sources": [
-        "seed"
+        "seed",
+        "https://arxiv.org/abs/2401.15884"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2401.02691",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2401.15884",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -2460,8 +2491,8 @@
     },
     {
       "name": "GraphRAG-Query",
-      "arxiv_id": "2409.15106",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Knowledge & RAG Agents",
       "desc": "Query-focused summarization over knowledge graph community structure",
@@ -2470,11 +2501,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2409.15106",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -2500,20 +2531,21 @@
     },
     {
       "name": "LightRAG",
-      "arxiv_id": "2410.03769",
-      "venue": "arXiv 2024",
+      "arxiv_id": "2410.05779",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "Knowledge & RAG Agents",
       "desc": "Lightweight graph-based RAG: incremental entity update and dual-level retrieval",
       "code_url": "https://github.com/HKUDS/LightRAG",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://arxiv.org/abs/2410.05779"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2410.03769",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2410.05779",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -2545,7 +2577,7 @@
       "year": 2024,
       "category": "Knowledge & RAG Agents",
       "desc": "Automated RAG evaluation: faithfulness, answer relevance, context precision/recall metrics",
-      "code_url": "https://github.com/explodinggradients/ragas",
+      "code_url": "https://github.com/vibrantlabsai/ragas",
       "sources": [
         "seed-expansion"
       ],
@@ -2580,8 +2612,8 @@
     },
     {
       "name": "RAPTOR-KG",
-      "arxiv_id": "2402.18684",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Knowledge & RAG Agents",
       "desc": "Knowledge-graph-augmented RAPTOR: tree-structured retrieval with entity linking",
@@ -2590,18 +2622,18 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.18684",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "ReAct + RAG",
-      "arxiv_id": "2210.03629",
-      "venue": "ICLR 2023",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2023,
       "category": "Knowledge & RAG Agents",
       "desc": "ReAct grounding: reasoning + retrieval interleaved for knowledge-intensive multi-hop QA",
@@ -2610,11 +2642,11 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2210.03629",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -2640,8 +2672,8 @@
     },
     {
       "name": "Self-RAG-2",
-      "arxiv_id": "2410.01455",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Knowledge & RAG Agents",
       "desc": "Self-RAG with reflection tokens: adaptive retrieval and critique for long-form QA",
@@ -2650,11 +2682,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2410.01455",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -2725,7 +2757,7 @@
       "year": 2024,
       "category": "Memory & Context",
       "desc": "Cognitive Architectures for Language Agents: unifying memory, action, planning, perception",
-      "code_url": "https://github.com/andyz3jp/CoALA-Archive",
+      "code_url": "",
       "sources": [
         "seed-expansion"
       ],
@@ -2740,8 +2772,8 @@
     },
     {
       "name": "Cognitive Architectures Survey",
-      "arxiv_id": "2309.06781",
-      "venue": "TMLR 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Memory & Context",
       "desc": "Survey of 28 cognitive architectures for LLM agents: memory, reasoning, and learning",
@@ -2750,30 +2782,31 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2309.06781",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "EM-LLM",
-      "arxiv_id": "2407.11004",
-      "venue": "NeurIPS 2024",
+      "arxiv_id": "2407.09450",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "Memory & Context",
       "desc": "Episodic Memory for LLMs: working memory inspired by human episodic memory with surprise-triggered consolidation",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2407.09450"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2407.11004",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2407.09450",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -2800,41 +2833,43 @@
     },
     {
       "name": "Lemur",
-      "arxiv_id": "2310.04677",
-      "venue": "ICLR 2024",
+      "arxiv_id": "2310.06830",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2024,
       "category": "Memory & Context",
       "desc": "Balancing tools and LLMs for human-like dialogue: integration of tools and memory",
-      "code_url": "https://github.com/openlamm/Lemur",
+      "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2310.06830"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2310.04677",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2310.06830",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Letta",
-      "arxiv_id": "2510.01343",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Project documentation",
       "year": 2025,
       "category": "Memory & Context",
-      "desc": "Agent memory framework: block-based memory with sleep-time training for long-running agents",
+      "desc": "Framework for building stateful agents with persistent memory.",
       "code_url": "https://github.com/letta-ai/letta",
       "sources": [
-        "seed"
+        "seed",
+        "https://github.com/letta-ai/letta"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2510.01343",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "official-project-source-reviewed",
+        "checked_at": "2026-12-11",
+        "source_url": "https://github.com/letta-ai/letta",
+        "venue": "project-documentation",
+        "technical_claims": "official-project-description",
         "numerical_results": "not-audited"
       }
     },
@@ -2865,7 +2900,7 @@
       "year": 2024,
       "category": "Memory & Context",
       "desc": "OS-inspired memory hierarchy: LLM manages its own context via virtual memory paging",
-      "code_url": "https://github.com/cpacker/MemGPT",
+      "code_url": "https://github.com/letta-ai/letta",
       "sources": [
         "seed"
       ],
@@ -2880,8 +2915,8 @@
     },
     {
       "name": "MemRetrieve",
-      "arxiv_id": "2312.03426",
-      "venue": "arXiv 2023",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2023,
       "category": "Memory & Context",
       "desc": "Memory retrieval optimization for LLM agents: relevance + recency + importance scoring",
@@ -2890,11 +2925,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2312.03426",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -2940,8 +2975,8 @@
     },
     {
       "name": "REMEMBERER",
-      "arxiv_id": "2402.10157",
-      "venue": "ACL 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Memory & Context",
       "desc": "Experience-based memory: agent stores and retrieves past task solutions for transfer",
@@ -2950,38 +2985,39 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.10157",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "RET-LLM",
-      "arxiv_id": "2305.15047",
-      "venue": "arXiv 2023",
+      "arxiv_id": "2305.14322",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2023,
       "category": "Memory & Context",
       "desc": "Retrieval-augmented agent with structured memory graph extracted from dialogue history",
       "code_url": "",
       "sources": [
-        "seed"
+        "seed",
+        "https://arxiv.org/abs/2305.14322"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2305.15047",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2305.14322",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "RepoUnder",
-      "arxiv_id": "2403.13060",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Memory & Context",
       "desc": "Repository-level memory: codebase understanding via hierarchical file-level memory",
@@ -2990,38 +3026,39 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2403.13060",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "ThinkInMemory",
-      "arxiv_id": "2311.10224",
-      "venue": "arXiv 2023",
+      "arxiv_id": "2311.08719",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2023,
       "category": "Memory & Context",
       "desc": "Recall what LLM thinks: memory mechanism for consistent and evolving agent reasoning",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2311.08719"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2311.10224",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2311.08719",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "AGENTS",
-      "arxiv_id": "2402.01678",
-      "venue": "ICML 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Multi-Agent Systems",
       "desc": "An open-source framework for self-hosted multi-agent systems with role-playing and safety guardrails",
@@ -3030,11 +3067,11 @@
         "seed"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.01678",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -3045,7 +3082,7 @@
       "year": 2024,
       "category": "Multi-Agent Systems",
       "desc": "Multi-agent code generation: programmer + tester + executor collaboration",
-      "code_url": "https://github.com/EmailAlien/AgentCoder",
+      "code_url": "https://github.com/huangd1999/AgentCoder",
       "sources": [
         "seed-expansion-3"
       ],
@@ -3100,61 +3137,64 @@
     },
     {
       "name": "AutoAgents",
-      "arxiv_id": "2403.14435",
-      "venue": "arXiv 2024",
+      "arxiv_id": "2309.17288",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2024,
       "category": "Multi-Agent Systems",
       "desc": "Automatic agent generation: LLM proposes and organizes agent team for given task",
       "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://arxiv.org/abs/2309.17288"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2403.14435",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2309.17288",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "AutoGen v0.4",
-      "arxiv_id": "2410.11750",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Project documentation",
       "year": 2024,
       "category": "Multi-Agent Systems",
-      "desc": "Rewritten AutoGen with event-driven actor model, scalable multi-agent orchestration, and async messaging",
+      "desc": "AutoGen framework release with event-driven agent runtimes.",
       "code_url": "https://github.com/microsoft/autogen",
       "sources": [
-        "seed"
+        "seed",
+        "https://github.com/microsoft/autogen"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2410.11750",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "official-project-source-reviewed",
+        "checked_at": "2026-12-11",
+        "source_url": "https://github.com/microsoft/autogen",
+        "venue": "project-documentation",
+        "technical_claims": "official-project-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Camel-AI OWL",
-      "arxiv_id": "2309.09329",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Project documentation",
       "year": 2024,
       "category": "Multi-Agent Systems",
-      "desc": "Optimized Workforce Learning: multi-agent framework achieving top general agents on GAIA benchmark",
+      "desc": "CAMEL-AI multi-agent framework for task automation and benchmark runs.",
       "code_url": "https://github.com/camel-ai/owl",
       "sources": [
-        "seed"
+        "seed",
+        "https://github.com/camel-ai/owl"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2309.09329",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "official-project-source-reviewed",
+        "checked_at": "2026-12-11",
+        "source_url": "https://github.com/camel-ai/owl",
+        "venue": "project-documentation",
+        "technical_claims": "official-project-description",
         "numerical_results": "not-audited"
       }
     },
@@ -3185,7 +3225,7 @@
       "year": 2024,
       "category": "Multi-Agent Systems",
       "desc": "Multi-agent debate for text evaluation: role-based critics reach human-level NLG evaluation",
-      "code_url": "https://github.com/chats-lab/chateval",
+      "code_url": "https://github.com/thunlp/ChatEval",
       "sources": [
         "seed-expansion"
       ],
@@ -3200,8 +3240,8 @@
     },
     {
       "name": "DuetGPT",
-      "arxiv_id": "2403.07140",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Multi-Agent Systems",
       "desc": "Dual-agent dialogue: user + assistant co-construction for complex task decomposition",
@@ -3210,18 +3250,18 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2403.07140",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Encouraging Divergent Thinking",
-      "arxiv_id": "2305.13409",
-      "venue": "NeurIPS 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Multi-Agent Systems",
       "desc": "Multi-agent debate encourages divergent thinking: improving creativity and factuality",
@@ -3230,11 +3270,11 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2305.13409",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -3245,7 +3285,7 @@
       "year": 2024,
       "category": "Multi-Agent Systems",
       "desc": "Evolutionary multi-agent: agent specialization via evolutionary optimization",
-      "code_url": "https://github.com/andyyang743/EvoAgent",
+      "code_url": "",
       "sources": [
         "seed-expansion-3"
       ],
@@ -3260,60 +3300,61 @@
     },
     {
       "name": "Mars",
-      "arxiv_id": "2502.16666",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Multi-Agent Systems",
       "desc": "Self-improving multi-agent coding via spec-driven recursive delegation",
-      "code_url": "https://github.com/mars-research/mars",
+      "code_url": "",
       "sources": [
         "seed"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2502.16666",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "MetaGPT-Multi",
-      "arxiv_id": "2402.01678",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Multi-Agent Systems",
       "desc": "MetaGPT for multi-agent collaboration with standardized operating procedures",
-      "code_url": "https://github.com/geekan/MetaGPT",
+      "code_url": "https://github.com/FoundationAgents/MetaGPT",
       "sources": [
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.01678",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "MoA",
-      "arxiv_id": "2406.11757",
-      "venue": "ICLR 2025",
+      "arxiv_id": "2406.04692",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2025,
       "category": "Multi-Agent Systems",
       "desc": "Mixture-of-Agents: leverages multiple LLMs as aggregators for collaborative generation, beats GPT-4o",
-      "code_url": "https://github.com/togetherai/MoA",
+      "code_url": "https://github.com/togethercomputer/moa",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2406.04692"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2406.11757",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2406.04692",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -3340,28 +3381,29 @@
     },
     {
       "name": "Sakana AI Merge",
-      "arxiv_id": "2403.13157",
-      "venue": "ICML 2024",
+      "arxiv_id": "2403.13187",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "Multi-Agent Systems",
       "desc": "Evolutionary model merging: merge multiple agents/models via evolutionary optimization",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2403.13187"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2403.13157",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2403.13187",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Scaling Laws for Agents",
-      "arxiv_id": "2404.02123",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Multi-Agent Systems",
       "desc": "Quantifying emergence: when do multi-agent systems outperform single agents on complex tasks",
@@ -3370,18 +3412,18 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2404.02123",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Scaling Social",
-      "arxiv_id": "2402.05533",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Multi-Agent Systems",
       "desc": "Scaling InstructGPT-like agents to millions: social simulation at population scale",
@@ -3390,18 +3432,18 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.05533",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "SolvAgent",
-      "arxiv_id": "2404.02544",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Multi-Agent Systems",
       "desc": "Self-organizing solver agents: dynamic role assignment for math problem solving",
@@ -3410,30 +3452,31 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2404.02544",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "AdaPlanner",
-      "arxiv_id": "2310.17250",
-      "venue": "AAAI 2024",
+      "arxiv_id": "2305.16653",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2024,
       "category": "Planning & Reasoning",
       "desc": "Adaptive planning from feedback: LLM revises plans with closed-loop self-correction",
-      "code_url": "https://github.com/langroid/AdaPlanner",
+      "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://arxiv.org/abs/2305.16653"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2310.17250",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2305.16653",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -3460,20 +3503,21 @@
     },
     {
       "name": "Everything of Thoughts",
-      "arxiv_id": "2311.08037",
-      "venue": "NeurIPS 2024",
+      "arxiv_id": "2311.04254",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2024,
       "category": "Planning & Reasoning",
       "desc": "Defects of ToT and GoT mitigated via thought graph with neural-guided A*",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2311.04254"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2311.08037",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2311.04254",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -3500,28 +3544,29 @@
     },
     {
       "name": "LLM+P",
-      "arxiv_id": "2305.14992",
-      "venue": "ICLR 2024",
+      "arxiv_id": "2304.11477",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2024,
       "category": "Planning & Reasoning",
       "desc": "Empowering LLMs with classical planning: LLM translates natural language to PDDL and back",
       "code_url": "",
       "sources": [
-        "seed"
+        "seed",
+        "https://arxiv.org/abs/2304.11477"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2305.14992",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2304.11477",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "LLaMA-Planner",
-      "arxiv_id": "2312.00710",
-      "venue": "ICML 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Planning & Reasoning",
       "desc": "LLM as task-and-motion planner with external verifier feedback for robotic manipulation",
@@ -3530,11 +3575,11 @@
         "seed"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2312.00710",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -3560,20 +3605,21 @@
     },
     {
       "name": "Progressive-Hint",
-      "arxiv_id": "2306.04944",
-      "venue": "ACL 2024",
+      "arxiv_id": "2304.09797",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2024,
       "category": "Planning & Reasoning",
       "desc": "Progressive-Hint Prompting: multi-round reasoning with cumulative hints for math",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2304.09797"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2306.04944",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2304.09797",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -3600,8 +3646,8 @@
     },
     {
       "name": "ReasonForAct",
-      "arxiv_id": "2403.10292",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Planning & Reasoning",
       "desc": "Bridging reasoning and acting via structured thought-action coupling",
@@ -3610,11 +3656,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2403.10292",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -3640,8 +3686,8 @@
     },
     {
       "name": "Reflexion-Cot",
-      "arxiv_id": "2402.18506",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Planning & Reasoning",
       "desc": "Chain-of-thought with self-reflection: verbal reinforcement for multi-step reasoning",
@@ -3650,11 +3696,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.18506",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -3685,7 +3731,7 @@
       "year": 2023,
       "category": "Planning & Reasoning",
       "desc": "LLM iteratively refines its own output with self-feedback without external models",
-      "code_url": "https://github.com/3UGROUP/SelfRefine",
+      "code_url": "https://github.com/madaan/self-refine",
       "sources": [
         "seed"
       ],
@@ -3700,8 +3746,8 @@
     },
     {
       "name": "SelfCheck",
-      "arxiv_id": "2308.07432",
-      "venue": "TACL 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Planning & Reasoning",
       "desc": "LLM self-checking: zero-resource hallucination detection via consistency verification",
@@ -3710,11 +3756,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2308.07432",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -3725,7 +3771,7 @@
       "year": 2023,
       "category": "Planning & Reasoning",
       "desc": "Enhancing reasoning with multi-agent reinforcement learning: Sage + Swift solver",
-      "code_url": "https://github.com/jennyzhang0215/swift-sage",
+      "code_url": "https://github.com/SwiftSage/SwiftSage",
       "sources": [
         "seed-expansion"
       ],
@@ -3760,8 +3806,8 @@
     },
     {
       "name": "Yara",
-      "arxiv_id": "2403.05841",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Planning & Reasoning",
       "desc": "Self-correction planning agent with verifier-guided reasoning loops",
@@ -3770,11 +3816,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2403.05841",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -3800,8 +3846,8 @@
     },
     {
       "name": "ASB-Eval",
-      "arxiv_id": "2503.07871",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Safety, Alignment & Evaluation",
       "desc": "Agent safety evaluation harness: automated risk scoring across 10 hazard dimensions",
@@ -3810,30 +3856,31 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2503.07871",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Agent-E",
-      "arxiv_id": "2407.15033",
-      "venue": "arXiv 2024",
+      "arxiv_id": "2407.13032",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "Safety, Alignment & Evaluation",
       "desc": "From autonomous LLM agents to home automation: DOM-based web agent for complex web tasks",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2407.13032"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2407.15033",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2407.13032",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -3880,8 +3927,8 @@
     },
     {
       "name": "AgentBench-Multi",
-      "arxiv_id": "2501.18718",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Safety, Alignment & Evaluation",
       "desc": "Multi-turn agent benchmark: comprehensive evaluation of reasoning, tool-use, and recovery",
@@ -3890,18 +3937,18 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2501.18718",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "AgentDAM",
-      "arxiv_id": "2501.12483",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Safety, Alignment & Evaluation",
       "desc": "Dialogue attack and mitigation: indirect prompt injection defense for tool-use agents",
@@ -3910,18 +3957,18 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2501.12483",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "AgentMonitor",
-      "arxiv_id": "2502.12831",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Safety, Alignment & Evaluation",
       "desc": "Zero-preparation run-time monitoring for LLM agent safety with anomaly detection",
@@ -3930,18 +3977,18 @@
         "seed"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2502.12831",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "AgentOps",
-      "arxiv_id": "2409.04770",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Safety, Alignment & Evaluation",
       "desc": "Agent observability and evaluation: session replay, cost tracking, and regression testing",
@@ -3950,30 +3997,31 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2409.04770",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "AutoML-Agent",
-      "arxiv_id": "2503.07666",
-      "venue": "arXiv 2025",
+      "arxiv_id": "2410.02958",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2025,
       "category": "Safety, Alignment & Evaluation",
       "desc": "Autonomous ML experiment agent: hyperparameter tuning, model selection, pipeline optimization",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2410.02958"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2503.07666",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2410.02958",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -3985,7 +4033,7 @@
       "year": 2024,
       "category": "Safety, Alignment & Evaluation",
       "desc": "General AI assistant benchmark: 466 real-world tasks requiring multi-step tool-use reasoning",
-      "code_url": "https://github.com/facebookresearch/gaia",
+      "code_url": "",
       "sources": [
         "seed"
       ],
@@ -4000,8 +4048,8 @@
     },
     {
       "name": "GAIA-2",
-      "arxiv_id": "2502.05491",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Safety, Alignment & Evaluation",
       "desc": "Updated GAIA: harder multi-modal real-world tasks, separates tool-use from reasoning",
@@ -4010,11 +4058,11 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2502.05491",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -4025,7 +4073,7 @@
       "year": 2024,
       "category": "Safety, Alignment & Evaluation",
       "desc": "Benchmark for indirect prompt injection: 1054 attack cases across 7 agent scenarios",
-      "code_url": "https://github.com/uiuchiarui/InjecAgent",
+      "code_url": "",
       "sources": [
         "seed-expansion-3"
       ],
@@ -4040,28 +4088,29 @@
     },
     {
       "name": "R-Judge",
-      "arxiv_id": "2401.01911",
-      "venue": "ACL 2024",
+      "arxiv_id": "2401.10019",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "Safety, Alignment & Evaluation",
       "desc": "Benchmark for LLM agents in safety-critical code generation: 302 programs across 7 risk categories",
-      "code_url": "https://github.com/TrustedLLM/R-Judge",
+      "code_url": "https://github.com/Lordog/R-Judge",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2401.10019"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2401.01911",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2401.10019",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "R-Judge-2",
-      "arxiv_id": "2501.07644",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Safety, Alignment & Evaluation",
       "desc": "Updated safety-critical agent benchmark: 502 programs across 12 risk categories",
@@ -4070,11 +4119,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2501.07644",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -4180,8 +4229,8 @@
     },
     {
       "name": "API-Tree",
-      "arxiv_id": "2402.07833",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Tool Use & Function Calling",
       "desc": "API tree-structured retrieval: hierarchical API matching for complex tool chains",
@@ -4190,30 +4239,31 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.07833",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "AnyTool",
-      "arxiv_id": "2402.04257",
-      "venue": "arXiv 2024",
+      "arxiv_id": "2402.04253",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "Tool Use & Function Calling",
       "desc": "Self-evolutionary agent resolving user queries via 1645 REST APIs with hierarchical API memory",
       "code_url": "",
       "sources": [
-        "seed"
+        "seed",
+        "https://arxiv.org/abs/2402.04253"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.04257",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2402.04253",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -4260,8 +4310,8 @@
     },
     {
       "name": "HRAS",
-      "arxiv_id": "2403.12490",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Tool Use & Function Calling",
       "desc": "Hierarchical retrieval-augmented tool selection for multi-step agent reasoning",
@@ -4270,18 +4320,18 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2403.12490",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Onion-ToolLLM",
-      "arxiv_id": "2407.09035",
-      "venue": "ACL 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Tool Use & Function Calling",
       "desc": "Tool learning without tool name: learn to select tools from description only",
@@ -4290,30 +4340,31 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2407.09035",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "TPTU",
-      "arxiv_id": "2305.16036",
-      "venue": "arXiv 2023",
+      "arxiv_id": "2308.03427",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2023,
       "category": "Tool Use & Function Calling",
       "desc": "Task Planning and Tool Usage: structured framework for LLM agent tool orchestration",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2308.03427"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2305.16036",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2308.03427",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -4325,7 +4376,7 @@
       "year": 2023,
       "category": "Tool Use & Function Calling",
       "desc": "VisualChatGPT: visual foundation models orchestrated by LLM for visual tasks",
-      "code_url": "https://github.com/microsoft/TaskMatrix",
+      "code_url": "https://github.com/chenfei-wu/TaskMatrix",
       "sources": [
         "seed-expansion"
       ],
@@ -4340,8 +4391,8 @@
     },
     {
       "name": "TeOLA",
-      "arxiv_id": "2402.04607",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Tool Use & Function Calling",
       "desc": "Hierarchical tool retrieval for multi-step agent reasoning with tool-document alignment",
@@ -4350,18 +4401,18 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.04607",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Tool-Bench-2",
-      "arxiv_id": "2403.16500",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Tool Use & Function Calling",
       "desc": "Expanded tool benchmark: 45000+ real APIs with multi-turn tool-use trajectories",
@@ -4370,18 +4421,18 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2403.16500",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Tool-Choice",
-      "arxiv_id": "2305.14067",
-      "venue": "EMNLP 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Tool Use & Function Calling",
       "desc": "Learning when not to use tools: abstention-aware tool selection for LLM agents",
@@ -4390,30 +4441,31 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2305.14067",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Tool-Maker",
-      "arxiv_id": "2402.16428",
-      "venue": "ICML 2024",
+      "arxiv_id": "2305.17126",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2024,
       "category": "Tool Use & Function Calling",
       "desc": "CREATOR: LLM creates reusable tools from Python for disentangling abstraction",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2305.17126"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.16428",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2305.17126",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -4445,7 +4497,7 @@
       "year": 2024,
       "category": "Tool Use & Function Calling",
       "desc": "General-purpose tool use with 16000+ real APIs and DFS-based multi-tool planning",
-      "code_url": "https://github.com/OpenBMB/ToolLLM",
+      "code_url": "https://github.com/OpenBMB/ToolBench",
       "sources": [
         "seed"
       ],
@@ -4460,8 +4512,8 @@
     },
     {
       "name": "ToolLearning",
-      "arxiv_id": "2305.17118",
-      "venue": "arXiv 2023",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2023,
       "category": "Tool Use & Function Calling",
       "desc": "Survey on tool learning with LLMs: tool creation, usage, and evaluation taxonomy",
@@ -4470,18 +4522,18 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2305.17118",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "ToolMixture",
-      "arxiv_id": "2312.07723",
-      "venue": "ICML 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Tool Use & Function Calling",
       "desc": "Tool mixture-of-experts: routing tool calls to specialized adapters for multi-tool reasoning",
@@ -4490,18 +4542,18 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2312.07723",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "ToolNET",
-      "arxiv_id": "2404.10687",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Tool Use & Function Calling",
       "desc": "Neural tool network: dynamic tool graph construction and traversal",
@@ -4510,18 +4562,18 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2404.10687",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "ToolPlanner",
-      "arxiv_id": "2405.03609",
-      "venue": "ACL 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Tool Use & Function Calling",
       "desc": "Tool planning with graph-based dependency resolution and conflict avoidance",
@@ -4530,18 +4582,18 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2405.03609",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Toolemu-Survey",
-      "arxiv_id": "2402.16453",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Tool Use & Function Calling",
       "desc": "Survey of tool learning in LLMs: taxonomy of tool creation, usage, and evaluation",
@@ -4550,11 +4602,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.16453",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -4580,8 +4632,8 @@
     },
     {
       "name": "AgentSive",
-      "arxiv_id": "2503.02691",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Web & GUI Agents",
       "desc": "Browser agent with semantic DOM understanding and visual-action alignment",
@@ -4590,11 +4642,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2503.02691",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -4620,8 +4672,8 @@
     },
     {
       "name": "AndroidArena",
-      "arxiv_id": "2410.01349",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Web & GUI Agents",
       "desc": "Mobile GUI agent benchmark: 302 tasks across 101 Android apps, intent-action evaluation",
@@ -4630,11 +4682,11 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2410.01349",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -4700,8 +4752,8 @@
     },
     {
       "name": "Browser-Agent-Q",
-      "arxiv_id": "2502.01391",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Web & GUI Agents",
       "desc": "Q-learning browser agent: offline-to-online RL for web task completion",
@@ -4710,11 +4762,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2502.01391",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -4740,20 +4792,21 @@
     },
     {
       "name": "CogAgent",
-      "arxiv_id": "2310.14508",
-      "venue": "ACL 2024",
+      "arxiv_id": "2312.08914",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2024,
       "category": "Web & GUI Agents",
       "desc": "Visual LLM for GUI agents: high-resolution cross-attention for screenshot understanding",
-      "code_url": "https://github.com/THUDM/CogVLM",
+      "code_url": "https://github.com/zai-org/CogAgent",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://arxiv.org/abs/2312.08914"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2310.14508",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2312.08914",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -4780,8 +4833,8 @@
     },
     {
       "name": "MMInA",
-      "arxiv_id": "2404.11474",
-      "venue": "ACL 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Web & GUI Agents",
       "desc": "Multi-hop multi-site navigation agent: cross-website task completion with memory",
@@ -4790,30 +4843,31 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2404.11474",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Mind2Web",
-      "arxiv_id": "2307.01271",
-      "venue": "NeurIPS 2023",
+      "arxiv_id": "2306.06070",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2023,
       "category": "Web & GUI Agents",
       "desc": "Benchmark for generalist web agents: 2350 tasks across 137 real websites with action traces",
       "code_url": "https://github.com/OSU-NLP-Group/Mind2Web",
       "sources": [
-        "seed"
+        "seed",
+        "https://arxiv.org/abs/2306.06070"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2307.01271",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2306.06070",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -4845,7 +4899,7 @@
       "year": 2024,
       "category": "Web & GUI Agents",
       "desc": "Foundation action model for generalist GUI agents: 13k screenshot-action pairs, cross-platform",
-      "code_url": "https://github.com/OSU-NLP-Group/OS-Atlas",
+      "code_url": "https://github.com/OS-Copilot/OS-Atlas",
       "sources": [
         "seed-expansion"
       ],
@@ -4900,40 +4954,42 @@
     },
     {
       "name": "OpenAgents",
-      "arxiv_id": "2402.07827",
-      "venue": "ACL 2024",
+      "arxiv_id": "2310.10634",
+      "venue": "arXiv 2023 (publication venue unverified)",
       "year": 2024,
       "category": "Web & GUI Agents",
       "desc": "Open-source language agent platform: data analysis, browser, and plugin agents",
       "code_url": "https://github.com/xlang-ai/openagents",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://arxiv.org/abs/2310.10634"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2402.07827",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2310.10634",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "ScreenSpot",
-      "arxiv_id": "2406.04178",
-      "venue": "NeurIPS 2024",
+      "arxiv_id": "2401.10935",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "Web & GUI Agents",
       "desc": "GUI grounding benchmark: natural language to screen coordinates across desktop/mobile/web",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2401.10935"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2406.04178",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2401.10935",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -5000,28 +5056,29 @@
     },
     {
       "name": "TARS",
-      "arxiv_id": "2501.14661",
-      "venue": "arXiv 2025",
+      "arxiv_id": "2501.12326",
+      "venue": "arXiv 2025 (publication venue unverified)",
       "year": 2025,
       "category": "Web & GUI Agents",
       "desc": "GUI agent with reflective action: self-correction after failed UI interactions",
       "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://arxiv.org/abs/2501.12326"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2501.14661",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2501.12326",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "UFO2",
-      "arxiv_id": "2404.03739",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Web & GUI Agents",
       "desc": "Microsoft's UI-focused agent: dual-agent (AppAgent + ActAgent) for Windows app automation",
@@ -5030,30 +5087,31 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2404.03739",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "VisualAgentBench",
-      "arxiv_id": "2501.15368",
-      "venue": "arXiv 2025",
+      "arxiv_id": "2408.06327",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2025,
       "category": "Web & GUI Agents",
       "desc": "Large-scale multimodal agent benchmark: 502 tasks across GUI, embodied, and visual reasoning",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2408.06327"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2501.15368",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2408.06327",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -5080,20 +5138,21 @@
     },
     {
       "name": "WebCanvas",
-      "arxiv_id": "2406.13373",
-      "venue": "NeurIPS 2024",
+      "arxiv_id": "2406.12373",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "Web & GUI Agents",
       "desc": "Online web agent evaluation with milestone-based graph reasoning, robust to webpage changes",
       "code_url": "https://github.com/iMeanAI/WebCanvas",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2406.12373"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2406.13373",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2406.12373",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -5120,8 +5179,8 @@
     },
     {
       "name": "WebGUI",
-      "arxiv_id": "2403.15991",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Web & GUI Agents",
       "desc": "Web GUI grounding: element selection from screenshot + accessibility tree",
@@ -5130,18 +5189,18 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2403.15991",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "WebOlympus",
-      "arxiv_id": "2411.14347",
-      "venue": "ACL 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Web & GUI Agents",
       "desc": "Open web agent framework with browser annotation and online evaluation loop",
@@ -5150,38 +5209,39 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2411.14347",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "WebRL",
-      "arxiv_id": "2411.00820",
-      "venue": "ICLR 2025",
+      "arxiv_id": "2411.02337",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2025,
       "category": "Web & GUI Agents",
       "desc": "Self-evolving web agent: trajectory self-improvement and dynamic web environment adaptation",
       "code_url": "https://github.com/THUDM/WebRL",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2411.02337"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2411.00820",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2411.02337",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "WebRL-2",
-      "arxiv_id": "2501.01391",
-      "venue": "ICLR 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Web & GUI Agents",
       "desc": "WebRL v2: online trajectory bootstrapping with reward model for web agents",
@@ -5190,30 +5250,31 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2501.01391",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "WebRL-Text",
-      "arxiv_id": "2411.00820",
-      "venue": "ICLR 2025",
+      "arxiv_id": "2411.02337",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2025,
       "category": "Web & GUI Agents",
       "desc": "WebRL: trajectory-based self-evolving web agent with iterative trajectory bootstrapping",
       "code_url": "https://github.com/THUDM/WebRL",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2411.02337"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2411.00820",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2411.02337",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -5240,8 +5301,8 @@
     },
     {
       "name": "WebVoyager-Multi",
-      "arxiv_id": "2406.05604",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "Web & GUI Agents",
       "desc": "Multi-tab web navigation agent: parallel browser tabs and cross-tab reasoning",
@@ -5250,18 +5311,18 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2406.05604",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "WebVoyager-Vision",
-      "arxiv_id": "2502.02391",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "Web & GUI Agents",
       "desc": "Pure-vision web agent: screenshot-only navigation without accessibility tree",
@@ -5270,70 +5331,73 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2502.02391",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "WorkArena",
-      "arxiv_id": "2403.07747",
-      "venue": "NeurIPS 2024",
+      "arxiv_id": "2403.07718",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "Web & GUI Agents",
       "desc": "Benchmark for web agents on enterprise CRM: 29 tasks across ServiceNow platform",
       "code_url": "https://github.com/ServiceNow/WorkArena",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://arxiv.org/abs/2403.07718"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2403.07747",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2403.07718",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Cosmos-Reason",
-      "arxiv_id": "2501.18653",
-      "venue": "NVIDIA 2025",
+      "arxiv_id": "2503.15558",
+      "venue": "arXiv 2025 (publication venue unverified)",
       "year": 2025,
       "category": "World Models & Simulation",
       "desc": "Physical AI reasoning models: spatial-temporal reasoning for embodied world understanding",
       "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://arxiv.org/abs/2503.15558"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2501.18653",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2503.15558",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "DIAMOND",
-      "arxiv_id": "2405.14096",
-      "venue": "NeurIPS 2024",
+      "arxiv_id": "2405.12399",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "World Models & Simulation",
       "desc": "Diffusion world model for reinforcement learning with pixel-level environment simulation",
       "code_url": "https://github.com/eloialonso/diamond",
       "sources": [
-        "seed"
+        "seed",
+        "https://arxiv.org/abs/2405.12399"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2405.14096",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2405.12399",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -5380,60 +5444,63 @@
     },
     {
       "name": "GameNGen",
-      "arxiv_id": "2501.14674",
-      "venue": "Google 2025",
+      "arxiv_id": "2408.14837",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2025,
       "category": "World Models & Simulation",
       "desc": "Diffusion model for game simulation: playable DOOM via neural game engine",
       "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://arxiv.org/abs/2408.14837"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2501.14674",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2408.14837",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "GenRM",
-      "arxiv_id": "2403.09009",
-      "venue": "NeurIPS 2024",
+      "arxiv_id": "2408.15240",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "World Models & Simulation",
       "desc": "Generative world models as reward models: simulate future to evaluate agent actions",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2408.15240"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2403.09009",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2408.15240",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Genie",
-      "arxiv_id": "2401.04524",
-      "venue": "DeepMind 2024",
+      "arxiv_id": "2402.15391",
+      "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
       "category": "World Models & Simulation",
       "desc": "Generative interactive environments: 11B model creating controllable games from internet video",
       "code_url": "",
       "sources": [
-        "seed"
+        "seed",
+        "https://arxiv.org/abs/2402.15391"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2401.04524",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2402.15391",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
@@ -5480,68 +5547,71 @@
     },
     {
       "name": "IRIS",
-      "arxiv_id": "2406.11922",
-      "venue": "NeurIPS 2024",
+      "arxiv_id": "2209.00588",
+      "venue": "arXiv 2022 (publication venue unverified)",
       "year": 2024,
       "category": "World Models & Simulation",
       "desc": "Autoregressive world model for RL: discrete token prediction for Atari game simulation",
       "code_url": "https://github.com/eloialonso/iris",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://arxiv.org/abs/2209.00588"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2406.11922",
-        "venue": "seed-verified",
+        "metadata": "official-arxiv-identity-checked",
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2209.00588",
+        "venue": "publication-venue-unverified",
         "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Oasis",
-      "arxiv_id": "2410.12781",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Project documentation",
       "year": 2024,
       "category": "World Models & Simulation",
-      "desc": "Interactive Minecraft world model: real-time frame prediction from player actions",
-      "code_url": "https://github.com/oasis-oasis/oasis",
+      "desc": "Decart demo of a world model that generates video frames in response to player input.",
+      "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "seed-expansion-3",
+        "https://oasis.decart.ai/introduction"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2410.12781",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "official-project-source-reviewed",
+        "checked_at": "2026-12-11",
+        "source_url": "https://oasis.decart.ai/introduction",
+        "venue": "project-documentation",
+        "technical_claims": "official-project-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "Sora",
       "arxiv_id": "",
-      "venue": "OpenAI 2024",
+      "venue": "Project documentation",
       "year": 2024,
       "category": "World Models & Simulation",
-      "desc": "Text-to-video diffusion model: 60s coherent video generation as implicit world simulator",
+      "desc": "OpenAI video generation model described in its 2024 technical report.",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "seed-expansion",
+        "https://openai.com/index/video-generation-models-as-world-simulators/"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "official-project-source-reviewed",
+        "checked_at": "2026-12-11",
+        "source_url": "https://openai.com/index/video-generation-models-as-world-simulators/",
+        "venue": "project-documentation",
+        "technical_claims": "official-project-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "UniSim2",
-      "arxiv_id": "2410.18972",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "World Models & Simulation",
       "desc": "Scaling up interactive world models: multi-environment simulation for agent training",
@@ -5550,18 +5620,18 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2410.18972",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "VideoWorldModel",
-      "arxiv_id": "2501.00885",
-      "venue": "arXiv 2025",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2025,
       "category": "World Models & Simulation",
       "desc": "Set-in-order: autoregressive video as world model for agent environment simulation",
@@ -5570,11 +5640,11 @@
         "seed-expansion"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2501.00885",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },
@@ -5600,8 +5670,8 @@
     },
     {
       "name": "WorldLab",
-      "arxiv_id": "2412.11895",
-      "venue": "arXiv 2024",
+      "arxiv_id": "",
+      "venue": "Unverified",
       "year": 2024,
       "category": "World Models & Simulation",
       "desc": "World Labs: 3D world generation from single image with interactive scene editing",
@@ -5610,11 +5680,11 @@
         "seed-expansion-3"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2412.11895",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "metadata": "source-review-needed",
+        "checked_at": "2026-12-11",
+        "source_url": "",
+        "venue": "unverified",
+        "technical_claims": "unverified-seed-description",
         "numerical_results": "not-audited"
       }
     },

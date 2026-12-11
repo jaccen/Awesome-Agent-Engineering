@@ -43,17 +43,19 @@
    "domain": "Customer Service",
    "project": "Decagon AI",
    "organization": "Decagon",
-   "desc": "Enterprise support agent: auto-resolves tickets, learns from every interaction, integrates with Zendesk",
+   "desc": "Customer support agents can handle email through Zendesk and Intercom and hand off to staff.",
    "status": "production",
-   "url": "https://decagon.ai/",
+   "url": "https://decagon.ai/product/integrations",
    "sources": [
-    "seed"
+    "seed",
+    "https://decagon.ai/product/integrations"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://decagon.ai/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-11",
+    "source_url": "https://decagon.ai/product/integrations",
+    "status": "first-party-source-checked"
+   },
+   "desc_cn": "客服智能体可通过 Zendesk 和 Intercom 处理邮件，并转交人工。"
   },
   {
    "domain": "Customer Service",
@@ -93,14 +95,15 @@
    "organization": "Salesforce",
    "desc": "AI-powered CRM: case routing, response generation, and predictive analytics across sales and service",
    "status": "production",
-   "url": "https://www.salesforce.com/ai/einstein/",
+   "url": "https://www.salesforce.com/einstein/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.salesforce.com/einstein/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.salesforce.com/ai/einstein/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-11",
+    "source_url": "https://www.salesforce.com/einstein/",
+    "status": "first-party-source-checked"
    }
   },
   {
@@ -171,17 +174,19 @@
    "domain": "Education",
    "project": "CheggMate AI",
    "organization": "Chegg",
-   "desc": "Study companion: 24/7 homework help, step-by-step explanations, and practice generation",
-   "status": "production",
-   "url": "https://www.chegg.com/cheggmate",
+   "desc": "Chegg announced a conversational study assistant in 2023 and planned limited early access.",
+   "status": "announced",
+   "url": "https://www.chegg.com/press/?pressId=aeab407b-279e-4673-a5c1-9c32ac55f19c",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://www.chegg.com/press/?pressId=aeab407b-279e-4673-a5c1-9c32ac55f19c"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.chegg.com/cheggmate",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-11",
+    "source_url": "https://www.chegg.com/press/?pressId=aeab407b-279e-4673-a5c1-9c32ac55f19c",
+    "status": "first-party-source-checked"
+   },
+   "desc_cn": "Chegg 于 2023 年公布一款对话式学习助手，并计划开放有限试用。"
   },
   {
    "domain": "Education",
@@ -265,19 +270,22 @@
   },
   {
    "domain": "Energy",
-   "project": "Google DeepMind Grid",
+   "project": "Google DeepMind data center cooling",
    "organization": "Google DeepMind/Google",
-   "desc": "Data center cooling agent: 40% energy reduction via ML-optimized HVAC control",
+   "desc": "DeepMind reported up to 40% lower cooling energy use in 2016 tests. A 2018 follow-up reported autonomous cooling control.",
    "status": "production",
-   "url": "https://deepmind.google/discover/blog/safety-first-ai-for-autonomous-data-centre-cooling-and-industrial-control/",
+   "url": "https://deepmind.google/blog/safety-first-ai-for-autonomous-data-centre-cooling-and-industrial-control/",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://deepmind.google/blog/safety-first-ai-for-autonomous-data-centre-cooling-and-industrial-control/",
+    "https://deepmind.google/blog/deepmind-ai-reduces-google-data-centre-cooling-bill-by-40/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://deepmind.google/discover/blog/safety-first-ai-for-autonomous-data-centre-cooling-and-industrial-control/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-11",
+    "source_url": "https://deepmind.google/blog/safety-first-ai-for-autonomous-data-centre-cooling-and-industrial-control/",
+    "status": "first-party-source-checked"
+   },
+   "desc_cn": "DeepMind 报告称，2016 年测试中制冷用能最多降低 40%。2018 年的后续报告介绍了自主制冷控制。"
   },
   {
    "domain": "Energy",
@@ -429,14 +437,15 @@
    "organization": "Morgan Stanley",
    "desc": "GPT-4-powered assistant for 16k+ wealth advisors: research retrieval and document Q&A",
    "status": "production",
-   "url": "https://www.morganstanley.com/press-releases/morgan-stanley-and-openai-announce-announcement",
+   "url": "https://www.morganstanley.com/press-releases/key-milestone-in-innovation-journey-with-openai",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://www.morganstanley.com/press-releases/key-milestone-in-innovation-journey-with-openai"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.morganstanley.com/press-releases/morgan-stanley-and-openai-announce-announcement",
-    "status": "seed-verified"
+    "checked_at": "2026-12-11",
+    "source_url": "https://www.morganstanley.com/press-releases/key-milestone-in-innovation-journey-with-openai",
+    "status": "first-party-source-checked"
    }
   },
   {
@@ -555,17 +564,19 @@
    "domain": "Government",
    "project": "UK GOV.UK Chat",
    "organization": "UK Government",
-   "desc": "Experimental AI assistant for gov.uk: navigates citizens through services and forms",
+   "desc": "Experimental AI feature in the GOV.UK app that answers questions using government content.",
    "status": "pilot",
-   "url": "https://www.gov.uk/government/news/new-ai-tool-to-help-people-find-information-on-govuk",
+   "url": "https://www.gov.uk/government/news/millions-to-get-faster-easier-access-to-government-support-with-new-ai-tool",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.gov.uk/government/news/millions-to-get-faster-easier-access-to-government-support-with-new-ai-tool"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.gov.uk/government/news/new-ai-tool-to-help-people-find-information-on-govuk",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-11",
+    "source_url": "https://www.gov.uk/government/news/millions-to-get-faster-easier-access-to-government-support-with-new-ai-tool",
+    "status": "first-party-source-checked"
+   },
+   "desc_cn": "GOV.UK 应用中的实验性 AI 功能，根据英国政府网站内容回答问题。"
   },
   {
    "domain": "Government",
@@ -813,15 +824,16 @@
    "organization": "Workday",
    "desc": "HR agent: resume screening, interview scheduling, employee Q&A, and workforce planning insights",
    "status": "production",
-   "url": "https://www.workday.com/en-us/products/ai-platform.html",
+   "url": "https://www.workday.com/en-us/artificial-intelligence.html",
    "sources": [
     "seed",
-    "https://www.langchain.com/blog/how-workday-built-an-enterprise-scale-ai-agent-platform-with-langgraph-and-langsmith"
+    "https://www.langchain.com/blog/how-workday-built-an-enterprise-scale-ai-agent-platform-with-langgraph-and-langsmith",
+    "https://www.workday.com/en-us/artificial-intelligence.html"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.workday.com/en-us/products/ai-platform.html",
-    "status": "seed-verified",
+    "checked_at": "2026-12-11",
+    "source_url": "https://www.workday.com/en-us/artificial-intelligence.html",
+    "status": "first-party-source-checked",
     "platform_update_checked_at": "2026-11-16",
     "platform_update_source_url": "https://www.langchain.com/blog/how-workday-built-an-enterprise-scale-ai-agent-platform-with-langgraph-and-langsmith"
    },
@@ -856,14 +868,15 @@
    "organization": "New Relic",
    "desc": "Observability + AI: natural language queries, anomaly detection, and root cause analysis",
    "status": "production",
-   "url": "https://newrelic.com/ai",
+   "url": "https://newrelic.com/platform/new-relic-ai",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://newrelic.com/platform/new-relic-ai"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://newrelic.com/ai",
-    "status": "seed-verified"
+    "checked_at": "2026-12-11",
+    "source_url": "https://newrelic.com/platform/new-relic-ai",
+    "status": "first-party-source-checked"
    }
   },
   {
@@ -920,14 +933,15 @@
    "organization": "Casetext/Thomson Reuters",
    "desc": "AI legal assistant: document review, deposition prep, and contract analysis powered by GPT-4",
    "status": "production",
-   "url": "https://casetext.com/co-counsel",
+   "url": "https://www.thomsonreuters.com/en-us/help/cocounsel/legal/get-started.html",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.thomsonreuters.com/en-us/help/cocounsel/legal/get-started.html"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://casetext.com/co-counsel",
-    "status": "seed-verified"
+    "checked_at": "2026-12-11",
+    "source_url": "https://www.thomsonreuters.com/en-us/help/cocounsel/legal/get-started.html",
+    "status": "first-party-source-checked"
    }
   },
   {
@@ -1078,17 +1092,19 @@
    "domain": "Logistics",
    "project": "Flexport AI",
    "organization": "Flexport",
-   "desc": "Freight forwarding agent: quote generation, customs documentation, and shipment tracking automation",
+   "desc": "Flexport announced agents for customs document checks and logistics operations in its 2026 Winter Release.",
    "status": "production",
-   "url": "https://www.flexport.com/ai/",
+   "url": "https://www.flexport.com/technology/product-release/winter-2026/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.flexport.com/technology/product-release/winter-2026/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.flexport.com/ai/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-11",
+    "source_url": "https://www.flexport.com/technology/product-release/winter-2026/",
+    "status": "first-party-source-checked"
+   },
+   "desc_cn": "Flexport 在 2026 年冬季发布中公布用于海关文件检查和物流操作的智能体。"
   },
   {
    "domain": "Logistics",
@@ -1208,14 +1224,15 @@
    "organization": "Schneider Electric",
    "desc": "Plant asset performance agent: predictive maintenance and energy optimization across 50k+ sites",
    "status": "production",
-   "url": "https://www.se.com/ecostruxure/",
+   "url": "https://www.se.com/ww/en/work/campaign/innovation/platform/",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://www.se.com/ww/en/work/campaign/innovation/platform/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.se.com/ecostruxure/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-11",
+    "source_url": "https://www.se.com/ww/en/work/campaign/innovation/platform/",
+    "status": "first-party-source-checked"
    }
   },
   {
@@ -1224,14 +1241,15 @@
    "organization": "Siemens/Microsoft",
    "desc": "Industrial AI assistant: PLC code generation, maintenance guidance, and fault diagnosis for factories",
    "status": "production",
-   "url": "https://www.siemens.com/en/products/automation/industrial-copilot",
+   "url": "https://press.siemens.com/global/en/pressrelease/siemens-industrial-copilot-expanded-adopted-thyssenkrupp",
    "sources": [
-    "seed"
+    "seed",
+    "https://press.siemens.com/global/en/pressrelease/siemens-industrial-copilot-expanded-adopted-thyssenkrupp"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.siemens.com/en/products/automation/industrial-copilot",
-    "status": "seed-verified"
+    "checked_at": "2026-12-11",
+    "source_url": "https://press.siemens.com/global/en/pressrelease/siemens-industrial-copilot-expanded-adopted-thyssenkrupp",
+    "status": "first-party-source-checked"
    }
   },
   {
@@ -1256,14 +1274,15 @@
    "organization": "Canva",
    "desc": "Creative AI agents: Magic Write, Magic Design, Magic Edit for 200M+ users",
    "status": "production",
-   "url": "https://www.canva.com/magic-studio/",
+   "url": "https://www.canva.com/newsroom/news/magic-studio/",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://www.canva.com/newsroom/news/magic-studio/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.canva.com/magic-studio/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-11",
+    "source_url": "https://www.canva.com/newsroom/news/magic-studio/",
+    "status": "first-party-source-checked"
    }
   },
   {
@@ -1398,17 +1417,19 @@
    "domain": "RPA & Automation",
    "project": "UiPath AI Center",
    "organization": "UiPath",
-   "desc": "RPA + AI: document understanding, intent analysis, and ML model orchestration in automation workflows",
+   "desc": "Automation Cloud service for deploying ML models and using them in Studio RPA workflows.",
    "status": "production",
-   "url": "https://www.uipath.com/platform/ai-center",
+   "url": "https://docs.uipath.com/ai-center/automation-cloud/latest/user-guide/about-ai-center",
    "sources": [
-    "seed"
+    "seed",
+    "https://docs.uipath.com/ai-center/automation-cloud/latest/user-guide/about-ai-center"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.uipath.com/platform/ai-center",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-11",
+    "source_url": "https://docs.uipath.com/ai-center/automation-cloud/latest/user-guide/about-ai-center",
+    "status": "first-party-source-checked"
+   },
+   "desc_cn": "在 Automation Cloud 中部署机器学习模型，并在 Studio RPA 工作流中调用。"
   },
   {
    "domain": "Real Estate",

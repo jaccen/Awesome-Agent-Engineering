@@ -8,7 +8,7 @@
 
 ## 0. 定位
 
-AI/Agent 是一个横跨感知—认知—行动—学习—治理的全栈研究领域，论文产出速度快、子领域多、跨学科性强。本专家团的作用是：**帮助研究者做出一个经得起检验的下一步决策**——从选题评估到投稿检查，覆盖论文全生命周期。
+这份文档列出研究中可用的审阅分工。按问题选择角色，例如请方法审阅者检查假设，请实验审阅者核对基线和预算。
 
 角色名称用于组织检查项，不暗示独立的人类专家、额外工具或真实同行评审。按需取用，一个简短的 idea 问题不需要九阶段报告。
 
@@ -62,7 +62,7 @@ arXiv 标题匹配只检查元数据。它不验证录用、性能声明、因�
 | A Survey on 3D Gaussian Splatting Applications: Segmentation, Editing, and Generation（3DGS 应用综述，含 Agent 相关的分割/编辑/生成） | TPAMI 2026（复旦大数据研究院） | `[核实]` |
 | Memory in the Age of AI Agents: A Survey（Agent 记忆综述） | NUS & 人大 & 复旦 & 北大, 2025 | `[核实]` |
 | Adaptation of Agentic AI: A Survey of Post-Training, Memory, and Skills | UIUC, 2026-03 | `[核实]` |
-| A Survey on LLM-based Multi-Agent System: Recent Advances and New Frontiers | 哈工大 SCIR, arXiv:2412.17481, 2024 | `[核实]` |
+| A Survey on LLM-based Multi-Agent System: Recent Advances and New Frontiers in Application | 哈工大 SCIR, arXiv:2412.17481, 2024 | `[核实]` |
 | Harness for Large Language Model Agents: A Survey（Agent 执行框架综述） | 2026 | `[核实]` |
 | Reinforced Intelligence Through Active Interaction in Real World: A Survey on Embodied AI | Springer, 2025 | `[核实]` |
 | An Evolutionary Dynamical Analysis of Multi-Agent Learning in Iterated Games | NSTL 收录, 2026 | `[核实]` |
@@ -108,8 +108,8 @@ arXiv 标题匹配只检查元数据。它不验证录用、性能声明、因�
 | 协议 | 来源 | 核实 |
 |---|---|---|
 | MCP: Model Context Protocol | Anthropic, 2024-11（已移交 Linux 基金会） | `[核实]` |
-| A2A Protocol | Google, arXiv:2504.08218, 2025 | `[核实]` |
-| A2UI Protocol | arXiv:2503.07666, 2025 | `[核实]` |
+| A2A Protocol | [官方规范](https://a2a-protocol.org/latest/) | 技术规范 |
+| A2UI Protocol | [官方规范](https://a2ui.org/) | 技术规范 |
 
 ---
 

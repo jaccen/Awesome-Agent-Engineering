@@ -1,17 +1,17 @@
 # Contributing to Awesome-Agent-Engineering
 
-Thank you for your interest in contributing! This repo is a living, auto-updated knowledge base for AI Agent research, industry applications, startup innovation, and enterprise deployment.
+Use this guide to add or correct agent research and engineering records. The scheduled scans produce candidate reports for review.
 
 ## How to Contribute
 
 ### 1. Add a Method / Framework / Case / Benchmark
 
-Every entry must be **verifiable** — we follow an evidence protocol (adapted from the R-protocol):
+Provide a source that supports the name and description of each entry.
 
 - **Self-stated name**: The method/project name must appear in the paper's own title or abstract, or in the project's official repo description. No fabricated names.
 - **Reachable source**: arXiv ID must resolve; GitHub URL must be live; benchmark must have a public leaderboard or paper.
 - **One entry, one identity**: No duplicates. If two projects share a name, disambiguate with a suffix.
-- **No marketing fluff**: Descriptions are technical and factual.
+- Describe the capability or result in terms the source supports. Attribute vendor estimates and state the conditions for any metric.
 
 ### 2. Verification Protocol (A1–A5)
 
@@ -30,7 +30,7 @@ Every entry must be **verifiable** — we follow an evidence protocol (adapted f
 - [ ] Industry or startup additions are also listed under their category in `docs/industries.md` or `docs/startups.md`
 - [ ] `python scripts/sync_carriers.py` refreshes the current counts in both READMEs and catalogs
 - [ ] `python scripts/validate_kb.py` passes for all six libraries and both catalogs
-- [ ] No AIGC watermark or AI-trace words in descriptions
+- [ ] The description identifies what the work does. Any quantitative claim gives its source and scope.
 - [ ] PR description states the source URL for each new entry
 
 ### 4. Auto-Update Pipeline
@@ -39,7 +39,7 @@ Daily arXiv scans and weekly industry trend scans run automatically. If you want
 
 ```bash
 python scripts/daily_arxiv_scan.py          # discover new Agent papers
-python scripts/weekly_industry_scan.py      # discover new frameworks/cases/startups
+python scripts/weekly_industry_scan.py      # find repositories and models for review
 python scripts/sync_carriers.py             # refresh current Markdown counts
 python scripts/validate_kb.py               # validate knowledge base integrity
 ```
@@ -52,7 +52,7 @@ python scripts/validate_kb.py               # validate knowledge base integrity
 
 ## Code of Conduct
 
-Be respectful, factual, and constructive. Disagreements about taxonomy or admission criteria should be discussed in issues, not in PR flame wars.
+Discuss changes to taxonomy or admission criteria in an issue and include examples.
 
 ## License
 

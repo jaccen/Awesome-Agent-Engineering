@@ -1,6 +1,6 @@
 # Awesome Agent Engineering
 
-从相关论文和方法出发，选评测基准、比较实现方案，再用产业案例判断落地条件。仓库收录研究、评测、工程和产业资料，并提供原始来源。
+这里整理 AI 智能体相关的论文、评测基准、工具和应用案例。下表是各目录的入口。
 
 [English](README.md) · 中文
 
@@ -13,8 +13,6 @@
 | [工程](#工程) | 哪些框架和组件能满足实现与部署需求？ | [框架与工具](#框架与工具) |
 | [产业与生态](#产业与生态) | 哪些场景已经落地？有哪些产品可参考？ | [行业案例](docs/industries.md) · [产品目录](docs/startups.md) |
 
-研究用于界定能力和基线，评测把问题转成可检验的任务，工程提供可在同一条件下比较的实现。产业案例补充解释评测结果时需要考虑的部署条件。
-
 ## 研究
 
 先用 [Agent 研究图谱](references/agent-research-areas.md) 定位代表工作，再到 [论文库](data/papers.json) 查原始来源和核验状态。[科研技能](#agent-research-pipeline) 提供文献检索流程和实验设计模板。
@@ -24,7 +22,7 @@
 <details>
 <summary>方法分类与研究资料</summary>
 
-**<!-- kb:methods -->309<!-- /kb --> 个已验证方法**，<!-- kb:methods-categories -->12<!-- /kb --> 个类别，覆盖 Agent 研究全栈：
+<!-- kb:methods -->309<!-- /kb --> 条方法与项目记录，分为 <!-- kb:methods-categories -->12<!-- /kb --> 类。
 
 | 类别 | 数量 | 代表方法 |
 |------|------|----------|
@@ -41,15 +39,7 @@
 | 安全对齐与评估 | <!-- kb:methods/Safety, Alignment & Evaluation -->20<!-- /kb --> | GAIA、AgentBench、ToolEmu、InjecAgent |
 | 框架与基础设施 | <!-- kb:methods/Agent Frameworks & Infrastructure -->20<!-- /kb --> | LangChain、LangGraph、AutoGen、Swarm、Smolagents, Pydantic AI, Strands Harness SDK, Paperclip |
 
-完整数据见 [`data/methods.json`](data/methods.json)。
-
-<details>
-<summary><b>研究图谱与科研专家团 →</b></summary>
-
-- **[`references/agent-research-areas.md`](references/agent-research-areas.md)** — AI/Agent 16 个核心研究领域（意图识别、记忆、规划、工具使用、世界模型、知识工程与本体等），含代表性论文与 venue 核实
-- **[`references/agent-research-expert-team.md`](references/agent-research-expert-team.md)** — AI/Agent 论文科研专家团：9 角色（R1-R9）覆盖选题评估、实验设计、写作、审稿、投稿检查；含已核实期刊论文与投稿速查表
-
-</details>
+[方法库](data/methods.json) · [研究图谱](references/agent-research-areas.md) · [科研审阅分工](references/agent-research-expert-team.md)
 
 </details>
 
@@ -57,38 +47,9 @@
 
 ### agent-research-pipeline
 
-<details>
-<summary>科研技能流程与资源</summary>
+[科研技能](skills/agent-research-pipeline/SKILL.md)包括选题、文献检索、实验设计和审稿自查。可直接使用[实验模板](skills/agent-research-pipeline/references/experiment-template.md)，或查看[写作案例](skills/agent-research-pipeline/references/top-paper-samples/)、[写作指南](skills/agent-research-pipeline/references/writing-style-guide.md)和[投稿入口](skills/agent-research-pipeline/references/venues.md)。投稿要求以当届官方通知为准。
 
-**位置：** [`skills/agent-research-pipeline/`](skills/agent-research-pipeline/)
-
-面向 AI/Agent 论文的一站式科研辅导，覆盖全生命周期 8 阶段：
-
-| 阶段 | 职责 |
-|---|---|
-| 1. 选题评估 | 五维评估 + 致命伤审计 + 可行性检查 |
-| 2. 论文骨架 | 思维模板七格 + 四点自洽检查 |
-| 3. 文献检索 | 多源检索（arXiv/Scholar/GitHub/HF）+ 知识库查询 + 引用核实 |
-| 4. 绘图制表 | 三核心图设计 + 工具选型 + 质量检查 |
-| 5. 实验设计 | 假设→实验矩阵→指标→基准→消融设计 |
-| 6. 数据分析 | 统计报告 + 可视化 + 归因分析 |
-| 7a. 润色 | 语法 + 术语 + 去AI味 + claim校准 |
-| 7b. 审稿自查 | 三身份交叉审查 + 33条拒稿规律 |
-| 8. 返修改稿 | 逐条回复策略 + Cover Letter + Marked Manuscript |
-
-**知识库挂接：** 查询 `data/methods.json`（<!-- kb:methods -->309<!-- /kb -->）、`data/frameworks.json`（<!-- kb:frameworks -->62<!-- /kb -->）、`data/benchmarks.json`（<!-- kb:benchmarks -->54<!-- /kb -->）、`data/papers.json`（<!-- kb:papers -->1603<!-- /kb --> 篇论文）及 `references/agent-research-areas.md`（16 领域），确保每个回答有据可查。
-
-**内置参考文件：**
-- [`references/writing-style-guide.md`](skills/agent-research-pipeline/references/writing-style-guide.md) — 顶刊写作风格指南（基于 6 篇高影响论文源码逐篇分析：Abstract 五句模板、引言三驱动、贡献声明三格式、四类论文模板速查）
-- [`references/top-paper-samples/`](skills/agent-research-pipeline/references/top-paper-samples/) — 6 篇典范论文 PDF + LaTeX 源码（Transformer/CoT/ReAct/Toolformer/3DGS/Generative Agents，均经 arXiv 官方核实）
-- [`paper-database.md`](skills/agent-research-pipeline/references/paper-database.md) — 16 子领域精选论文（含 7 个 GitHub 策展项目共收的 133 篇高影响力论文；NeurIPS 2026 EvoMemBench/LITMUS、ICLR 2026 LightMem、AAMAS 2026 μACP 等）
-- [`references/venues.md`](skills/agent-research-pipeline/references/venues.md) — 15 顶会 + 20 期刊，含 CCF 分级、页数、截稿、审稿偏好
-- [`references/experiment-template.md`](skills/agent-research-pipeline/references/experiment-template.md) — 可直接填充的实验模板（贡献-实验映射、消融设计、多种子统计、negative results、投稿前自检清单）
-- [`data/papers.json`](data/papers.json) — 机器可读论文库（<!-- kb:papers -->1603<!-- /kb --> 篇，标题、出处、核实状态和分类）
-
-**编辑器集成：** [`CLAUDE.md`](CLAUDE.md)（Claude Code/通用 AI 项目指令）与 [`.cursor/rules/agent-research.mdc`](.cursor/rules/agent-research.mdc)（Cursor 自动激活规则）已配置，在 VS Code/Cursor 中编辑论文相关文件时自动加载本技能指引。
-
-</details>
+[CLAUDE.md](CLAUDE.md)和 [Cursor 规则](.cursor/rules/agent-research.mdc)记录了各自的项目指令。
 
 ## 评测
 
@@ -158,7 +119,7 @@
 <details>
 <summary>按领域查看行业案例</summary>
 
-**<!-- kb:industries -->109<!-- /kb --> 个行业案例**，覆盖 <!-- kb:industries-domains -->17<!-- /kb --> 个领域，其中 <!-- kb:industries-production -->101<!-- /kb --> 个标记为生产部署。
+**<!-- kb:industries -->109<!-- /kb --> 个行业案例**，覆盖 <!-- kb:industries-domains -->17<!-- /kb --> 个领域，其中 <!-- kb:industries-production -->100<!-- /kb --> 个标记为生产部署。
 
 | 领域 | 数量 | 亮点 |
 |------|------|------|
@@ -178,7 +139,7 @@
 | 房地产 | <!-- kb:industries/Real Estate -->4<!-- /kb --> | Zillow AI、Redfin AI、Compass AI |
 | 媒体内容 | <!-- kb:industries/Media & Content -->5<!-- /kb --> | Adobe Firefly、Jasper AI、Synthesia、Canva |
 | 电信 | <!-- kb:industries/Telecommunications -->5<!-- /kb --> | 中国电信 TeleAgent、SK Telecom、BT、AT&T |
-| 能源 | <!-- kb:industries/Energy -->3<!-- /kb --> | Google DeepMind 电网（降耗40%）、壳牌、Enel |
+| 能源 | <!-- kb:industries/Energy -->3<!-- /kb --> | Google DeepMind 数据中心冷却、壳牌、Enel |
 
 完整数据见 [`data/industries.json`](data/industries.json)。
 
@@ -209,33 +170,11 @@
 
 ### 配套专著
 
-<details>
-<summary>配套专著与阅读入口</summary>
-
-本仓库以 git submodule 形式挂载了配套专著 **《AI 落地工程：从数据治理到超级智能体》**，路径为 [`deployment-book/`](deployment-book/)。
-
-它是知识库背后的方法论主轴——双卷 16 章（约 35 万字），覆盖 AI 落地全栈：
-
-```
-数据治理 → 知识工程 → 智能体工程 → FDE → 产业实战
-```
-
-- **上卷《数据与知识底座》（第 1–8 章）**：AI 落地鸿沟、数据治理成熟度、RAG 工程化、LLM Wiki、**本体驱动（第 7 章）**、GraphRAG 混合架构
-- **下卷《智能体与落地交付》（第 9–16 章）**：Agent 架构设计、多 Agent 协作、**超级智能体（第 11 章）**、FDE 方法论、部署与运营、政务/金融/制造实战
-
-专著的"知识工程"主线（本体 → RAG → GraphRAG）直接对应 [`references/agent-research-areas.md`](references/agent-research-areas.md) 研究图谱第 13 节（知识工程、本体与 RAG）。
+[《AI 落地工程：从数据治理到超级智能体》](https://jaccen.github.io/AI-deployment-engineering/)是独立维护的书稿，讨论数据治理、知识工程和智能体部署。本仓库通过 [`deployment-book/`](deployment-book/) 固定一个版本。
 
 ```bash
-# 克隆时一并拉取子模块
-git clone --recurse-submodules https://github.com/jaccen/Awesome-Agent-Engineering.git
-
-# 已克隆的仓库，单独拉取子模块
 git submodule update --init --recursive
 ```
-
-> 专著仓库独立维护于 [jaccen/AI-deployment-engineering](https://github.com/jaccen/AI-deployment-engineering)，在线阅读地址 [jaccen.github.io/AI-deployment-engineering](https://jaccen.github.io/AI-deployment-engineering/)。
-
-</details>
 
 ## 数据与维护
 
@@ -243,42 +182,28 @@ git submodule update --init --recursive
 
 ### 快速开始
 
-<details>
-<summary>本地安装与数据查询</summary>
-
 ```bash
 git clone https://github.com/jaccen/Awesome-Agent-Engineering.git
 cd Awesome-Agent-Engineering
-
-# 查看知识库
-python -c "
-import json
-data = json.load(open('data/methods.json'))
-for m in data['methods']:
-    if 'Web & GUI' in m['category']:
-        print(f\"  {m['name']} ({m['venue']}) — {m['desc'][:80]}\")
-"
-
-# 查看本周趋势
-cat reports/weekly-trending/latest.json | python -m json.tool
+python -c "import json; from pathlib import Path; data=json.loads(Path('data/methods.json').read_text(encoding='utf-8')); print(*[m['name'] for m in data['methods'] if m['category'] == 'Web & GUI Agents'], sep=chr(10))"
+python -m json.tool reports/weekly-trending/latest.json
+python scripts/validate_kb.py
 ```
-
-</details>
 
 ### 自动更新流水线
 
 <details>
 <summary>发现计划与校验命令</summary>
 
-本仓库永不过时。三套自动扫描保持持续更新：
+两个 GitHub Actions 工作流运行下列扫描。
 
 | 扫描 | 频率 | 数据源 | 输出 |
 |------|------|--------|------|
-| **arXiv 发现** | 每日（北京时间 06:00 / UTC 22:00） | 8 个 arXiv 查询族，覆盖 Agent 全景 | `reports/arxiv-daily/` |
+| **arXiv 发现** | 每日（北京时间 06:00 / UTC 22:00） | 8 组 arXiv 查询 | `reports/arxiv-daily/` |
 | **GitHub 趋势** | 每周一（UTC 06:00） | GitHub Search API，7 个 Agent 相关查询，star 门槛按查询分别为 >30、>50 或 >100 | `reports/weekly-trending/` |
 | **HuggingFace 趋势** | 每周一（UTC 06:00） | HF API，按周点赞排序的 Agent/VLA/RAG 模型 | `reports/weekly-trending/` |
 
-所有扫描通过 **GitHub Actions CI** 运行，自动提交报告。候选条目需审核后方可纳入知识库——不自动收录未经验证的条目。
+扫描结果写入报告目录。收录条目时再核对来源。
 
 ```bash
 # 手动运行扫描
@@ -300,21 +225,12 @@ python scripts/validate_kb.py               # 校验全部六个知识库
 
 ## 贡献
 
-欢迎贡献！详见 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
-
-**核心原则：** 每个条目必须可验证。我们遵循证据协议（A1–A5）——方法名必须是论文自述的，arXiv ID 必须可访问，GitHub 链接必须有效。不编造。
+新增或更正条目时请附原始来源。提交步骤见[贡献指南](CONTRIBUTING.md)。
 
 ## 许可证
 
-[Apache License 2.0](LICENSE) — 商业和非商业均可免费使用。
+[Apache-2.0](LICENSE) 适用于本项目以该许可证发布的材料。引用和随附的第三方材料按各自权利声明使用。登记信息见[数据产品登记说明](docs/data-registration.md#数据产品登记)。
 
 审核收录记录：[2026-10-30](docs/reviewed-updates-2026-10-30.md) | [2026-11-06](changelog/2026-11-06.md) | [2026-11-15](docs/reviewed-updates-2026-11-15.md) | [2026-12-06](docs/reviewed-updates-2026-12-06.md).
 
 相关项目 · [Awesome-Gaussian-Skills](https://github.com/jaccen/Awesome-Gaussian-Skills)
-
-<details>
-<summary>数据知识产权登记证书</summary>
-
-<img src="./%E8%AF%81%E4%B9%A6.png" alt="数据知识产权登记证书" width="360">
-
-</details>

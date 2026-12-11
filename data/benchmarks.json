@@ -273,16 +273,19 @@
       "name": "BigCodeBench",
       "domain": "Code Generation",
       "desc": "Function-level code generation with 1395 tasks using 723 libraries and tools",
-      "venue": "BigCode 2024",
-      "url": "https://github.com/bigcode-project/bigcode-benchmark",
+      "venue": "arXiv 2024",
+      "url": "https://github.com/bigcode-project/bigcodebench",
       "sources": [
-        "seed"
+        "seed",
+        "https://arxiv.org/abs/2406.15877",
+        "https://github.com/bigcode-project/bigcodebench"
       ],
       "evidence": {
-        "checked_at": "2026-10-28",
-        "source_url": "https://github.com/bigcode-project/bigcode-benchmark",
-        "status": "seed-verified"
-      }
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2406.15877",
+        "status": "official-source-identity-checked"
+      },
+      "arxiv_id": "2406.15877"
     },
     {
       "name": "CALVIN",
@@ -319,15 +322,18 @@
       "domain": "General AI Assistant",
       "desc": "466 real-world tasks requiring multi-step tool-use, web search, file handling",
       "venue": "ICLR 2024",
-      "url": "https://github.com/facebookresearch/gaia",
+      "url": "https://huggingface.co/datasets/gaia-benchmark/GAIA",
       "sources": [
-        "seed"
+        "seed",
+        "https://arxiv.org/abs/2311.12983",
+        "https://huggingface.co/datasets/gaia-benchmark/GAIA"
       ],
       "evidence": {
-        "checked_at": "2026-10-28",
-        "source_url": "https://github.com/facebookresearch/gaia",
-        "status": "seed-verified"
-      }
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2311.12983",
+        "status": "official-source-identity-checked"
+      },
+      "arxiv_id": "2311.12983"
     },
     {
       "name": "HarmBench",
@@ -423,16 +429,19 @@
       "name": "MLAgentBench",
       "domain": "ML Research Agent",
       "desc": "ML research task solving: from paper reproduction to hyperparameter tuning",
-      "venue": "ICLR 2024",
-      "url": "https://github.com/snap-research/mlagentbench",
+      "venue": "ICML 2024",
+      "url": "https://github.com/snap-stanford/MLAgentBench",
       "sources": [
-        "seed"
+        "seed",
+        "https://arxiv.org/abs/2310.03302",
+        "https://github.com/snap-stanford/MLAgentBench"
       ],
       "evidence": {
-        "checked_at": "2026-10-28",
-        "source_url": "https://github.com/snap-research/mlagentbench",
-        "status": "seed-verified"
-      }
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2310.03302",
+        "status": "official-source-identity-checked"
+      },
+      "arxiv_id": "2310.03302"
     },
     {
       "name": "MLE-Bench",
@@ -467,17 +476,20 @@
     {
       "name": "OSWorld",
       "domain": "Computer Agent",
-      "desc": "369 tasks across 9 real OS apps (Chrome, VSCode, Terminal); multi-step GUI interaction",
+      "desc": "369 tasks in the original release across web and desktop apps, OS file operations and cross-app workflows.",
       "venue": "NeurIPS 2024",
       "url": "https://github.com/xlang-ai/OSWorld",
       "sources": [
-        "seed"
+        "seed",
+        "https://arxiv.org/abs/2404.07972",
+        "https://github.com/xlang-ai/OSWorld"
       ],
       "evidence": {
-        "checked_at": "2026-10-28",
-        "source_url": "https://github.com/xlang-ai/OSWorld",
-        "status": "seed-verified"
-      }
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2404.07972",
+        "status": "official-source-identity-checked"
+      },
+      "arxiv_id": "2404.07972"
     },
     {
       "name": "RoboCasa",
@@ -573,46 +585,55 @@
       "name": "VLABench",
       "domain": "Embodied Agent",
       "desc": "100 language-conditioned manipulation tasks with procedural generation; VLA model eval",
-      "venue": "NeurIPS 2024",
-      "url": "https://github.com/Open-VLABench/VLABench",
+      "venue": "arXiv 2024",
+      "url": "https://github.com/OpenMOSS/VLABench",
       "sources": [
-        "seed"
+        "seed",
+        "https://arxiv.org/abs/2412.18194",
+        "https://github.com/OpenMOSS/VLABench"
       ],
       "evidence": {
-        "checked_at": "2026-10-28",
-        "source_url": "https://github.com/Open-VLABench/VLABench",
-        "status": "seed-verified"
-      }
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2412.18194",
+        "status": "official-source-identity-checked"
+      },
+      "arxiv_id": "2412.18194"
     },
     {
       "name": "VisualWebArena",
       "domain": "Web Agent",
-      "desc": "Multimodal extension of WebArena: 910 visual web tasks requiring image understanding",
+      "desc": "910 visually grounded tasks across self-hosted shopping, classifieds and forum sites.",
       "venue": "ACL 2024",
       "url": "https://github.com/web-arena-x/visualwebarena",
       "sources": [
-        "seed"
+        "seed",
+        "https://aclanthology.org/2024.acl-long.50/",
+        "https://github.com/web-arena-x/visualwebarena"
       ],
       "evidence": {
-        "checked_at": "2026-10-28",
-        "source_url": "https://github.com/web-arena-x/visualwebarena",
-        "status": "seed-verified"
-      }
+        "checked_at": "2026-12-11",
+        "source_url": "https://aclanthology.org/2024.acl-long.50/",
+        "status": "official-source-identity-checked"
+      },
+      "arxiv_id": "2401.13649"
     },
     {
       "name": "WebArena",
       "domain": "Web Agent",
-      "desc": "812 web tasks across 5 self-hosted websites; end-to-end success rate",
+      "desc": "812 tasks across self-hosted websites, with task-specific checks on answers or resulting state.",
       "venue": "ICLR 2024",
       "url": "https://github.com/web-arena-x/webarena",
       "sources": [
-        "seed"
+        "seed",
+        "https://arxiv.org/abs/2307.13854",
+        "https://github.com/web-arena-x/webarena"
       ],
       "evidence": {
-        "checked_at": "2026-10-28",
-        "source_url": "https://github.com/web-arena-x/webarena",
-        "status": "seed-verified"
-      }
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2307.13854",
+        "status": "official-source-identity-checked"
+      },
+      "arxiv_id": "2307.13854"
     },
     {
       "name": "WebShop",

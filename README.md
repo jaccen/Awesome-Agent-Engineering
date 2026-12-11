@@ -1,6 +1,6 @@
 # Awesome Agent Engineering
 
-Choose what to study, how to evaluate it, and what to build with. The knowledge base connects Agent papers, benchmarks, engineering tools, and deployment cases with their sources.
+A reference for AI agent research and engineering, with catalogs of papers, benchmarks, tools, and industry cases.
 
 English · [中文](README_CN.md)
 
@@ -13,8 +13,6 @@ English · [中文](README_CN.md)
 | [Engineering](#engineering) | Which components fit your execution and deployment needs? | [Frameworks and tools](#deployment--frameworks--infrastructure) |
 | [Industry and Ecosystem](#industry-and-ecosystem) | Which applications have been deployed, and what products are available? | [Deployment cases](docs/industries.md) · [Product catalog](docs/startups.md) |
 
-Research helps define the capability and baselines. Evaluation turns the question into a test. Engineering supplies the components you can compare under that test. Industry cases help identify deployment conditions to account for when interpreting the results.
-
 ## Research
 
 Use the [research map](references/agent-research-areas.md) to find representative work, then check sources and verification status in the [paper database](data/papers.json). The [research skill](#agent-research-pipeline) includes an experiment template and a literature workflow.
@@ -24,7 +22,7 @@ Use the [research map](references/agent-research-areas.md) to find representativ
 <details>
 <summary>Method categories and research resources</summary>
 
-**<!-- kb:methods -->309<!-- /kb --> verified methods** across <!-- kb:methods-categories -->12<!-- /kb --> categories, covering the full Agent research stack:
+<!-- kb:methods -->309<!-- /kb --> method and project records in <!-- kb:methods-categories -->12<!-- /kb --> categories.
 
 | Category | Count | Key Methods |
 |----------|-------|-------------|
@@ -41,20 +39,7 @@ Use the [research map](references/agent-research-areas.md) to find representativ
 | Safety, Alignment & Evaluation | <!-- kb:methods/Safety, Alignment & Evaluation -->20<!-- /kb --> | GAIA, AgentBench, ToolEmu, InjecAgent, Agent-SafetyBench |
 | Agent Frameworks & Infrastructure | <!-- kb:methods/Agent Frameworks & Infrastructure -->20<!-- /kb --> | LangChain, LangGraph, AutoGen, Swarm, Smolagents, A2A-Protocol |
 
-<details>
-<summary><b>Browse all <!-- kb:methods -->309<!-- /kb --> methods →</b></summary>
-
-See [`data/methods.json`](data/methods.json) for the full machine-readable database, or [`references/agent-research-areas.md`](references/agent-research-areas.md) for a browsable markdown table.
-
-</details>
-
-<details>
-<summary><b>Research map & expert team →</b></summary>
-
-- **[`references/agent-research-areas.md`](references/agent-research-areas.md)** — 16 core research areas of AI/Agent (intent recognition, memory, planning, tool use, world models, knowledge engineering & ontology, etc.) with representative papers and venue verification
-- **[`references/agent-research-expert-team.md`](references/agent-research-expert-team.md)** — Research expert team for AI/Agent papers: 9 roles (R1–R9) covering idea evaluation, experiment design, writing, review, and venue check; with verified journal papers and a journal/conference submission cheat sheet
-
-</details>
+[Method catalog](data/methods.json) · [Research map](references/agent-research-areas.md) · [Research review roles](references/agent-research-expert-team.md)
 
 </details>
 
@@ -62,38 +47,9 @@ See [`data/methods.json`](data/methods.json) for the full machine-readable datab
 
 ### agent-research-pipeline
 
-<details>
-<summary>Research skill workflow and resources</summary>
+The [research skill](skills/agent-research-pipeline/SKILL.md) covers study design, literature search, writing, and manuscript review. It includes an [experiment template](skills/agent-research-pipeline/references/experiment-template.md), [paper examples](skills/agent-research-pipeline/references/top-paper-samples/), a [writing guide](skills/agent-research-pipeline/references/writing-style-guide.md), and [venue references](skills/agent-research-pipeline/references/venues.md). Check the venue's current call for submission requirements.
 
-**Location:** [`skills/agent-research-pipeline/`](skills/agent-research-pipeline/)
-
-A one-stop research assistant for AI/Agent papers, covering the full 8-stage pipeline:
-
-| Stage | What it does |
-|---|---|
-| 1. Idea Evaluation | Five-dimension assessment + fatal-flaw audit + feasibility check |
-| 2. Skeleton | Seven-cell thinking template + four-point self-consistency check |
-| 3. Literature | Multi-source search (arXiv/Scholar/GitHub/HF) + knowledge-base query + citation verification |
-| 4. Figures & Tables | Three core figure design + tool selection + quality checklist |
-| 5. Experiments | Hypothesis → experiment matrix → metrics → benchmarks → ablation design |
-| 6. Data Analysis | Statistical reporting + visualization + causal attribution |
-| 7a. Polishing | Grammar + terminology + AI-tone removal + claim calibration |
-| 7b. Self-Review | Three-role cross-review (reviewer/researcher/expert) + 33 rejection patterns |
-| 8. Rebuttal | Per-comment response strategy + cover letter + marked manuscript |
-
-**Knowledge base integration:** queries `data/methods.json` (<!-- kb:methods -->309<!-- /kb -->), `data/frameworks.json` (<!-- kb:frameworks -->62<!-- /kb -->), `data/benchmarks.json` (<!-- kb:benchmarks -->54<!-- /kb -->), `data/papers.json` (<!-- kb:papers -->1603<!-- /kb --> papers), and `references/agent-research-areas.md` (16 areas) to ground every answer in verified data.
-
-**Bundled references:**
-- [`references/writing-style-guide.md`](skills/agent-research-pipeline/references/writing-style-guide.md) — Top-venue writing style guide (distilled from source-level analysis of 6 high-impact papers: abstract template, intro logic chains, contribution formats, type-specific templates)
-- [`references/top-paper-samples/`](skills/agent-research-pipeline/references/top-paper-samples/) — 6 exemplar papers (PDF + LaTeX source; Transformer/CoT/ReAct/Toolformer/3DGS/Generative Agents, all arXiv-verified)
-- [`paper-database.md`](skills/agent-research-pipeline/references/paper-database.md) — curated papers across 16 sub-areas (featured 133 co-cited by 7 GitHub curation lists; NeurIPS 2026 EvoMemBench/LITMUS, ICLR 2026 LightMem, AAMAS 2026 μACP, and more)
-- [`references/venues.md`](skills/agent-research-pipeline/references/venues.md) — 15 top conferences + 20 journals with CCF ranking, page limits, deadlines, and review preferences
-- [`references/experiment-template.md`](skills/agent-research-pipeline/references/experiment-template.md) — Fill-in experiment template (contribution-experiment mapping, ablation design, multi-seed statistics, negative results, pre-submission checklist)
-- [`data/papers.json`](data/papers.json) — Machine-readable paper database (<!-- kb:papers -->1603<!-- /kb --> papers with titles, venues, verification status, and categories)
-
-**Editor integration:** [`CLAUDE.md`](CLAUDE.md) (Claude Code / generic AI project instructions) and [`.cursor/rules/agent-research.mdc`](.cursor/rules/agent-research.mdc) (Cursor auto-activate rule) are configured to load this skill automatically when editing paper-related files in VS Code/Cursor.
-
-</details>
+Project instructions are available for [Claude Code](CLAUDE.md) and [Cursor](.cursor/rules/agent-research.mdc).
 
 ## Evaluation
 
@@ -164,7 +120,7 @@ Use [deployment cases](docs/industries.md) to look for comparable workflows and 
 <details>
 <summary>Industry cases by domain</summary>
 
-**<!-- kb:industries -->109<!-- /kb --> industry cases** across <!-- kb:industries-domains -->17<!-- /kb --> domains, including <!-- kb:industries-production -->101<!-- /kb --> marked as production.
+**<!-- kb:industries -->109<!-- /kb --> industry cases** across <!-- kb:industries-domains -->17<!-- /kb --> domains, including <!-- kb:industries-production -->100<!-- /kb --> marked as production.
 
 | Domain | Count | Highlights |
 |--------|-------|------------|
@@ -184,14 +140,7 @@ Use [deployment cases](docs/industries.md) to look for comparable workflows and 
 | Real Estate | <!-- kb:industries/Real Estate -->4<!-- /kb --> | Zillow AI, Redfin AI, Compass AI, JLL AI |
 | Media & Content | <!-- kb:industries/Media & Content -->5<!-- /kb --> | Adobe Firefly, Jasper AI, Synthesia, Canva Magic Studio |
 | Telecommunications | <!-- kb:industries/Telecommunications -->5<!-- /kb --> | 中国电信 TeleAgent, SK Telecom, BT, AT&T, Deutsche Telekom |
-| Energy | <!-- kb:industries/Energy -->3<!-- /kb --> | Google DeepMind Grid (40% energy reduction), Shell, Enel |
-
-<details>
-<summary><b>Browse all <!-- kb:industries -->109<!-- /kb --> industry cases →</b></summary>
-
-See [`data/industries.json`](data/industries.json) for the full database.
-
-</details>
+| Energy | <!-- kb:industries/Energy -->3<!-- /kb --> | Google DeepMind data center cooling, Shell, Enel |
 
 </details>
 
@@ -223,33 +172,11 @@ See [`data/startups.json`](data/startups.json) for funding details and descripti
 
 ### Companion Book
 
-<details>
-<summary>Companion book and reading links</summary>
-
-This repo also ships the companion book **《AI 落地工程：从数据治理到超级智能体》** (*AI Deployment Engineering: From Data Governance to Superintelligent Agents*) as a git submodule, mounted at [`deployment-book/`](deployment-book/).
-
-It is the methodology backbone behind the knowledge base — a two-volume, 16-chapter work (~350K Chinese characters) covering the full AI-landing stack:
-
-```
-Data Governance → Knowledge Engineering → Agent Engineering → FDE → Industry Practice
-```
-
-- **Volume I (Data & Knowledge Foundation, Ch.1–8)**: the AI adoption gap, data governance maturity, RAG engineering, LLM Wiki, **ontology-driven AI (Ch.7)**, GraphRAG hybrid architectures
-- **Volume II (Agents & Delivery, Ch.9–16)**: agent architecture, multi-agent collaboration, **superintelligent agents (Ch.11)**, FDE methodology, deployment & operations, government/finance/manufacturing playbooks
-
-The book's "Knowledge Engineering" arc (ontology → RAG → GraphRAG) directly informs the [`references/agent-research-areas.md`](references/agent-research-areas.md) research map's Section 13 (Knowledge Engineering, Ontology & RAG).
+[AI Deployment Engineering: From Data Governance to Superintelligent Agents](https://jaccen.github.io/AI-deployment-engineering/) is a separately maintained Chinese manuscript on data governance, knowledge engineering, and agent deployment. The [`deployment-book/`](deployment-book/) submodule pins a revision.
 
 ```bash
-# Clone with the submodule
-git clone --recurse-submodules https://github.com/jaccen/Awesome-Agent-Engineering.git
-
-# If already cloned, fetch the submodule
 git submodule update --init --recursive
 ```
-
-> The book repo is independently maintained at [jaccen/AI-deployment-engineering](https://github.com/jaccen/AI-deployment-engineering); online reading is at [jaccen.github.io/AI-deployment-engineering](https://jaccen.github.io/AI-deployment-engineering/).
-
-</details>
 
 ## Data and Maintenance
 
@@ -257,45 +184,28 @@ The six datasets contain <!-- kb:total -->2197<!-- /kb --> records in machine-re
 
 ### Quick Start
 
-<details>
-<summary>Local setup and sample queries</summary>
-
 ```bash
 git clone https://github.com/jaccen/Awesome-Agent-Engineering.git
 cd Awesome-Agent-Engineering
-
-# Explore the knowledge bases
-cat data/methods.json | python -m json.tool | head -50
-
-# Find all web/GUI agent methods
-python -c "
-import json
-data = json.load(open('data/methods.json'))
-for m in data['methods']:
-    if 'Web & GUI' in m['category']:
-        print(f\"  {m['name']} ({m['venue']}) — {m['desc'][:80]}\")
-"
-
-# Check what's trending this week
-cat reports/weekly-trending/latest.json | python -m json.tool
+python -c "import json; from pathlib import Path; data=json.loads(Path('data/methods.json').read_text(encoding='utf-8')); print(*[m['name'] for m in data['methods'] if m['category'] == 'Web & GUI Agents'], sep=chr(10))"
+python -m json.tool reports/weekly-trending/latest.json
+python scripts/validate_kb.py
 ```
-
-</details>
 
 ### Auto-Update Pipeline
 
 <details>
 <summary>Discovery schedule and validation commands</summary>
 
-Three scheduled scans surface candidates for review.
+Two GitHub Actions workflows run the scans below.
 
 | Scan | Frequency | Sources | Output |
 |------|-----------|---------|--------|
-| **arXiv Discovery** | Daily (UTC 22:00) | 8 arXiv query families covering the full Agent landscape | `reports/arxiv-daily/YYYY-MM-DD.md` |
+| **arXiv Discovery** | Daily (UTC 22:00) | 8 arXiv queries | `reports/arxiv-daily/YYYY-MM-DD.md` |
 | **GitHub Trending** | Weekly (Mon UTC 06:00) | GitHub Search API — 7 agent-related queries with thresholds of >30, >50, or >100 stars | `reports/weekly-trending/YYYY-MM-DD.md` |
 | **HuggingFace Trending** | Weekly (Mon UTC 06:00) | HF API — agent/tool-use/VLA/RAG models sorted by weekly likes | `reports/weekly-trending/YYYY-MM-DD.md` |
 
-All scans run via **GitHub Actions CI** and commit reports automatically. Candidates are flagged for review before admission to the knowledge base — no auto-admission without verification.
+The scans write candidate reports. Admission to the catalogs requires source review.
 
 ```bash
 # Run scans manually
@@ -331,9 +241,7 @@ Pinned integrations for scholar-mcp (discovery and citation tools), scihub-cli (
 
 ## Contributing
 
-We welcome contributions! See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the full guide.
-
-**Key principle:** Every entry must be verifiable. We follow an evidence protocol (A1–A5) — method names must be self-stated, arXiv IDs must resolve, GitHub URLs must be live. No fabrication.
+Include primary sources when adding or correcting entries. See the [contribution guide](CONTRIBUTING.md).
 
 ```bash
 # Validate your changes before submitting
@@ -342,15 +250,8 @@ python scripts/validate_kb.py
 
 ## License
 
-[Apache License 2.0](LICENSE) — free for commercial and non-commercial use.
+Project materials released under [Apache-2.0](LICENSE) follow that license. Referenced and bundled third-party materials carry their own terms. See the [data product registration note](docs/data-registration.md#data-product-registration) for the certificate.
 
 Reviewed additions: [2026-10-30](docs/reviewed-updates-2026-10-30.md) | [2026-11-06](changelog/2026-11-06.md) | [2026-11-15](docs/reviewed-updates-2026-11-15.md) | [2026-12-06](docs/reviewed-updates-2026-12-06.md).
 
 Related project · [Awesome-Gaussian-Skills](https://github.com/jaccen/Awesome-Gaussian-Skills)
-
-<details>
-<summary>Data intellectual property registration certificate</summary>
-
-<img src="./%E8%AF%81%E4%B9%A6.png" alt="Data intellectual property registration certificate" width="360">
-
-</details>
