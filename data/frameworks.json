@@ -1,7 +1,7 @@
 {
  "generated_at": "2026-10-28",
  "generator": "scripts/seed_kb.py",
- "count": 62,
+ "count": 67,
  "frameworks": [
   {
    "name": "Arthur Deckard",
@@ -48,21 +48,29 @@
    "stars": "258126",
    "active_since": "2025-",
    "sources": [
-    "https://github.com/NousResearch/hermes-agent/blob/main/README.md"
+    "https://github.com/NousResearch/hermes-agent/blob/main/README.md",
+    "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1"
    ],
    "evidence": {
     "checked_at": "2026-10-29",
     "source_url": "https://github.com/NousResearch/hermes-agent",
     "status": "official-repository-and-readme-reviewed",
-    "note": "Existing public project discovered in this run; not a new launch. Stars are a dated snapshot."
+    "note": "Existing public project discovered in this run; not a new launch. Stars are a dated snapshot.",
+    "release_checked_at": "2026-12-11",
+    "release_source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
+    "release_status": "official-release-page-verified"
    },
    "latest_verified_release": {
-    "version": "v0.23.1",
-    "published_at": "2026-11-10T01:42:15Z",
-    "release_notes_date": "2026-11-09",
-    "checked_at": "2026-11-12",
-    "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.1",
-    "note": "Raises plugin catalog response limit from 2 MiB to 16 MiB to restore live catalog loading."
+    "tag": "v1.0.1",
+    "published_at": "2026-12-11T00:41:13Z",
+    "discovered_at": "2026-12-11",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
+    "summary": "Stable patch for the CLI, desktop distribution, Docker and Hermes Cloud.",
+    "version": "v1.0.1",
+    "release_notes_date": "2026-12-10",
+    "checked_at": "2026-12-11",
+    "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
+    "note": "Stable patch for the CLI, desktop distribution, Docker and Hermes Cloud."
    }
   },
   {
@@ -152,7 +160,7 @@
   },
   {
    "name": "Braintrust",
-   "repo_url": "https://github.com/braintrustdata/braintrust-sdk",
+   "repo_url": "https://github.com/braintrustdata/braintrust-sdk-javascript",
    "license": "MIT",
    "language": "Python/JS",
    "desc": "Evaluation and prompt playground for LLM apps: scores, datasets, and experiments",
@@ -163,7 +171,7 @@
    ],
    "evidence": {
     "checked_at": "2026-10-28",
-    "source_url": "https://github.com/braintrustdata/braintrust-sdk",
+    "source_url": "https://github.com/braintrustdata/braintrust-sdk-javascript",
     "status": "seed-verified"
    }
   },
@@ -263,21 +271,22 @@
    "active_since": "2024-",
    "sources": [
     "seed",
-    "https://github.com/crewAIInc/crewAI/releases/tag/1.15.41"
+    "https://github.com/crewAIInc/crewAI/releases/tag/1.15.41",
+    "https://github.com/crewAIInc/crewAI/releases/tag/1.15.51"
    ],
    "evidence": {
-    "checked_at": "2026-11-16",
+    "checked_at": "2026-12-09",
     "source_url": "https://github.com/crewAIInc/crewAI",
     "status": "seed-verified",
-    "release_source_url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.41",
+    "release_source_url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.51",
     "release_status": "github-api-verified"
    },
    "latest_verified_release": {
-    "tag": "1.15.41",
-    "published_at": "2026-11-12T18:42:07Z",
-    "discovered_at": "2026-11-16",
-    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.41",
-    "summary": "Preserves earlier step outputs after human-feedback resume and allows explicitly approved private URL hosts."
+    "tag": "1.15.51",
+    "published_at": "2026-12-08T22:39:36Z",
+    "discovered_at": "2026-12-09",
+    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.51",
+    "summary": "Adds paginated read-only SQLite state history and fixes provider-qualified context windows, malformed user data handling and tool configuration compatibility."
    }
   },
   {
@@ -350,7 +359,7 @@
   },
   {
    "name": "Firecrawl",
-   "repo_url": "https://github.com/mendableai/firecrawl",
+   "repo_url": "https://github.com/firecrawl/firecrawl",
    "license": "AGPL-3.0",
    "language": "TS",
    "desc": "Web scraping for LLMs: crawl, scrape, and convert sites to LLM-ready markdown",
@@ -361,7 +370,7 @@
    ],
    "evidence": {
     "checked_at": "2026-10-28",
-    "source_url": "https://github.com/mendableai/firecrawl",
+    "source_url": "https://github.com/firecrawl/firecrawl",
     "status": "seed-verified"
    }
   },
@@ -435,7 +444,7 @@
   },
   {
    "name": "instructor",
-   "repo_url": "https://github.com/jxnl/instructor",
+   "repo_url": "https://github.com/567-labs/instructor",
    "license": "MIT",
    "language": "Python/TS",
    "desc": "Structured extraction from LLMs: Pydantic-based function calling with retries",
@@ -446,7 +455,7 @@
    ],
    "evidence": {
     "checked_at": "2026-10-28",
-    "source_url": "https://github.com/jxnl/instructor",
+    "source_url": "https://github.com/567-labs/instructor",
     "status": "seed-verified"
    }
   },
@@ -477,21 +486,33 @@
    "active_since": "2024-",
    "sources": [
     "seed",
-    "https://github.com/langchain-ai/langgraph/releases/tag/1.2.22"
+    "https://github.com/langchain-ai/langgraph/releases/tag/1.2.22",
+    "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1",
+    "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1"
    ],
    "evidence": {
     "checked_at": "2026-11-16",
     "source_url": "https://github.com/langchain-ai/langgraph",
     "status": "seed-verified",
-    "release_source_url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.22",
-    "release_status": "github-api-verified"
+    "release_source_url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1",
+    "release_status": "official-release-page-verified",
+    "release_checked_at": "2026-12-11"
    },
    "latest_verified_release": {
-    "tag": "1.2.22",
-    "published_at": "2026-11-14T01:43:55Z",
-    "discovered_at": "2026-11-16",
-    "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.22",
-    "summary": "Fixes child-graph streaming on its own thread and optimizes message and state processing."
+    "tag": "1.3.1",
+    "published_at": "2026-12-10T01:28:12Z",
+    "discovered_at": "2026-12-11",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1",
+    "summary": "Avoids redundant message copies and maintains a message ID index across supersteps."
+   },
+   "latest_verified_component_releases": {
+    "langgraph-cli": {
+     "tag": "cli==0.5.1",
+     "published_at": "2026-12-11T00:26:40Z",
+     "discovered_at": "2026-12-11",
+     "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1",
+     "summary": "The inmem extra now requires langgraph-api 0.20.1 or newer. Data-plane image commands honor the server type."
+    }
    }
   },
   {
@@ -530,7 +551,7 @@
   },
   {
    "name": "LibreChat",
-   "repo_url": "https://github.com/danny-avila/LibreChat",
+   "repo_url": "https://github.com/LibreChat-AI/LibreChat",
    "license": "MIT",
    "language": "Node/TS",
    "desc": "Enhanced ChatGPT clone: multi-provider, plugins, and agent presets",
@@ -541,7 +562,7 @@
    ],
    "evidence": {
     "checked_at": "2026-10-28",
-    "source_url": "https://github.com/danny-avila/LibreChat",
+    "source_url": "https://github.com/LibreChat-AI/LibreChat",
     "status": "seed-verified"
    }
   },
@@ -598,7 +619,7 @@
   },
   {
    "name": "LobeChat",
-   "repo_url": "https://github.com/lobehub/lobe-chat",
+   "repo_url": "https://github.com/lobehub/lobehub",
    "license": "MIT",
    "language": "TS",
    "desc": "Open-source AI chat framework: plugins, agents, and multi-modal support",
@@ -609,7 +630,7 @@
    ],
    "evidence": {
     "checked_at": "2026-10-28",
-    "source_url": "https://github.com/lobehub/lobe-chat",
+    "source_url": "https://github.com/lobehub/lobehub",
     "status": "seed-verified"
    }
   },
@@ -701,7 +722,7 @@
   },
   {
    "name": "NeMo Guardrails",
-   "repo_url": "https://github.com/NVIDIA/NeMo-Guardrails",
+   "repo_url": "https://github.com/NVIDIA-NeMo/Guardrails",
    "license": "Apache-2.0",
    "language": "Python",
    "desc": "NVIDIA's toolkit for LLM guardrails: programmable dialogue flow and safety rules",
@@ -712,7 +733,7 @@
    ],
    "evidence": {
     "checked_at": "2026-10-28",
-    "source_url": "https://github.com/NVIDIA/NeMo-Guardrails",
+    "source_url": "https://github.com/NVIDIA-NeMo/Guardrails",
     "status": "seed-verified"
    }
   },
@@ -735,7 +756,7 @@
   },
   {
    "name": "OpenHands",
-   "repo_url": "https://github.com/All-Hands-AI/OpenHands",
+   "repo_url": "https://github.com/OpenHands/OpenHands",
    "license": "MIT",
    "language": "Python",
    "desc": "Platform for autonomous coding agents with sandbox and multi-agent collaboration",
@@ -746,7 +767,7 @@
    ],
    "evidence": {
     "checked_at": "2026-10-28",
-    "source_url": "https://github.com/All-Hands-AI/OpenHands",
+    "source_url": "https://github.com/OpenHands/OpenHands",
     "status": "seed-verified"
    }
   },
@@ -998,13 +1019,24 @@
    "stars": "84.7k",
    "active_since": "2025-",
    "sources": [
-    "https://github.com/bytedance/deer-flow/blob/main/README.md"
+    "https://github.com/bytedance/deer-flow/blob/main/README.md",
+    "https://github.com/bytedance/deer-flow/releases/tag/v2.2.0"
    ],
    "evidence": {
     "checked_at": "2026-10-30",
     "source_url": "https://github.com/bytedance/deer-flow",
     "status": "official-repository-and-readme-reviewed",
-    "note": "Existing public project verified via official GitHub repository; stars are a dated snapshot."
+    "note": "Existing public project verified via official GitHub repository; stars are a dated snapshot.",
+    "release_checked_at": "2026-12-11",
+    "release_source_url": "https://github.com/bytedance/deer-flow/releases/tag/v2.2.0",
+    "release_status": "official-release-page-verified"
+   },
+   "latest_verified_release": {
+    "tag": "v2.2.0",
+    "published_at": "2026-11-04T12:56:57Z",
+    "discovered_at": "2026-12-11",
+    "url": "https://github.com/bytedance/deer-flow/releases/tag/v2.2.0",
+    "summary": "Adds scheduled workflows and supports running gateway subsystems across multiple instances."
    }
   },
   {
@@ -1088,13 +1120,160 @@
    "stars": "21553",
    "active_since": "2024-",
    "sources": [
-    "https://github.com/pydantic/pydantic-ai"
+    "https://github.com/pydantic/pydantic-ai",
+    "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0"
    ],
    "evidence": {
     "checked_at": "2026-12-06",
     "source_url": "https://github.com/pydantic/pydantic-ai",
     "status": "official-repository-reviewed",
-    "scope": "Project scope and license checked against the repository. Stars are a dated GitHub API snapshot."
+    "scope": "Project scope and license checked against the repository. Stars are a dated GitHub API snapshot.",
+    "release_checked_at": "2026-12-11",
+    "release_source_url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
+    "release_status": "official-release-page-verified"
+   },
+   "latest_verified_release": {
+    "tag": "v2.80.0",
+    "published_at": "2026-12-09T00:06:06Z",
+    "discovered_at": "2026-12-11",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
+    "summary": "Adds history-processing hooks and ships fixes for browser egress and tool data handling."
+   }
+  },
+  {
+   "name": "OpenAI Agents SDK (Python)",
+   "repo_url": "https://github.com/openai/openai-agents-python",
+   "license": "MIT",
+   "language": "Python",
+   "desc": "Agent run loop with tool calls, handoffs, tracing and approval handling.",
+   "active_since": "2025-",
+   "sources": [
+    "https://github.com/openai/openai-agents-python",
+    "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-11",
+    "source_url": "https://github.com/openai/openai-agents-python",
+    "status": "official-repository-and-readme-reviewed",
+    "release_checked_at": "2026-12-11",
+    "release_source_url": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
+    "release_status": "official-release-page-verified"
+   },
+   "latest_verified_release": {
+    "tag": "v0.27.0",
+    "published_at": "2026-12-09T18:22:19Z",
+    "discovered_at": "2026-12-11",
+    "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
+    "summary": "Adds call IDs to realtime tool events and tracing. Closes MCP connections in reverse order after a retry."
+   }
+  },
+  {
+   "name": "Microsoft Agent Framework",
+   "repo_url": "https://github.com/microsoft/agent-framework",
+   "license": "MIT",
+   "language": "Python / C#",
+   "desc": "Builds and runs agents and workflows with Python and .NET SDKs.",
+   "active_since": "2025-",
+   "sources": [
+    "https://github.com/microsoft/agent-framework",
+    "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-11",
+    "source_url": "https://github.com/microsoft/agent-framework",
+    "status": "official-repository-and-readme-reviewed",
+    "release_checked_at": "2026-12-11",
+    "release_source_url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0",
+    "release_status": "official-release-page-verified"
+   },
+   "latest_verified_release": {
+    "tag": "python-1.27.0",
+    "published_at": "2026-12-08T15:16:29Z",
+    "discovered_at": "2026-12-11",
+    "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0",
+    "summary": "Preserves MCP information-flow labels and rejects absolute file checkpoint identifiers.",
+    "component": "Python"
+   }
+  },
+  {
+   "name": "OpenClaw",
+   "repo_url": "https://github.com/openclaw/openclaw",
+   "license": "MIT",
+   "language": "TypeScript",
+   "desc": "Self-hosted personal assistant gateway for messaging channels and configured tools.",
+   "active_since": "2026-",
+   "sources": [
+    "https://github.com/openclaw/openclaw",
+    "https://github.com/openclaw/openclaw/releases/tag/v2026.12.8"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-11",
+    "source_url": "https://github.com/openclaw/openclaw",
+    "status": "official-repository-and-readme-reviewed",
+    "release_checked_at": "2026-12-11",
+    "release_source_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.8",
+    "release_status": "official-release-page-verified"
+   },
+   "latest_verified_release": {
+    "tag": "v2026.12.8",
+    "published_at": "2026-12-10T21:49:18Z",
+    "discovered_at": "2026-12-11",
+    "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.8",
+    "summary": "Gateway release with published package and tag-pinned release verification records."
+   }
+  },
+  {
+   "name": "OpenCode",
+   "repo_url": "https://github.com/anomalyco/opencode",
+   "license": "MIT",
+   "language": "TypeScript",
+   "desc": "Coding agent with terminal and desktop clients and support for multiple model providers.",
+   "active_since": "2025-",
+   "sources": [
+    "https://github.com/anomalyco/opencode",
+    "https://github.com/anomalyco/opencode/releases/tag/v2.5.1"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-11",
+    "source_url": "https://github.com/anomalyco/opencode",
+    "status": "official-repository-and-readme-reviewed",
+    "release_checked_at": "2026-12-11",
+    "release_source_url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1",
+    "release_status": "official-release-page-verified"
+   },
+   "latest_verified_release": {
+    "tag": "v2.5.1",
+    "published_at": "2026-12-09T20:39:51Z",
+    "discovered_at": "2026-12-11",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1",
+    "summary": "Keeps model and agent picker state in sync across clients and improves desktop tab updates."
+   }
+  },
+  {
+   "name": "AgentScope",
+   "repo_url": "https://github.com/agentscope-ai/agentscope",
+   "license": "Apache-2.0",
+   "language": "Python",
+   "desc": "Agent framework for tool use, multi-agent coordination and realtime model interfaces.",
+   "active_since": "2024-",
+   "sources": [
+    "https://github.com/agentscope-ai/agentscope",
+    "https://github.com/agentscope-ai/agentscope/releases/tag/v2.0.13"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-11",
+    "source_url": "https://github.com/agentscope-ai/agentscope",
+    "status": "official-repository-and-readme-reviewed",
+    "release_checked_at": "2026-12-11",
+    "release_source_url": "https://github.com/agentscope-ai/agentscope/releases/tag/v2.0.13",
+    "release_status": "official-release-page-verified"
+   },
+   "latest_verified_release": {
+    "tag": "v2.0.13",
+    "published_at": "2026-12-08T03:49:20Z",
+    "discovered_at": "2026-12-11",
+    "url": "https://github.com/agentscope-ai/agentscope/releases/tag/v2.0.13",
+    "summary": "Adds Qwen4-Max and Kimi-K3.1-Pro DashScope model cards and fixes retrieval document handling."
    }
   }
  ]

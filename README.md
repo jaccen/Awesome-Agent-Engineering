@@ -91,7 +91,7 @@ Identify the component that handles your requirement, such as orchestration, mem
 <details>
 <summary>Frameworks by layer</summary>
 
-**<!-- kb:frameworks -->62<!-- /kb --> frameworks and tools** for building, deploying, and monitoring Agent systems:
+**<!-- kb:frameworks -->67<!-- /kb --> frameworks and tools** for building, deploying, and monitoring Agent systems:
 
 | Layer | Frameworks |
 |-------|-----------|
@@ -182,7 +182,7 @@ git submodule update --init --recursive
 
 Browse the [reviewed updates](https://github.com/jaccen/Awesome-Agent-Engineering/releases). On GitHub, select **Watch → Custom → Releases** to receive release notifications. Star the repository to save it for your next evaluation.
 
-The six datasets contain <!-- kb:total -->2352<!-- /kb --> records in machine-readable JSON. Records can overlap across datasets. Scheduled scans surface candidates for source review. See the [December 11 update](docs/reviewed-updates-2026-12-11.md), [accuracy audit](docs/accuracy-audit-2026-12-11.md) and [change history](changelog/).
+The six datasets contain <!-- kb:total -->2357<!-- /kb --> records in machine-readable JSON. Records can overlap across datasets. Scheduled scans surface candidates for source review. See the [December 11 update](docs/reviewed-updates-2026-12-11.md), [accuracy audit](docs/accuracy-audit-2026-12-11.md) and [change history](changelog/).
 
 ### Quick Start
 

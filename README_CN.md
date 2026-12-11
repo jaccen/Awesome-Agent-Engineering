@@ -93,7 +93,7 @@
 <details>
 <summary>按层查看框架与工具</summary>
 
-**<!-- kb:frameworks -->62<!-- /kb --> 个框架与工具**，按工程层级查看。
+**<!-- kb:frameworks -->67<!-- /kb --> 个框架与工具**，按工程层级查看。
 
 | 层级 | 框架 |
 |------|------|
@@ -181,7 +181,7 @@ git submodule update --init --recursive
 
 在 [GitHub Releases](https://github.com/jaccen/Awesome-Agent-Engineering/releases) 查看核验更新。选择 **Watch → Custom → Releases** 订阅发布通知。点 Star 可以把仓库留到下次做评测时使用。
 
-六个知识库共有 <!-- kb:total -->2352<!-- /kb --> 条机器可读 JSON 记录，部分条目出现在多个库。定期扫描用于发现候选条目，由维护者核对来源后收录。可查阅 [12 月 11 日更新](docs/reviewed-updates-2026-12-11.md)、[准确性核查记录](docs/accuracy-audit-2026-12-11.md)和[更新日志](changelog/)。
+六个知识库共有 <!-- kb:total -->2357<!-- /kb --> 条机器可读 JSON 记录，部分条目出现在多个库。定期扫描用于发现候选条目，由维护者核对来源后收录。可查阅 [12 月 11 日更新](docs/reviewed-updates-2026-12-11.md)、[准确性核查记录](docs/accuracy-audit-2026-12-11.md)和[更新日志](changelog/)。
 
 ### 快速开始
 
