@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-11",
+  "trigger_date": "2026-12-10",
+  "status": "partial-review",
+  "global_success_watermark": null,
+  "arxiv_queries_complete": true,
+  "validation": "passed-2197",
+  "pending_scope": "historical and per-section review",
+  "candidates": 345,
+  "arxiv_discovery_retrieved_at": "2026-12-11T02:45:56.592955+00:00",
+  "followup_check": {
+    "triggered_at": "2026-12-11T02:48:00.298Z",
+    "result": "recent scan reused; CrewAI release unchanged; validation passed",
+    "reused_scan_retrieved_at": "2026-12-11T02:45:56.592955+00:00"
+  }
+}
