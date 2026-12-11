@@ -469,7 +469,7 @@ SEED_BENCHMARKS = [
     ("WebArena", "Web Agent", "812 web tasks across 5 self-hosted websites; end-to-end success rate", "ICLR 2024", "https://github.com/web-arena-x/webarena"),
     ("OSWorld", "Computer Agent", "369 tasks across 9 real OS apps (Chrome, VSCode, Terminal); multi-step GUI interaction", "NeurIPS 2024", "https://github.com/xlang-ai/OSWorld"),
     ("WebShop", "Web Agent", "11878 web shopping tasks; instruction-following and search-based decision making", "NeurIPS 2022", "https://github.com/princeton-nlp/WebShop"),
-    ("VisualWebArena", "Web Agent", "Multimodal extension of WebArena: 910 visual web tasks requiring image understanding", "ICML 2024", "https://github.com/web-arena-x/visualwebarena"),
+    ("VisualWebArena", "Web Agent", "Multimodal extension of WebArena: 910 visual web tasks requiring image understanding", "ACL 2024", "https://github.com/web-arena-x/visualwebarena"),
 
     ("MINT-Bench", "General Agent", "Multi-turn interaction with tools: evaluates tool-use, multi-step reasoning, and self-improvement", "ICLR 2024", "https://github.com/xingyaoww/mint-bench"),
     ("ToolBench", "Tool Use", "16000+ real API calls with DFS-based multi-tool instruction; pass_rate and win_rate", "ICLR 2024", "https://github.com/OpenBMB/ToolBench"),

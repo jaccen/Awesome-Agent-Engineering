@@ -588,7 +588,7 @@
       "name": "VisualWebArena",
       "domain": "Web Agent",
       "desc": "Multimodal extension of WebArena: 910 visual web tasks requiring image understanding",
-      "venue": "ICML 2024",
+      "venue": "ACL 2024",
       "url": "https://github.com/web-arena-x/visualwebarena",
       "sources": [
         "seed"

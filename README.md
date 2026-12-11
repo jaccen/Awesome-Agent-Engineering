@@ -3,9 +3,11 @@
 
 # Awesome Agent Engineering
 
-### The AI Agent Knowledge Hub — <!-- kb:total -->2197<!-- /kb --> Entries, Daily Paper Discovery and Weekly Project Scans
+### Benchmarks, papers, and tools for AI agent research and engineering
 
-**From research papers to production deployment. From startup ideas to industry playbooks. A curated Agent knowledge base with scheduled discovery.**
+**[Choose a GUI agent benchmark](docs/gui-agent-benchmarks.md)** · [Browse the research map](references/agent-research-areas.md) · [Use the research skill](#agent-research-pipeline)
+
+Compare WebArena, VisualWebArena, and OSWorld by task, scoring method, and setup.
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Methods](https://img.shields.io/badge/Methods-309-9cf.svg)](data/methods.json) <!-- kb-badge:methods -->
@@ -147,6 +149,10 @@ python scripts/validate_kb.py               # validate all six knowledge bases
 ```
 
 ## Quick Start
+
+Open the [GUI agent benchmark guide](docs/gui-agent-benchmarks.md) and try the worked example. For a browser assistant that finds a listing from a reference photo, start with VisualWebArena. If the workflow also involves local files and desktop apps, add an OSWorld evaluation.
+
+To query the data locally, use the commands below.
 
 ```bash
 git clone https://github.com/jaccen/Awesome-Agent-Engineering.git

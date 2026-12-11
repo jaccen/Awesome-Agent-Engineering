@@ -3,9 +3,11 @@
 
 # Awesome Agent Engineering
 
-### AI Agent 知识中枢 — <!-- kb:total -->2197<!-- /kb --> 条目，每日扫描论文，每周发现项目
+### 面向 AI Agent 研究与工程的评测基准、论文和工具
 
-**从研究论文到生产部署，从创业项目到行业落地。一个仓库，整个 Agent 生态，每日自动刷新。**
+**[GUI Agent 评测选型](docs/gui-agent-benchmarks-cn.md)** · [查看研究图谱](references/agent-research-areas.md) · [使用科研技能](#agent-research-pipeline)
+
+对照 WebArena、VisualWebArena 和 OSWorld 的任务、评分方式与运行条件。
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![方法数](https://img.shields.io/badge/方法-309-9cf.svg)](data/methods.json) <!-- kb-badge:methods -->
@@ -129,6 +131,10 @@ python scripts/validate_kb.py               # 校验全部六个知识库
 ```
 
 ## 快速开始
+
+打开 [GUI Agent 评测选型](docs/gui-agent-benchmarks-cn.md)，先看选型例子。如果浏览器助手需要按参考图找商品，先看 VisualWebArena。如果流程还要操作本地文件和桌面应用，再加 OSWorld 来检验这段能力。
+
+也可以在本地查询知识库。
 
 ```bash
 git clone https://github.com/jaccen/Awesome-Agent-Engineering.git
