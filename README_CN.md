@@ -2,14 +2,14 @@
 
 这里整理 AI 智能体相关的论文、评测基准、工具和应用案例。下表是各目录的入口。
 
-[English](README.md) · 中文
+[English](README.md) · 中文 · [核验更新](https://github.com/jaccen/Awesome-Agent-Engineering/releases)
 
 ## 总览
 
 | 模块 | 可以解决什么问题 | 从这里开始 |
 | --- | --- | --- |
 | [研究](#研究) | 有哪些相关论文、代表方法和可对照的基线？ | [Agent 研究图谱](references/agent-research-areas.md) |
-| [评测](#评测) | 哪个 benchmark 能测到我关心的能力？ | [GUI Agent 评测选型](docs/gui-agent-benchmarks-cn.md) |
+| [评测](#评测) | 哪个 benchmark 能测到我关心的能力？ | [GUI Agent 评测选型与模板](docs/gui-agent-benchmarks-cn.md) |
 | [工程](#工程) | 哪些框架和组件能满足实现与部署需求？ | [框架与工具](#框架与工具) |
 | [产业与生态](#产业与生态) | 哪些场景已经落地？有哪些产品可参考？ | [行业案例](docs/industries.md) · [产品目录](docs/startups.md) |
 
@@ -55,7 +55,7 @@
 
 先明确要验证的能力，再核对任务和成功条件。普通网页工作流优先看 **WebArena**，依赖网页视觉线索的任务看 **VisualWebArena**，涉及桌面和跨应用操作的任务看 **OSWorld**。
 
-[查看三套基准的对比与选型例子](docs/gui-agent-benchmarks-cn.md) · [浏览完整评测库](data/benchmarks.json)
+[对比 WebArena、VisualWebArena 和 OSWorld](docs/gui-agent-benchmarks-cn.md) · [复制评测模板](docs/gui-agent-eval-template.md) · [复现 MiniWoB++ 跑测](docs/gui-agent-benchmarks-cn.md#跑一次可复现的浏览器评测) · [浏览完整评测库](data/benchmarks.json)
 
 ### 评测基准
 
@@ -93,7 +93,7 @@
 <details>
 <summary>按层查看框架与工具</summary>
 
-**<!-- kb:frameworks -->67<!-- /kb --> 个框架与工具**，按工程层级查看。
+**<!-- kb:frameworks -->62<!-- /kb --> 个框架与工具**，按工程层级查看。
 
 | 层级 | 框架 |
 |------|------|
@@ -179,7 +179,9 @@ git submodule update --init --recursive
 
 ## 数据与维护
 
-六个知识库共有 <!-- kb:total -->2357<!-- /kb --> 条机器可读 JSON 记录，部分条目出现在多个库。定期扫描用于发现候选条目，由维护者核对来源后收录。可查阅 [12 月 11 日更新](docs/reviewed-updates-2026-12-11.md)、[准确性核查记录](docs/accuracy-audit-2026-12-11.md)和[更新日志](changelog/)。
+在 [GitHub Releases](https://github.com/jaccen/Awesome-Agent-Engineering/releases) 查看核验更新。选择 **Watch → Custom → Releases** 订阅发布通知。点 Star 可以把仓库留到下次做评测时使用。
+
+六个知识库共有 <!-- kb:total -->2352<!-- /kb --> 条机器可读 JSON 记录，部分条目出现在多个库。定期扫描用于发现候选条目，由维护者核对来源后收录。可查阅 [12 月 11 日更新](docs/reviewed-updates-2026-12-11.md)、[准确性核查记录](docs/accuracy-audit-2026-12-11.md)和[更新日志](changelog/)。
 
 ### 快速开始
 

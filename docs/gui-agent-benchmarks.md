@@ -1,6 +1,6 @@
-# Choosing a GUI agent benchmark
+# GUI agent benchmarks compared (WebArena, VisualWebArena, and OSWorld)
 
-[中文](gui-agent-benchmarks-cn.md) · [All benchmarks](../data/benchmarks.json)
+[中文](gui-agent-benchmarks-cn.md) · [Evaluation template](gui-agent-eval-template.md) · [Reproduce a small run](#reproduce-a-small-browser-evaluation) · [All benchmarks](../data/benchmarks.json)
 
 **Start with the surface where the task must succeed.** Use WebArena for completing browser workflows, VisualWebArena when the browser task depends on visual evidence, and OSWorld when the result requires operating the desktop or local apps.
 
@@ -23,3 +23,21 @@ A browser assistant needs to find a marketplace listing matching a reference pho
 To test whether screenshots help, compare accessibility tree only with accessibility tree plus screenshots **on the same VisualWebArena task IDs**. Keep the model, action space, prompt policy, step limit, evaluator and reset procedure fixed. Report successes out of the same set, task-level changes, and time or token cost if relevant. That comparison can isolate the added observation under your setup. A comparison across suites also changes the task mix.
 
 Before a full run, pick a few tasks with known expected outcomes. Confirm that a completed task passes, an intentional failure fails, and a reset removes the previous run's state. Record the benchmark revision, task IDs, observation and action modes, and runtime budget with the results.
+
+## Reproduce a small browser evaluation
+
+Use the [reusable evaluation template](gui-agent-eval-template.md) to record the task IDs, environment revision, budget, scorer, and failure traces for your own run.
+
+We exercised six official [MiniWoB++](https://miniwob.farama.org/) tasks on a local server with a task-specific Playwright DOM/CSS control. All **6/6 positive cases** returned raw reward +1. The **2/2 negative controls** returned −1. In `click-button-sequence` at seed 42, the sequence `TWO → ONE` failed even though it visited the same controls as `ONE → TWO`. In `enter-text` at seed 29, appending one extra character caused the scorer to reject the submission. These episodes test the browser-to-scorer workflow. Model capability, screenshot understanding, and cross-application operation require separate experiments. [Run script](../scripts/run_miniwob_smoke.py) · [Full results and action traces](../reports/evals/miniwob-smoke-2026-12-11.json)
+
+From this repository's root, with Python and Git installed, run one command per line. The upstream task pages are pinned. The script serves them on localhost and records the browser version. The published run used Chrome 158.0.8127.108 with Playwright 1.62.0 and a limit of eight actions per episode. To use installed Chrome, append `--channel chrome` to the final command.
+
+```bash
+git clone https://github.com/Farama-Foundation/MiniWoB-plusplus.git miniwob-source
+git -C miniwob-source checkout 63ef788082fc5f51bd8f134ff8135831f6621457
+python -m pip install playwright==1.62.0
+python -m playwright install chromium
+python scripts/run_miniwob_smoke.py --suite-root miniwob-source --output miniwob-results.json
+```
+
+Positive cases have task-specific drivers, and the two negative variants reuse the same task and seed as their positive counterparts. Compare raw rewards when replaying. Timed rewards and elapsed milliseconds can vary by machine.

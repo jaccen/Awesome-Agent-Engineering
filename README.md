@@ -2,14 +2,14 @@
 
 A reference for AI agent research and engineering, with catalogs of papers, benchmarks, tools, and industry cases.
 
-English · [中文](README_CN.md)
+English · [中文](README_CN.md) · [Releases](https://github.com/jaccen/Awesome-Agent-Engineering/releases)
 
 ## Overview
 
 | Area | What you can decide | Start here |
 | --- | --- | --- |
 | [Research](#research) | Which papers, methods, and baselines belong in your study? | [Agent research map](references/agent-research-areas.md) |
-| [Evaluation](#evaluation) | Which benchmark measures the capability you need to test? | [GUI agent benchmark guide](docs/gui-agent-benchmarks.md) |
+| [Evaluation](#evaluation) | Which benchmark measures the capability you need to test? | [GUI agent benchmarks and run template](docs/gui-agent-benchmarks.md) |
 | [Engineering](#engineering) | Which components fit your execution and deployment needs? | [Frameworks and tools](#deployment--frameworks--infrastructure) |
 | [Industry and Ecosystem](#industry-and-ecosystem) | Which applications have been deployed, and what products are available? | [Deployment cases](docs/industries.md) · [Product catalog](docs/startups.md) |
 
@@ -55,7 +55,7 @@ Project instructions are available for [Claude Code](CLAUDE.md) and [Cursor](.cu
 
 Choose a benchmark whose tasks and success criteria match your claim. For browser workflows start with **WebArena**. For browser tasks that depend on visual evidence, look at **VisualWebArena**. For desktop and cross-application workflows, look at **OSWorld**.
 
-[Compare the three benchmarks and read the worked example](docs/gui-agent-benchmarks.md) · [Browse all benchmarks](data/benchmarks.json)
+[Compare WebArena, VisualWebArena, and OSWorld](docs/gui-agent-benchmarks.md) · [Copy the evaluation template](docs/gui-agent-eval-template.md) · [Reproduce the MiniWoB++ run](docs/gui-agent-benchmarks.md#reproduce-a-small-browser-evaluation) · [Browse all benchmarks](data/benchmarks.json)
 
 ### Benchmarks — Evaluation
 
@@ -91,7 +91,7 @@ Identify the component that handles your requirement, such as orchestration, mem
 <details>
 <summary>Frameworks by layer</summary>
 
-**<!-- kb:frameworks -->67<!-- /kb --> frameworks and tools** for building, deploying, and monitoring Agent systems:
+**<!-- kb:frameworks -->62<!-- /kb --> frameworks and tools** for building, deploying, and monitoring Agent systems:
 
 | Layer | Frameworks |
 |-------|-----------|
@@ -180,7 +180,9 @@ git submodule update --init --recursive
 
 ## Data and Maintenance
 
-The six datasets contain <!-- kb:total -->2357<!-- /kb --> records in machine-readable JSON. Records can overlap across datasets. Scheduled scans surface candidates for source review. See the [December 11 update](docs/reviewed-updates-2026-12-11.md), [accuracy audit](docs/accuracy-audit-2026-12-11.md) and [change history](changelog/).
+Browse the [reviewed updates](https://github.com/jaccen/Awesome-Agent-Engineering/releases). On GitHub, select **Watch → Custom → Releases** to receive release notifications. Star the repository to save it for your next evaluation.
+
+The six datasets contain <!-- kb:total -->2352<!-- /kb --> records in machine-readable JSON. Records can overlap across datasets. Scheduled scans surface candidates for source review. See the [December 11 update](docs/reviewed-updates-2026-12-11.md), [accuracy audit](docs/accuracy-audit-2026-12-11.md) and [change history](changelog/).
 
 ### Quick Start
 

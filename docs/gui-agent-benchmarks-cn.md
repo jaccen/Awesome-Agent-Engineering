@@ -1,6 +1,6 @@
-# GUI Agent 评测怎么选
+# WebArena、VisualWebArena、OSWorld 怎么选？GUI Agent 评测指南
 
-[English](gui-agent-benchmarks.md) · [完整评测基准库](../data/benchmarks.json)
+[English](gui-agent-benchmarks.md) · [复制评测模板](gui-agent-eval-template.md) · [复现一次跑测](#跑一次可复现的浏览器评测) · [完整评测基准库](../data/benchmarks.json)
 
 **先看任务要在哪里完成、凭什么判断成功。** 普通浏览器工作流用 WebArena，任务需要看图辨认网页目标时用 VisualWebArena，任务涉及本地文件、桌面应用或跨应用操作时用 OSWorld。
 
@@ -23,3 +23,11 @@
 要检验截图有没有帮助，在 **同一批 VisualWebArena 任务** 上对照「可访问性树」和「可访问性树 + 截图」。固定模型、提示策略、动作空间、步数上限、评分器和重置方式。用同一批任务报告成功数和逐任务变化，必要时加上耗时或 token 成本。这样得到的差异才对应当前配置下新增的截图观察。
 
 正式跑分前先挑几道结果明确的任务，检查完成任务能通过、故意失败会被识别、重置能清除上次状态。报告里保留基准版本、任务 ID、观察与动作模式和运行预算。
+
+## 跑一次可复现的浏览器评测
+
+用[可复制的评测模板](gui-agent-eval-template.md)记录任务 ID、环境版本、动作预算、评分方式和失败轨迹。
+
+我们在本地运行了 [MiniWoB++](https://miniwob.farama.org/) 的 6 个官方任务，用 Playwright 规则脚本读取 DOM 和样式并执行操作。**6 个正例的原始奖励均为 +1，2 个负对照均为 −1**。在 `click-button-sequence` 的 seed 42 中，「先 TWO 再 ONE」虽然点中了两个相同按钮，仍因顺序错误被拒绝。在 `enter-text` 的 seed 29 中，多输入一个字符也会判错。这次结果验证的是浏览器执行到评分器的链路。模型能力、截图理解和跨应用操作需要分别评测。 [运行脚本](../scripts/run_miniwob_smoke.py) · [完整结果和操作轨迹](../reports/evals/miniwob-smoke-2026-12-11.json) · [复现命令](gui-agent-benchmarks.md#reproduce-a-small-browser-evaluation)
+
+每轮上限为 8 个动作。两个负对照复用了对应正例的任务和种子，页面在每轮重新初始化。复跑时优先核对原始奖励，耗时和计时奖励会随运行环境变化。

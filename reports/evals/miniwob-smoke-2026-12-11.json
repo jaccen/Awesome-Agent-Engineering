@@ -1,0 +1,121 @@
+{
+  "suite": "MiniWoB++",
+  "revision": "63ef788082fc5f51bd8f134ff8135831f6621457",
+  "policy": "task-specific scripted DOM/CSS control, no model",
+  "playwright": "1.62.0",
+  "browser_channel": "chrome",
+  "browser_version": "158.0.8127.108",
+  "action_limit": 8,
+  "action_timeout_ms": 2000,
+  "episodes": [
+    {
+      "task": "click-button",
+      "seed": 13,
+      "variant": "positive",
+      "instruction": "Click on the \"No\" button.",
+      "actions": [
+        "click No"
+      ],
+      "elapsed_ms": 247,
+      "raw_reward": 1,
+      "timed_reward": 0.9755,
+      "reason": null
+    },
+    {
+      "task": "click-button-sequence",
+      "seed": 42,
+      "variant": "positive",
+      "instruction": "Click button ONE, then click button TWO.",
+      "actions": [
+        "click ONE",
+        "click TWO"
+      ],
+      "elapsed_ms": 133,
+      "raw_reward": 1,
+      "timed_reward": 0.9869,
+      "reason": null
+    },
+    {
+      "task": "click-link",
+      "seed": 17,
+      "variant": "positive",
+      "instruction": "Click on the link \"tellus\".",
+      "actions": [
+        "click tellus"
+      ],
+      "elapsed_ms": 57,
+      "raw_reward": 1,
+      "timed_reward": 0.9948,
+      "reason": null
+    },
+    {
+      "task": "enter-text",
+      "seed": 29,
+      "variant": "positive",
+      "instruction": "Enter \"Ignacio\" into the text field and press Submit.",
+      "actions": [
+        "fill 'Ignacio'",
+        "click Submit"
+      ],
+      "elapsed_ms": 90,
+      "raw_reward": 1,
+      "timed_reward": 0.9905,
+      "reason": null
+    },
+    {
+      "task": "click-checkboxes",
+      "seed": 53,
+      "variant": "positive",
+      "instruction": "Select 2L4o2DX and click Submit.",
+      "actions": [
+        "click 2L4o2DX",
+        "click Submit"
+      ],
+      "elapsed_ms": 95,
+      "raw_reward": 1,
+      "timed_reward": 0.991,
+      "reason": null
+    },
+    {
+      "task": "click-color",
+      "seed": 11,
+      "variant": "positive",
+      "instruction": "Click on the cyan colored box.",
+      "actions": [
+        "click rgb(0, 255, 255)"
+      ],
+      "elapsed_ms": 100,
+      "raw_reward": 1,
+      "timed_reward": 0.9907,
+      "reason": null
+    },
+    {
+      "task": "click-button-sequence",
+      "seed": 42,
+      "variant": "negative",
+      "instruction": "Click button ONE, then click button TWO.",
+      "actions": [
+        "click TWO",
+        "click ONE"
+      ],
+      "elapsed_ms": 101,
+      "raw_reward": -1,
+      "timed_reward": -1,
+      "reason": null
+    },
+    {
+      "task": "enter-text",
+      "seed": 29,
+      "variant": "negative",
+      "instruction": "Enter \"Ignacio\" into the text field and press Submit.",
+      "actions": [
+        "fill 'Ignacio!'",
+        "click Submit"
+      ],
+      "elapsed_ms": 103,
+      "raw_reward": -1,
+      "timed_reward": -1,
+      "reason": null
+    }
+  ]
+}
