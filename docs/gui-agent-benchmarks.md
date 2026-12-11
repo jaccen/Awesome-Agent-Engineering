@@ -14,6 +14,8 @@ Task counts refer to the original papers. Record the exact release and task subs
 
 Setup and variant details are maintained upstream. [WebArena setup](https://github.com/web-arena-x/webarena) · [VisualWebArena setup](https://github.com/web-arena-x/visualwebarena) · [OSWorld setup and OSWorld-Verified](https://github.com/xlang-ai/OSWorld) · [WebArena Verified paper](https://openreview.net/pdf/cf1fee593edb4cce39a6ec98239540f874635b6c.pdf)
 
+Two other tests can help diagnose a failure. ClickWise tests whether a visible control is enabled and reachable. WebArena-Drift tests whether saved web-agent memory still helps after changes to the site and workflow. [ClickWise project](https://yoonsik-park.github.io/clickwise/) · [WebArena-Drift paper](https://arxiv.org/abs/2612.11614)
+
 ## Worked example
 
 A browser assistant needs to find a marketplace listing matching a reference photo and save it. Start with **VisualWebArena**. The distinguishing capability is matching the image to what appears on the page, and the intended action stays in the browser. If the product also has to download a result, rename it locally and attach it in a desktop app, add an **OSWorld** evaluation for that capability. Check that the selected tasks actually exercise the workflow you care about.

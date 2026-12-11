@@ -15,29 +15,29 @@ English · [中文](README_CN.md)
 
 ## Research
 
-Use the [research map](references/agent-research-areas.md) to find representative work, then check sources and verification status in the [paper database](data/papers.json). The [research skill](#agent-research-pipeline) includes an experiment template and a literature workflow.
+Start with the [research map](references/agent-research-areas.md) or search the [paper and technical reference index](data/papers.json). Check each record’s source and verification status before citing it.
 
 ### Research — Academic Methods
 
 <details>
 <summary>Method categories and research resources</summary>
 
-<!-- kb:methods -->309<!-- /kb --> method and project records in <!-- kb:methods-categories -->12<!-- /kb --> categories.
+<!-- kb:methods -->361<!-- /kb --> method and project records in <!-- kb:methods-categories -->12<!-- /kb --> categories.
 
 | Category | Count | Key Methods |
 |----------|-------|-------------|
-| Foundation & Architecture | <!-- kb:methods/Foundation & Architecture -->34<!-- /kb --> | ReAct, Reflexion, AutoGPT, Toolformer, Voyager, MetaGPT, AutoGen |
-| Planning & Reasoning | <!-- kb:methods/Planning & Reasoning -->19<!-- /kb --> | Chain-of-Thought, Tree of Thoughts, LLM+P, Self-Refine, AdaPlanner |
-| Tool Use & Function Calling | <!-- kb:methods/Tool Use & Function Calling -->24<!-- /kb --> | Gorilla, ToolLLM, ToolkenGPT, AnyTool, ToolACE |
-| Memory & Context | <!-- kb:methods/Memory & Context -->19<!-- /kb --> | MemGPT, Mem0, Letta, A-MEM, CoALA, Infini-attention |
-| Multi-Agent Systems | <!-- kb:methods/Multi-Agent Systems -->24<!-- /kb --> | ChatDev, AgentVerse, MoA, AgentScope, EvoAgent, Camel-AI OWL |
-| Code & Software Agents | <!-- kb:methods/Code & Software Agents -->35<!-- /kb --> | SWE-agent, Devin, OpenHands, Agentless, SWE-bench, CodeAct |
-| Embodied & Robotics Agents | <!-- kb:methods/Embodied & Robotics Agents -->35<!-- /kb --> | RT-1/2, OpenVLA, π0, GR00T N1, RDT-1B, DiffusionPolicy |
-| World Models & Simulation | <!-- kb:methods/World Models & Simulation -->23<!-- /kb --> | DreamerV3, Genie, DIAMOND, Sora, Oasis, GameNGen |
-| Web & GUI Agents | <!-- kb:methods/Web & GUI Agents -->40<!-- /kb --> | Mind2Web, WebArena, OSWorld, Browser Use, OmniParser, SeeClick |
-| Knowledge & RAG Agents | <!-- kb:methods/Knowledge & RAG Agents -->16<!-- /kb --> | RAG, Self-RAG, GraphRAG, RAPTOR, LightRAG, MemoRAG |
-| Safety, Alignment & Evaluation | <!-- kb:methods/Safety, Alignment & Evaluation -->20<!-- /kb --> | GAIA, AgentBench, ToolEmu, InjecAgent, Agent-SafetyBench |
-| Agent Frameworks & Infrastructure | <!-- kb:methods/Agent Frameworks & Infrastructure -->20<!-- /kb --> | LangChain, LangGraph, AutoGen, Swarm, Smolagents, A2A-Protocol |
+| Foundation & Architecture | <!-- kb:methods/Foundation & Architecture -->41<!-- /kb --> | ReAct, Reflexion, AutoGPT, Toolformer, Voyager, MetaGPT, AutoGen |
+| Planning & Reasoning | <!-- kb:methods/Planning & Reasoning -->22<!-- /kb --> | Chain-of-Thought, Tree of Thoughts, LLM+P, Self-Refine, AdaPlanner |
+| Tool Use & Function Calling | <!-- kb:methods/Tool Use & Function Calling -->26<!-- /kb --> | Gorilla, ToolLLM, ToolkenGPT, AnyTool, ToolACE |
+| Memory & Context | <!-- kb:methods/Memory & Context -->25<!-- /kb --> | MemGPT, Mem0, Letta, A-MEM, CoALA, Infini-attention |
+| Multi-Agent Systems | <!-- kb:methods/Multi-Agent Systems -->28<!-- /kb --> | ChatDev, AgentVerse, MoA, AgentScope, EvoAgent, Camel-AI OWL |
+| Code & Software Agents | <!-- kb:methods/Code & Software Agents -->37<!-- /kb --> | SWE-agent, Devin, OpenHands, Agentless, SWE-bench, CodeAct |
+| Embodied & Robotics Agents | <!-- kb:methods/Embodied & Robotics Agents -->39<!-- /kb --> | RT-1/2, OpenVLA, π0, GR00T N1, RDT-1B, DiffusionPolicy |
+| World Models & Simulation | <!-- kb:methods/World Models & Simulation -->30<!-- /kb --> | DreamerV3, Genie, DIAMOND, Sora, Oasis, GameNGen |
+| Web & GUI Agents | <!-- kb:methods/Web & GUI Agents -->45<!-- /kb --> | Mind2Web, WebArena, OSWorld, Browser Use, OmniParser, SeeClick |
+| Knowledge & RAG Agents | <!-- kb:methods/Knowledge & RAG Agents -->20<!-- /kb --> | RAG, Self-RAG, GraphRAG, RAPTOR, LightRAG, MemoRAG |
+| Safety, Alignment & Evaluation | <!-- kb:methods/Safety, Alignment & Evaluation -->23<!-- /kb --> | GAIA, AgentBench, ToolEmu, InjecAgent, Agent-SafetyBench |
+| Agent Frameworks & Infrastructure | <!-- kb:methods/Agent Frameworks & Infrastructure -->25<!-- /kb --> | LangChain, LangGraph, AutoGen, Swarm, Smolagents, A2A-Protocol |
 
 [Method catalog](data/methods.json) · [Research map](references/agent-research-areas.md) · [Research review roles](references/agent-research-expert-team.md)
 
@@ -62,13 +62,13 @@ Choose a benchmark whose tasks and success criteria match your claim. For browse
 <details>
 <summary>Benchmark categories</summary>
 
-**<!-- kb:benchmarks -->54<!-- /kb --> benchmarks** for evaluating Agent capabilities across domains:
+**<!-- kb:benchmarks -->72<!-- /kb --> benchmarks** for evaluating Agent capabilities across domains:
 
 | Domain | Benchmarks |
 |--------|-----------|
 | General Agent | GAIA, AgentBench, MINT-Bench, AgentBench-Multi |
 | Software Engineering | SWE-bench, SWE-bench Verified, HumanEval, MBPP, LiveCodeBench, BigCodeBench, MLE-Bench |
-| Web Agent | Mind2Web, WebArena, OSWorld, WebShop, VisualWebArena, WorkArena, GUI-World |
+| Web and GUI | Mind2Web, WebArena, OSWorld, WebShop, VisualWebArena, WorkArena, GUI-World |
 | Tool Use | ToolBench, API-Bank, Tau-Bench |
 | Embodied Agent | VLABench, CALVIN, RoboCasa, LIBERO, ALFRED |
 | Safety | Agent-SafetyBench, AdvBench, HarmBench, InjecAgent, GreyZone |
@@ -91,13 +91,13 @@ Identify the component that handles your requirement, such as orchestration, mem
 <details>
 <summary>Frameworks by layer</summary>
 
-**<!-- kb:frameworks -->62<!-- /kb --> frameworks and tools** for building, deploying, and monitoring Agent systems:
+**<!-- kb:frameworks -->67<!-- /kb --> frameworks and tools** for building, deploying, and monitoring Agent systems:
 
 | Layer | Frameworks |
 |-------|-----------|
-| **Orchestration** | LangChain, LangGraph, AutoGen, CrewAI, Semantic Kernel, DSPy, Swarm, Smolagents, Pydantic AI, Strands Harness SDK, Paperclip |
+| **Orchestration** | LangChain, LangGraph, AutoGen, CrewAI, AgentScope, OpenAI Agents SDK, Microsoft Agent Framework, Semantic Kernel, DSPy, Swarm, Smolagents, Pydantic AI, Strands Harness SDK, Paperclip |
 | **RAG & Data** | LlamaIndex, Haystack, RAGFlow, Dify, FastGPT, AnythingLLM, Unstructured |
-| **Coding Agents** | OpenHands, SWE-agent, Aider, Cline, DeerFlow |
+| **Coding Agents** | OpenHands, SWE-agent, Aider, Cline, OpenCode, DeerFlow |
 | **Web Automation** | Browser Use, Playwright, Crawl4AI, Firecrawl, SearXNG, Tavily |
 | **Memory** | Mem0, Letta, Zep |
 | **Tools & MCP** | MCP, MCP Server Registry, Composio, CrewAI Tools |
@@ -105,9 +105,9 @@ Identify the component that handles your requirement, such as orchestration, mem
 | **Observability** | Phoenix, LangSmith, Helicone, Braintrust |
 | **Safety** | Guardrails AI, NeMo Guardrails, Llama Guard |
 | **UI** | OpenWebUI, LibreChat, LobeChat, Flowise, n8n |
-| **General-Purpose Agents** | Goose, Nanobot |
+| **General-Purpose Agents** | Goose, Hermes Agent, Nanobot, OpenClaw |
 
-See [`data/frameworks.json`](data/frameworks.json) for stars, license, and language details.
+See [`data/frameworks.json`](data/frameworks.json) for licenses, languages and verified releases where available.
 
 </details>
 
@@ -120,21 +120,21 @@ Use [deployment cases](docs/industries.md) to look for comparable workflows and 
 <details>
 <summary>Industry cases by domain</summary>
 
-**<!-- kb:industries -->109<!-- /kb --> industry cases** across <!-- kb:industries-domains -->17<!-- /kb --> domains, including <!-- kb:industries-production -->100<!-- /kb --> marked as production.
+**<!-- kb:industries -->113<!-- /kb --> industry cases** across <!-- kb:industries-domains -->17<!-- /kb --> domains, including <!-- kb:industries-production -->102<!-- /kb --> marked as production.
 
 | Domain | Count | Highlights |
 |--------|-------|------------|
-| Finance | <!-- kb:industries/Finance -->12<!-- /kb --> | JPMorgan COiN, Klarna AI, DBS Corporate Credit Assessment Agents |
+| Finance | <!-- kb:industries/Finance -->14<!-- /kb --> | JPMorgan COiN, Klarna AI, DBS Corporate Credit Assessment Agents |
 | Healthcare | <!-- kb:industries/Healthcare -->10<!-- /kb --> | Nuance DAX, Epic AI Hub, Hippocratic AI, Nabla Copilot |
 | Government | <!-- kb:industries/Government -->8<!-- /kb --> | Singapore GovGPT, UK GOV.UK Chat, Estonia Burokratt |
 | Manufacturing | <!-- kb:industries/Manufacturing -->9<!-- /kb --> | Siemens Industrial Copilot, NVIDIA Omniverse, AskBosch Gemini Enterprise |
 | Legal | <!-- kb:industries/Legal -->7<!-- /kb --> | Harvey AI, Lexis+ AI, Casetext CoCounsel, Robin AI |
 | Education | <!-- kb:industries/Education -->7<!-- /kb --> | Khanmigo, Duolingo Max, Squirrel AI, BYJU'S |
-| Customer Service | <!-- kb:industries/Customer Service -->7<!-- /kb --> | Salesforce Einstein, Zendesk AI, Intercom Fin, Sierra AI |
+| Customer Service | <!-- kb:industries/Customer Service -->8<!-- /kb --> | Salesforce Einstein, Zendesk AI, Intercom Fin, Sierra AI |
 | RPA & Automation | <!-- kb:industries/RPA & Automation -->6<!-- /kb --> | UiPath AI Center, Automation Anywhere, Microsoft Copilot Studio |
 | Retail & E-commerce | <!-- kb:industries/Retail & E-commerce -->5<!-- /kb --> | Amazon Rufus, Shopify Sidekick, Alibaba Tongyi Qianwen |
 | Research & Development | <!-- kb:industries/Research & Development -->6<!-- /kb --> | DeepMind AlphaFold, Sakana AI Scientist, OpenAI o-series |
-| Human Resources | <!-- kb:industries/Human Resources -->4<!-- /kb --> | Workday AI, Eightfold AI, Paradox Olivia |
+| Human Resources | <!-- kb:industries/Human Resources -->5<!-- /kb --> | Workday AI, Eightfold AI, Paradox Olivia |
 | IT Operations | <!-- kb:industries/IT Operations -->6<!-- /kb --> | PagerDuty AIOps, Datadog AI, Ingram Micro Xvantage Virtual DBA |
 | Logistics | <!-- kb:industries/Logistics -->5<!-- /kb --> | Maersk AI Route, Flexport AI, Amazon Logistics, DHL AI |
 | Real Estate | <!-- kb:industries/Real Estate -->4<!-- /kb --> | Zillow AI, Redfin AI, Compass AI, JLL AI |
@@ -149,7 +149,7 @@ Use [deployment cases](docs/industries.md) to look for comparable workflows and 
 <details>
 <summary>Startups and products by category</summary>
 
-**<!-- kb:startups -->60<!-- /kb --> startup and product records** — selected categories below, with a [complete catalog](docs/startups.md).
+**<!-- kb:startups -->64<!-- /kb --> startup and product records** — selected categories below, with a [complete catalog](docs/startups.md).
 
 | Category | Count | Notable Companies |
 |----------|-------|-------------------|
@@ -180,7 +180,7 @@ git submodule update --init --recursive
 
 ## Data and Maintenance
 
-The six datasets contain <!-- kb:total -->2197<!-- /kb --> records in machine-readable JSON. Records can overlap across datasets. Scheduled scans surface candidates for source review. See the [latest reviewed additions](docs/reviewed-updates-2026-12-06.md) and [change history](changelog/).
+The six datasets contain <!-- kb:total -->2357<!-- /kb --> records in machine-readable JSON. Records can overlap across datasets. Scheduled scans surface candidates for source review. See the [December 11 update](docs/reviewed-updates-2026-12-11.md), [accuracy audit](docs/accuracy-audit-2026-12-11.md) and [change history](changelog/).
 
 ### Quick Start
 
@@ -202,8 +202,8 @@ Two GitHub Actions workflows run the scans below.
 | Scan | Frequency | Sources | Output |
 |------|-----------|---------|--------|
 | **arXiv Discovery** | Daily (UTC 22:00) | 8 arXiv queries | `reports/arxiv-daily/YYYY-MM-DD.md` |
-| **GitHub Trending** | Weekly (Mon UTC 06:00) | GitHub Search API — 7 agent-related queries with thresholds of >30, >50, or >100 stars | `reports/weekly-trending/YYYY-MM-DD.md` |
-| **HuggingFace Trending** | Weekly (Mon UTC 06:00) | HF API — agent/tool-use/VLA/RAG models sorted by weekly likes | `reports/weekly-trending/YYYY-MM-DD.md` |
+| **GitHub repositories** | Weekly (Mon UTC 06:00) | GitHub Search API — 7 agent-related queries for recently updated repositories above the query’s star threshold | `reports/weekly-trending/YYYY-MM-DD.md` |
+| **Hugging Face models** | Weekly (Mon UTC 06:00) | Hub API, queried by tag and ranked by trending score | `reports/weekly-trending/YYYY-MM-DD.md` |
 
 The scans write candidate reports. Admission to the catalogs requires source review.
 
@@ -250,8 +250,8 @@ python scripts/validate_kb.py
 
 ## License
 
-Project materials released under [Apache-2.0](LICENSE) follow that license. Referenced and bundled third-party materials carry their own terms. See the [data product registration note](docs/data-registration.md#data-product-registration) for the certificate.
+Project materials released under [Apache-2.0](LICENSE) follow that license. Referenced and bundled third-party materials carry their own terms. [Registration information](docs/data-registration.md#data-product-registration).
 
-Reviewed additions: [2026-10-30](docs/reviewed-updates-2026-10-30.md) | [2026-11-06](changelog/2026-11-06.md) | [2026-11-15](docs/reviewed-updates-2026-11-15.md) | [2026-12-06](docs/reviewed-updates-2026-12-06.md).
+Reviewed additions: [2026-10-30](docs/reviewed-updates-2026-10-30.md) | [2026-11-06](changelog/2026-11-06.md) | [2026-11-15](docs/reviewed-updates-2026-11-15.md) | [2026-12-06](docs/reviewed-updates-2026-12-06.md) | [2026-12-11](docs/reviewed-updates-2026-12-11.md).
 
 Related project · [Awesome-Gaussian-Skills](https://github.com/jaccen/Awesome-Gaussian-Skills)

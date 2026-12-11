@@ -1,0 +1,1740 @@
+{
+  "review_date": "2026-12-11",
+  "review_timezone": "Asia/Shanghai",
+  "publication_window_utc": {
+    "from": "2026-12-05",
+    "through": "2026-12-11",
+    "inclusive_dates": true
+  },
+  "source": "arXiv Atom API, archived discovery results and additional queries",
+  "query_summary": [
+    {
+      "source": "discovery-archive",
+      "size": 65,
+      "returned": 65,
+      "missing": []
+    },
+    {
+      "source": "discovery-archive",
+      "size": 65,
+      "returned": 65,
+      "missing": []
+    },
+    {
+      "source": "discovery-archive",
+      "size": 65,
+      "returned": 65,
+      "missing": []
+    },
+    {
+      "source": "discovery-archive",
+      "size": 42,
+      "returned": 42,
+      "missing": []
+    },
+    {
+      "source": "arxiv-complement",
+      "label": "task planning and reasoning",
+      "hits": 0,
+      "fetched": 0,
+      "unique": 0,
+      "complete": true
+    },
+    {
+      "source": "arxiv-complement",
+      "label": "memory and context",
+      "hits": 11,
+      "fetched": 11,
+      "unique": 10,
+      "complete": true
+    },
+    {
+      "source": "arxiv-complement",
+      "label": "multimodal and perception",
+      "hits": 8,
+      "fetched": 8,
+      "unique": 7,
+      "complete": true
+    },
+    {
+      "source": "arxiv-complement",
+      "label": "adaptive learning",
+      "hits": 11,
+      "fetched": 11,
+      "unique": 8,
+      "complete": true
+    },
+    {
+      "source": "arxiv-complement",
+      "label": "protocol and interaction",
+      "hits": 2,
+      "fetched": 2,
+      "unique": 2,
+      "complete": true
+    },
+    {
+      "source": "arxiv-complement",
+      "label": "execution and systems",
+      "hits": 8,
+      "fetched": 8,
+      "unique": 7,
+      "complete": true
+    },
+    {
+      "source": "arxiv-complement",
+      "label": "scientific and professional",
+      "hits": 5,
+      "fetched": 5,
+      "unique": 3,
+      "complete": true
+    }
+  ],
+  "unique_candidates": 274,
+  "admitted_paper_records": 77,
+  "candidates": [
+    {
+      "arxiv_id": "2612.16514",
+      "title": "Multifunctional Synaptic Learning and Neuromorphic Computing Using Sol-Gel-Derived VO$_2$-Based Memristive Devices",
+      "first_submitted_at": "2026-12-10T10:37:37Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.16214",
+      "title": "FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation",
+      "first_submitted_at": "2026-12-10T06:36:18Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.16123",
+      "title": "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies",
+      "first_submitted_at": "2026-12-10T04:53:33Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.16092",
+      "title": "MSK-CRAFT: Benchmarking Tool-Using Agents for Structured Musculoskeletal Radiograph Assessment",
+      "first_submitted_at": "2026-12-10T04:24:55Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.16070",
+      "title": "FedVLA: Resource-Aware Sparse Attention for VLA Inference over Distributed Networks",
+      "first_submitted_at": "2026-12-10T03:58:08Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.16041",
+      "title": "BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy",
+      "first_submitted_at": "2026-12-10T03:28:55Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.15996",
+      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+      "first_submitted_at": "2026-12-10T02:04:45Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.15943",
+      "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
+      "first_submitted_at": "2026-12-10T00:47:06Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.15896",
+      "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+      "first_submitted_at": "2026-12-09T23:27:37Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.15873",
+      "title": "Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models",
+      "first_submitted_at": "2026-12-09T22:43:04Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.15836",
+      "title": "FoosBench: A Real-Robot Adversarial Benchmark",
+      "first_submitted_at": "2026-12-09T21:57:35Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.15769",
+      "title": "Portable Units of Knowledge for Framework-Free Scientific Agent Systems",
+      "first_submitted_at": "2026-12-09T20:43:40Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.15709",
+      "title": "Loom: Workflow-Aware Network Scheduling for Agentic LLM Pipelines",
+      "first_submitted_at": "2026-12-09T19:22:45Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.15434",
+      "title": "Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode",
+      "first_submitted_at": "2026-12-09T18:33:26Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.15395",
+      "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+      "first_submitted_at": "2026-12-09T18:06:25Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.15369",
+      "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+      "first_submitted_at": "2026-12-09T17:46:54Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.15367",
+      "title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+      "first_submitted_at": "2026-12-09T17:45:27Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.15352",
+      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "first_submitted_at": "2026-12-09T17:36:59Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.15351",
+      "title": "Efficient Real-World RL Post-Training in OOD Environments",
+      "first_submitted_at": "2026-12-09T17:36:19Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.15347",
+      "title": "EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator",
+      "first_submitted_at": "2026-12-09T17:32:16Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.15330",
+      "title": "FloorOpt: Interpretable Optimization for Whole-Floor Architectural Design",
+      "first_submitted_at": "2026-12-09T17:17:42Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.15307",
+      "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+      "first_submitted_at": "2026-12-09T17:04:13Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.15277",
+      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+      "first_submitted_at": "2026-12-09T16:40:52Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.15249",
+      "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+      "first_submitted_at": "2026-12-09T16:27:07Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.15230",
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "first_submitted_at": "2026-12-09T16:17:22Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.15228",
+      "title": "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems",
+      "first_submitted_at": "2026-12-09T16:17:02Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.15210",
+      "title": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
+      "first_submitted_at": "2026-12-09T16:01:04Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.15199",
+      "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+      "first_submitted_at": "2026-12-09T15:55:27Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.15198",
+      "title": "Large Language Models in Fast Radio Burst Cosmology: A Multi-Agent Search for Dispersion Measure Distributions",
+      "first_submitted_at": "2026-12-09T15:54:32Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.15167",
+      "title": "Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents",
+      "first_submitted_at": "2026-12-09T15:35:58Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.15159",
+      "title": "Fairness in Cooperative Coevolution: Ownership, Order, and Share",
+      "first_submitted_at": "2026-12-09T15:33:03Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.15112",
+      "title": "What You Type Is What Leaks: Privacy in Federated Training of GUI Agents",
+      "first_submitted_at": "2026-12-09T15:06:49Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.15065",
+      "title": "Passing the Pact: Comparing Common Ground Building and Audience Design In Multiparty Human and Human-Agent Collaborative Communication",
+      "first_submitted_at": "2026-12-09T14:29:57Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.15051",
+      "title": "GENIE: Letting Coding Agents Out of the Bottle for Hardware Design",
+      "first_submitted_at": "2026-12-09T14:21:59Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.14993",
+      "title": "OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision",
+      "first_submitted_at": "2026-12-09T13:45:50Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.14970",
+      "title": "Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents",
+      "first_submitted_at": "2026-12-09T13:30:21Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14957",
+      "title": "Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents",
+      "first_submitted_at": "2026-12-09T13:21:38Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.14933",
+      "title": "EchoPed-Agent: A Traceable Multi-Agent Framework for Pediatric Echocardiography Diagnosis",
+      "first_submitted_at": "2026-12-09T13:06:29Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14929",
+      "title": "SpecRUA: Speculative Robot-Use Agents",
+      "first_submitted_at": "2026-12-09T13:03:49Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.14924",
+      "title": "OpenFrogNano: Training 4B Coding Agents via Loop RL",
+      "first_submitted_at": "2026-12-09T12:58:55Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.14921",
+      "title": "SG-GRPO: Spatially Guided Group-Relative Policy Optimization for GUI Agents",
+      "first_submitted_at": "2026-12-09T12:56:26Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.14896",
+      "title": "DiscoAgent: LLM-Based Agents That Discover Context to Operationalize Theory in Trace-Based Learning Analytics",
+      "first_submitted_at": "2026-12-09T12:36:56Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14886",
+      "title": "PRESAGE: Predictive RErouting for Safe Action GEneration",
+      "first_submitted_at": "2026-12-09T12:27:04Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.14847",
+      "title": "FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models",
+      "first_submitted_at": "2026-12-09T11:58:50Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.14827",
+      "title": "AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents",
+      "first_submitted_at": "2026-12-09T11:46:58Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14717",
+      "title": "FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation",
+      "first_submitted_at": "2026-12-09T10:16:18Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14682",
+      "title": "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners",
+      "first_submitted_at": "2026-12-09T09:55:32Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14636",
+      "title": "Scaling Trajectory Evolution for Long-Horizon Search Agents",
+      "first_submitted_at": "2026-12-09T09:27:45Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14626",
+      "title": "Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents",
+      "first_submitted_at": "2026-12-09T09:19:15Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.14607",
+      "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "first_submitted_at": "2026-12-09T09:07:23Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14599",
+      "title": "GeoAct: Explicit Geometric Action Decoding for Vision-Language-Action Models",
+      "first_submitted_at": "2026-12-09T08:57:29Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14598",
+      "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+      "first_submitted_at": "2026-12-09T08:56:20Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.14504",
+      "title": "InteractVLA: Self-Improving Autonomous Driving through Imagined Interaction",
+      "first_submitted_at": "2026-12-09T07:46:07Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14495",
+      "title": "Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation",
+      "first_submitted_at": "2026-12-09T07:34:36Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14488",
+      "title": "ViewLA: Recovering Frozen VLA Performance through Active Camera Control",
+      "first_submitted_at": "2026-12-09T07:23:49Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14443",
+      "title": "Dynamics-Supervised Continuous Action Learning",
+      "first_submitted_at": "2026-12-09T06:46:00Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14407",
+      "title": "Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers",
+      "first_submitted_at": "2026-12-09T06:07:07Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14388",
+      "title": "RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies",
+      "first_submitted_at": "2026-12-09T05:47:24Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14381",
+      "title": "CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving",
+      "first_submitted_at": "2026-12-09T05:41:59Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.14359",
+      "title": "Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning",
+      "first_submitted_at": "2026-12-09T05:20:15Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14355",
+      "title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
+      "first_submitted_at": "2026-12-09T05:13:35Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14354",
+      "title": "DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks",
+      "first_submitted_at": "2026-12-09T05:12:57Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.14342",
+      "title": "RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models",
+      "first_submitted_at": "2026-12-09T05:04:43Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14234",
+      "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
+      "first_submitted_at": "2026-12-09T03:17:43Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.15607",
+      "title": "Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market",
+      "first_submitted_at": "2026-12-09T02:21:38Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.14139",
+      "title": "Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model",
+      "first_submitted_at": "2026-12-09T01:10:12Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14093",
+      "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+      "first_submitted_at": "2026-12-08T23:36:31Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14080",
+      "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+      "first_submitted_at": "2026-12-08T23:20:11Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.14078",
+      "title": "GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models",
+      "first_submitted_at": "2026-12-08T23:15:47Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14069",
+      "title": "Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents",
+      "first_submitted_at": "2026-12-08T22:54:24Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14043",
+      "title": "Embodied flow devices",
+      "first_submitted_at": "2026-12-08T22:16:00Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.14004",
+      "title": "Asking Only When Necessary: Selective Human Intervention for Lab-Protocol-Aware VLA Adaptation",
+      "first_submitted_at": "2026-12-08T21:34:23Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13980",
+      "title": "Who Said That? Identity and Intent in Coding-Agent Handoffs",
+      "first_submitted_at": "2026-12-08T21:08:55Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.13924",
+      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "first_submitted_at": "2026-12-08T19:57:39Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13915",
+      "title": "Uvac: Resource-Curve-Driven Predictive Scheduler for Agentic AI Sandboxes",
+      "first_submitted_at": "2026-12-08T19:45:40Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.13857",
+      "title": "EgoExoWM: Agent-Environment Factorization for World Models",
+      "first_submitted_at": "2026-12-08T19:01:37Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13841",
+      "title": "Cloning Atari Worlds: Learning Games in the Weights",
+      "first_submitted_at": "2026-12-08T19:00:13Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13701",
+      "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+      "first_submitted_at": "2026-12-08T18:59:59Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.13699",
+      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "first_submitted_at": "2026-12-08T18:59:53Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.13684",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "first_submitted_at": "2026-12-08T18:56:50Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.13675",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "first_submitted_at": "2026-12-08T18:54:25Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.13645",
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "first_submitted_at": "2026-12-08T18:28:55Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13815",
+      "title": "Ranking Is Not Deciding: Anytime Regret Guarantees for Robot Policy Deployment",
+      "first_submitted_at": "2026-12-08T18:22:07Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13613",
+      "title": "VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms",
+      "first_submitted_at": "2026-12-08T18:04:42Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.13611",
+      "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+      "first_submitted_at": "2026-12-08T18:02:58Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13580",
+      "title": "FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues and Quick Preemption",
+      "first_submitted_at": "2026-12-08T17:41:43Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13552",
+      "title": "Training Language Models to Orchestrate Their Own Exploration",
+      "first_submitted_at": "2026-12-08T17:24:48Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13474",
+      "title": "CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation",
+      "first_submitted_at": "2026-12-08T16:33:14Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13458",
+      "title": "Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC",
+      "first_submitted_at": "2026-12-08T16:20:07Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13437",
+      "title": "AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents",
+      "first_submitted_at": "2026-12-08T16:09:03Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.13404",
+      "title": "PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding",
+      "first_submitted_at": "2026-12-08T15:52:05Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.13402",
+      "title": "What Do Extra LLM Calls Buy? A Break-Even Analysis of Voting, Discussion, and Cascades in Financial Numerical QA",
+      "first_submitted_at": "2026-12-08T15:50:18Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13296",
+      "title": "Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training",
+      "first_submitted_at": "2026-12-08T14:41:49Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13264",
+      "title": "Height-Aware World Modeling for Continuous Vision-and-Language Navigation",
+      "first_submitted_at": "2026-12-08T14:26:07Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13258",
+      "title": "WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis",
+      "first_submitted_at": "2026-12-08T14:19:46Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.13254",
+      "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+      "first_submitted_at": "2026-12-08T14:17:54Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.13239",
+      "title": "PhysGuide: Steering Robotic Actions through Active Physical Perception",
+      "first_submitted_at": "2026-12-08T14:13:24Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13193",
+      "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+      "first_submitted_at": "2026-12-08T13:47:09Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13192",
+      "title": "GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling",
+      "first_submitted_at": "2026-12-08T13:46:56Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.13168",
+      "title": "WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models",
+      "first_submitted_at": "2026-12-08T13:27:38Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.13150",
+      "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+      "first_submitted_at": "2026-12-08T13:18:06Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.13126",
+      "title": "V-Socrate: Socratic Multi-Agent Keyframe Selection for Long Video Understanding",
+      "first_submitted_at": "2026-12-08T13:06:27Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13120",
+      "title": "vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics",
+      "first_submitted_at": "2026-12-08T13:02:58Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13085",
+      "title": "WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents",
+      "first_submitted_at": "2026-12-08T12:37:51Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.13060",
+      "title": "Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning",
+      "first_submitted_at": "2026-12-08T12:23:27Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13022",
+      "title": "Encode Alone, Compose Together: Private Depth and the Composition Gap in Latent Multi-Agent Communication",
+      "first_submitted_at": "2026-12-08T11:57:00Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.13011",
+      "title": "MoBridge: Learning Transferable Latent Actions for Cross-Embodiment World Modeling",
+      "first_submitted_at": "2026-12-08T11:51:03Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12986",
+      "title": "MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data",
+      "first_submitted_at": "2026-12-08T11:39:00Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12927",
+      "title": "Structured Experience Distillation for VLA Self-Improvement",
+      "first_submitted_at": "2026-12-08T11:00:15Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12919",
+      "title": "PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies",
+      "first_submitted_at": "2026-12-08T10:56:36Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12911",
+      "title": "Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews",
+      "first_submitted_at": "2026-12-08T10:46:58Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12818",
+      "title": "RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model",
+      "first_submitted_at": "2026-12-08T09:38:57Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12808",
+      "title": "vEM-Bench: An End-to-End Agent Benchmark for Cellular Ultrastructure Analysis from Voxels to Conclusions",
+      "first_submitted_at": "2026-12-08T09:30:39Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12801",
+      "title": "IGAS: Imagination-Guided Automated Attack Search for World Models",
+      "first_submitted_at": "2026-12-08T09:26:36Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12681",
+      "title": "LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring",
+      "first_submitted_at": "2026-12-08T07:59:05Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12668",
+      "title": "RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation",
+      "first_submitted_at": "2026-12-08T07:52:36Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12638",
+      "title": "PhaseTex: Phase-Guided Multi-View Texture Attacks on Vision-Language-Action Models",
+      "first_submitted_at": "2026-12-08T07:34:20Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12633",
+      "title": "Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation",
+      "first_submitted_at": "2026-12-08T07:32:41Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12621",
+      "title": "MADE: Pre-Generation Auditing of Directional Exposure in Agent Memory",
+      "first_submitted_at": "2026-12-08T07:26:22Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.12606",
+      "title": "Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs",
+      "first_submitted_at": "2026-12-08T07:15:37Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12567",
+      "title": "Task-Level Compute Energy of Asynchronous VLA Execution: A Preregistered Real-Robot Study",
+      "first_submitted_at": "2026-12-08T06:45:49Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12533",
+      "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+      "first_submitted_at": "2026-12-08T06:11:56Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.12514",
+      "title": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
+      "first_submitted_at": "2026-12-08T05:41:07Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12493",
+      "title": "Recoverable Context Compression for Long-Horizon LLM Agents",
+      "first_submitted_at": "2026-12-08T05:21:06Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.12448",
+      "title": "Kinex: One Self-Improving Agent for Every Robot",
+      "first_submitted_at": "2026-12-08T04:18:49Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12444",
+      "title": "From Prompt Engineering to Context Engineering: A Practical Guide for Contemporary AI Tools",
+      "first_submitted_at": "2026-12-08T04:16:01Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12375",
+      "title": "ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies",
+      "first_submitted_at": "2026-12-08T03:10:47Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12367",
+      "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
+      "first_submitted_at": "2026-12-08T02:57:45Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.12325",
+      "title": "Inferential Theory of Learning as a Framework for Test-Time Computation in Foundation Models",
+      "first_submitted_at": "2026-12-08T02:09:14Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12304",
+      "title": "Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models",
+      "first_submitted_at": "2026-12-08T01:36:42Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12298",
+      "title": "UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation",
+      "first_submitted_at": "2026-12-08T01:33:13Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12229",
+      "title": "Coding Agents (Don't) Adhere to Process Requirements",
+      "first_submitted_at": "2026-12-08T00:07:03Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.12202",
+      "title": "Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids",
+      "first_submitted_at": "2026-12-07T23:19:07Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12163",
+      "title": "When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents",
+      "first_submitted_at": "2026-12-07T22:29:49Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.12116",
+      "title": "WrenchVLA: Learning Direct Wrench Control from Motion Demonstrations",
+      "first_submitted_at": "2026-12-07T21:36:10Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12108",
+      "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+      "first_submitted_at": "2026-12-07T21:27:37Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12066",
+      "title": "Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware",
+      "first_submitted_at": "2026-12-07T20:46:53Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.12009",
+      "title": "Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving",
+      "first_submitted_at": "2026-12-07T20:02:34Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11982",
+      "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+      "first_submitted_at": "2026-12-07T19:37:20Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.11964",
+      "title": "PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models",
+      "first_submitted_at": "2026-12-07T19:21:17Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11927",
+      "title": "CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments",
+      "first_submitted_at": "2026-12-07T19:01:35Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.11711",
+      "title": "Action Decision Models for Computer Use",
+      "first_submitted_at": "2026-12-07T18:59:22Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11702",
+      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "first_submitted_at": "2026-12-07T18:57:21Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11675",
+      "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+      "first_submitted_at": "2026-12-07T18:50:24Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.11656",
+      "title": "UniWAVE: Unifying World as Video for Embodied Intelligence",
+      "first_submitted_at": "2026-12-07T18:44:17Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11628",
+      "title": "SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation",
+      "first_submitted_at": "2026-12-07T18:25:25Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11614",
+      "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
+      "first_submitted_at": "2026-12-07T18:18:53Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.11604",
+      "title": "AnyContrast: Representing Anything with General-Purpose Contrastive Supervision",
+      "first_submitted_at": "2026-12-07T18:10:42Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11873",
+      "title": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning",
+      "first_submitted_at": "2026-12-07T18:02:33Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11564",
+      "title": "GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation",
+      "first_submitted_at": "2026-12-07T17:44:37Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11499",
+      "title": "HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation",
+      "first_submitted_at": "2026-12-07T17:05:07Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11498",
+      "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+      "first_submitted_at": "2026-12-07T17:05:02Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.11426",
+      "title": "Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration",
+      "first_submitted_at": "2026-12-07T16:32:40Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11416",
+      "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+      "first_submitted_at": "2026-12-07T16:28:11Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11385",
+      "title": "From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics",
+      "first_submitted_at": "2026-12-07T16:13:45Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11367",
+      "title": "Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors",
+      "first_submitted_at": "2026-12-07T16:06:31Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11350",
+      "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
+      "first_submitted_at": "2026-12-07T15:54:42Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11333",
+      "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "first_submitted_at": "2026-12-07T15:45:40Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11310",
+      "title": "Decompile to Learn: Self-Improving 3D Agents via Skill Distillation from Long-Horizon Trajectories",
+      "first_submitted_at": "2026-12-07T15:32:10Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11301",
+      "title": "Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G",
+      "first_submitted_at": "2026-12-07T15:28:25Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11277",
+      "title": "AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence",
+      "first_submitted_at": "2026-12-07T15:14:56Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11230",
+      "title": "SandWeaver: A Workload-aware Sandbox Service for Post-training Coding Agents",
+      "first_submitted_at": "2026-12-07T14:54:33Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.11222",
+      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "first_submitted_at": "2026-12-07T14:49:11Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11204",
+      "title": "Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy",
+      "first_submitted_at": "2026-12-07T14:38:40Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11154",
+      "title": "Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning",
+      "first_submitted_at": "2026-12-07T14:08:42Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11135",
+      "title": "AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion",
+      "first_submitted_at": "2026-12-07T13:58:24Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11116",
+      "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+      "first_submitted_at": "2026-12-07T13:54:56Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.11112",
+      "title": "ActionTTT: Geometry-Grounded Test-Time Training for Driving Action Models",
+      "first_submitted_at": "2026-12-07T13:52:28Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11024",
+      "title": "R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents",
+      "first_submitted_at": "2026-12-07T13:14:37Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11858",
+      "title": "Trustworthiness of Coding Agents: A Software Development Lifecycle-Oriented Survey",
+      "first_submitted_at": "2026-12-07T13:13:44Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11015",
+      "title": "W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts",
+      "first_submitted_at": "2026-12-07T13:07:23Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11008",
+      "title": "Optimizing LLM Personas for the Two-Agent Divergent Association Task",
+      "first_submitted_at": "2026-12-07T13:02:20Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10984",
+      "title": "NavRelay: Knowing When to Switch Skills in Compositional Navigation",
+      "first_submitted_at": "2026-12-07T12:45:18Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10971",
+      "title": "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories",
+      "first_submitted_at": "2026-12-07T12:39:07Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10967",
+      "title": "HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation",
+      "first_submitted_at": "2026-12-07T12:37:19Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10955",
+      "title": "CrossReplay: Prefix Caching Across Hybrid Language Models",
+      "first_submitted_at": "2026-12-07T12:28:45Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10922",
+      "title": "PR-Agent: A Collaborative Multi-Agent System with Proposal-to-Resolution Reasoning for Few-Shot Medical Image Segmentation",
+      "first_submitted_at": "2026-12-07T12:13:59Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10857",
+      "title": "Proximal Actor-Critic",
+      "first_submitted_at": "2026-12-07T11:20:58Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11854",
+      "title": "When the Loop Closes: Diagnosing and Repairing RLVR for Small Tool-Use Agents",
+      "first_submitted_at": "2026-12-07T10:35:59Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10794",
+      "title": "When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems",
+      "first_submitted_at": "2026-12-07T10:32:32Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.11851",
+      "title": "WorldTruth: Benchmarking Failure Fidelity in Robotic World Models",
+      "first_submitted_at": "2026-12-07T09:12:11Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.10637",
+      "title": "SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs",
+      "first_submitted_at": "2026-12-07T08:56:31Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.11850",
+      "title": "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent",
+      "first_submitted_at": "2026-12-07T08:41:15Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.10559",
+      "title": "LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator",
+      "first_submitted_at": "2026-12-07T07:56:46Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10500",
+      "title": "DiscoFlow: Disentangled Component Flow Matching with Relational Flow Alignment for Bimanual Manipulation",
+      "first_submitted_at": "2026-12-07T07:27:15Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10470",
+      "title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation",
+      "first_submitted_at": "2026-12-07T07:01:27Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10458",
+      "title": "Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?",
+      "first_submitted_at": "2026-12-07T06:53:20Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10434",
+      "title": "End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions",
+      "first_submitted_at": "2026-12-07T06:38:09Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10424",
+      "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+      "first_submitted_at": "2026-12-07T06:26:46Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.10404",
+      "title": "RAIL: Rational- and Human-Anchored Inspection of Cognitive Bias in LLM Multi-Agent Systems",
+      "first_submitted_at": "2026-12-07T06:04:58Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10401",
+      "title": "KPE-AC: Kinetic Path Energy for Adaptive Chunking in Vision-Language-Action Models",
+      "first_submitted_at": "2026-12-07T06:02:21Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10395",
+      "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+      "first_submitted_at": "2026-12-07T05:56:09Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.10381",
+      "title": "VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning",
+      "first_submitted_at": "2026-12-07T05:43:31Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.15592",
+      "title": "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection",
+      "first_submitted_at": "2026-12-07T05:32:02Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10357",
+      "title": "CARIO: Coding Agents for Long-Horizon Mobile Manipulation",
+      "first_submitted_at": "2026-12-07T05:10:58Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10340",
+      "title": "Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control",
+      "first_submitted_at": "2026-12-07T04:53:55Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10315",
+      "title": "Behavior-Aligned Embodied Visual Restoration for Vision-Language-Action Models in Smoke-Obscured Environments",
+      "first_submitted_at": "2026-12-07T04:30:22Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10306",
+      "title": "Compositional Scene-Task Transfer for Multi-Task Multi-Scene Robot Learning",
+      "first_submitted_at": "2026-12-07T04:21:34Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10305",
+      "title": "CrossSeg3D: Segment 3D Instances Online across Embodiments via Nonlinear Spatiotemporal State Estimation",
+      "first_submitted_at": "2026-12-07T04:19:24Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10297",
+      "title": "WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies",
+      "first_submitted_at": "2026-12-07T04:07:37Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10243",
+      "title": "Grounding Safety Principles in Task-Specific Constraints",
+      "first_submitted_at": "2026-12-07T03:02:55Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10240",
+      "title": "Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation",
+      "first_submitted_at": "2026-12-07T03:00:17Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10228",
+      "title": "Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation",
+      "first_submitted_at": "2026-12-07T02:43:22Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10080",
+      "title": "PhysicalHarm: Safety Testing of Foundation Models for Robotics",
+      "first_submitted_at": "2026-12-06T22:56:35Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10041",
+      "title": "Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages",
+      "first_submitted_at": "2026-12-06T21:56:03Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.10030",
+      "title": "NeuroSafeNav: Scene-Adaptive Neuro-Symbolic Navigation with Cascade Caching and Spatial Memory",
+      "first_submitted_at": "2026-12-06T21:34:56Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09980",
+      "title": "RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench",
+      "first_submitted_at": "2026-12-06T19:58:43Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09961",
+      "title": "Between Policy and Controller: Post-Training Position Correction for a Frozen VLA",
+      "first_submitted_at": "2026-12-06T19:15:33Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09954",
+      "title": "More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety",
+      "first_submitted_at": "2026-12-06T19:02:56Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.09925",
+      "title": "ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos",
+      "first_submitted_at": "2026-12-06T18:05:28Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09905",
+      "title": "ResearchWorld: Evaluating and Improving AI Research Agents",
+      "first_submitted_at": "2026-12-06T17:33:11Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.09903",
+      "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
+      "first_submitted_at": "2026-12-06T17:31:30Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.09857",
+      "title": "Where Listening Matters Most: A Multi-Agent Framework for Adaptive Clinical Inquiry in Therapeutic Dialogue Systems",
+      "first_submitted_at": "2026-12-06T16:31:53Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09814",
+      "title": "BO-VLA: Behavior Routing and Object Grounding for Compositional Generalization in Vision-Language-Action Models",
+      "first_submitted_at": "2026-12-06T15:23:52Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09804",
+      "title": "Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems",
+      "first_submitted_at": "2026-12-06T15:15:45Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.09794",
+      "title": "Decoupling Spatial Memory in Navigation World Models",
+      "first_submitted_at": "2026-12-06T15:04:53Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09755",
+      "title": "CityLoop: Sandbox for Tool-Grounded Urban Navigation",
+      "first_submitted_at": "2026-12-06T14:15:52Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09750",
+      "title": "Equip, Don't Replace: Query-Time Memory Organisation with Retrieval as a Tool",
+      "first_submitted_at": "2026-12-06T14:11:38Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09684",
+      "title": "Fully autonomous long-horizon robotic in vivo surgery enabled by structural priors and embodied foundation model",
+      "first_submitted_at": "2026-12-06T12:37:05Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09653",
+      "title": "TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models",
+      "first_submitted_at": "2026-12-06T11:55:08Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09618",
+      "title": "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors",
+      "first_submitted_at": "2026-12-06T11:01:35Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09598",
+      "title": "Credit Where Credit Is Due: Milestone-Guided Reinforcement Learning for Vision-Language-Action Models",
+      "first_submitted_at": "2026-12-06T10:32:00Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09581",
+      "title": "Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth",
+      "first_submitted_at": "2026-12-06T10:02:15Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.09551",
+      "title": "I Told You Not To: Coding Agents Break Owner Rules They Can Still See",
+      "first_submitted_at": "2026-12-06T09:31:33Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09483",
+      "title": "Can Coding Agents Verify Their Own Diagnoses?",
+      "first_submitted_at": "2026-12-06T07:46:32Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09438",
+      "title": "Forensic Localization in LLM Multi-Agent Systems",
+      "first_submitted_at": "2026-12-06T06:19:01Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09415",
+      "title": "CoTaP: Co-Evolving Tools and Policy for Medical VLM Agents",
+      "first_submitted_at": "2026-12-06T05:42:04Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09395",
+      "title": "TradeCraft: What Decision Processes Set Profitable Trading Agents Apart?",
+      "first_submitted_at": "2026-12-06T04:52:10Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09394",
+      "title": "Self-Improving Agentic Data Generation",
+      "first_submitted_at": "2026-12-06T04:51:50Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09378",
+      "title": "Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models",
+      "first_submitted_at": "2026-12-06T04:19:28Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09314",
+      "title": "Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight",
+      "first_submitted_at": "2026-12-06T02:15:25Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09306",
+      "title": "Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems",
+      "first_submitted_at": "2026-12-06T01:49:20Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09298",
+      "title": "Once Generated, Many Times Served: Characterizing and Exploiting Content Recycling in Deep Research Agent Inference",
+      "first_submitted_at": "2026-12-06T01:37:21Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09197",
+      "title": "Designing and Evaluating Stagnation-aware Proactive LLM Agent in Group Brainstorming",
+      "first_submitted_at": "2026-12-05T21:48:31Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09185",
+      "title": "RoboMOPD: Interaction-Efficient Multi-Teacher On-Policy Distillation for Flow-Based Vision-Language-Action Models",
+      "first_submitted_at": "2026-12-05T21:28:21Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09158",
+      "title": "SEER: State-Estimated Event-Triggered Replanning for Frozen Robot Foundation Models",
+      "first_submitted_at": "2026-12-05T20:27:48Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.11837",
+      "title": "Architectural Verifiability in Agent-to-Agent Systems: Design and Evaluation of FORMA",
+      "first_submitted_at": "2026-12-05T19:42:29Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.09138",
+      "title": "THING: Driving Frozen Vision-Based Robot Policies by Active Touch",
+      "first_submitted_at": "2026-12-05T19:38:32Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09122",
+      "title": "Tacit Data Work: Eliciting Expertise in Human-Agent Collaborative Data Work",
+      "first_submitted_at": "2026-12-05T19:04:54Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09076",
+      "title": "PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations",
+      "first_submitted_at": "2026-12-05T17:49:36Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09071",
+      "title": "Ensemble World Models for Multi-Agent Reinforcement Learning in Cooperative Robotics",
+      "first_submitted_at": "2026-12-05T17:47:25Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09022",
+      "title": "From PDF drilling reports to a trusted database: stage-by-stage evaluation of local language models against sensor records and engineer labels",
+      "first_submitted_at": "2026-12-05T16:45:16Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.09018",
+      "title": "SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning",
+      "first_submitted_at": "2026-12-05T16:40:51Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.09006",
+      "title": "MorphFlow: Dynamic Test-Time Topology Optimization for Agentic Workflow Orchestration",
+      "first_submitted_at": "2026-12-05T16:12:30Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.08999",
+      "title": "The Idea Gap: Why Open LLM Agents Fail New Environments",
+      "first_submitted_at": "2026-12-05T16:00:07Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08973",
+      "title": "Hijacking Output Channels of Tool-Using LLM Agents for Privacy Exfiltration",
+      "first_submitted_at": "2026-12-05T15:28:31Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08956",
+      "title": "LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation",
+      "first_submitted_at": "2026-12-05T15:04:24Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08887",
+      "title": "DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?",
+      "first_submitted_at": "2026-12-05T13:30:59Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.08883",
+      "title": "From Refined Skills to Better Agents: Rewarding Skill Adherence",
+      "first_submitted_at": "2026-12-05T13:29:18Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08860",
+      "title": "Vigil: Automating Symbolic Verification for Mobile GUI Agents",
+      "first_submitted_at": "2026-12-05T13:03:23Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.08852",
+      "title": "Specialize by Subtraction: Deployment-Specific Configuration of Coding Agents",
+      "first_submitted_at": "2026-12-05T12:51:50Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08837",
+      "title": "RoboEden: Learning Reusable Robot Skills from Scene Observations through Self-Tasked Practice",
+      "first_submitted_at": "2026-12-05T12:28:26Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08834",
+      "title": "QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance",
+      "first_submitted_at": "2026-12-05T12:26:30Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08790",
+      "title": "PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting",
+      "first_submitted_at": "2026-12-05T11:17:01Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08779",
+      "title": "ConfAuto: Securing GUI Agent Interaction on Untrusted Mobile Hosts",
+      "first_submitted_at": "2026-12-05T11:01:54Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08770",
+      "title": "TopoDex: Topology-Structured Action Generation for Dexterous Vision-Language-Action Models",
+      "first_submitted_at": "2026-12-05T10:50:43Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08683",
+      "title": "Universal Neuralese: Cross-Family KV-Cache Communication for Multi-Agent LLM Swarms",
+      "first_submitted_at": "2026-12-05T08:27:24Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08663",
+      "title": "One Look Is All You Need: Robot Manipulation Without Memorization, 93.8% on LIBERO-PRO",
+      "first_submitted_at": "2026-12-05T07:52:02Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08651",
+      "title": "ESM-VLA: Event-Linked Spatial Memory for Hierarchical Robot Manipulation in Simulation",
+      "first_submitted_at": "2026-12-05T07:27:56Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08643",
+      "title": "An AI-Native Multi-Agent Resource Provisioning Framework for Right-Sizing Agentic AI Workloads on Kubernetes",
+      "first_submitted_at": "2026-12-05T07:21:53Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08637",
+      "title": "TeamEgoWAM: A Joint World-Action Model for Egocentric Teams",
+      "first_submitted_at": "2026-12-05T07:11:50Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08624",
+      "title": "System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes",
+      "first_submitted_at": "2026-12-05T06:40:53Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08621",
+      "title": "DETOX: Runtime Defense for Vision-Language-Action Models under Attack",
+      "first_submitted_at": "2026-12-05T06:37:50Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08606",
+      "title": "RoVLA: Hierarchical Ground-and-Align Post-Training for Video-Pretrained VLAs",
+      "first_submitted_at": "2026-12-05T06:00:38Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08599",
+      "title": "Mega-Prompt: Declarative Context Assembly",
+      "first_submitted_at": "2026-12-05T05:52:16Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08595",
+      "title": "Mixed-Initiative Hierarchical Robot Control with Procedural Memory",
+      "first_submitted_at": "2026-12-05T05:48:25Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08581",
+      "title": "EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation",
+      "first_submitted_at": "2026-12-05T05:13:52Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08574",
+      "title": "Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV",
+      "first_submitted_at": "2026-12-05T04:55:56Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08570",
+      "title": "Learning to imagine the engagement: a world model for planning asset defense under partial observability",
+      "first_submitted_at": "2026-12-05T04:50:43Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08556",
+      "title": "GUI-Geass: Reducing the Cost of GUI Agents via Region-of-Interest Observation",
+      "first_submitted_at": "2026-12-05T04:28:46Z",
+      "status": "admitted"
+    },
+    {
+      "arxiv_id": "2612.08479",
+      "title": "World-P$^3$: Plan, Place, and Prompt for Entity-Consistent World Video Generation",
+      "first_submitted_at": "2026-12-05T01:57:11Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08451",
+      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+      "first_submitted_at": "2026-12-05T00:37:47Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08445",
+      "title": "GrowMoE: A Growing Mixture of Experts for Lifelong Reinforcement Learning of Vision-Language-Action Policies",
+      "first_submitted_at": "2026-12-05T00:23:13Z",
+      "status": "not-selected-for-this-batch"
+    },
+    {
+      "arxiv_id": "2612.08441",
+      "title": "A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization",
+      "first_submitted_at": "2026-12-05T00:16:47Z",
+      "status": "not-selected-for-this-batch"
+    }
+  ]
+}

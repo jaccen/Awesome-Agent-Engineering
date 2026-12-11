@@ -1,14 +1,14 @@
 {
  "generated_at": "2026-10-28",
  "generator": "scripts/seed_kb.py",
- "count": 109,
+ "count": 113,
  "domain_count": 17,
  "domains": {
-  "Finance": 12,
+  "Finance": 14,
   "Healthcare": 10,
   "Government": 8,
   "Manufacturing": 9,
-  "Customer Service": 7,
+  "Customer Service": 8,
   "Education": 7,
   "Legal": 7,
   "RPA & Automation": 6,
@@ -18,7 +18,7 @@
   "Media & Content": 5,
   "Retail & E-commerce": 5,
   "Telecommunications": 5,
-  "Human Resources": 4,
+  "Human Resources": 5,
   "Real Estate": 4,
   "Energy": 3
  },
@@ -93,18 +93,19 @@
    "domain": "Customer Service",
    "project": "Salesforce Einstein",
    "organization": "Salesforce",
-   "desc": "AI-powered CRM: case routing, response generation, and predictive analytics across sales and service",
+   "desc": "Einstein Case Routing applies assignment rules after Einstein Case Classification updates a case field.",
    "status": "production",
-   "url": "https://www.salesforce.com/einstein/",
+   "url": "https://help.salesforce.com/s/articleView?id=sf.omnichannel_einstein_case_routing.htm&language=en_US&type=5",
    "sources": [
     "seed",
-    "https://www.salesforce.com/einstein/"
+    "https://help.salesforce.com/s/articleView?id=sf.omnichannel_einstein_case_routing.htm&language=en_US&type=5"
    ],
    "evidence": {
     "checked_at": "2026-12-11",
-    "source_url": "https://www.salesforce.com/einstein/",
+    "source_url": "https://help.salesforce.com/s/articleView?id=sf.omnichannel_einstein_case_routing.htm&language=en_US&type=5",
     "status": "first-party-source-checked"
-   }
+   },
+   "desc_cn": "Einstein Case Classification 更新工单字段后，Case Routing 按分派规则转派工单。"
   },
   {
    "domain": "Customer Service",
@@ -1353,17 +1354,19 @@
    "domain": "RPA & Automation",
    "project": "Automation Anywhere AI Agent",
    "organization": "Automation Anywhere",
-   "desc": "Intelligent automation: AI agents that reason, decide, and act across enterprise systems",
+   "desc": "AI Agent Studio lets developers assemble agents for Automation 360 workflows.",
    "status": "production",
-   "url": "https://www.automationanywhere.com/products/ai-agents",
+   "url": "https://docs.automationanywhere.com/r/automation-360/ai-studio-overview",
    "sources": [
-    "seed"
+    "seed",
+    "https://docs.automationanywhere.com/r/automation-360/ai-studio-overview"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.automationanywhere.com/products/ai-agents",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-11",
+    "source_url": "https://docs.automationanywhere.com/r/automation-360/ai-studio-overview",
+    "status": "first-party-source-checked"
+   },
+   "desc_cn": "AI Agent Studio 用于为 Automation 360 工作流创建智能体。"
   },
   {
    "domain": "RPA & Automation",
@@ -1803,6 +1806,78 @@
     "source_url": "https://cloud.google.com/blog/topics/google-cloud-next/welcome-to-google-cloud-next26",
     "status": "first-party-deployment-reviewed",
     "scope": "Deploying organization or technology partner describes operational rollout. Reported performance was not independently audited."
+   }
+  },
+  {
+   "domain": "Finance",
+   "project": "Northern Trust client onboarding agent",
+   "organization": "Northern Trust / Microsoft",
+   "desc": "Prepares data for institutional client onboarding on the Front Office Solutions platform.",
+   "desc_cn": "为 Front Office Solutions 平台的机构客户开户流程准备数据。",
+   "status": "production",
+   "url": "https://news.microsoft.com/source/2026/11/09/northern-trust-and-microsoft-frontier-company-collaborate-to-transform-client-onboarding-through-ai",
+   "sources": [
+    "https://news.microsoft.com/source/2026/11/09/northern-trust-and-microsoft-frontier-company-collaborate-to-transform-client-onboarding-through-ai"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-11",
+    "source_url": "https://news.microsoft.com/source/2026/11/09/northern-trust-and-microsoft-frontier-company-collaborate-to-transform-client-onboarding-through-ai",
+    "status": "author-or-participant-report-reviewed",
+    "published_at": "2026-11-09"
+   }
+  },
+  {
+   "domain": "Customer Service",
+   "project": "Pushpay Jean-Paul",
+   "organization": "Pushpay / SnapLogic",
+   "desc": "Answers product questions and analyzes sales calls. Record updates require staff approval.",
+   "desc_cn": "回答产品问题并分析销售通话。写入业务系统前需由员工确认。",
+   "status": "production",
+   "url": "https://aws.amazon.com/blogs/apn/running-snaplogic-jean-paul-in-production-on-amazon-bedrock/",
+   "sources": [
+    "https://aws.amazon.com/blogs/apn/running-snaplogic-jean-paul-in-production-on-amazon-bedrock/"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-11",
+    "source_url": "https://aws.amazon.com/blogs/apn/running-snaplogic-jean-paul-in-production-on-amazon-bedrock/",
+    "status": "author-or-participant-report-reviewed",
+    "published_at": "2026-11-17"
+   }
+  },
+  {
+   "domain": "Human Resources",
+   "project": "Microsoft HR Frontier Tuning",
+   "organization": "Microsoft",
+   "desc": "Uses policy-guided simulated workflows to tune and evaluate agents for complex HR tasks.",
+   "desc_cn": "使用遵循企业政策的模拟工作流，对复杂人力资源任务的智能体进行调优和评估。",
+   "status": "evaluation",
+   "url": "https://www.microsoft.com/insidetrack/blog/tuning-ai-agents-for-complex-hr-work-at-microsoft/",
+   "sources": [
+    "https://www.microsoft.com/insidetrack/blog/tuning-ai-agents-for-complex-hr-work-at-microsoft/"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-11",
+    "source_url": "https://www.microsoft.com/insidetrack/blog/tuning-ai-agents-for-complex-hr-work-at-microsoft/",
+    "status": "author-or-participant-report-reviewed",
+    "published_at": "2026-12-03"
+   }
+  },
+  {
+   "domain": "Finance",
+   "project": "Broker WorkBench agent-assisted delivery",
+   "organization": "Broker WorkBench project team",
+   "desc": "The project team describes how coding agents were used to implement and verify insurance software changes.",
+   "desc_cn": "项目团队报告了如何用编码智能体实现并验证保险软件改动。",
+   "status": "experience-report",
+   "url": "https://arxiv.org/abs/2612.15607",
+   "sources": [
+    "https://arxiv.org/abs/2612.15607"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-11",
+    "source_url": "https://arxiv.org/abs/2612.15607",
+    "status": "author-or-participant-report-reviewed",
+    "published_at": "2026-12-09"
    }
   }
  ]

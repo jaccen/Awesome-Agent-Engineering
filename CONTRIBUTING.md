@@ -31,6 +31,7 @@ Provide a source that supports the name and description of each entry.
 - [ ] `python scripts/sync_carriers.py` refreshes the current counts in both READMEs and catalogs
 - [ ] `python scripts/validate_kb.py` passes for all six libraries and both catalogs
 - [ ] The description identifies what the work does. Any quantitative claim gives its source and scope.
+- [ ] All sources can be shared publicly. Leave private work materials, personal identifiers, credentials, and machine-specific paths out of the contribution.
 - [ ] PR description states the source URL for each new entry
 
 ### 4. Auto-Update Pipeline

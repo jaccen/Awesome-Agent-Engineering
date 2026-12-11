@@ -1,6 +1,6 @@
-# Agent companies and products · <!-- kb:startups -->60<!-- /kb --> records
+# Agent companies and products · <!-- kb:startups -->64<!-- /kb --> records
 
-> <!-- kb:startups -->60<!-- /kb --> company and product records with founding year when sourced, funding snapshots, websites and product descriptions. Check source dates for financing figures. 中文说明见 [README_CN](../README_CN.md).
+> <!-- kb:startups -->64<!-- /kb --> company and product records with founding year when sourced, funding snapshots, websites and product descriptions. Check source dates for financing figures. 中文说明见 [README_CN](../README_CN.md).
 > Data source: [`data/startups.json`](../data/startups.json) · Back to [README](../README.md)
 
 ## Catalog
@@ -19,7 +19,7 @@
 - [Agent Tools](#agent-tools) (<!-- kb:startups/Agent Tools -->1<!-- /kb -->)
 - [Companion Agents](#companion-agents) (<!-- kb:startups/Companion Agents -->1<!-- /kb -->)
 - [Compliance Agents](#compliance-agents) (<!-- kb:startups/Compliance Agents -->1<!-- /kb -->)
-- [Enterprise Agents](#enterprise-agents) (<!-- kb:startups/Enterprise Agents -->3<!-- /kb -->)
+- [Enterprise Agents](#enterprise-agents) (<!-- kb:startups/Enterprise Agents -->7<!-- /kb -->)
 - [Enterprise Search & RAG](#enterprise-search--rag) (<!-- kb:startups/Enterprise Search & RAG -->1<!-- /kb -->)
 - [Legal Agents](#legal-agents) (<!-- kb:startups/Legal Agents -->1<!-- /kb -->)
 - [Research Agents](#research-agents) (<!-- kb:startups/Research Agents -->1<!-- /kb -->)
@@ -185,6 +185,10 @@
 | [Sema4.ai](https://sema4.ai/) | 2021 | $30M+ | Enterprise AI agents built on open-source frameworks: automation with control<br>基于开源框架构建的企业 AI 智能体：可控的自动化 | sema4.ai |
 | [Traversal](https://www.traversal.com/) | — | [$120M Series B (announced 2026-11-03)](https://www.traversal.com/blog/traversal-series-b-120-million-ai-sre) | AI SRE for incident investigation, root-cause analysis, and remediation workflows.<br>面向故障调查、根因分析和修复流程的 AI 站点可靠性工程智能体。 | www.traversal.com |
 | [Finpilot](https://finpilot.ai/) | — | [$10M Series A (announced 2026-11-04)](https://finpilot.ai/blog/finpilot-raises-10m-series-a) | AI agents for institutional investment research, document analysis, and recurring workflows.<br>用于机构投资研究、文档分析与周期性工作流的智能体。 | finpilot.ai |
+| [GovAI](https://govai.com/) | — | [$10M Series A (announced 2026-12-02)](https://govai.com/press/govai-series-a-and-agents/) | Builds agents for local government staff reports, records requests and accessibility remediation.<br>为地方政府提供员工报告、记录请求和无障碍修订智能体。 | govai.com |
+| [Concept](https://www.fidelity.com/news/article/technology/202612081200BIZWIRE_USPR_____20261208_BW948158) | — | [$18M Seed (announced 2026-12-08)](https://www.fidelity.com/news/article/technology/202612081200BIZWIRE_USPR_____20261208_BW948158) | Develops Operator, a workplace agent configured with company goals and assigned tools.<br>开发 Operator，一款根据公司目标及分配的工具开展工作的智能体。 | www.fidelity.com |
+| [Reflexivity](https://reflexivity.com/en) | — | [$52M Series C (announced 2026-12-08)](https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html) | Provides agent-assisted investment research and access to data for institutional users.<br>为机构用户提供智能体辅助的投资研究和数据接入。 | reflexivity.com |
+| [Punctua](https://venturebeat.com/business/punctua-launches-to-put-claude-to-work-inside-the-worlds-largest-enterprises) | — | [Funding announced 2026-12-09; amount and stage undisclosed](https://venturebeat.com/business/punctua-launches-to-put-claude-to-work-inside-the-worlds-largest-enterprises) | Provides engineering teams and deployment tooling for enterprise Claude workflows.<br>为企业部署 Claude 工作流提供工程团队和部署工具。 | venturebeat.com |
 
 <a name="enterprise-search--rag"></a>
 
@@ -212,7 +216,7 @@
 
 ---
 
-**<!-- kb:startups -->60<!-- /kb --> records** · Funding figures reflect cited announcements or historical records · Machine-readable JSON: [`data/startups.json`](../data/startups.json)
+**<!-- kb:startups -->64<!-- /kb --> records** · Funding figures reflect cited announcements or historical records · Machine-readable JSON: [`data/startups.json`](../data/startups.json)
 ## LangChain funding update · 2026-11-14
 
 LangChain announced $300M in new funding led by CapitalG on 2026-11-13, bringing total funding to $460M at a $3B valuation.

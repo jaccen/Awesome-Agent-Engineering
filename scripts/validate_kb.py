@@ -15,6 +15,7 @@ REQUIRED = {
     "startups": ("name", "category", "desc", "url"),
     "benchmarks": ("name", "domain", "desc"),
 }
+ARXIV_ID = re.compile(r"(?:\d{4}\.\d{4,5}|[a-z.-]+/\d{7})(?:v\d+)?", re.I)
 
 
 def read_library(name, errors):
@@ -54,20 +55,29 @@ def validate_library(name, data, errors):
             seen.add(identity)
         else:
             errors.append(f"{file}[{index}]: expected a nonempty string identity")
+        arxiv = row.get("arxiv_id")
+        if arxiv:
+            if not isinstance(arxiv, str):
+                errors.append(f"{file}[{index}]: expected a string arXiv ID")
+                continue
+            identifier = arxiv.strip().split("/abs/", 1)[-1]
+            if not ARXIV_ID.fullmatch(identifier):
+                errors.append(f"{file}[{index}]: unrecognized arXiv ID '{arxiv}'")
+            if name == "papers":
+                identifier = re.sub(r"v\d+$", "", identifier)
+                if identifier in seen_arxiv:
+                    errors.append(f"{file}: duplicate arXiv ID '{identifier}'")
+                seen_arxiv.add(identifier)
+        if name == "methods":
+            evidence = row.get("evidence")
+            if isinstance(evidence, dict) and evidence.get("metadata") == "source-review-needed":
+                if arxiv or evidence.get("source_url") or row.get("venue") != "Unverified":
+                    errors.append(f"{file}[{index}]: unresolved method must omit its unverified citation")
         if name == "papers":
             for field in ("sources", "categories"):
                 values = row.get(field)
                 if not isinstance(values, list) or not all(isinstance(v, str) and v.strip() for v in values):
                     errors.append(f"{file}[{index}]: expected a list of strings for {field}")
-            arxiv = row.get("arxiv_id")
-            if arxiv:
-                if not isinstance(arxiv, str):
-                    errors.append(f"{file}[{index}]: expected a string arXiv ID")
-                    continue
-                arxiv = re.sub(r"v\d+$", "", arxiv.strip().rsplit("/abs/", 1)[-1])
-                if arxiv in seen_arxiv:
-                    errors.append(f"{file}: duplicate arXiv ID '{arxiv}'")
-                seen_arxiv.add(arxiv)
 
     if name in GROUPS:
         field, mapping, total = GROUPS[name]

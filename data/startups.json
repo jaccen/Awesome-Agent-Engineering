@@ -1,7 +1,7 @@
 {
  "generated_at": "2026-10-28",
  "generator": "scripts/seed_kb.py",
- "count": 60,
+ "count": 64,
  "category_count": 18,
  "categories": {
   "Action Agents": 3,
@@ -14,7 +14,7 @@
   "Companion Agents": 1,
   "Compliance Agents": 1,
   "Customer Service Agents": 4,
-  "Enterprise Agents": 3,
+  "Enterprise Agents": 7,
   "Enterprise Search & RAG": 1,
   "Foundation Models": 12,
   "Healthcare Agents": 3,
@@ -1072,6 +1072,104 @@
     "source_url": "https://www.nebuly.com/blog/nebuly-raises-21m-series-a",
     "status": "issuer-announcement-reviewed",
     "scope": "Announced round amount, announcement date, and stated product scope."
+   }
+  },
+  {
+   "name": "GovAI",
+   "category": "Enterprise Agents",
+   "funding": "$10M Series A (announced 2026-12-02)",
+   "desc": "Builds agents for local government staff reports, records requests and accessibility remediation.",
+   "desc_cn": "为地方政府提供员工报告、记录请求和无障碍修订智能体。",
+   "url": "https://govai.com/",
+   "sources": [
+    "https://govai.com/press/govai-series-a-and-agents/"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-11",
+    "source_url": "https://govai.com/press/govai-series-a-and-agents/",
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2026-12-02"
+   },
+   "funding_round": {
+    "amount_usd": 10000000,
+    "stage": "Series A",
+    "announced_at": "2026-12-02",
+    "source_url": "https://govai.com/press/govai-series-a-and-agents/",
+    "total_funding_usd": 18000000,
+    "lead_investor": "Inovia Capital"
+   }
+  },
+  {
+   "name": "Concept",
+   "category": "Enterprise Agents",
+   "funding": "$18M Seed (announced 2026-12-08)",
+   "desc": "Develops Operator, a workplace agent configured with company goals and assigned tools.",
+   "desc_cn": "开发 Operator，一款根据公司目标及分配的工具开展工作的智能体。",
+   "url": "https://www.fidelity.com/news/article/technology/202612081200BIZWIRE_USPR_____20261208_BW948158",
+   "sources": [
+    "https://www.fidelity.com/news/article/technology/202612081200BIZWIRE_USPR_____20261208_BW948158"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-11",
+    "source_url": "https://www.fidelity.com/news/article/technology/202612081200BIZWIRE_USPR_____20261208_BW948158",
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2026-12-08"
+   },
+   "funding_round": {
+    "amount_usd": 18000000,
+    "stage": "Seed",
+    "announced_at": "2026-12-08",
+    "source_url": "https://www.fidelity.com/news/article/technology/202612081200BIZWIRE_USPR_____20261208_BW948158",
+    "lead_investor": "Andreessen Horowitz"
+   }
+  },
+  {
+   "name": "Reflexivity",
+   "category": "Enterprise Agents",
+   "funding": "$52M Series C (announced 2026-12-08)",
+   "desc": "Provides agent-assisted investment research and access to data for institutional users.",
+   "desc_cn": "为机构用户提供智能体辅助的投资研究和数据接入。",
+   "url": "https://reflexivity.com/en",
+   "sources": [
+    "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html",
+    "https://reflexivity.com/en/blog/lseg-partnership"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-11",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html",
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2026-12-08"
+   },
+   "funding_round": {
+    "amount_usd": 52000000,
+    "stage": "Series C",
+    "announced_at": "2026-12-08",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html",
+    "lead_investor": "LSEG"
+   }
+  },
+  {
+   "name": "Punctua",
+   "category": "Enterprise Agents",
+   "funding": "Funding announced 2026-12-09; amount and stage undisclosed",
+   "desc": "Provides engineering teams and deployment tooling for enterprise Claude workflows.",
+   "desc_cn": "为企业部署 Claude 工作流提供工程团队和部署工具。",
+   "url": "https://venturebeat.com/business/punctua-launches-to-put-claude-to-work-inside-the-worlds-largest-enterprises",
+   "sources": [
+    "https://venturebeat.com/business/punctua-launches-to-put-claude-to-work-inside-the-worlds-largest-enterprises"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-11",
+    "source_url": "https://venturebeat.com/business/punctua-launches-to-put-claude-to-work-inside-the-worlds-largest-enterprises",
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2026-12-09"
+   },
+   "funding_round": {
+    "amount_usd": null,
+    "stage": "Undisclosed",
+    "announced_at": "2026-12-09",
+    "source_url": "https://venturebeat.com/business/punctua-launches-to-put-claude-to-work-inside-the-worlds-largest-enterprises",
+    "lead_investor": "Lightspeed"
    }
   }
  ],

@@ -1,17 +1,17 @@
-# Industry cases and products · <!-- kb:industries -->109<!-- /kb --> records
+# Industry cases and products · <!-- kb:industries -->113<!-- /kb --> records
 
-> <!-- kb:industries -->109<!-- /kb --> cases across <!-- kb:industries-domains -->17<!-- /kb --> domains, including <!-- kb:industries-production -->100<!-- /kb --> marked as production. The catalog lists organizations, case status, and available source links. Status labels reflect the evidence recorded in the catalog. Product availability and deployment evidence can differ.
+> <!-- kb:industries -->113<!-- /kb --> cases across <!-- kb:industries-domains -->17<!-- /kb --> domains, including <!-- kb:industries-production -->102<!-- /kb --> marked as production. The catalog lists organizations, case status, and available source links. Status labels reflect the evidence recorded in the catalog. Product availability and deployment evidence can differ.
 > Data source: [`data/industries.json`](../data/industries.json) · Back to [README](../README.md)
 
 ## Catalog
 
-- [🎧 Customer Service](#customer-service) (<!-- kb:industries/Customer Service -->7<!-- /kb -->)
+- [🎧 Customer Service](#customer-service) (<!-- kb:industries/Customer Service -->8<!-- /kb -->)
 - [🎓 Education](#education) (<!-- kb:industries/Education -->7<!-- /kb -->)
 - [⚡ Energy](#energy) (<!-- kb:industries/Energy -->3<!-- /kb -->)
-- [🏦 Finance](#finance) (<!-- kb:industries/Finance -->12<!-- /kb -->)
+- [🏦 Finance](#finance) (<!-- kb:industries/Finance -->14<!-- /kb -->)
 - [🏛️ Government](#government) (<!-- kb:industries/Government -->8<!-- /kb -->)
 - [🏥 Healthcare](#healthcare) (<!-- kb:industries/Healthcare -->10<!-- /kb -->)
-- [👥 Human Resources](#human-resources) (<!-- kb:industries/Human Resources -->4<!-- /kb -->)
+- [👥 Human Resources](#human-resources) (<!-- kb:industries/Human Resources -->5<!-- /kb -->)
 - [🖥️ IT Operations](#it-operations) (<!-- kb:industries/IT Operations -->6<!-- /kb -->)
 - [⚖️ Legal](#legal) (<!-- kb:industries/Legal -->7<!-- /kb -->)
 - [🚚 Logistics](#logistics) (<!-- kb:industries/Logistics -->5<!-- /kb -->)
@@ -33,9 +33,10 @@
 | [Decagon AI](https://decagon.ai/product/integrations) | Decagon | Customer support agents can handle email through Zendesk and Intercom and hand off to staff.<br>中文：客服智能体可通过 Zendesk 和 Intercom 处理邮件，并转交人工。 | ✅ Production |
 | [Gladly AI](https://www.gladly.com/) | Gladly | Customer service platform with AI agent: unified customer timeline and proactive outreach<br>中文：配备 AI 智能体的客服平台：整合客户交互时间线，并主动联系客户 | ✅ Production |
 | [Intercom Fin](https://www.intercom.com/fin) | Intercom | AI agent for customer support: resolves 50%+ of queries autonomously with human handoff<br>中文：客户支持 AI 智能体：自主解决 50% 以上的咨询，并支持转接人工 | ✅ Production |
-| [Salesforce Einstein](https://www.salesforce.com/einstein/) | Salesforce | AI-powered CRM: case routing, response generation, and predictive analytics across sales and service<br>中文：AI 驱动的 CRM：为销售和客服提供工单分派、回复生成和预测分析 | ✅ Production |
+| [Salesforce Einstein](https://help.salesforce.com/s/articleView?id=sf.omnichannel_einstein_case_routing.htm&language=en_US&type=5) | Salesforce | Einstein Case Routing applies assignment rules after Einstein Case Classification updates a case field.<br>中文：Einstein Case Classification 更新工单字段后，Case Routing 按分派规则转派工单。 | ✅ Production |
 | [Sierra AI](https://sierra.ai/) | Sierra | Conversational AI platform: enterprise customer service agents with voice and empathy<br>中文：对话式 AI 平台：提供支持语音交互、注重共情的企业客服智能体 | ✅ Production |
 | [Zendesk AI Agents](https://www.zendesk.com/ai/) | Zendesk | Autonomous resolution agent: resolves tickets without human intervention, intent detection at 95%+<br>中文：自主问题解决智能体：无需人工介入即可处理工单，意图识别率超过 95% | ✅ Production |
+| [Pushpay Jean-Paul](https://aws.amazon.com/blogs/apn/running-snaplogic-jean-paul-in-production-on-amazon-bedrock/) | Pushpay / SnapLogic | Answers product questions and analyzes sales calls. Record updates require staff approval.<br>中文：回答产品问题并分析销售通话。写入业务系统前需由员工确认。 | ✅ Production |
 
 <a name="education"></a>
 
@@ -79,6 +80,8 @@
 | Robo-Advisor Agents | Wealthfront/Betterment | Automated investment management: risk assessment, portfolio rebalancing, and tax-loss harvesting<br>中文：自动化投资管理：提供风险评估、投资组合再平衡和税损收割 | ✅ Production |
 | Truist AI Assistant | Truist Financial | Internal employee AI assistant for operations, compliance lookup, and process automation<br>中文：内部员工 AI 助手：支持日常运营、合规信息查询和流程自动化 | ✅ Production |
 | [DBS Corporate Credit Assessment Agents](https://www.dbs.com/newsroom/DBS_scales_agentic_AI_to_transform_way_of_working_for_corporate_bankers_freeing_up_time_for_more_strategic_client_engagements) | DBS Bank | Agents assemble corporate credit memo drafts from internal and public sources for human review.<br>中文：智能体整合内部和公开资料，生成由信贷人员审阅的企业授信备忘录草稿。 | ✅ Production |
+| [Northern Trust client onboarding agent](https://news.microsoft.com/source/2026/11/09/northern-trust-and-microsoft-frontier-company-collaborate-to-transform-client-onboarding-through-ai) | Northern Trust / Microsoft | Prepares data for institutional client onboarding on the Front Office Solutions platform.<br>中文：为 Front Office Solutions 平台的机构客户开户流程准备数据。 | ✅ Production |
+| [Broker WorkBench agent-assisted delivery](https://arxiv.org/abs/2612.15607) | Broker WorkBench project team | The project team describes how coding agents were used to implement and verify insurance software changes.<br>中文：项目团队报告了如何用编码智能体实现并验证保险软件改动。 | Experience report |
 
 <a name="government"></a>
 
@@ -122,6 +125,7 @@
 | [HireVue AI](https://www.hirevue.com/) | HireVue | Hiring intelligence: structured interview analysis, candidate scoring, and bias mitigation<br>中文：招聘智能系统：提供结构化面试分析、候选人评分和偏差缓解 | ✅ Production |
 | [Paradox Olivia](https://paradox.ai/) | Paradox | Conversational recruiting agent: schedules interviews, screens candidates, 100M+ interactions<br>中文：对话式招聘智能体：安排面试、筛选候选人，累计交互超过 1 亿次 | ✅ Production |
 | [Workday AI](https://www.workday.com/en-us/artificial-intelligence.html) | Workday | HR agent: resume screening, interview scheduling, employee Q&A, and workforce planning insights<br>中文：人力资源智能体：提供简历筛选、面试安排、员工问答和人力规划洞察 | ✅ Production |
+| [Microsoft HR Frontier Tuning](https://www.microsoft.com/insidetrack/blog/tuning-ai-agents-for-complex-hr-work-at-microsoft/) | Microsoft | Uses policy-guided simulated workflows to tune and evaluate agents for complex HR tasks.<br>中文：使用遵循企业政策的模拟工作流，对复杂人力资源任务的智能体进行调优和评估。 | Evaluation |
 
 <a name="it-operations"></a>
 
@@ -197,7 +201,7 @@
 | 项目 | 组织 | 一句话介绍（英文 / 中文） | 状态 |
 |---|---|---|---|
 | AA AI Copilot | Automation Anywhere | AI Copilot for business users: natural language to automation bots, document understanding<br>中文：面向业务用户的 AI 助手：将自然语言转为自动化机器人，并支持文档理解 | ✅ Production |
-| [Automation Anywhere AI Agent](https://www.automationanywhere.com/products/ai-agents) | Automation Anywhere | Intelligent automation: AI agents that reason, decide, and act across enterprise systems<br>中文：智能自动化平台：AI 智能体可跨企业系统进行推理、决策和执行 | ✅ Production |
+| [Automation Anywhere AI Agent](https://docs.automationanywhere.com/r/automation-360/ai-studio-overview) | Automation Anywhere | AI Agent Studio lets developers assemble agents for Automation 360 workflows.<br>中文：AI Agent Studio 用于为 Automation 360 工作流创建智能体。 | ✅ Production |
 | [Bardeen AI](https://bardeen.ai/) | Bardeen | No-code workflow automation agent: browser extension turns natural language into multi-app workflows<br>中文：无代码工作流自动化智能体：通过浏览器扩展将自然语言转为跨应用工作流 | ✅ Production |
 | [Microsoft Copilot Studio](https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/) | Microsoft | Build custom AI agents and copilots with low-code: integrate with Power Automate and M365<br>中文：低代码自定义 AI 智能体与助手构建平台：可与 Power Automate 和 Microsoft 365 集成 | ✅ Production |
 | [Power Automate AI](https://powerautomate.microsoft.com/) | Microsoft | AI-powered workflows: natural language to automation, document processing, and task mining<br>中文：AI 驱动的工作流：将自然语言转为自动化流程，并支持文档处理和任务挖掘 | ✅ Production |
@@ -253,4 +257,4 @@
 
 ---
 
-**<!-- kb:industries -->109<!-- /kb --> cases** · Every entry has an evidence trail (`evidence.checked_at` / `source_url`) · Machine-readable JSON: [`data/industries.json`](../data/industries.json)
+**<!-- kb:industries -->113<!-- /kb --> cases** · Every entry has an evidence trail (`evidence.checked_at` / `source_url`) · Machine-readable JSON: [`data/industries.json`](../data/industries.json)

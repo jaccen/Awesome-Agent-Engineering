@@ -14,6 +14,8 @@
 
 部署步骤、版本和已知条件请查官方文档。 [WebArena](https://github.com/web-arena-x/webarena) · [VisualWebArena](https://github.com/web-arena-x/visualwebarena) · [OSWorld 与 OSWorld-Verified](https://github.com/xlang-ai/OSWorld) · [WebArena Verified 论文](https://openreview.net/pdf/cf1fee593edb4cce39a6ec98239540f874635b6c.pdf)
 
+如果要区分两种常见的失败，可以加做诊断。ClickWise 测可见控件是否真的能操作。WebArena-Drift 测网站或流程变化后，智能体保存的记忆是否仍然管用。[ClickWise 项目](https://yoonsik-park.github.io/clickwise/) · [WebArena-Drift 论文](https://arxiv.org/abs/2612.11614)
+
 ## 一个选型例子
 
 假设你的浏览器助手要按参考图找到对应商品并收藏，先用 **VisualWebArena**。关键能力是把参考图对应到网页中的商品，动作也都发生在浏览器里。如果产品随后还要把结果下载到本地、改名并通过桌面应用发送，再加一组 **OSWorld** 评测，先检查所选任务是否实际覆盖这段流程。

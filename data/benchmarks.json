@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-10-28",
   "generator": "scripts/seed_kb.py",
-  "count": 54,
+  "count": 72,
   "benchmarks": [
     {
       "name": "B³ (Breaking Agent Backbones)",
@@ -273,17 +273,19 @@
       "name": "BigCodeBench",
       "domain": "Code Generation",
       "desc": "Function-level code generation with 1395 tasks using 723 libraries and tools",
-      "venue": "arXiv 2024",
+      "venue": "ICLR 2025",
       "url": "https://github.com/bigcode-project/bigcodebench",
       "sources": [
         "seed",
         "https://arxiv.org/abs/2406.15877",
-        "https://github.com/bigcode-project/bigcodebench"
+        "https://github.com/bigcode-project/bigcodebench",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/hash/a6a90bcc2aa470c3871b2d39a67d26e8-Abstract-Conference.html"
       ],
       "evidence": {
         "checked_at": "2026-12-11",
         "source_url": "https://arxiv.org/abs/2406.15877",
-        "status": "official-source-identity-checked"
+        "status": "official-source-identity-checked",
+        "venue_source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/a6a90bcc2aa470c3871b2d39a67d26e8-Abstract-Conference.html"
       },
       "arxiv_id": "2406.15877"
     },
@@ -585,17 +587,19 @@
       "name": "VLABench",
       "domain": "Embodied Agent",
       "desc": "100 language-conditioned manipulation tasks with procedural generation; VLA model eval",
-      "venue": "arXiv 2024",
+      "venue": "ICCV 2025",
       "url": "https://github.com/OpenMOSS/VLABench",
       "sources": [
         "seed",
         "https://arxiv.org/abs/2412.18194",
-        "https://github.com/OpenMOSS/VLABench"
+        "https://github.com/OpenMOSS/VLABench",
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_VLABench_A_Large-Scale_Benchmark_for_Language-Conditioned_Robotics_Manipulation_with_Long-Horizon_ICCV_2025_paper.html"
       ],
       "evidence": {
         "checked_at": "2026-12-11",
         "source_url": "https://arxiv.org/abs/2412.18194",
-        "status": "official-source-identity-checked"
+        "status": "official-source-identity-checked",
+        "venue_source_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_VLABench_A_Large-Scale_Benchmark_for_Language-Conditioned_Robotics_Manipulation_with_Long-Horizon_ICCV_2025_paper.html"
       },
       "arxiv_id": "2412.18194"
     },
@@ -867,6 +871,377 @@
         "source_url": "https://agents-last-exam.org/",
         "status": "official-benchmark-reviewed",
         "scope": "Official task and leaderboard pages are linked by the benchmark site."
+      }
+    },
+    {
+      "name": "CATCH",
+      "domain": "General Agent",
+      "desc": "Uses counterfactual trajectory pairs to test which state remains accessible before a later action.",
+      "desc_cn": "用反事实轨迹对测试智能体在看到后续任务前保留了哪些状态。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.15367",
+      "arxiv_id": "2612.15367",
+      "sources": [
+        "https://arxiv.org/abs/2612.15367"
+      ],
+      "published": "2026-12-09",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15367",
+        "status": "official-preprint-benchmark-definition-reviewed",
+        "availability": "described in paper; implementation and dataset access not checked"
+      }
+    },
+    {
+      "name": "Robot Daily Exam",
+      "domain": "Embodied Agent",
+      "desc": "Tests whether a robot-use agent learns from recurring tasks across consecutive simulated workdays.",
+      "desc_cn": "在连续模拟工作日中评估机器人智能体跨任务学习。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.15352",
+      "arxiv_id": "2612.15352",
+      "sources": [
+        "https://arxiv.org/abs/2612.15352"
+      ],
+      "published": "2026-12-09",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15352",
+        "status": "official-preprint-benchmark-definition-reviewed",
+        "availability": "described in paper; implementation and dataset access not checked"
+      }
+    },
+    {
+      "name": "RoboExam",
+      "domain": "Embodied Agent",
+      "desc": "Evaluates VLM agents, world models and robot policies on shared manipulation tasks.",
+      "desc_cn": "在同一批操作任务中比较视觉语言智能体、世界模型和机器人策略。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.15228",
+      "arxiv_id": "2612.15228",
+      "sources": [
+        "https://arxiv.org/abs/2612.15228"
+      ],
+      "published": "2026-12-09",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15228",
+        "status": "official-preprint-benchmark-definition-reviewed",
+        "availability": "described in paper; implementation and dataset access not checked"
+      }
+    },
+    {
+      "name": "FairACT",
+      "domain": "Safety",
+      "desc": "Evaluates gender and ethnic associations in actions generated by vision-language-action models.",
+      "desc_cn": "评估视觉语言动作模型的动作输出中与性别和族裔相关的偏差。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.14847",
+      "arxiv_id": "2612.14847",
+      "sources": [
+        "https://arxiv.org/abs/2612.14847"
+      ],
+      "published": "2026-12-09",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.14847",
+        "status": "official-preprint-benchmark-definition-reviewed",
+        "availability": "described in paper; implementation and dataset access not checked"
+      }
+    },
+    {
+      "name": "DuplexWorld-Omni",
+      "domain": "Tool-User Interaction",
+      "desc": "Uses simulated tasks to measure full-duplex audio-visual perception and tool use.",
+      "desc_cn": "在动态模拟环境中评估同步视听交互与工具调用。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.14354",
+      "arxiv_id": "2612.14354",
+      "sources": [
+        "https://arxiv.org/abs/2612.14354",
+        "https://github.com/duplexworld/duplexworld-benchmark/tree/main/omni",
+        "https://huggingface.co/datasets/CentificResearchLab/duplex-world-omni"
+      ],
+      "published": "2026-12-09",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.14354",
+        "status": "official-preprint-benchmark-definition-reviewed",
+        "availability": "Dataset card and code repository accessible. Dataset declares MIT with separate terms for third-party assets."
+      },
+      "project_url": "https://github.com/duplexworld/duplexworld-benchmark/tree/main/omni",
+      "dataset_url": "https://huggingface.co/datasets/CentificResearchLab/duplex-world-omni"
+    },
+    {
+      "name": "TWMI-Bench",
+      "domain": "Multimodal Knowledge Work",
+      "desc": "Tests coordinated image operations when a visual agent has to work across multiple images.",
+      "desc_cn": "评估跨多张图像协调视觉工具与证据的能力。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.13699",
+      "arxiv_id": "2612.13699",
+      "sources": [
+        "https://arxiv.org/abs/2612.13699"
+      ],
+      "published": "2026-12-08",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13699",
+        "status": "official-preprint-benchmark-definition-reviewed",
+        "availability": "described in paper; implementation and dataset access not checked"
+      }
+    },
+    {
+      "name": "VLA-HIL",
+      "domain": "Embodied Agent",
+      "desc": "Measures closed-loop robot policy behavior with physical embedded compute and simulated physics.",
+      "desc_cn": "将实体嵌入式设备与仿真结合，测量闭环执行和硬件代价。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.13613",
+      "arxiv_id": "2612.13613",
+      "sources": [
+        "https://arxiv.org/abs/2612.13613"
+      ],
+      "published": "2026-12-08",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13613",
+        "status": "official-preprint-benchmark-definition-reviewed",
+        "availability": "described in paper; implementation and dataset access not checked"
+      }
+    },
+    {
+      "name": "PrototypeBench",
+      "domain": "Embodied Agent",
+      "desc": "Uses modular physical scenes and rule-based review to assess manipulation task execution.",
+      "desc_cn": "用可重设的物理场景与操作规则评价机器人执行过程。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.13404",
+      "arxiv_id": "2612.13404",
+      "sources": [
+        "https://arxiv.org/abs/2612.13404"
+      ],
+      "published": "2026-12-08",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13404",
+        "status": "official-preprint-benchmark-definition-reviewed",
+        "availability": "described in paper; implementation and dataset access not checked"
+      }
+    },
+    {
+      "name": "Spec2Repo",
+      "domain": "Software Engineering",
+      "desc": "Assesses repository generation from behavioral specifications using tests across five languages.",
+      "desc_cn": "从行为规格和空工作区生成代码库，由跨语言测试判断功能完成情况。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.13254",
+      "arxiv_id": "2612.13254",
+      "sources": [
+        "https://arxiv.org/abs/2612.13254",
+        "https://openenvision.org/Spec2Repo/"
+      ],
+      "published": "2026-12-08",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13254",
+        "status": "official-preprint-benchmark-definition-reviewed",
+        "availability": "Public project page and leaderboard checked. Project page labels code as coming soon."
+      },
+      "project_url": "https://openenvision.org/Spec2Repo/"
+    },
+    {
+      "name": "WorldTruth",
+      "domain": "Embodied Agent",
+      "desc": "Tests whether robotic world models preserve failures during simulated action outcomes.",
+      "desc_cn": "检验机器人世界模型能否忠实模拟抓取等操作失败。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.11851",
+      "arxiv_id": "2612.11851",
+      "sources": [
+        "https://arxiv.org/abs/2612.11851"
+      ],
+      "published": "2026-12-07",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.11851",
+        "status": "official-preprint-benchmark-definition-reviewed",
+        "availability": "described in paper; implementation and dataset access not checked"
+      }
+    },
+    {
+      "name": "WebArena-Drift",
+      "domain": "Web Agent",
+      "desc": "Re-explores tasks tied to failures to repair web-agent memories after interface changes.",
+      "desc_cn": "在任务仍可完成的条件下改变界面与工作流，评估旧记忆何时失效。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.11614",
+      "arxiv_id": "2612.11614",
+      "sources": [
+        "https://arxiv.org/abs/2612.11614"
+      ],
+      "published": "2026-12-07",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.11614",
+        "status": "official-preprint-benchmark-definition-reviewed",
+        "availability": "described in paper; implementation and dataset access not checked"
+      }
+    },
+    {
+      "name": "Humanoid World",
+      "domain": "Embodied Agent",
+      "desc": "Benchmarks humanoid locomotion and manipulation with reconstructed scenes and assets.",
+      "desc_cn": "在重建场景中评估人形机器人的行走与操作。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.11498",
+      "arxiv_id": "2612.11498",
+      "sources": [
+        "https://arxiv.org/abs/2612.11498"
+      ],
+      "published": "2026-12-07",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.11498",
+        "status": "official-preprint-benchmark-definition-reviewed",
+        "availability": "described in paper; implementation and dataset access not checked"
+      }
+    },
+    {
+      "name": "ClickWise",
+      "domain": "Web Agent",
+      "desc": "Checks whether a visible GUI target is actionable, blocked or disabled.",
+      "desc_cn": "区分可操作、被遮挡和禁用的 GUI 目标，评估点击与恢复。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.11116",
+      "arxiv_id": "2612.11116",
+      "sources": [
+        "https://arxiv.org/abs/2612.11116",
+        "https://github.com/yoonsik-park/clickwise",
+        "https://huggingface.co/datasets/yoonsik-park/clickwise"
+      ],
+      "published": "2026-12-07",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.11116",
+        "status": "official-preprint-benchmark-definition-reviewed",
+        "availability": "Dataset card and code repository accessible. Annotations are CC BY 4.0. Screenshots are research-use only."
+      },
+      "project_url": "https://github.com/yoonsik-park/clickwise",
+      "dataset_url": "https://huggingface.co/datasets/yoonsik-park/clickwise"
+    },
+    {
+      "name": "AutoResearch Arena",
+      "domain": "Research Agent",
+      "desc": "Grades research-agent outputs and traces the evidence behind process assessments.",
+      "desc_cn": "评价计算研究智能体的交付成果，并追踪过程评分的依据。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.10395",
+      "arxiv_id": "2612.10395",
+      "sources": [
+        "https://arxiv.org/abs/2612.10395"
+      ],
+      "published": "2026-12-07",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.10395",
+        "status": "official-preprint-benchmark-definition-reviewed",
+        "availability": "described in paper; implementation and dataset access not checked"
+      }
+    },
+    {
+      "name": "HER-Bench",
+      "domain": "Research Agent",
+      "desc": "Tests harness-building agents on separate development and held-out research tasks.",
+      "desc_cn": "在开发任务与独立保留任务上评估智能体搭建和迭代研究执行框架的能力。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.09903",
+      "arxiv_id": "2612.09903",
+      "sources": [
+        "https://arxiv.org/abs/2612.09903",
+        "https://github.com/kekekawaii2839/her-bench"
+      ],
+      "published": "2026-12-06",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.09903",
+        "status": "official-preprint-benchmark-definition-reviewed",
+        "availability": "Public code repository checked. README links a separate data package. Package contents not verified."
+      },
+      "project_url": "https://github.com/kekekawaii2839/her-bench"
+    },
+    {
+      "name": "Lab-Games",
+      "domain": "Research Agent",
+      "desc": "Evaluates exploratory coding-agent experiments in tasks with known underlying mechanisms.",
+      "desc_cn": "利用已知机制的实验环境评价编码智能体的探索能力。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.09581",
+      "arxiv_id": "2612.09581",
+      "sources": [
+        "https://arxiv.org/abs/2612.09581"
+      ],
+      "published": "2026-12-06",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.09581",
+        "status": "official-preprint-benchmark-definition-reviewed",
+        "availability": "described in paper; implementation and dataset access not checked"
+      }
+    },
+    {
+      "name": "DemoShift-Bench",
+      "domain": "Embodied Agent",
+      "desc": "Tests robot policies under changes to their demonstration inputs.",
+      "desc_cn": "通过视角、动作速度与多模态冲突等受控变化评估示范迁移。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.08887",
+      "arxiv_id": "2612.08887",
+      "sources": [
+        "https://arxiv.org/abs/2612.08887"
+      ],
+      "published": "2026-12-05",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.08887",
+        "status": "official-preprint-benchmark-definition-reviewed",
+        "availability": "described in paper; implementation and dataset access not checked"
+      }
+    },
+    {
+      "name": "Gray Swan Reward Hacking",
+      "domain": "Safety",
+      "desc": "Measures how often agents violate task rules to obtain credit in a set of controlled scenarios.",
+      "desc_cn": "在受控情景下衡量智能体违反任务规则以获取评分的频率。",
+      "venue": "Gray Swan Frontier Hazard Tracker",
+      "url": "https://grayswan.ai/hazards/methodology",
+      "sources": [
+        "https://grayswan.ai/hazards/methodology",
+        "https://grayswan.ai/hazards/changelog"
+      ],
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://grayswan.ai/hazards/methodology",
+        "status": "official-methodology-reviewed",
+        "availability": "public methodology and results; private evaluation scenarios"
       }
     }
   ]

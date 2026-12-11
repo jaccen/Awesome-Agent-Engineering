@@ -1,5 +1,5 @@
 {
-  "count": 1603,
+  "count": 1680,
   "papers": [
     {
       "title": "Gym-Anything for Robotics: Scaling physical simulations with digital agents",
@@ -7926,11 +7926,12 @@
         "Evaluation & Benchmarks"
       ],
       "sources": [
-        "Evolving-LLM-Agent-Memory-Survey"
+        "Evolving-LLM-Agent-Memory-Survey",
+        "https://arxiv.org/abs/2406.13144"
       ],
       "featured": false,
       "published": "2024-06-19",
-      "abstract": "Recent advancements in Large Language Models (LLMs) have significantly enhanced conversational agents, making them applicable to various fields (e.g., education, entertainment). Despite their progress, the evaluation of the agents often overlooks the complexities of real-world conversations, such as multi-party dialogues and extended contextual dependencies. To bridge this gap, we introduce DialSim, a dialogue simulation-based evaluation framework. In DialSim, an agent assumes the role of a character in a scripted conversation and is evaluated on their ability to answer spontaneous questions using only the dialogue history, while recognizing when they lack sufficient information. To support this framework, we introduce LongDialQA, a new QA dataset constructed from long-running TV shows, comprising over 1,300 dialogue sessions, each paired with more than 1,000 carefully curated questions, totaling over 352,000 tokens. To minimize reliance on prior knowledge, all character names are anonymized or swapped. Our evaluation of state-of-the-art LLM-based conversational agents using DialSim reveals that even models with large context windows or RAG capabilities struggle to maintain accurate comprehension over long-term, multi-party interactions-underscoring the need for more realistic and challenging benchmarks in conversational AI."
+      "summary_en": "Evaluates long-term understanding of multi-party conversations. Earlier arXiv versions use the name DialSim."
     },
     {
       "title": "PlanRAG: A Plan-then-Retrieval Augmented Generation for Generative Large Language Models as Decision Makers",
@@ -29283,6 +29284,1854 @@
         "source_url": "https://arxiv.org/abs/2612.06202",
         "status": "official-api-metadata-verified",
         "scope": "Bibliographic metadata and abstract scope verified. Numerical results were not independently reproduced."
+      }
+    },
+    {
+      "title": "FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation",
+      "summary_en": "Separates agent search from GPU runs to tune serving configurations with a shared accelerator pool.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.16214",
+      "verification": "verified",
+      "categories": [
+        "Agent Frameworks & Infrastructure"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.16214"
+      ],
+      "featured": false,
+      "published": "2026-12-10",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.16214",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-10T06:36:18Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies",
+      "summary_en": "Uses action disagreement and gripper feedback to adjust action-chunk length during robot execution.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.16123",
+      "verification": "verified",
+      "categories": [
+        "Embodied & Robotics Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.16123"
+      ],
+      "featured": false,
+      "published": "2026-12-10",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.16123",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-10T04:53:33Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy",
+      "summary_en": "A vision-language model grounds subtasks and invokes specialist motor controllers with scene arguments.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.16041",
+      "verification": "verified",
+      "categories": [
+        "Embodied & Robotics Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.16041"
+      ],
+      "featured": false,
+      "published": "2026-12-10",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.16041",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-10T03:28:55Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "FedVLA: Resource-Aware Sparse Attention for VLA Inference over Distributed Networks",
+      "summary_en": "Selects cross-client key-value representations for VLA inference under network and memory limits.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.16070",
+      "verification": "verified",
+      "categories": [
+        "Embodied & Robotics Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.16070"
+      ],
+      "featured": false,
+      "published": "2026-12-10",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.16070",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-10T03:58:08Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+      "summary_en": "Aggregates debate evidence while distinguishing uncertainty from disagreement between agents.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.15896",
+      "verification": "verified",
+      "categories": [
+        "Multi-Agent Systems"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.15896"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15896",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T23:27:37Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Portable Units of Knowledge for Framework-Free Scientific Agent Systems",
+      "summary_en": "Packages scientific procedures and tools as framework-independent units callable by agents.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.15769",
+      "verification": "verified",
+      "categories": [
+        "Knowledge & RAG Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.15769"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15769",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T20:43:40Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Loom: Workflow-Aware Network Scheduling for Agentic LLM Pipelines",
+      "summary_en": "Schedules network traffic using dependencies between steps in an agent workflow.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.15709",
+      "verification": "verified",
+      "categories": [
+        "Agent Frameworks & Infrastructure"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.15709"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15709",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T19:22:45Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market",
+      "summary_en": "Documents agent-assisted development practices on a London market insurance platform project.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.15607",
+      "verification": "verified",
+      "categories": [
+        "Code & Software Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.15607"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15607",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T02:21:38Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode",
+      "summary_en": "Compares metered costs across providers for programmatic and native tool calling.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.15434",
+      "verification": "verified",
+      "categories": [
+        "Tool Use & Function Calling"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.15434"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15434",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T18:33:26Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+      "summary_en": "Separates information sharing from conditional reasoning in recursive multi-agent training.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.15369",
+      "verification": "verified",
+      "categories": [
+        "Multi-Agent Systems"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.15369"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15369",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T17:46:54Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+      "summary_en": "Uses counterfactual trajectory pairs to test which state remains accessible before a later action.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.15367",
+      "verification": "verified",
+      "categories": [
+        "Memory & Context"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.15367"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15367",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T17:45:27Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "summary_en": "Tests whether a robot-use agent learns from recurring tasks across consecutive simulated workdays.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.15352",
+      "verification": "verified",
+      "categories": [
+        "Embodied & Robotics Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.15352"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15352",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T17:36:59Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator",
+      "summary_en": "Trains a hint generator alongside the agent using feedback from later attempts and retained hints.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.15347",
+      "verification": "verified",
+      "categories": [
+        "Foundation & Architecture"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.15347"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15347",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T17:32:16Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+      "summary_en": "Uses an editable, versioned scene representation to build and maintain interactive 3D worlds.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.15307",
+      "verification": "verified",
+      "categories": [
+        "World Models & Simulation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.15307"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15307",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T17:04:13Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+      "summary_en": "Predicts effects of candidate harness edits before testing a selected edit on real tasks.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.15249",
+      "verification": "verified",
+      "categories": [
+        "Foundation & Architecture"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.15249"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15249",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T16:27:07Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "summary_en": "Revises retrieval, memory and planning components under a fixed search evaluation setup.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.15230",
+      "verification": "verified",
+      "categories": [
+        "Knowledge & RAG Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.15230"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15230",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T16:17:22Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems",
+      "summary_en": "Evaluates VLM agents, world models and robot policies on shared manipulation tasks.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.15228",
+      "verification": "verified",
+      "categories": [
+        "Embodied & Robotics Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.15228"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15228",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T16:17:02Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+      "summary_en": "Uses context examples of video and actions to adapt world-model predictions to a new setup.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.15199",
+      "verification": "verified",
+      "categories": [
+        "World Models & Simulation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.15199"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15199",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T15:55:27Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Passing the Pact: Comparing Common Ground Building and Audience Design In Multiparty Human and Human-Agent Collaborative Communication",
+      "summary_en": "Compares reference grounding in multiparty conversations with human and speech-agent partners.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.15065",
+      "verification": "verified",
+      "categories": [
+        "Human-Agent Collaboration"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.15065"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15065",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T14:29:57Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "GENIE: Letting Coding Agents Out of the Bottle for Hardware Design",
+      "summary_en": "Explores coding agents for FPGA application logic with standard hardware shells.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.15051",
+      "verification": "verified",
+      "categories": [
+        "Code & Software Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.15051"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.15051",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T14:21:59Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision",
+      "summary_en": "Uses chunk-level on-policy self-distillation to train personalized agent memory updates.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.14993",
+      "verification": "verified",
+      "categories": [
+        "Memory & Context"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.14993"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.14993",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T13:45:50Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents",
+      "summary_en": "Tests how the human reference group and time metric influence computer-use efficiency comparisons.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.14957",
+      "verification": "verified",
+      "categories": [
+        "Web & GUI Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.14957"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.14957",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T13:21:38Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "SpecRUA: Speculative Robot-Use Agents",
+      "summary_en": "Overlaps local speculation with language-model reasoning and robot execution.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.14929",
+      "verification": "verified",
+      "categories": [
+        "Embodied & Robotics Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.14929"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.14929",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T13:03:49Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "OpenFrogNano: Training 4B Coding Agents via Loop RL",
+      "summary_en": "Trains a 4B coding agent with successive RL rounds and repository-grounded task synthesis.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.14924",
+      "verification": "verified",
+      "categories": [
+        "Code & Software Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.14924"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.14924",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T12:58:55Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "SG-GRPO: Spatially Guided Group-Relative Policy Optimization for GUI Agents",
+      "summary_en": "Uses bounding-box prefixes to allocate completion samples in reinforcement learning for GUI actions.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.14921",
+      "verification": "verified",
+      "categories": [
+        "Web & GUI Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.14921"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.14921",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T12:56:26Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "PRESAGE: Predictive RErouting for Safe Action GEneration",
+      "summary_en": "Adds a collision-avoidance control layer to frozen generative robot policies.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.14886",
+      "verification": "verified",
+      "categories": [
+        "Safety, Alignment & Evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.14886"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.14886",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T12:27:04Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models",
+      "summary_en": "Evaluates gender and ethnic associations in actions generated by vision-language-action models.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.14847",
+      "verification": "verified",
+      "categories": [
+        "Safety, Alignment & Evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.14847"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.14847",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T11:58:50Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents",
+      "summary_en": "Groups connected dialogue evidence across time scales for long-term agent memory.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.14626",
+      "verification": "verified",
+      "categories": [
+        "Memory & Context"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.14626"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.14626",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T09:19:15Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+      "summary_en": "Compacts the draft cache by turn to sustain speculative decoding in multimodal agents.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.14598",
+      "verification": "verified",
+      "categories": [
+        "Foundation & Architecture"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.14598"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.14598",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T08:56:20Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving",
+      "summary_en": "Uses predicted context compaction to guide session admission and cache eviction for agent serving.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.14381",
+      "verification": "verified",
+      "categories": [
+        "Agent Frameworks & Infrastructure"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.14381"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.14381",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T05:41:59Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks",
+      "summary_en": "Uses simulated tasks to measure full-duplex audio-visual perception and tool use.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.14354",
+      "verification": "verified",
+      "categories": [
+        "Safety, Alignment & Evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.14354"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.14354",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-09T05:12:57Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+      "summary_en": "Tests whether observed agent actions remain consistent with an announced goal.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.14080",
+      "verification": "verified",
+      "categories": [
+        "Safety, Alignment & Evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.14080"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.14080",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T23:20:11Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Who Said That? Identity and Intent in Coding-Agent Handoffs",
+      "summary_en": "Traces ambiguity in identity, intent and authority across coding-agent message handoffs.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.13980",
+      "verification": "verified",
+      "categories": [
+        "Multi-Agent Systems"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.13980"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13980",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T21:08:55Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Uvac: Resource-Curve-Driven Predictive Scheduler for Agentic AI Sandboxes",
+      "summary_en": "Predicts sandbox memory demand to guide placement and adjust reservations during execution.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.13915",
+      "verification": "verified",
+      "categories": [
+        "Agent Frameworks & Infrastructure"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.13915"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13915",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T19:45:40Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+      "summary_en": "Stores persistent object poses in a shared digital twin for multi-view video generation.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.13701",
+      "verification": "verified",
+      "categories": [
+        "World Models & Simulation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.13701"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13701",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T18:59:59Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "summary_en": "Tests coordinated image operations when a visual agent has to work across multiple images.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.13699",
+      "verification": "verified",
+      "categories": [
+        "Safety, Alignment & Evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.13699"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13699",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T18:59:53Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "summary_en": "Pairs a full-duplex speech interface with an asynchronous agent for delegated tool calls.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.13684",
+      "verification": "verified",
+      "categories": [
+        "Tool Use & Function Calling"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.13684"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13684",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T18:56:50Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "summary_en": "Trains agents to predict ordered task-relevant state changes extracted from successful rollouts.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.13675",
+      "verification": "verified",
+      "categories": [
+        "Planning & Reasoning"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.13675"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13675",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T18:54:25Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms",
+      "summary_en": "Measures closed-loop robot policy behavior with physical embedded compute and simulated physics.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.13613",
+      "verification": "verified",
+      "categories": [
+        "Safety, Alignment & Evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.13613"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13613",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T18:04:42Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents",
+      "summary_en": "Learns to rank candidate repairs from replayed counterfactual trajectories of failed agents.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.13437",
+      "verification": "verified",
+      "categories": [
+        "World Models & Simulation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.13437"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13437",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T16:09:03Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding",
+      "summary_en": "Uses modular physical scenes and rule-based review to assess manipulation task execution.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.13404",
+      "verification": "verified",
+      "categories": [
+        "Embodied & Robotics Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.13404"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13404",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T15:52:05Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis",
+      "summary_en": "Maps model interfaces to benchmark tasks and preserves evidence for comparing world-model capabilities.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.13258",
+      "verification": "verified",
+      "categories": [
+        "World Models & Simulation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.13258"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13258",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T14:19:46Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+      "summary_en": "Assesses repository generation from behavioral specifications using tests across five languages.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.13254",
+      "verification": "verified",
+      "categories": [
+        "Code & Software Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.13254"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13254",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T14:17:54Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling",
+      "summary_en": "Tracks manipulation state in a versioned scene graph and turns predicted changes into robot subgoals.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.13192",
+      "verification": "verified",
+      "categories": [
+        "Memory & Context"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.13192"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13192",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T13:46:56Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models",
+      "summary_en": "Maintains a persistent world state and uses a frozen video model to render observations.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.13168",
+      "verification": "verified",
+      "categories": [
+        "World Models & Simulation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.13168"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13168",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T13:27:38Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+      "summary_en": "Reranks repository search matches against the current execution trajectory to localize software issues.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.13150",
+      "verification": "verified",
+      "categories": [
+        "Code & Software Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.13150"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13150",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T13:18:06Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents",
+      "summary_en": "Synthesizes web-agent training trajectories from explored and refined state-transition graphs.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.13085",
+      "verification": "verified",
+      "categories": [
+        "Web & GUI Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.13085"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.13085",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T12:37:51Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "MADE: Pre-Generation Auditing of Directional Exposure in Agent Memory",
+      "summary_en": "Audits which directions a retrieved memory bundle favors before it is passed to the model.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.12621",
+      "verification": "verified",
+      "categories": [
+        "Memory & Context"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.12621"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.12621",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T07:26:22Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+      "summary_en": "Builds tasks from API specifications, then learns tool use from execution feedback.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.12533",
+      "verification": "verified",
+      "categories": [
+        "Tool Use & Function Calling"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.12533"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.12533",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T06:11:56Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Recoverable Context Compression for Long-Horizon LLM Agents",
+      "summary_en": "Keeps deterministic pointers to compressed observations so agents can recover them later.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.12493",
+      "verification": "verified",
+      "categories": [
+        "Memory & Context"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.12493"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.12493",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T05:21:06Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
+      "summary_en": "Trains web research agents with verifiable tasks and checks answers during search.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.12367",
+      "verification": "verified",
+      "categories": [
+        "Knowledge & RAG Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.12367"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.12367",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T02:57:45Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Coding Agents (Don't) Adhere to Process Requirements",
+      "summary_en": "Measures coding-agent adherence to process instructions separately from patch correctness.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.12229",
+      "verification": "verified",
+      "categories": [
+        "Code & Software Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.12229"
+      ],
+      "featured": false,
+      "published": "2026-12-08",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.12229",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-08T00:07:03Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents",
+      "summary_en": "Builds training signals for when computer-use agents should refresh visual observations.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.12163",
+      "verification": "verified",
+      "categories": [
+        "Web & GUI Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.12163"
+      ],
+      "featured": false,
+      "published": "2026-12-07",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.12163",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-07T22:29:49Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+      "summary_en": "Combines agent memory organization with serving optimizations for reusing historical context.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.11982",
+      "verification": "verified",
+      "categories": [
+        "Memory & Context"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.11982"
+      ],
+      "featured": false,
+      "published": "2026-12-07",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.11982",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-07T19:37:20Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments",
+      "summary_en": "Combines multi-view data and video generation for environments with more than one actor.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.11927",
+      "verification": "verified",
+      "categories": [
+        "World Models & Simulation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.11927"
+      ],
+      "featured": false,
+      "published": "2026-12-07",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.11927",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-07T19:01:35Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "WorldTruth: Benchmarking Failure Fidelity in Robotic World Models",
+      "summary_en": "Tests whether robotic world models preserve failures during simulated action outcomes.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.11851",
+      "verification": "verified",
+      "categories": [
+        "World Models & Simulation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.11851"
+      ],
+      "featured": false,
+      "published": "2026-12-07",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.11851",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-07T09:12:11Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent",
+      "summary_en": "Measures how harness choices affect prompt and output token costs in a deployed coding agent.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.11850",
+      "verification": "verified",
+      "categories": [
+        "Code & Software Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.11850"
+      ],
+      "featured": false,
+      "published": "2026-12-07",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.11850",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-07T08:41:15Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Architectural Verifiability in Agent-to-Agent Systems: Design and Evaluation of FORMA",
+      "summary_en": "Evaluates whether collaboration constraints can be checked using the evidence available in agent architectures.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.11837",
+      "verification": "verified",
+      "categories": [
+        "Multi-Agent Systems"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.11837"
+      ],
+      "featured": false,
+      "published": "2026-12-05",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.11837",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-05T19:42:29Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+      "summary_en": "Uses a persistent latent graph to retain distributed evidence and condition cooperating language models.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.11675",
+      "verification": "verified",
+      "categories": [
+        "Multi-Agent Systems"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.11675"
+      ],
+      "featured": false,
+      "published": "2026-12-07",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.11675",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-07T18:50:24Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
+      "summary_en": "Re-explores tasks tied to failures to repair web-agent memories after interface changes.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.11614",
+      "verification": "verified",
+      "categories": [
+        "Web & GUI Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.11614"
+      ],
+      "featured": false,
+      "published": "2026-12-07",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.11614",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-07T18:18:53Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+      "summary_en": "Benchmarks humanoid locomotion and manipulation with reconstructed scenes and assets.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.11498",
+      "verification": "verified",
+      "categories": [
+        "Embodied & Robotics Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.11498"
+      ],
+      "featured": false,
+      "published": "2026-12-07",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.11498",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-07T17:05:02Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "SandWeaver: A Workload-aware Sandbox Service for Post-training Coding Agents",
+      "summary_en": "Schedules interactive rollouts and deferrable verification jobs differently during coding-agent training.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.11230",
+      "verification": "verified",
+      "categories": [
+        "Agent Frameworks & Infrastructure"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.11230"
+      ],
+      "featured": false,
+      "published": "2026-12-07",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.11230",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-07T14:54:33Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+      "summary_en": "Checks whether a visible GUI target is actionable, blocked or disabled.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.11116",
+      "verification": "verified",
+      "categories": [
+        "Safety, Alignment & Evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.11116"
+      ],
+      "featured": false,
+      "published": "2026-12-07",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.11116",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-07T13:54:56Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems",
+      "summary_en": "Categorizes intermediate agent failure modes from trajectories beyond task success rates.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.10794",
+      "verification": "verified",
+      "categories": [
+        "Safety, Alignment & Evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.10794"
+      ],
+      "featured": false,
+      "published": "2026-12-07",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.10794",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-07T10:32:32Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+      "summary_en": "Delegates media exploration and selectively samples audio and visual evidence for long videos.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.10424",
+      "verification": "verified",
+      "categories": [
+        "Foundation & Architecture"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.10424"
+      ],
+      "featured": false,
+      "published": "2026-12-07",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.10424",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-07T06:26:46Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+      "summary_en": "Grades research-agent outputs and traces the evidence behind process assessments.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.10395",
+      "verification": "verified",
+      "categories": [
+        "Safety, Alignment & Evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.10395"
+      ],
+      "featured": false,
+      "published": "2026-12-07",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.10395",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-07T05:56:09Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety",
+      "summary_en": "Compares safety behavior across harnesses while holding the model fixed.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.09954",
+      "verification": "verified",
+      "categories": [
+        "Safety, Alignment & Evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.09954"
+      ],
+      "featured": false,
+      "published": "2026-12-06",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.09954",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-06T19:02:56Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "ResearchWorld: Evaluating and Improving AI Research Agents",
+      "summary_en": "Separates persistent research project state from replaceable agent workers for role-level assessment.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.09905",
+      "verification": "verified",
+      "categories": [
+        "Foundation & Architecture"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.09905"
+      ],
+      "featured": false,
+      "published": "2026-12-06",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.09905",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-06T17:33:11Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
+      "summary_en": "Tests harness-building agents on separate development and held-out research tasks.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.09903",
+      "verification": "verified",
+      "categories": [
+        "Safety, Alignment & Evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.09903"
+      ],
+      "featured": false,
+      "published": "2026-12-06",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.09903",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-06T17:31:30Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems",
+      "summary_en": "Locks the claim before adapting the multi-agent evidence collection and verification workflow.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.09804",
+      "verification": "verified",
+      "categories": [
+        "Knowledge & RAG Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.09804"
+      ],
+      "featured": false,
+      "published": "2026-12-06",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.09804",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-06T15:15:45Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth",
+      "summary_en": "Evaluates exploratory coding-agent experiments in tasks with known underlying mechanisms.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.09581",
+      "verification": "verified",
+      "categories": [
+        "Safety, Alignment & Evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.09581"
+      ],
+      "featured": false,
+      "published": "2026-12-06",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.09581",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-06T10:02:15Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "SEER: State-Estimated Event-Triggered Replanning for Frozen Robot Foundation Models",
+      "summary_en": "Uses estimated state changes to trigger replanning for a frozen robot policy.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.09158",
+      "verification": "verified",
+      "categories": [
+        "Planning & Reasoning"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.09158"
+      ],
+      "featured": false,
+      "published": "2026-12-05",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.09158",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-05T20:27:48Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning",
+      "summary_en": "Uses task graphs with checkable intermediate steps for spatial planning.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.09018",
+      "verification": "verified",
+      "categories": [
+        "Planning & Reasoning"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.09018"
+      ],
+      "featured": false,
+      "published": "2026-12-05",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.09018",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-05T16:40:51Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "MorphFlow: Dynamic Test-Time Topology Optimization for Agentic Workflow Orchestration",
+      "summary_en": "Adjusts links between workflow agents during execution.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.09006",
+      "verification": "verified",
+      "categories": [
+        "Multi-Agent Systems"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.09006"
+      ],
+      "featured": false,
+      "published": "2026-12-05",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.09006",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-05T16:12:30Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?",
+      "summary_en": "Tests robot policies under changes to their demonstration inputs.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.08887",
+      "verification": "verified",
+      "categories": [
+        "Embodied & Robotics Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.08887"
+      ],
+      "featured": false,
+      "published": "2026-12-05",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.08887",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-05T13:30:59Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "Vigil: Automating Symbolic Verification for Mobile GUI Agents",
+      "summary_en": "Checks mobile GUI agent behavior against symbolic task specifications.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.08860",
+      "verification": "verified",
+      "categories": [
+        "Safety, Alignment & Evaluation"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.08860"
+      ],
+      "featured": false,
+      "published": "2026-12-05",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.08860",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-05T13:03:23Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
+      }
+    },
+    {
+      "title": "GUI-Geass: Reducing the Cost of GUI Agents via Region-of-Interest Observation",
+      "summary_en": "Selects screen regions to reduce visual processing cost for GUI agents.",
+      "venue": "arXiv 2026-12 (preprint)",
+      "arxiv_id": "2612.08556",
+      "verification": "verified",
+      "categories": [
+        "Web & GUI Agents"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.08556"
+      ],
+      "featured": false,
+      "published": "2026-12-05",
+      "publication_type": "preprint",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-11",
+        "source_url": "https://arxiv.org/abs/2612.08556",
+        "status": "official-api-metadata-and-abstract-reviewed",
+        "published_at": "2026-12-05T04:28:46Z",
+        "verified_scope": "identifier, title, first submission and abstract; venue and results not independently verified"
       }
     }
   ],

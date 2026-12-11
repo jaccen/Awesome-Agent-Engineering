@@ -306,11 +306,11 @@ metadata:
 ### 本仓库资源
 | 资源 | 路径 | 用途 |
 |---|---|---|
-| 方法库 | `data/methods.json` (295) | 定位最近相关工作、找基线 |
-| 框架库 | `data/frameworks.json` (59) | 工程对比、选型 |
-| 基准库 | `data/benchmarks.json` (51) | 选数据集、选评测 |
-| 行业库 | `data/industries.json` (106) | 找落地场景、motivation |
-| 创业库 | `data/startups.json` (56) | 找产业趋势、差异化 |
+| 方法库 | `data/methods.json` | 定位最近相关工作、找基线 |
+| 框架库 | `data/frameworks.json` | 工程对比、选型 |
+| 基准库 | `data/benchmarks.json` | 选数据集、选评测 |
+| 行业库 | `data/industries.json` | 找落地场景、motivation |
+| 创业库 | `data/startups.json` | 找产业趋势、差异化 |
 | 领域图谱 | [`../../references/agent-research-areas.md`](../../references/agent-research-areas.md) (16领域，项目根) | 定位研究方向 |
 | 写作风格指南 | `references/writing-style-guide.md` | 顶刊写作模式（基于 6 篇典范论文源码分析） |
 | 论文样本库 | `references/top-paper-samples/` (6篇) | 高影响论文 PDF + LaTeX 源码范本 |
@@ -321,7 +321,7 @@ metadata:
 - 查询 `data/methods.json` 时核对方法名、arXiv ID、分类
 - 不凭记忆编造方法或引用
 - 方法库是起点索引，非穷尽文献检索；目录外的论文不是编造的
-- 详见 [references/paper-database.md](references/paper-database.md) 获取已核实论文清单
+- 详见 [references/paper-database.md](references/paper-database.md) 查找论文和技术资料
 
 ---
 
