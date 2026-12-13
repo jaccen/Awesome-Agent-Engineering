@@ -55,7 +55,7 @@ const labels = {
   add:['收藏','Save'],remove:['取消收藏','Remove bookmark'],source:['查看原文','Original post'],
   analysis:['创作解析','How it works'],check:['动手验证','Try it'],prompt:['试做提示词 · 本站编写','Practice prompt by the editors'],
   close:['关闭','Close'],share:['复制链接','Copy link'], copied:['链接已复制','Link copied'],
-  left:['上一个','Previous'],right:['下一个','Next'], failure:['视频暂时不可用，请查看原文。','Video unavailable. See the original source.'],
+  left:['上一个','Previous'],right:['下一个','Next'], failure:['视频暂时无法播放，打开作者原文','Video unavailable. Open the original source'],
   load:['无法读取案例，请用本地服务器打开，或运行构建脚本后打开 dist/astra/index.html。','Unable to load cases. Serve the repository or open dist/astra/index.html after building.'],
   storage:['无法写入浏览器，收藏仅本次有效','Storage unavailable. Changes last until refresh.']
 };
@@ -195,7 +195,10 @@ function openCase(id, replace=false) {
     ${['analysis','check','prompt'].filter(k=>item[k]).map(k=>`<h3>${t(k)}</h3><p>${esc(item[k])}</p>`).join('')}
     </div>`;
   const video=$('video');
-  if(video) video.onerror=()=>$('.preview').textContent=t('failure');
+  if(video) video.onerror=()=>{
+    if(!video.isConnected) return;
+    video.parentElement.innerHTML=cover(c,false)+external(c.source,t('failure'));
+  };
   dialog.setAttribute('aria-labelledby','case-title');
   if(!dialog.open) dialog.showModal();
   dialog.scrollTop=0;

@@ -98,6 +98,7 @@ dialog::backdrop{background:#0c234665;backdrop-filter:blur(5px)}
 .modalbar button:hover{background:#eef5ff}
 .modalbar .save{margin-left:auto}
 .preview{display:grid;place-items:center;background:#edf5ff}
+.preview a{padding:12px 16px;color:var(--blue);font-size:14px;font-weight:600}
 .preview img,.preview video{display:block;width:100%;aspect-ratio:16/9;max-height:45dvh;object-fit:contain;background:#0e182b}
 .info{padding:22px 30px 32px}
 .info h2{font-size:24px;margin-bottom:6px}
