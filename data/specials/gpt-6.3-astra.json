@@ -1,0 +1,348 @@
+[
+  {
+    "id": "hushang-wangui",
+    "featured": true,
+    "author": "贾伯斯 · @jaccen",
+    "published": "2026-12-13",
+    "source": "https://github.com/jaccen/hushang-wangui",
+    "cover": "https://raw.githubusercontent.com/jaccen/hushang-wangui/d75a4a0c04e187b32c2a1ed8d1c720cc2563da31/docs/preview.jpg",
+    "links": [
+      {
+        "zh": "下载离线版 ZIP",
+        "en": "Download offline ZIP",
+        "url": "https://github.com/jaccen/hushang-wangui/archive/refs/heads/main.zip"
+      },
+      {
+        "zh": "水面着色器",
+        "en": "Water shader",
+        "url": "https://github.com/jaccen/hushang-wangui/blob/d75a4a0c04e187b32c2a1ed8d1c720cc2563da31/src/world.js#L109-L127"
+      },
+      {
+        "zh": "点水与惊鸟",
+        "en": "Ripple and bird events",
+        "url": "https://github.com/jaccen/hushang-wangui/blob/d75a4a0c04e187b32c2a1ed8d1c720cc2563da31/src/world.js#L615-L622"
+      },
+      {
+        "zh": "性能实测",
+        "en": "Performance notes",
+        "url": "https://github.com/jaccen/hushang-wangui/blob/main/docs/performance.md"
+      },
+      {
+        "zh": "原图未修改 · 自有美术 CC BY 4.0",
+        "en": "Unmodified preview · original art CC BY 4.0",
+        "url": "https://github.com/jaccen/hushang-wangui/blob/main/CREDITS.md"
+      }
+    ],
+    "zh": {
+      "title": "湖上晚归 · 沿着林逋的诗泛舟",
+      "result": "林逋的四联诗化成了四处停靠点。枕舟时轻叩船舷，到秋桥摇落树叶，穿过红蕖惊起翠鸟，最后沿栈桥走到茅庐前，听见远处的鸡犬声。",
+      "analysis": "远山和岸林用分层图像铺开，石桥、荷花和翠鸟则用 Three.js 实时绘制。镜像相机先画出倒影，水面着色器再按深度调整波纹对倒影的影响。荷茎贴近水面的地方偏移很小，远处天空的倒影却会随波晃动。\n\n作者推荐收录。公开仓库记录了实现与测试，未列明 GPT-6.3 Astra 的具体分工。运行时使用内嵌素材，可离线体验。",
+      "check": "解压后用开启图形加速的 Chrome 或 Edge 打开根目录的 index.html，点击「泛舟入境」并跳到「红蕖」。等翠鸟飞过几秒，再点荷茎旁的水面。观察翠鸟是否再次起飞，比较荷茎根部和远处天空的倒影如何变化。"
+    },
+    "en": {
+      "title": "An Evening on West Lake · A boat ride through Lin Bu’s poem",
+      "result": "Each couplet becomes a stop. Tap the hull, shake autumn leaves from the bridge, startle a kingfisher among the lotuses, then follow the boardwalk home to the sound of a rooster and a dog.",
+      "analysis": "Layered images form the hills and shoreline. Three.js draws the bridge, lotuses and kingfisher as live geometry. A mirrored camera renders the reflection first. The water shader uses depth to vary the distortion, keeping stems close to their reflections at the waterline while the reflected sky sways.\n\nThe creator submitted this project. The public repository documents the implementation and tests but does not specify GPT-6.3 Astra’s role. The bundled assets work offline.",
+      "check": "Unzip the project and open the root index.html in Chrome or Edge with graphics acceleration enabled. Select 泛舟入境 to enter, then 红蕖 for the lotus pond. Wait a few seconds after the bird flies past and tap the water by a stem. Watch for another flight and compare the reflections of the stem and the distant sky."
+    }
+  },
+  {
+    "id": "openshanshui",
+    "author": "@DerekNee",
+    "published": "2026-12-11",
+    "source": "https://x.com/DerekNee/status/2131346725185175783",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131334357331972096/img/yQlHhgNUkP7xpqKK.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131334357331972096/vid/avc1/2560x1072/mf2bXjkInB9FdycM.mp4",
+    "links": [
+      {
+        "zh": "自由飞行",
+        "en": "Fly through the scene",
+        "url": "https://flowith-ai.github.io/OpenShanshui/examples/web/"
+      },
+      {
+        "zh": "场景与合成代码",
+        "en": "Scene and compositing code",
+        "url": "https://github.com/flowith-ai/OpenShanshui"
+      },
+      {
+        "zh": "场景数据",
+        "en": "Scene data",
+        "url": "https://github.com/flowith-ai/OpenShanshui/tree/main/layout"
+      }
+    ],
+    "zh": {
+      "title": "墨落成山",
+      "result": "镜头穿入水墨群山，观众也能接管相机，飞到画面之外。",
+      "analysis": "团队在 Blender 中搭建场景并渲染短片，再把 570 座山峰的位置、尺寸、出场时机和相机轨迹导出为 JSON。网页版用 Three.js 读取这些数据，观众就能沿原路线观看或自行探索。作者称 Astra 与 Claude Code 参与了制作，山体画稿来自 Nano Banana 3。",
+      "prompt": "用我提供的三张透明山峰图搭一个小场景。把每座山的位置、缩放和相机路径存入 JSON。网页提供自动漫游和自由飞行两种模式，切换时保持相机位置和朝向。交付能直接打开的网页，并说明怎样替换山峰图。",
+      "check": "按 F 接管相机，绕到山侧，再按 1–4 切换画风。观察哪些层次来自视差，哪些细节只画在贴图上。"
+    },
+    "en": {
+      "title": "Ink, Then Mountains",
+      "result": "Fly through an ink landscape, then take the camera off the film’s path.",
+      "analysis": "The team built and rendered the film in Blender, then exported the positions, sizes and appearance times of 570 peaks alongside the camera path in JSON. Three.js reads that layout for playback and free flight. The creator credits both Astra and Claude Code, with paintings from Nano Banana 3.",
+      "prompt": "Build a small landscape from my three transparent mountain images. Store peak positions, scales and the camera path in JSON. Let me switch between a guided tour and free flight without changing the current camera position or orientation. Deliver a page I can open locally and explain how to swap the paintings.",
+      "check": "Press F, fly sideways past a peak and switch styles with 1–4. Look for depth from parallax and details that stay flat on the painted surface."
+    }
+  },
+  {
+    "id": "paris-metro",
+    "author": "@Dimillian",
+    "published": "2026-12-11",
+    "source": "https://x.com/Dimillian/status/2131480908460957867",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131296453607690240/img/5d1q9G9L0mdOLcHX.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131296453607690240/vid/avc1/3840x1800/kr6atGJPJoUCX6xQ.mp4",
+    "links": [
+      {
+        "zh": "地铁模拟器",
+        "en": "Simulator",
+        "url": "https://metro-paris-simulator.openai.chatgpt.site/"
+      }
+    ],
+    "zh": {
+      "title": "巴黎地铁",
+      "result": "在同一条地铁线上，既能乘车看站台，也能切换到驾驶室开列车。",
+      "analysis": "作者称使用了 Astra 的持续模式和实时数据。两种视角提供了一个检查模拟是否自洽的办法。站名、行驶方向与下一站应当指向同一段行程。原帖没有给出数据的刷新延迟。",
+      "check": "选一段相邻两站的路程，记下方向和到站顺序，再从驾驶视角核对。要验证实时性，还需要同一时刻的运营方记录。"
+    },
+    "en": {
+      "title": "Paris Métro",
+      "result": "Ride as a passenger or take the controls on the same line.",
+      "analysis": "The author reports using persistent mode and live data. The two viewpoints offer a consistency check because the station names, direction and next stop should all describe the same journey. The post gives no feed latency.",
+      "check": "Pick two adjacent stops and record their order and direction as a passenger. Check the same segment as a driver. Testing freshness would also require a timestamped operator record."
+    }
+  },
+  {
+    "id": "mossmere",
+    "author": "@emollick",
+    "published": "2026-12-11",
+    "source": "https://x.com/emollick/status/2131471744556802165",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131471142825144320/img/evMx2tttBChvf_z0.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131471142825144320/vid/avc1/1280x720/bM-X78jdlu1xZMiz.mp4",
+    "links": [
+      {
+        "zh": "试玩",
+        "en": "Play",
+        "url": "https://emollick.github.io/mossmere/"
+      },
+      {
+        "zh": "当前源码",
+        "en": "Current source",
+        "url": "https://github.com/emollick/mossmere"
+      },
+      {
+        "zh": "分支回放说明",
+        "en": "Replay guide",
+        "url": "https://github.com/emollick/mossmere#two-fates-of-willow-house"
+      }
+    ],
+    "zh": {
+      "title": "Mossmere",
+      "result": "一座会自行演变的小镇，居民有各自的关系和任务。",
+      "analysis": "原帖展示早期版本。后来公开的 Willow House 回放把相同随机种子生成的两座小镇并排放置，其中一边在袭击前启用保护。这样可以追踪一个选择如何改变建筑和居民的后续经历。",
+      "check": "打开 Moments → Sagas → Two fates of Willow House，拖动分隔线，找出两边最早出现差异的日期。把房屋受损和居民后续行动分开记录。"
+    },
+    "en": {
+      "title": "Mossmere",
+      "result": "Watch a simulated town evolve through residents’ relationships and quests.",
+      "analysis": "The post shows an early build. The later Willow House replay pairs two towns with the same random seed. One gets protection before a raid. Following both towns makes it possible to trace a decision through buildings and residents’ lives.",
+      "check": "Open Moments → Sagas → Two fates of Willow House. Drag the divider and find the earliest date with a visible difference. Record damage to the house separately from what residents do next."
+    }
+  },
+  {
+    "id": "aetheria",
+    "author": "@theadnaankhan",
+    "published": "2026-12-11",
+    "source": "https://x.com/theadnaankhan/status/2131524364034056318",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131518199103451136/img/KhHOlQ2kkEcanWNc.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131518199103451136/vid/avc1/1920x1080/LFS2mJauH4Aa9KXk.mp4",
+    "links": [
+      {
+        "zh": "应用源码与运行要求",
+        "en": "Source and system requirements",
+        "url": "https://github.com/adukhan98/aetheria-mac"
+      }
+    ],
+    "zh": {
+      "title": "Aetheria 交互壁纸",
+      "result": "指针带动鸟群转向，点击水面会荡起波纹，点击月亮能触发月食。",
+      "analysis": "项目用 Swift 和 Metal 实时绘制，也能按预设动作导出演示片。桌面运行时，窗口遮挡会影响自适应帧率。视频流畅度只反映导出结果。",
+      "check": "在 Apple 芯片、macOS 14 以上的 Mac 上退出自动演示，连续两次点击月亮，检查第二次能否逆转过程。再比较窗口遮挡前后的帧率。"
+    },
+    "en": {
+      "title": "Aetheria",
+      "result": "Steer a flock with the pointer, ripple the lake or click the moon to start an eclipse.",
+      "analysis": "The Swift and Metal app can export a choreographed tour. In desktop mode the adaptive renderer slows when a window covers the scene. A smooth export tells us little about frame rate during live interaction.",
+      "check": "On Apple silicon with macOS 14 or later, stop the tour and click the moon twice to see whether the second click reverses the eclipse. Compare frame rates with and without a covering window."
+    }
+  },
+  {
+    "id": "sprite-stacking",
+    "author": "@dwhitedesign",
+    "published": "2026-12-11",
+    "source": "https://x.com/dwhitedesign/status/2131530777359700018",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131530638335295488/img/RTsHmj_Kk6rrZ8Mz.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131530638335295488/vid/avc1/1920x1080/11wgKwyiU51QbgQh.mp4",
+    "links": [
+      {
+        "zh": "通用切片工具",
+        "en": "General slicing tool",
+        "url": "https://github.com/danielwh2/sprite-stacking"
+      },
+      {
+        "zh": "切片脚本",
+        "en": "Slicing script",
+        "url": "https://github.com/danielwh2/sprite-stacking/blob/main/skills/sprite-stacking/scripts/views_to_slices.py"
+      }
+    ],
+    "zh": {
+      "title": "像素跑车",
+      "result": "一辆由平面像素切片叠出的跑车，转动时能看到车身厚度。",
+      "analysis": "原帖链接的是通用工具。它保留俯视、侧视、前视和后视轮廓共同允许的体素，再按高度切片。四个方向都看不到的凹陷，单靠这些轮廓无法确定。",
+      "check": "用同一组四视图分别生成 16 层和 36 层，固定俯角比较车顶台阶与轮拱。增加层数能改善哪些边缘？哪些形状仍需补画？"
+    },
+    "en": {
+      "title": "Pixel sports car",
+      "result": "Flat pixel slices give a rotating car a sense of volume.",
+      "analysis": "The linked tool keeps voxels consistent with the top, side, front and rear silhouettes, then slices the volume by height. A recess hidden from all four outlines remains ambiguous. The repository provides a general tool for making sprites.",
+      "check": "Generate 16 and 36 layers from the same views. Hold the camera pitch fixed and compare the roofline and wheel arches. Which edges improve, and which shapes still need manual work?"
+    }
+  },
+  {
+    "id": "sokoban",
+    "author": "@banteg",
+    "published": "2026-12-11",
+    "source": "https://x.com/banteg/status/2131525062448853061",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131525020782383104/img/49AoCiwzfHLonWMw.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131525020782383104/vid/avc1/1080x1080/i4s43TusclmN49GX.mp4",
+    "links": [
+      {
+        "zh": "评测规则与成绩",
+        "en": "Rules and scores",
+        "url": "https://soko.banteg.xyz/"
+      },
+      {
+        "zh": "逐关回放",
+        "en": "Room replays",
+        "url": "https://soko.banteg.xyz/watch/"
+      }
+    ],
+    "zh": {
+      "title": "推箱子评测",
+      "result": "Astra 在只允许按键操作的组别中通过 66 关，评测页记录用时 2 小时 49 分 49 秒。",
+      "analysis": "原帖简写为截图和按键。评测规则还列出文本棋盘，允许批量提交按键、撤销和重开。每个模型只计一次成绩，66 关全通仍可能包含大量试错。",
+      "check": "回放倒数第二关，分开统计移动、撤销和重开。作者报告这一关有 321 次撤销。比较模型时应固定工具权限，分开看通关率与操作效率。"
+    },
+    "en": {
+      "title": "Sokoban Eval",
+      "result": "Astra cleared 66 rooms in 2 h 49 min 49 s in the keys-only track, according to the results page.",
+      "analysis": "The post mentions screenshots and keys. The rules also specify a text grid, batched inputs, undo and restart. Each model gets one scored attempt. A perfect completion score can hide extensive backtracking.",
+      "check": "Replay the penultimate room and count moves, undos and restarts separately. The author reports 321 undos there. Compare runs within the same tool track and report input efficiency alongside completion."
+    }
+  },
+  {
+    "id": "rose-window",
+    "author": "@RezAIT00",
+    "published": "2026-12-11",
+    "source": "https://x.com/RezAIT00/status/2131505461593792514",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131505367381114880/img/BKY3EQBpCwQb4mnB.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131505367381114880/vid/avc1/1080x1350/2yf-HRI5RXzduqLv.mp4",
+    "links": [
+      {
+        "zh": "提示词",
+        "en": "Prompt",
+        "url": "https://github.com/RezAIT00/agent-demos/blob/main/prompts/rose-window/prompt.md"
+      },
+      {
+        "zh": "成品与限制",
+        "en": "Outputs and limitations",
+        "url": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window"
+      },
+      {
+        "zh": "玻璃着色笔记",
+        "en": "Glass shader notes",
+        "url": "https://github.com/RezAIT00/agent-demos/blob/main/prompts/rose-window/generations/gpt-6.3-astra-codex/light/glass.md"
+      }
+    ],
+    "zh": {
+      "title": "Rose Window",
+      "result": "教堂地面上，微缩城镇随着彩窗投下的光斑逐街显现。",
+      "analysis": "玻璃与接收光线的表面共用一套透光颜色贴图，方便核对窗格和地面的颜色。制作笔记把颜色标为近似值，项目还指出开场光线来自下方的尖拱窗。",
+      "check": "暂停在镜头飞入街道前后，追踪同一片彩光的边界。看建筑是否在光斑扫过时显现，再检查开场投影对应哪扇窗。"
+    },
+    "en": {
+      "title": "Rose Window",
+      "result": "A miniature town appears street by street as stained-glass light moves across a cathedral floor.",
+      "analysis": "The glass and the surfaces receiving light sample the same color maps. That makes the projected colors traceable to the panes. The notes describe approximate colors, and the project reports that the opening light comes from the lower lancet windows.",
+      "check": "Pause before and after the camera enters the streets. Follow one patch of light and check whether buildings appear as its edge passes. Trace the opening projection back to its window."
+    }
+  },
+  {
+    "id": "lanternfall",
+    "author": "@RezAIT00",
+    "published": "2026-12-11",
+    "source": "https://x.com/RezAIT00/status/2131537596882825381",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131536406421889024/img/mlWfr-DduAQp4VCH.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131536406421889024/vid/avc1/1080x1350/f7X2j1Ev3CZVyOpA.mp4",
+    "links": [
+      {
+        "zh": "分工约定",
+        "en": "Shared contract",
+        "url": "https://github.com/RezAIT00/agent-demos/blob/main/prompts/lanternfall/CONTRACT.md"
+      },
+      {
+        "zh": "各角色提示词",
+        "en": "Role prompts",
+        "url": "https://github.com/RezAIT00/agent-demos/blob/main/prompts/lanternfall/prompt.md"
+      },
+      {
+        "zh": "成片与工程记录",
+        "en": "Film and build log",
+        "url": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall"
+      }
+    ],
+    "zh": {
+      "title": "Lanternfall",
+      "result": "多个智能体合做一段 48 秒的太空追逐，镜头从行星环穿过风暴，再返回轨道。",
+      "analysis": "团队先约定模块接口和随机种子，并要求每帧只由时间 t 决定。这样，负责场景与镜头的智能体就能独立检查同一帧。仓库披露首版被弃用，第二版同时改了提示词和分工，无法单独归因于智能体数量。",
+      "prompt": "做一个 10 秒的海上日出镜头。先约定相机、海面和天空共用的时间单位与随机种子，再分模块实现。所有模块都接收同一时间参数。分别跳转和顺序播放到第 5 秒，保存两张截图并报告差异。",
+      "check": "固定种子和画质，先直接渲染第 14.433 秒，再从头顺序渲染到同一帧。比较风暴中的相机位置与云层边缘，检查是否依赖前一帧状态。"
+    },
+    "en": {
+      "title": "Lanternfall",
+      "result": "A 48-second chase takes the camera from planetary rings through a storm and back to orbit.",
+      "analysis": "The team agreed on module interfaces, seeded randomness and a frame determined by time t alone. Scene and camera agents could inspect the same instant independently. The team discarded an earlier build and changed both the prompts and the division of work, so the effect of team size remains unclear.",
+      "prompt": "Build a ten-second shot of sunrise at sea. Agree on time units and a seed before implementing camera, ocean and sky modules. Pass the same time parameter to each. Capture the five-second mark by seeking and by playing from the start, then report any differences between the two images.",
+      "check": "Fix the seed and quality. Render the frame at 14.433 s directly, then reach it by rendering from the start. Compare the camera position and cloud edges for signs of state carried over from earlier frames."
+    }
+  },
+  {
+    "id": "audio",
+    "author": "@tianren",
+    "published": "2026-12-12",
+    "source": "https://x.com/tianren/status/2131554486267126240",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131553389553074176/img/5kBuxe-2-JQazlx2.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131553389553074176/vid/avc1/1080x1350/SJJHT1BS8so3A-m4.mp4",
+    "links": [
+      {
+        "zh": "官方音频输入指南",
+        "en": "Audio input guide",
+        "url": "https://developers.openai.com/api/docs/guides/audio-understanding/"
+      }
+    ],
+    "zh": {
+      "title": "两个词之间响了几声？",
+      "prompt": "听附件原声，只统计说完“开始”到说出“结束”之前的拍手声。先列出两个词的时间边界和每次拍手的时间，再给出区间内的总数。听不清的地方单独标记。",
+      "result": "说出两个词，在中间插入几声响动，让模型只数这个区间内的声音。",
+      "analysis": "这个任务同时考查声音识别和时间定位。即使转写完全正确，文字也可能遗漏非语音事件。原帖展示了样例，未提供足以估计稳定准确率的重复试验。",
+      "check": "录两段话，词序与拍手总数保持不变。第一段在两个词之间拍两次，第二段把一次拍手移到第二个词之后。打乱顺序，检查答案能否从 2 变成 1。"
+    },
+    "en": {
+      "title": "Counting sounds between words",
+      "prompt": "Listen to the attached recording. Count claps after the speaker finishes saying “start” and before they begin saying “stop”. List the two word boundaries and each clap time, then give the count inside the interval. Flag uncertain sounds separately.",
+      "result": "Count only the sounds that fall between two spoken words.",
+      "analysis": "The task combines event recognition with timing. An accurate transcript can still omit nonverbal sounds. The post illustrates the task but gives too few trials to estimate reliability.",
+      "check": "Record two clips with the same words and total claps. Put two claps between the words in one clip. Move one clap past the second word in the other. Shuffle the clips and check for counts of two and one."
+    }
+  }
+]

@@ -3,6 +3,9 @@ name: Knowledge base validation
 on:
   push:
     paths:
+      - "data/specials/gpt-6.3-astra.json"
+      - "docs/gpt-6.3-astra*.md"
+      - "scripts/astra_showcase.py"
       - "data/*.json"
       - "scripts/validate_kb.py"
       - "scripts/sync_carriers.py"
@@ -12,6 +15,9 @@ on:
       - "docs/startups.md"
   pull_request:
     paths:
+      - "data/specials/gpt-6.3-astra.json"
+      - "docs/gpt-6.3-astra*.md"
+      - "scripts/astra_showcase.py"
       - "data/*.json"
       - "scripts/validate_kb.py"
       - "scripts/sync_carriers.py"

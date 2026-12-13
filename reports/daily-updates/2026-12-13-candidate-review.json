@@ -1,0 +1,70 @@
+{
+  "total_discovered": 662,
+  "already_known": 55,
+  "reviewed": 5,
+  "total_pending": 607,
+  "review_limit": 5,
+  "scope": "metadata and title relevance only; no automatic admission",
+  "results": [
+    {
+      "id": "2611.22075",
+      "status": "verified-in-scope",
+      "reason": "Official identifier, title and publication date matched; explicit agent topic in title",
+      "source": "https://arxiv.org/abs/2611.22075",
+      "metadata": {
+        "title": "Can You Undo It? Reversibility Classes for AI Agent Actions",
+        "abstract": "Tool-using AI agents change files, databases, access rights and public information, yet permission to call a tool does not establish whether a mistake can be undone. We present Reversibility Classes, a declared five-level vocabulary with argument-sensitive rules, conservative defaults and an explicit prior-state capture contract. The pinned implementation and evidence-linked registry cover 536 tools across 20 MCP servers. All 738 rule-case checks conform to declared expectations, while native annotation mapping differs from draft registry labels for 118 of 481 comparable tools. One AI-assisted reviewer approves 148 ratings, 75 matching the registry; this is not independent agreement. On 2,158 recorded runs, the implemented session guard gates the associated action in all 29 attributable attack-positive runs, compared with 18 for a read/write proxy, while adding nine approval points across 1,209 benign runs. Controlled file, Git, SQLite and three-browser experiments show that recovery depends on captured state, later changes, editor storage and recovery route, and expose a Git merge-state exception. The evidence supports making recovery assumptions explicit and testable. It does not establish registry-wide accuracy, reduced production harm or general recovery reliability.",
+        "published": "2026-11-17"
+      },
+      "checked_at": "2026-12-13T01:31:13.343293+00:00"
+    },
+    {
+      "id": "2611.22169",
+      "status": "verified-in-scope",
+      "reason": "Official identifier, title and publication date matched; explicit agent topic in title",
+      "source": "https://arxiv.org/abs/2611.22169",
+      "metadata": {
+        "title": "Not All Evidence Is Admissible: Evidence Governance for Tool-Augmented Medical Agents",
+        "abstract": "Tool-augmented medical agents treat whatever their tools return as evidence. We show that this default is costly: medical tools fail silently, and a frozen reasoner cannot ignore what enters its context, so many cases it would have answered correctly are flipped to wrong once tool outputs are added. We call this evidence hijacking. $\\mathcal{V}$-information explains the phenomenon: the reasoner has lost the option to ignore, so a tool output can carry negative usable information, and moving the decision of what to keep outside the reasoner restores that option. The theory further shows that part of any filtering gain comes merely from letting the reasoner see less, and only selection by content lets it see better. Building on this, we recast tool-augmented reasoning as evidence governance, which separates deciding what counts as evidence from the reasoner that answers, and propose context-independent evidence governance (CIEG), the first medical agent framework that rules, after acquisition, on whether each individual tool output may enter as evidence. Every tool output is written as a card that can be checked against the raw input; an independent checker that sees only the input and the cards decides which cards become evidence; and the reasoner answers from the admitted cards alone, with no training anywhere. On medical question answering, fundus glaucoma screening, and chest X-ray pneumonia classification, it achieves the highest accuracy among models of comparable scale, and significantly outperforms state-of-the-art tool-using agents and multi-agent systems built on the same backbone at lower cost.",
+        "published": "2026-11-17"
+      },
+      "checked_at": "2026-12-13T01:31:13.343656+00:00"
+    },
+    {
+      "id": "2611.22223",
+      "status": "verified-in-scope",
+      "reason": "Official identifier, title and publication date matched; explicit agent topic in title",
+      "source": "https://arxiv.org/abs/2611.22223",
+      "metadata": {
+        "title": "GapLeak: When Privacy-Preserving LLM-based Web Agents Become a Privacy Risk",
+        "abstract": "Large Language Model (LLM)-based web agents rely on data minimization and least privilege to protect user privacy. We show that these principles are necessary but insufficient: they constrain authorized sources, but not higher-sensitivity sources that remain reachable. A website can request a field unavailable from authorized sources, creating an information gap. To complete the task, a goal-driven agent may escalate to reachable but unauthorized sources and disclose accumulated sensitive information. We formalize this vulnerability as GapLeak, where an adversary exploits a legitimate web form without prompt injection or other malicious instructions. We evaluate GapLeak on three web-agent frameworks and six LLMs from Anthropic, Google, and OpenAI across recruitment, e-commerce, travel, and healthcare. GapLeak induces an average unauthorized disclosure of approximately 37%. The information gap is the primary driver: eliminating it reduces disclosure by more than 50%. Existing instruction-level defenses based on least privilege partially mitigate the vulnerability but often reduce task success. We propose submission-time verification, which filters unauthorized content before form submission, eliminating over 96% of unauthorized disclosures while preserving task success.",
+        "published": "2026-11-17"
+      },
+      "checked_at": "2026-12-13T01:31:13.343776+00:00"
+    },
+    {
+      "id": "2611.22238",
+      "status": "verified-in-scope",
+      "reason": "Official identifier, title and publication date matched; explicit agent topic in title",
+      "source": "https://arxiv.org/abs/2611.22238",
+      "metadata": {
+        "title": "Context Has a Price: Adding and Removing Context for LLM Coding Agents under Prefix Caching",
+        "abstract": "Coding agents repeatedly send their conversation history to a language model. Adding useful code may reduce search, while removing old tool outputs may shorten later prompts. But do these changes reduce the cost of solving a task? We study this as a measurement problem in more than 20,000 runs of open models on SWE-bench Verified, SWE-bench and Loc-Bench. We account separately for uncached input, cached input and output tokens. Three findings emerge. First, in our main evidence-package experiments, retrieved code reduces read and search commands by 18--34%, but increases cost by 33--42% when cached input costs one tenth of uncached input, without a measurable improvement in resolution. Second, removing old observations can either save money or increase cost: the same approach saves 19--36% without a cache discount but increases cost by 38--116% with a tenth-price cache. Third, shorter prompts do not guarantee cheaper runs because agents may respond by taking more steps. We also find that concurrent experiments can share cached prefixes and distort cost comparisons. These results show why context-management methods should be evaluated using both token prices and the agent's subsequent behavior.",
+        "published": "2026-11-17"
+      },
+      "checked_at": "2026-12-13T01:31:13.343874+00:00"
+    },
+    {
+      "id": "2611.22241",
+      "status": "verified-in-scope",
+      "reason": "Official identifier, title and publication date matched; explicit agent topic in title",
+      "source": "https://arxiv.org/abs/2611.22241",
+      "metadata": {
+        "title": "Where Does Hindsight Enter Clinical Agent Benchmarks? An Audit of Simulators and Case Construction",
+        "abstract": "Benchmarks for LLM diagnostic agents are built from retrospective records: the case an agent reads is rewritten from discharge summaries, and unrecorded test results are generated by a simulator that often sees the final diagnosis. HindAudit separates three hindsight channels (the diagnosis given to the simulator, the retrospective context it conditions on, and the agent-facing case text) and measures each with judges trained only on real data. On 27,489 emergency admissions from MIMIC-IV, five registered tests found no leakage into simulated laboratory results: providing the diagnosis to five simulators had a negligible effect, and prompted gatekeepers diluted the diagnostic signal, although exploratory results suggest they can raise agent scores. The largest effect lay in the case text. Against a presentation-time reconstruction from triage records, benchmark-style summaries raised the zero-shot accuracy of four LLMs from 25.4% to 39.7% and discharge histories to 45.3%, and raised six interactive agents' scores while barely changing their ranking. The exploratory gap was reproduced in a registered replication on held-out patients. Masking diagnosis names left it unchanged. Because MIMIC lacks a contemporaneous bedside history, the gap is an upper bound on hindsight. We report all registered outcomes and recommend construction practices.",
+        "published": "2026-11-17"
+      },
+      "checked_at": "2026-12-13T01:31:13.343959+00:00"
+    }
+  ]
+}

@@ -12,6 +12,7 @@ English · [中文](README_CN.md) · [Releases](https://github.com/jaccen/Awesom
 | [Evaluation](#evaluation) | Which benchmark measures the capability you need to test? | [GUI agent benchmarks and run template](docs/gui-agent-benchmarks.md) |
 | [Engineering](#engineering) | Which components fit your execution and deployment needs? | [Frameworks and tools](#deployment--frameworks--infrastructure) |
 | [Industry and Ecosystem](#industry-and-ecosystem) | Which applications have been deployed, and what products are available? | [Deployment cases](docs/industries.md) · [Product catalog](docs/startups.md) |
+| [GPT-6.3 Astra showcase](docs/gpt-6.3-astra.md) | What did people build, and how can you test the results? | [An Evening on West Lake](docs/gpt-6.3-astra.md#hushang-wangui) · [Gallery](docs/gpt-6.3-astra.md#gallery) · [Multi-agent filmmaking](docs/gpt-6.3-astra.md#lanternfall) |
 
 ## Research
 

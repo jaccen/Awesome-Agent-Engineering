@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-13",
+  "status": "partial-review",
+  "global_success_watermark": null,
+  "new_admissions": 0,
+  "reviewed_metadata": 5,
+  "still_pending": 607,
+  "validation": "passed-2357",
+  "pending_scope": "historical backlog, per-section primary review and arxiv gap after 2026-12-12T01:32:11Z"
+}

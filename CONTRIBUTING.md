@@ -13,6 +13,12 @@ Provide a source that supports the name and description of each entry.
 - **One entry, one identity**: No duplicates. If two projects share a name, disambiguate with a suffix.
 - Describe the capability or result in terms the source supports. Attribute vendor estimates and state the conditions for any metric.
 
+#### GPT-6.3 Astra showcase
+
+Add a case to [the showcase data](data/specials/gpt-6.3-astra.json) using an existing entry as a template. Keep the ID stable for inbound links. Include the creator's X post or GitHub project, a credited preview, the UTC publication date, and any public video, demo, prompt, or code. Label related tools and later versions explicitly. Write both language versions with one observable result, a source-backed explanation, and a specific check readers can try.
+
+Use the optional `prompt` field in both languages for an original practice exercise. Link the creator's own prompt under `links`. Run `python scripts/sync_carriers.py` and `python scripts/validate_kb.py`. The two gallery pages share a source and stay separate from the six library totals.
+
 ### 2. Verification Protocol (A1–A5)
 
 | Rule | Requirement |

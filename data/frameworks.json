@@ -272,21 +272,22 @@
    "sources": [
     "seed",
     "https://github.com/crewAIInc/crewAI/releases/tag/1.15.41",
-    "https://github.com/crewAIInc/crewAI/releases/tag/1.15.51"
+    "https://github.com/crewAIInc/crewAI/releases/tag/1.15.51",
+    "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52"
    ],
    "evidence": {
-    "checked_at": "2026-12-09",
+    "checked_at": "2026-12-12",
     "source_url": "https://github.com/crewAIInc/crewAI",
     "status": "seed-verified",
-    "release_source_url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.51",
+    "release_source_url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52",
     "release_status": "github-api-verified"
    },
    "latest_verified_release": {
-    "tag": "1.15.51",
-    "published_at": "2026-12-08T22:39:36Z",
-    "discovered_at": "2026-12-09",
-    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.51",
-    "summary": "Adds paginated read-only SQLite state history and fixes provider-qualified context windows, malformed user data handling and tool configuration compatibility."
+    "tag": "1.15.52",
+    "published_at": "2026-12-11T18:52:28Z",
+    "discovered_at": "2026-12-12",
+    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52",
+    "summary": "Graduates conversational agents and agent projects from experimental, adds read-only persisted-flow inspection and deterministic state comparison, and corrects ReAct tool usage accounting."
    }
   },
   {
