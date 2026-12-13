@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore GPT-6.3 Astra projects, videos, demos, code and hands-on checks. 浏览案例、作者原帖和动手验证步骤。">
+<title>GPT-6.3 Astra 案例库 · Astra Lab</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="orbit.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="brand" href="#"><img src="mark.svg" width="39" height="39" alt="">Astra<span>Lab</span></a>
+  <nav>
+    <button id="explore" class="active" data-key="explore"></button>
+    <button id="saved" data-key="saved"></button>
+  </nav>
+  <div class="tools">
+    <button id="submit-case" class="primary" aria-haspopup="dialog" aria-controls="submission"><span aria-hidden="true">＋</span><span data-key="submitCase">投稿</span></button>
+    <button id="lang"></button>
+    <a class="github" aria-label="GitHub" href="https://github.com/jaccen/Awesome-Agent-Engineering" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.57.1.78-.25.78-.55v-2.15c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.27-1.68-1.27-1.68-1.04-.72.08-.7.08-.7 1.16.09 1.76 1.19 1.76 1.19 1.02 1.75 2.69 1.24 3.35.95.1-.74.4-1.24.73-1.53-2.56-.29-5.25-1.28-5.25-5.7 0-1.25.45-2.29 1.19-3.1-.12-.3-.52-1.48.11-3.06 0 0 .97-.3 3.16 1.18a11 11 0 0 1 5.75 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.76.11 3.05.74.82 1.19 1.86 1.19 3.12 0 4.42-2.7 5.39-5.26 5.68.42.36.78 1.06.78 2.14v3.15c0 .3.2.66.79.55A11.5 11.5 0 0 0 12 .8Z"/></svg><span>GitHub</span></a>
+  </div>
+</div></header>
+<main>
+  <section class="hero">
+    <canvas id="orbit" aria-hidden="true"></canvas>
+    <div class="wrap intro">
+      <h1>GPT-6.3 <em>Astra</em> <span data-key="heading">案例库</span></h1>
+      <div class="stats"></div>
+      <label class="search"><input type="search" id="query" autocomplete="off"><kbd>/</kbd></label>
+    </div>
+  </section>
+  <section class="wrap">
+    <div class="toolbar">
+      <div id="filters"></div>
+      <div class="options">
+        <button id="download" hidden></button>
+        <label class="sort"><select id="sort"></select></label>
+        <div id="views"></div>
+      </div>
+    </div>
+    <div class="context" hidden><span role="status"></span><button id="reset"></button></div>
+    <div id="review" hidden></div>
+    <div id="gallery"></div>
+    <div class="empty" hidden></div>
+  </section>
+</main>
+<footer class="wrap"><span id="credit"></span><a href="https://github.com/jaccen/Awesome-Agent-Engineering/blob/main/CONTRIBUTING.md#gpt-63-astra-showcase" target="_blank" rel="noopener" id="contribute"></a></footer>
+<dialog id="case-dialog"><div id="detail"></div></dialog>
+<dialog id="submission" aria-labelledby="submit-title" aria-describedby="submit-notice">
+  <form action="https://github.com/jaccen/Awesome-Agent-Engineering/issues/new" method="get" target="_blank" rel="noopener noreferrer">
+    <div class="submit-head">
+      <h2 id="submit-title" data-key="submitTitle"></h2>
+      <button type="button" id="dismiss" aria-label="关闭">×</button>
+    </div>
+    <p id="submit-notice" data-key="submitNotice"></p>
+    <label><span data-key="workTitle"></span><input id="work-title" required maxlength="80" pattern=".*\S.*" autofocus></label>
+    <div class="submit-pair">
+      <label><span data-key="creator"></span><input id="creator" required maxlength="60" pattern=".*\S.*"></label>
+      <label><span data-key="category"></span><select id="work-category" required></select></label>
+    </div>
+    <label><span data-key="workSource"></span><input type="url" id="work-source" placeholder="https://" maxlength="400" required></label>
+    <label><span data-key="workRole"></span><textarea id="work-role" rows="3" required maxlength="300"></textarea></label>
+    <label><span data-key="workDemo"></span><input type="url" id="work-demo" placeholder="https://" maxlength="400"></label>
+    <input type="hidden" name="title"><input type="hidden" name="body">
+    <div class="submit-actions">
+      <a href="https://github.com/jaccen/Awesome-Agent-Engineering/issues?q=is%3Aissue%20is%3Aopen%20in%3Atitle%20Astra" target="_blank" rel="noopener noreferrer" data-key="queue"></a>
+      <button type="submit" class="primary" data-key="continueSubmit"></button>
+    </div>
+  </form>
+</dialog>
+<div id="toast" role="status"></div>
+<noscript>请启用 JavaScript 或查看 <a href="https://github.com/jaccen/Awesome-Agent-Engineering/blob/main/docs/gpt-6.3-astra-cn.md">Markdown 专栏</a>。</noscript>
+</body>
+</html>

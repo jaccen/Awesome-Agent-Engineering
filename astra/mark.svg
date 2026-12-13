@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44">
+<defs><linearGradient id="a" x2=".92" y2=".55"><stop stop-color="#48dfff"/><stop offset=".55" stop-color="#1374ff"/><stop offset="1" stop-color="#3441ef"/></linearGradient></defs>
+<path fill="url(#a)" d="M22 1C18 15 16 17 1 22c15 4 17 6 21 21 4-15 6-17 21-21C28 17 26 15 22 1Z"/>
+<ellipse cx="22" cy="22" rx="23" ry="9" transform="rotate(-41 22 22)" fill="none" stroke="url(#a)" stroke-width="2.6"/>
+<circle cx="36.5" cy="7" r="3.5" fill="#2ea6ff"/></svg>

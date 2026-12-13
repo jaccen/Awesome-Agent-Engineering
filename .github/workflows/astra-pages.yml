@@ -1,0 +1,39 @@
+name: Publish Astra Lab
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && github.actor == 'jaccen' && github.triggering_actor == 'jaccen'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/build_astra.py
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist/astra
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.actor == 'jaccen' && github.triggering_actor == 'jaccen'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deploy

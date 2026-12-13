@@ -3,6 +3,8 @@ name: Knowledge base validation
 on:
   push:
     paths:
+      - "astra/**"
+      - "scripts/build_astra.py"
       - "data/specials/gpt-6.3-astra.json"
       - "docs/gpt-6.3-astra*.md"
       - "scripts/astra_showcase.py"
@@ -15,6 +17,8 @@ on:
       - "docs/startups.md"
   pull_request:
     paths:
+      - "astra/**"
+      - "scripts/build_astra.py"
       - "data/specials/gpt-6.3-astra.json"
       - "docs/gpt-6.3-astra*.md"
       - "scripts/astra_showcase.py"
@@ -42,6 +46,12 @@ jobs:
       - name: Validate all knowledge bases
         run: |
           python scripts/validate_kb.py
+
+      - name: Check the Astra gallery
+        run: |
+          node --check astra/app.js
+          node --check astra/orbit.js
+          python scripts/build_astra.py
 
       - name: Print summary
         run: |

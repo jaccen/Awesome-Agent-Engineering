@@ -44,7 +44,8 @@
       "result": "Each couplet becomes a stop. Tap the hull, shake autumn leaves from the bridge, startle a kingfisher among the lotuses, then follow the boardwalk home to the sound of a rooster and a dog.",
       "analysis": "Layered images form the hills and shoreline. Three.js draws the bridge, lotuses and kingfisher as live geometry. A mirrored camera renders the reflection first. The water shader uses depth to vary the distortion, keeping stems close to their reflections at the waterline while the reflected sky sways.\n\nThe creator submitted this project. The public repository documents the implementation and tests but does not specify GPT-6.3 Astra’s role. The bundled assets work offline.",
       "check": "Unzip the project and open the root index.html in Chrome or Edge with graphics acceleration enabled. Select 泛舟入境 to enter, then 红蕖 for the lotus pond. Wait a few seconds after the bird flies past and tap the water by a stem. Watch for another flight and compare the reflections of the stem and the distant sky."
-    }
+    },
+    "category": "3d"
   },
   {
     "id": "openshanshui",
@@ -83,7 +84,9 @@
       "analysis": "The team built and rendered the film in Blender, then exported the positions, sizes and appearance times of 570 peaks alongside the camera path in JSON. Three.js reads that layout for playback and free flight. The creator credits both Astra and Claude Code, with paintings from Nano Banana 3.",
       "prompt": "Build a small landscape from my three transparent mountain images. Store peak positions, scales and the camera path in JSON. Let me switch between a guided tour and free flight without changing the current camera position or orientation. Deliver a page I can open locally and explain how to swap the paintings.",
       "check": "Press F, fly sideways past a peak and switch styles with 1–4. Look for depth from parallax and details that stay flat on the painted surface."
-    }
+    },
+    "category": "3d",
+    "duration": 30
   },
   {
     "id": "paris-metro",
@@ -110,7 +113,9 @@
       "result": "Ride as a passenger or take the controls on the same line.",
       "analysis": "The author reports using persistent mode and live data. The two viewpoints offer a consistency check because the station names, direction and next stop should all describe the same journey. The post gives no feed latency.",
       "check": "Pick two adjacent stops and record their order and direction as a passenger. Check the same segment as a driver. Testing freshness would also require a timestamped operator record."
-    }
+    },
+    "category": "game",
+    "duration": 53
   },
   {
     "id": "mossmere",
@@ -147,7 +152,9 @@
       "result": "Watch a simulated town evolve through residents’ relationships and quests.",
       "analysis": "The post shows an early build. The later Willow House replay pairs two towns with the same random seed. One gets protection before a raid. Following both towns makes it possible to trace a decision through buildings and residents’ lives.",
       "check": "Open Moments → Sagas → Two fates of Willow House. Drag the divider and find the earliest date with a visible difference. Record damage to the house separately from what residents do next."
-    }
+    },
+    "category": "game",
+    "duration": 38
   },
   {
     "id": "aetheria",
@@ -174,7 +181,9 @@
       "result": "Steer a flock with the pointer, ripple the lake or click the moon to start an eclipse.",
       "analysis": "The Swift and Metal app can export a choreographed tour. In desktop mode the adaptive renderer slows when a window covers the scene. A smooth export tells us little about frame rate during live interaction.",
       "check": "On Apple silicon with macOS 14 or later, stop the tour and click the moon twice to see whether the second click reverses the eclipse. Compare frame rates with and without a covering window."
-    }
+    },
+    "category": "ui",
+    "duration": 26
   },
   {
     "id": "sprite-stacking",
@@ -206,7 +215,9 @@
       "result": "Flat pixel slices give a rotating car a sense of volume.",
       "analysis": "The linked tool keeps voxels consistent with the top, side, front and rear silhouettes, then slices the volume by height. A recess hidden from all four outlines remains ambiguous. The repository provides a general tool for making sprites.",
       "check": "Generate 16 and 36 layers from the same views. Hold the camera pitch fixed and compare the roofline and wheel arches. Which edges improve, and which shapes still need manual work?"
-    }
+    },
+    "category": "code",
+    "duration": 16
   },
   {
     "id": "sokoban",
@@ -238,7 +249,9 @@
       "result": "Astra cleared 66 rooms in 2 h 49 min 49 s in the keys-only track, according to the results page.",
       "analysis": "The post mentions screenshots and keys. The rules also specify a text grid, batched inputs, undo and restart. Each model gets one scored attempt. A perfect completion score can hide extensive backtracking.",
       "check": "Replay the penultimate room and count moves, undos and restarts separately. The author reports 321 undos there. Compare runs within the same tool track and report input efficiency alongside completion."
-    }
+    },
+    "category": "test",
+    "duration": 32
   },
   {
     "id": "rose-window",
@@ -275,7 +288,9 @@
       "result": "A miniature town appears street by street as stained-glass light moves across a cathedral floor.",
       "analysis": "The glass and the surfaces receiving light sample the same color maps. That makes the projected colors traceable to the panes. The notes describe approximate colors, and the project reports that the opening light comes from the lower lancet windows.",
       "check": "Pause before and after the camera enters the streets. Follow one patch of light and check whether buildings appear as its edge passes. Trace the opening projection back to its window."
-    }
+    },
+    "category": "code",
+    "duration": 40
   },
   {
     "id": "lanternfall",
@@ -314,7 +329,9 @@
       "analysis": "The team agreed on module interfaces, seeded randomness and a frame determined by time t alone. Scene and camera agents could inspect the same instant independently. The team discarded an earlier build and changed both the prompts and the division of work, so the effect of team size remains unclear.",
       "prompt": "Build a ten-second shot of sunrise at sea. Agree on time units and a seed before implementing camera, ocean and sky modules. Pass the same time parameter to each. Capture the five-second mark by seeking and by playing from the start, then report any differences between the two images.",
       "check": "Fix the seed and quality. Render the frame at 14.433 s directly, then reach it by rendering from the start. Compare the camera position and cloud edges for signs of state carried over from earlier frames."
-    }
+    },
+    "category": "video",
+    "duration": 48
   },
   {
     "id": "audio",
@@ -343,6 +360,813 @@
       "result": "Count only the sounds that fall between two spoken words.",
       "analysis": "The task combines event recognition with timing. An accurate transcript can still omit nonverbal sounds. The post illustrates the task but gives too few trials to estimate reliability.",
       "check": "Record two clips with the same words and total claps. Put two claps between the words in one clip. Move one clap past the second word in the other. Shuffle the clips and check for counts of two and one."
+    },
+    "category": "test",
+    "duration": 12
+  },
+  {
+    "id": "astra-film",
+    "category": "video",
+    "author": "@OpenAI",
+    "published": "2026-12-11",
+    "source": "https://x.com/OpenAI/status/2131466959531442389",
+    "cover": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4",
+    "duration": 129,
+    "links": [
+      {
+        "zh": "发布说明",
+        "en": "Announcement",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      }
+    ],
+    "zh": {
+      "title": "Astra 发布短片",
+      "result": "跑车驶过夜色，镜头落到模型名称，成片把产品介绍做成了动态演示。",
+      "analysis": "OpenAI 称 Astra 参与制作了这支介绍自己的影片。发布帖没有逐镜列出人工调整和素材来源。",
+      "check": "静音重看开场，记录哪些信息由画面传达，哪些要靠旁白补足。"
+    },
+    "en": {
+      "title": "The Astra launch film",
+      "result": "A racing car and a title reveal open a moving product demo.",
+      "analysis": "OpenAI credits Astra with making its own film. The post gives no shot-by-shot account of human edits or source assets.",
+      "check": "Watch the opening muted and list the claims that depend on narration."
+    }
+  },
+  {
+    "id": "goal-review",
+    "category": "video",
+    "author": "@TheMoustafa_",
+    "published": "2026-12-11",
+    "source": "https://x.com/TheMoustafa_/status/2131471102853722370",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131468514510901248/img/SsBqMYfjz5F1Xj1O.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131468514510901248/vid/avc1/2160x1080/LLbJheHKu5Jqv2dP.mp4",
+    "duration": 90,
+    "links": [],
+    "zh": {
+      "title": "进球回放与战术解说",
+      "result": "同一段进球录像叠上球员高亮、方向箭头和配音，逐步拆开防守失位的过程。",
+      "analysis": "作者提供了比赛片段，并要求分析每名球员。画面上的距离估算仍受镜头透视影响。",
+      "check": "在传球前暂停，追踪一名防守队员，检查切镜后箭头是否仍指向同一人。"
+    },
+    "en": {
+      "title": "A goal in slow detail",
+      "result": "Highlights, arrows and narration turn a goal into a defensive breakdown.",
+      "analysis": "The creator supplied the clip and requested player ratings. Perspective can affect the on-screen distance estimates.",
+      "check": "Pause before the pass. Follow one defender and check the arrow after the cut."
+    }
+  },
+  {
+    "id": "sutro-baths",
+    "category": "3d",
+    "author": "@sharifshameem",
+    "published": "2026-12-11",
+    "source": "https://x.com/sharifshameem/status/2131470229683548483",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131468268355637248/img/okEkGGGRp1eaJiaX.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/3840x2160/vb9_BpydymmBVX1I.mp4",
+    "duration": 60,
+    "links": [],
+    "zh": {
+      "title": "苏特罗浴场 · 历史建筑重建",
+      "result": "海浪拍到长廊下方，镜头沿着旧金山苏特罗浴场的外墙移动。",
+      "analysis": "作者称 Astra 搜集了旧照片和建筑图纸，在 Blender 中重建浴场。镜头中缺少史料的部分仍需考证。",
+      "check": "挑一张相似角度的历史照片，对齐檐口，再比较窗格数量和跨度。"
+    },
+    "en": {
+      "title": "Sutro Baths in Blender",
+      "result": "A flythrough follows the facade of San Francisco’s Sutro Baths above breaking waves.",
+      "analysis": "The author reports using historical plans and photographs in Blender. Areas outside the archival views remain uncertain.",
+      "check": "Align the roofline with a period photo and compare the number and spacing of window bays."
+    }
+  },
+  {
+    "id": "aftershock",
+    "category": "game",
+    "author": "@mattshumer_",
+    "published": "2026-12-11",
+    "source": "https://x.com/mattshumer_/status/2131474253505573013",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4",
+    "duration": 57,
+    "links": [
+      {
+        "zh": "试玩",
+        "en": "Play",
+        "url": "https://www.spawn.co/@mattshumer/aftershock"
+      },
+      {
+        "zh": "视频讲解",
+        "en": "Walkthrough",
+        "url": "https://www.youtube.com/watch?v=-pgxbOjHsNA"
+      }
+    ],
+    "zh": {
+      "title": "Aftershock · 城市拆除模拟",
+      "result": "街区里的楼体在撞击后破碎，碎块落向道路和停放的汽车。",
+      "analysis": "作者称第一轮就得到了游戏，并提供了 Spawn 试玩页。首轮输入与上线版本之间的改动没有单独记录。",
+      "check": "在同一位置重复两次操作，比较墙体断裂线和碎块最终落点。"
+    },
+    "en": {
+      "title": "Aftershock",
+      "result": "Buildings break apart above streets and parked cars in a playable city scene.",
+      "analysis": "The creator describes a single prompt and links a playable Spawn build. Changes before publication are undocumented.",
+      "check": "Repeat the same action at one spot. Compare fracture lines and where debris settles."
+    }
+  },
+  {
+    "id": "slopwater",
+    "category": "game",
+    "author": "@theo",
+    "published": "2026-12-11",
+    "source": "https://x.com/theo/status/2131472985521607127",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131472570616872960/img/RR8bFsgGu0tM-SBu.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131472570616872960/vid/avc1/1920x1080/_X_8zK0qo-8kqpOy.mp4",
+    "duration": 30,
+    "links": [
+      {
+        "zh": "试玩",
+        "en": "Play",
+        "url": "https://games.tslop.org/slopwater/"
+      }
+    ],
+    "zh": {
+      "title": "Slopwater · 深海探索",
+      "result": "发光的水母悬在海床上方，玩家可以直接在浏览器里探索水下世界。",
+      "analysis": "作者把早先的 Fishslop 试验扩展成可玩的场景。试玩时可以从不同方向观察同一生物。",
+      "check": "选一只水母，绕到背面，再拉开距离，看触须与背景礁石的遮挡关系。"
+    },
+    "en": {
+      "title": "Slopwater",
+      "result": "Luminous jellyfish float above the seabed in a browser exploration game.",
+      "analysis": "The developer expanded a Fishslop experiment into a playable world that lets visitors change perspective.",
+      "check": "Circle one jellyfish and back away. Watch its tentacles cross the reef behind it."
+    }
+  },
+  {
+    "id": "linea-gt",
+    "category": "game",
+    "author": "@skirano",
+    "published": "2026-12-11",
+    "source": "https://x.com/skirano/status/2131468244158726622",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131466621113769984/vid/avc1/1920x1080/mnrflVR_DNvLtxnz.mp4",
+    "duration": 75,
+    "links": [],
+    "zh": {
+      "title": "LINEA GT · 多赛道竞速",
+      "result": "演示从车身特写切到不同赛道，还展示了驾驶舱视角。",
+      "analysis": "作者称只发出一次提示，随后让持续模式运行了 24 小时。提示次数和实际运行时间需要分开看。",
+      "check": "找一次视角切换，对照路边标记、弯道方向和赛车相对位置。"
+    },
+    "en": {
+      "title": "LINEA GT",
+      "result": "Car close-ups give way to several circuits and an in-car view.",
+      "analysis": "The creator reports one prompt and 24 hours in persistent mode. Prompt count leaves the runtime hidden.",
+      "check": "Find a camera switch and compare track markers, bend direction and car position."
+    }
+  },
+  {
+    "id": "crystal-palace",
+    "category": "3d",
+    "author": "@Dimillian",
+    "published": "2026-12-11",
+    "source": "https://x.com/Dimillian/status/2131468152685121921",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131286426536792064/img/DxmP4aAt6yYkazbw.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131286426536792064/vid/avc1/3840x1608/dYgVMHcPYODKeDGC.mp4",
+    "duration": 60,
+    "links": [],
+    "zh": {
+      "title": "伦敦水晶宫 · 玻璃穹顶重现",
+      "result": "喷泉后方，拱形玻璃立面和两侧长廊在运动镜头里逐渐展开。",
+      "analysis": "作者用 Blender 重现伦敦水晶宫。重复的窗格提供了检查远近景结构是否一致的参照。",
+      "check": "选取中央拱顶两侧的一排窗格，比较远景和近景中立柱的间距。"
+    },
+    "en": {
+      "title": "London’s Crystal Palace",
+      "result": "An arched glass facade and long galleries unfold behind a fountain.",
+      "analysis": "The author identifies this as a Blender reconstruction. Its repeating bays make structural continuity easy to inspect.",
+      "check": "Track a row of bays beside the arch and compare column spacing across shots."
+    }
+  },
+  {
+    "id": "arm-demo",
+    "category": "code",
+    "author": "@0x00B1",
+    "published": "2026-12-11",
+    "source": "https://x.com/0x00B1/status/2131492760255369600",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131492364266934272/img/-S3Tl_9X2rtIkWKh.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131492364266934272/vid/avc1/1280x720/tWWuEd9G7dle1fpm.mp4",
+    "duration": 38,
+    "links": [],
+    "zh": {
+      "title": "64 KiB 的 ARM 汇编动画",
+      "result": "黑色等高线起伏成山，红日从层叠的山脊后露出。",
+      "analysis": "作者称演示以 ARM 汇编编写，运行于 M5。帖子中的 64 KiB 指程序体积，单凭录像无法核实。",
+      "check": "逐帧观察前后两排山脊的相对位移，标出能看出视差的位置。"
+    },
+    "en": {
+      "title": "An ARM demo in 64 KiB",
+      "result": "Black contours rise into hills around a red sun.",
+      "analysis": "The author reports an ARM assembly demo on M5. The stated 64 KiB refers to the program and cannot be verified from the recording.",
+      "check": "Step through the clip and mark where the front and rear ridges show parallax."
+    }
+  },
+  {
+    "id": "little-wing",
+    "category": "video",
+    "author": "@gakonst",
+    "published": "2026-12-11",
+    "source": "https://x.com/gakonst/status/2131513729556815971",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131513622597890048/img/wU_D1kxWik3LcG82.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131513622597890048/vid/avc1/1920x1080/hXHN6crTBfiZrBbw.mp4",
+    "duration": 279,
+    "links": [],
+    "zh": {
+      "title": "Little Wing · 跟着现场学吉他",
+      "result": "演奏画面旁的指法提示随乐句推进，读者能把听到的音和手上的动作对起来。",
+      "analysis": "作者选择了一段具体的现场演绎。同一首歌的录音室版本可能采用不同的指法和装饰音。",
+      "check": "把一个滑音降到半速，对照按弦位置、实际音高与标注变化的时刻。"
+    },
+    "en": {
+      "title": "Little Wing guitar study",
+      "result": "Timed notes beside a live performance connect the sound to the guitarist’s hands.",
+      "analysis": "The annotations follow one live performance. Studio versions can differ in fingering and ornamentation.",
+      "check": "Play a slide at half speed and compare finger position, pitch and annotation timing."
+    }
+  },
+  {
+    "id": "phone-audio",
+    "category": "video",
+    "author": "@nickbaumann_",
+    "published": "2026-12-11",
+    "source": "https://x.com/nickbaumann_/status/2131481862354723192",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131481831237136384/img/wD2KzpLRA8iZR2E3.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131481831237136384/vid/avc1/960x960/kPgCLFWCQJ3_siRN.mp4",
+    "duration": 19,
+    "links": [],
+    "zh": {
+      "title": "手机录音里的声音分离",
+      "result": "短片展示了从嘈杂的手机录音中突出目标声的前后差别。",
+      "analysis": "作者把分离和清理归功于 Astra。播放音量不同也会影响清晰度判断。",
+      "check": "把两段的主声调到接近的响度，戴耳机对比尾音和停顿处的底噪。"
+    },
+    "en": {
+      "title": "Isolating phone audio",
+      "result": "An audio comparison brings a foreground sound out of a noisy phone recording.",
+      "analysis": "The poster credits Astra with isolation and cleanup. Playback level can influence perceived clarity.",
+      "check": "Match the foreground levels and listen to the tails and noise during pauses."
+    }
+  },
+  {
+    "id": "qingming",
+    "category": "3d",
+    "author": "@Khazix0918",
+    "published": "2026-12-11",
+    "source": "https://x.com/Khazix0918/status/2131535183144996911",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131534807645696000/img/OBXStcrNXHPA3BnB.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131534807645696000/vid/avc1/1920x1080/X2jIO9WWFS9pwAxa.mp4",
+    "duration": 60,
+    "links": [],
+    "zh": {
+      "title": "清明上河图 · 汴河行舟",
+      "result": "从低矮的船篷望向河岸，桥梁、船只和行人把长卷变成有纵深的街景。",
+      "analysis": "作者称制作历时约三小时。视频展示了一种空间诠释，建筑尺度和位置仍需对照原画。",
+      "check": "跟踪一条船从桥前驶到桥后，观察遮挡次序和倒影变化。"
+    },
+    "en": {
+      "title": "Along the River at Qingming",
+      "result": "Boats, bridges and figures give depth to a riverside scene inspired by the scroll.",
+      "analysis": "The creator reports about three hours of work. Building scale and placement in this interpretation need comparison with the scroll.",
+      "check": "Follow a boat near a bridge and check occlusion order and reflections."
+    }
+  },
+  {
+    "id": "cat-glass",
+    "category": "test",
+    "author": "@gabrielchua",
+    "published": "2026-12-11",
+    "source": "https://x.com/gabrielchua/status/2131479019971555620",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131478192741580800/img/Mwg6cgDStkYfLM1f.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131478192741580800/vid/avc1/1920x1080/_TLF3cjm6c29-n6y.mp4",
+    "duration": 26,
+    "links": [],
+    "zh": {
+      "title": "猫推水杯 · 接触时序测试",
+      "result": "一只猫把桌上的水杯推向边缘，动作涉及爪子接触、杯子倾倒和水的运动。",
+      "analysis": "作者用这个小场景考察连续动作。单个片段只展示这一次输出的时序。",
+      "check": "按帧记下首次接触、杯底离桌、水面倾斜三个时刻，检查动作先后。"
+    },
+    "en": {
+      "title": "The cat and the glass",
+      "result": "A cat nudges a glass toward the table edge, linking paw contact, tipping and spilling.",
+      "analysis": "The creator proposed this scene as a motion test. One clip illustrates only a single trial.",
+      "check": "Mark first contact, the base leaving the table and the water tilting. Check the order."
+    }
+  },
+  {
+    "id": "sumo",
+    "category": "video",
+    "author": "@ctgptlb",
+    "published": "2026-12-11",
+    "source": "https://x.com/ctgptlb/status/2131508442670227759",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131507245624279040/img/6ylH_g_o0JFZv-yo.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131507245624279040/vid/avc1/1312x1024/iAOp2QVM5XQnpPCt.mp4",
+    "duration": 59,
+    "links": [],
+    "zh": {
+      "title": "相扑比赛的逐段解说",
+      "result": "比赛回放配上讲解，画面旁还有选手相对位置的示意图。",
+      "analysis": "据作者说明，Astra 负责取得并剪辑比赛片段。俯视示意图中的位置可用场地边线交叉检查。",
+      "check": "在选手靠近边线时暂停，核对示意图里的方位和实际落脚点。"
+    },
+    "en": {
+      "title": "A sumo bout annotated",
+      "result": "Commentary and a position diagram accompany a replay of a sumo bout.",
+      "analysis": "The poster says Astra retrieved and edited the bout. The ring boundary offers a reference for checking the overhead diagram.",
+      "check": "Pause near the edge and compare the diagram with the wrestlers’ feet."
+    }
+  },
+  {
+    "id": "ocean-world",
+    "category": "3d",
+    "author": "@pter",
+    "published": "2026-12-11",
+    "source": "https://x.com/pter/status/2131511624758669562",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131508721465663488/img/hm9Z33VnQKuHIhrU.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131508721465663488/vid/avc1/1920x1080/yqDuO436H0L32vGv.mp4",
+    "duration": 50,
+    "links": [],
+    "zh": {
+      "title": "海洋生态漫游",
+      "result": "成群的鱼在不同深度游动，观察者能跟随水下生物移动。",
+      "analysis": "作者描述了可切换控制对象、随时间变化的生态模拟。短视频无法验证种群数量或长期演化规律。",
+      "check": "选一小群鱼，记录镜头转向前后队形是否延续。"
+    },
+    "en": {
+      "title": "An ocean ecosystem",
+      "result": "Schools of fish occupy several depths as the camera follows marine life.",
+      "analysis": "The creator describes controllable species and an evolving world. The clip cannot establish population counts or long-term dynamics.",
+      "check": "Follow one small school and check its formation as the camera turns."
+    }
+  },
+  {
+    "id": "glass-ui",
+    "category": "test",
+    "author": "@jaimintf",
+    "published": "2026-12-11",
+    "source": "https://x.com/jaimintf/status/2131503341771645090",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131503077383618560/img/VHGLkpFYOkhFuCM8.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131503077383618560/vid/avc1/2880x2160/X1OJInTzLgWlNK68.mp4",
+    "duration": 15,
+    "links": [],
+    "zh": {
+      "title": "手机欢迎页 · 同提示对照",
+      "result": "两版手机欢迎页并排播放，可以同时看标题入场、背景和按钮变化。",
+      "analysis": "作者称 Fable 和 Astra 使用了相同提示。运行环境与重复次数未交代，单次耗时不宜外推。",
+      "check": "把两边对齐到标题刚出现的一帧，再比较按钮可读性和过渡时长。"
+    },
+    "en": {
+      "title": "Two mobile welcome screens",
+      "result": "Two welcome screens play side by side, exposing differences in type, backgrounds and motion.",
+      "analysis": "The author reports a shared prompt for Fable and Astra. Runtime conditions and repeat counts are unspecified.",
+      "check": "Align the first title frames, then compare button legibility and transition length."
+    }
+  },
+  {
+    "id": "melody-cut",
+    "category": "video",
+    "author": "@romainhuet",
+    "published": "2026-12-11",
+    "source": "https://x.com/romainhuet/status/2131499393945899177",
+    "cover": "https://pbs.twimg.com/media/HZSZUR3WoAALTJA.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131494607926202368/vid/avc1/1920x1080/H2nY4nKvcMeq1ylg.mp4",
+    "duration": 151,
+    "links": [],
+    "zh": {
+      "title": "跟着旋律剪一支 MV",
+      "result": "钢琴和弦乐画面随乐句交替，听觉重音与换镜点可以逐一对照。",
+      "analysis": "演示将旋律作为剪辑线索。拍点、乐句边界和表演动作都可能影响切镜。",
+      "check": "先闭眼记下三处乐句结束的时间，再看画面是否在这些位置切换。"
+    },
+    "en": {
+      "title": "Cutting a video to melody",
+      "result": "Piano and string shots alternate across musical phrases.",
+      "analysis": "The demo uses melody as an editing cue. Beats, phrase endings and gestures may coincide.",
+      "check": "Mark three phrase endings by ear and compare them with the actual cuts."
+    }
+  },
+  {
+    "id": "strata",
+    "category": "3d",
+    "author": "@Dimillian",
+    "published": "2026-12-11",
+    "source": "https://x.com/Dimillian/status/2131474675746083104",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131294591739363328/img/N1OtIxM1vVfEm5Wk.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131294591739363328/vid/avc1/2880x1440/kQoR97JgU-D_2RMj.mp4",
+    "duration": 66,
+    "links": [],
+    "zh": {
+      "title": "Strata · 从夸克到星球",
+      "result": "镜头从微观粒子一路拉远，逐渐显出行星与恒星。",
+      "analysis": "作者把三维建模和视频剪辑结合起来。镜头的连贯感无法证明各层级按真实比例缩放。",
+      "check": "挑一次尺度跃迁，逐帧找出前一层物体消失和后一层物体出现的位置。"
+    },
+    "en": {
+      "title": "Strata · Across scales",
+      "result": "A continuous pullback carries the viewer from particles to planets and stars.",
+      "analysis": "The author combines 3D modeling with editing. A smooth transition alone cannot establish physical scale.",
+      "check": "Step through a scale transition and locate the last old object and the first new one."
+    }
+  },
+  {
+    "id": "soda-brand",
+    "category": "ui",
+    "author": "@gregisenberg",
+    "published": "2026-12-11",
+    "source": "https://x.com/gregisenberg/status/2131501087408407006",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131500757589401600/img/FiBRBCSL06f4z3Na.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131500757589401600/vid/avc1/1080x1350/jWvMrBBkDOw6ZiE_.mp4",
+    "duration": 48,
+    "links": [],
+    "zh": {
+      "title": "从汽水包装到品牌商店",
+      "result": "一个虚构的汽水品牌从包装草图延伸到网店和多语言广告。",
+      "analysis": "作者展示了同一组品牌元素在不同载体上的应用。营收目标属于任务设定，未提供实际销售数据。",
+      "check": "暂停在约 26 秒处，找到作者指出的改动，再检查广告是否同步更新。"
+    },
+    "en": {
+      "title": "From soda can to storefront",
+      "result": "A fictional soda brand develops from a packaging sketch into a store and multilingual ads.",
+      "analysis": "The brief sets a revenue target for an imaginary product. The demonstration shows design work without sales data.",
+      "check": "Pause around 26 seconds and check whether the reported site correction carries into the ads."
+    }
+  },
+  {
+    "id": "piano-roll",
+    "category": "video",
+    "author": "@rvm0n_",
+    "published": "2026-12-11",
+    "source": "https://x.com/rvm0n_/status/2131476626332692831",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131475448202772480/img/AemPn5iWAM6JYrfe.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131475448202772480/vid/avc1/3840x2160/coyk3h3gkJ52qxC0.mp4",
+    "duration": 72,
+    "links": [
+      {
+        "zh": "相关工具 LumaKeys",
+        "en": "Related tool · LumaKeys",
+        "url": "https://lumakeys.app"
+      }
+    ],
+    "zh": {
+      "title": "原创钢琴曲与落键谱",
+      "result": "音符从屏幕上方落向键盘，两手的节奏层次清晰可见。",
+      "analysis": "作者称曲子来自 Astra。画面可以用来检查声画同步，作品独创性仍需另行比对。",
+      "check": "挑出一次低音与高音齐奏，放慢播放，比较琴键亮起和起音的先后。"
+    },
+    "en": {
+      "title": "Piano roll and original score",
+      "result": "A falling-note display separates the rhythms of a piano performance.",
+      "analysis": "The creator credits Astra with composition. The display supports timing checks while originality requires separate evidence.",
+      "check": "Slow down a chord and compare the key highlights with the bass and treble attacks."
+    }
+  },
+  {
+    "id": "cpp-styles",
+    "category": "code",
+    "author": "@petergostev",
+    "published": "2026-12-11",
+    "source": "https://x.com/petergostev/status/2131482853779349679",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131482538837188608/img/2H28R9URomBsgi-8.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131482538837188608/vid/avc1/3014x1714/1NpaA7G2yeU83O9x.mp4",
+    "duration": 43,
+    "links": [
+      {
+        "zh": "风格源码",
+        "en": "Source",
+        "url": "https://github.com/petergpt/cpp-3d-styles"
+      },
+      {
+        "zh": "在线浏览",
+        "en": "Browse styles",
+        "url": "https://cpp-3d-styles.petergostev.chatgpt.site/"
+      }
+    ],
+    "zh": {
+      "title": "C++ 动画风格库",
+      "result": "可旋转的索引把动画样片排到球面上，还可以从仓库查看对应实现。",
+      "analysis": "作者为 Astra 创作流程整理了 630 种风格。这是可复用的参考库，各条目的生成方式需要分别核对。",
+      "check": "选定一个样片，找到对应 C++ 文件，尝试只修改相机运动，观察构图变化。"
+    },
+    "en": {
+      "title": "C++ motion studies",
+      "result": "A spherical browser displays motion studies alongside a repository of implementations.",
+      "analysis": "The author curated 630 styles for Astra workflows. Individual examples may have different origins.",
+      "check": "Pick a clip, locate its C++ file and change only the camera motion to study framing."
+    }
+  },
+  {
+    "id": "station-comparison",
+    "category": "test",
+    "author": "@FiniYang",
+    "published": "2026-12-06",
+    "source": "https://x.com/FiniYang/status/2129492154401624361",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2129490707928719360/img/f3BdkSCbEirhxcoU.jpg",
+    "video": "https://video.twimg.com/amplify_video/2129490707928719360/vid/avc1/1280x1568/7aN4kG1G_cBYJHAh.mp4",
+    "duration": 28,
+    "links": [
+      {
+        "zh": "实测目录",
+        "en": "Test index",
+        "url": "https://lab.finiyang.com/#navigator-station"
+      },
+      {
+        "zh": "演示与提示词",
+        "en": "Demo and prompt",
+        "url": "https://atlas.finiyang.com/works/navigator-station/"
+      }
+    ],
+    "zh": {
+      "title": "空间站拆解 · 双模型对照",
+      "result": "同一段提示生成了两套可旋转的空间站，视频上下排列展示局部结构。",
+      "analysis": "这是正式发布前的作者自报测试。Astra 和 Gemini 的耗时与网格规模不同，细节差异可能来自预算。",
+      "check": "暂停在第 8 秒，对齐同一部件的显示尺寸，分别记录几何轮廓和材质差异。"
+    },
+    "en": {
+      "title": "Space station comparison",
+      "result": "Two rotatable stations appear in a split-screen comparison of the same brief.",
+      "analysis": "This pre-release account reports different runtimes and mesh sizes for Astra and Gemini. Budget may affect detail.",
+      "check": "At eight seconds, match the component size and assess silhouette and material separately."
+    }
+  },
+  {
+    "id": "mosslight",
+    "category": "ui",
+    "author": "@nayuengin",
+    "published": "2026-12-11",
+    "source": "https://x.com/nayuengin/status/2131488846974210187",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131488740619276288/img/w9GWVy3hT5FGOLYW.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131488740619276288/vid/avc1/1280x720/aKZ-l-WmpTFkfUds.mp4",
+    "duration": 34,
+    "links": [
+      {
+        "zh": "体验网站",
+        "en": "Explore",
+        "url": "https://nayuengin.github.io/nano-banana-parallax-demo-astra/"
+      }
+    ],
+    "zh": {
+      "title": "Mosslight · 森林视差漫游",
+      "result": "沿页面向下滚动，前景叶片掠过溪流，视线逐渐深入密林。",
+      "analysis": "作者将 Astra 与 Nano Banana 3 搭配使用。页面分别加载溪流、河岸和叶片图层，使它们能以不同速度移动。",
+      "check": "慢慢滚动再反向，观察叶缘是否出现空隙，回到起点后对照构图。"
+    },
+    "en": {
+      "title": "Mosslight · A forest walk",
+      "result": "Scrolling carries leaves past a stream and gradually reveals a forest path.",
+      "analysis": "The author paired Astra with Nano Banana 3. Separate stream, bank and leaf assets allow different scroll speeds.",
+      "check": "Scroll slowly in both directions. Watch the leaf edges for gaps and compare the starting frame."
+    }
+  },
+  {
+    "id": "stillwater",
+    "category": "game",
+    "author": "@DeryaTR_",
+    "published": "2026-12-11",
+    "source": "https://x.com/DeryaTR_/status/2131476340490580220",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131475624170590208/img/zIbB2gCy--W7H8qS.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131475624170590208/vid/avc1/1920x1080/Itw-MKMo4OtzQryi.mp4",
+    "duration": 90,
+    "links": [
+      {
+        "zh": "试玩",
+        "en": "Play",
+        "url": "https://stillwater-aquarium.vercel.app/"
+      }
+    ],
+    "zh": {
+      "title": "Stillwater · 口袋水族馆",
+      "result": "可以设计鱼缸、照看鱼群，并在独立的育幼区繁育小鱼。",
+      "analysis": "作者将水质管理与鱼缸布置放在同一个模拟游戏中，两类操作的反馈可以分别检查。",
+      "check": "先只移动装饰物，记下水质读数，再进行一次养护操作，对比反馈。"
+    },
+    "en": {
+      "title": "Stillwater aquarium",
+      "result": "Players arrange a tank, tend fish and raise young in a separate nursery.",
+      "analysis": "The game combines water management and tank decoration, which can be tested independently.",
+      "check": "Move one decoration and note water readings. Compare them after a care action."
+    }
+  },
+  {
+    "id": "tennis",
+    "category": "test",
+    "author": "@alexmichael",
+    "published": "2026-12-11",
+    "source": "https://x.com/alexmichael/status/2131470040926912810",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131469996400279552/img/GtWlCJC6Zl5DerNl.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131469996400279552/vid/avc1/1872x1360/7N2gP2lIzxBeDXCX.mp4",
+    "duration": 28,
+    "links": [
+      {
+        "zh": "模型介绍",
+        "en": "Model overview",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      }
+    ],
+    "zh": {
+      "title": "单机位网球轨迹重建",
+      "result": "比赛录像旁同步显示三维球场和估算的回球路径。",
+      "analysis": "作者以单机位视频和击球声为线索。声音有助于定位接触时刻，球的深度仍有歧义。",
+      "check": "选一次落地反弹，以球场白线为参照，核对原片和三维图的落点。"
+    },
+    "en": {
+      "title": "Tennis from one camera",
+      "result": "A court view shows an estimated 3D trajectory beside the match footage.",
+      "analysis": "The creator used one camera and racket sounds. Audio can locate contact in time while depth remains ambiguous.",
+      "check": "Use the court lines to compare one bounce in the footage and reconstruction."
+    }
+  },
+  {
+    "id": "sky-circuit",
+    "category": "game",
+    "author": "@fal",
+    "published": "2026-12-12",
+    "source": "https://x.com/fal/status/2131547952401309803",
+    "cover": "https://pbs.twimg.com/ext_tw_video_thumb/2131547879193837568/pu/img/l0kTEMnol1SjYRj5.jpg",
+    "video": "https://video.twimg.com/ext_tw_video/2131547879193837568/pu/vid/avc1/1280x720/k3MboWHZNuwR-G64.mp4?tag=12",
+    "duration": 43,
+    "links": [
+      {
+        "zh": "试玩",
+        "en": "Play",
+        "url": "https://astraboy-sky-circuit.vercel.app/"
+      },
+      {
+        "zh": "制作视频",
+        "en": "Video",
+        "url": "https://www.youtube.com/watch?v=9Po8TjqUbg8"
+      }
+    ],
+    "zh": {
+      "title": "Astra Boy · 云端赛道",
+      "result": "角色在悬浮跑道间穿行，能从背后看到动作和赛道转向。",
+      "analysis": "fal 披露的流程包括 Codex、fal MCP 与 Blender，覆盖概念图、角色建模、绑定和动画。",
+      "check": "连续转弯时观察角色脚底与跑道的接触，检查是否出现滑步。"
+    },
+    "en": {
+      "title": "Astra Boy · Sky Circuit",
+      "result": "A chase camera follows a character around a suspended course.",
+      "analysis": "fal credits Codex, fal MCP and Blender across concept art, character modeling, rigging and animation.",
+      "check": "Watch foot contact through successive turns and check for sliding."
+    }
+  },
+  {
+    "id": "playground",
+    "category": "ui",
+    "author": "@nayuengin",
+    "published": "2026-12-11",
+    "source": "https://x.com/nayuengin/status/2131523629599068393",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131523162789806080/img/ObDseBuHtdUXarFm.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131523162789806080/vid/avc1/1920x1080/RQI2FIPkcX84vS_F.mp4",
+    "duration": 60,
+    "links": [
+      {
+        "zh": "浏览八个实验",
+        "en": "Explore all eight",
+        "url": "https://nayuengin.github.io/astra63-showcase/"
+      }
+    ],
+    "zh": {
+      "title": "Playground · 八种网页实验",
+      "result": "同一个入口能打开粒子艺术、动态字体、音乐可视化和小游戏等八个页面。",
+      "analysis": "作者按八种不同主题测试网页生成。公开目录保留了各自的可操作页面。",
+      "check": "分别打开 Flux 和 Resonance，缩小窗口，再看画布比例和控件位置。"
+    },
+    "en": {
+      "title": "Playground · Eight web studies",
+      "result": "One index opens eight studies including particles, kinetic type, music visualization and a game.",
+      "analysis": "The creator tested eight design briefs and published each interactive result.",
+      "check": "Open Flux and Resonance, narrow the window and compare canvas proportions and control positions."
+    }
+  },
+  {
+    "id": "joka",
+    "category": "video",
+    "author": "@vista8",
+    "published": "2026-12-12",
+    "source": "https://x.com/vista8/status/2131543626572501395",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131543343398264832/img/kaBzmhnSL3NP4QOp.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131543343398264832/vid/avc1/1920x1080/ALiPBSvzyIVh37zr.mp4",
+    "duration": 20,
+    "links": [
+      {
+        "zh": "工具源码",
+        "en": "Product source",
+        "url": "https://github.com/joeseesun/joka"
+      },
+      {
+        "zh": "产品主页",
+        "en": "Product page",
+        "url": "https://joka.qiaomu.ai/"
+      }
+    ],
+    "zh": {
+      "title": "Joka · 从文字到海报的宣传片",
+      "result": "一支短片演示文字如何变成排版完成的分享海报。",
+      "analysis": "作者将宣传片制作归于 Astra。链接的开源仓库记录了 Joka 工具本身，未必包含影片工程。",
+      "check": "按视频顺序在工具中尝试一次排版，记录被剪辑省略的操作。"
+    },
+    "en": {
+      "title": "A short film for Joka",
+      "result": "A short promo shows selected text becoming a shareable poster.",
+      "analysis": "The creator credits Astra for the promo. The linked repository documents the Joka product and may omit the film project.",
+      "check": "Recreate one poster in the tool and list steps skipped by the edit."
+    }
+  },
+  {
+    "id": "typed-page",
+    "category": "ui",
+    "author": "@clairevo",
+    "published": "2026-12-11",
+    "source": "https://x.com/clairevo/status/2131523754757083497",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131523161292480512/img/3iBy5b2-IouHffCA.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131523161292480512/vid/avc1/1714x1080/S8WxrCceYyO_MHm5.mp4",
+    "duration": 89,
+    "links": [
+      {
+        "zh": "体验网站",
+        "en": "Open site",
+        "url": "https://typed.page"
+      }
+    ],
+    "zh": {
+      "title": "Typed.page · 浏览器打字机",
+      "result": "纸张、桌灯和机械按键围成写作桌面，可以切换打字机和节日场景。",
+      "analysis": "作者列出了 Astra 协助的增量更新，包括两台新打字机及云端保存。既有产品与此次改动需要分开看。",
+      "check": "输入一小段测试文字，切换机型，查看光标位置和换行是否保留。"
+    },
+    "en": {
+      "title": "Typed.page · Browser typewriters",
+      "result": "Paper, lamps and mechanical keys form a writing desk with seasonal scenery.",
+      "analysis": "The developer credits Astra with updates to an existing product, including two typewriters and cloud saving.",
+      "check": "Type a short test passage, switch machines and check the cursor and line breaks."
+    }
+  },
+  {
+    "id": "conway-hall",
+    "category": "3d",
+    "author": "@Psythor",
+    "published": "2026-12-11",
+    "source": "https://x.com/Psythor/status/2131533997901517224",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131533761971953666/img/NlnVTrWyPGFw5-2r.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131533761971953666/vid/avc1/1280x720/Cmp_O_1l4tzAnFac.mp4?tag=14",
+    "duration": 30,
+    "links": [
+      {
+        "zh": "在线导览",
+        "en": "Take a tour",
+        "url": "https://toys.jamesomalley.co.uk/conwayhall3d/"
+      }
+    ],
+    "zh": {
+      "title": "康威会堂 · 虚拟建筑导览",
+      "result": "伦敦会堂的房间可以按导览点跳转，也可以自行步行探索。",
+      "analysis": "作者给出了约一小时的任务时限。项目说明部分细节采用估算，适合对照平面图查看布局。",
+      "check": "按 P 打开平面图，选定一扇门，再按 T 切换步行模式核对相邻房间。"
+    },
+    "en": {
+      "title": "A tour of Conway Hall",
+      "result": "Explore rooms in a London hall by waypoint or on foot.",
+      "analysis": "The author set an hour-long brief. The site labels some details as estimates and includes a floor plan.",
+      "check": "Press P for the plan, pick a doorway and use T to check adjoining rooms on foot."
+    }
+  },
+  {
+    "id": "starfall-vale",
+    "category": "game",
+    "author": "@rehan_shei",
+    "published": "2026-12-11",
+    "source": "https://x.com/rehan_shei/status/2131525096200437919",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131517370250514432/img/0T-SdetPOpILKnuD.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131517370250514432/vid/avc1/1920x1080/j3fzSy83xB5RQSLU.mp4",
+    "duration": 26,
+    "links": [
+      {
+        "zh": "项目与试玩",
+        "en": "Project and game",
+        "url": "https://patch.gg/rehan/starfall-vale"
+      }
+    ],
+    "zh": {
+      "title": "Starfall Vale · 风车山谷",
+      "result": "风车、草坡和发光的传送门构成一个可进入的立体小世界。",
+      "analysis": "作者在 Patch 提供了项目入口，并称初版一次生成。公开版本可能已有后续修改。",
+      "check": "绕风车走一圈，用传送门当参照，检查远近物体的相对运动。"
+    },
+    "en": {
+      "title": "Starfall Vale",
+      "result": "A windmill, grassy slopes and a glowing portal frame a playable valley.",
+      "analysis": "The creator links a Patch project and reports one prompt. The published build may include later edits.",
+      "check": "Circle the windmill using the portal as a landmark and compare near and distant motion."
     }
   }
 ]

@@ -1,0 +1,48 @@
+name: "Astra Lab · 作品投稿 / Submit a project"
+description: "推荐 GPT-6.3 Astra 案例，审核后收录。Submit a GPT-6.3 Astra project for review."
+title: "[Astra] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        在标题前缀后填写作品名。投稿会公开显示在 Issues 中，经 @jaccen 审核通过后才会收录。请仅提交允许公开的材料，勿附密钥、私密链接或个人联系方式。
+
+        Add the project name after the title prefix. Issues are public. Gallery inclusion requires review by @jaccen. Only share public material. Omit secrets, private links and personal contact details.
+  - type: input
+    id: creator
+    attributes:
+      label: 创作者署名 / Creator name or handle
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 作品分类 / Category
+      options:
+        - 3D 世界 / 3D
+        - 游戏互动 / Games
+        - 影音创作 / Media
+        - 界面设计 / Design
+        - 编程开发 / Code
+        - 能力评测 / Tests
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 原帖或项目链接 / Original post or project URL
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 作品亮点与 GPT-6.3 Astra 的分工 / Result and Astra’s role
+      description: 描述一个可验证的效果，说明 Astra 和其他工具各做了什么。Describe a checkable result and what Astra and other tools contributed.
+    validations:
+      required: true
+  - type: input
+    id: demo
+    attributes:
+      label: 演示、视频或源码链接 / Demo, video or code URL
+      placeholder: "https://"

@@ -15,6 +15,10 @@ Provide a source that supports the name and description of each entry.
 
 #### GPT-6.3 Astra showcase
 
+[Submit a project](https://github.com/jaccen/Awesome-Agent-Engineering/issues/new?template=astra.yml) or [check open submissions](https://github.com/jaccen/Awesome-Agent-Engineering/issues?q=is%3Aissue%20is%3Aopen%20in%3Atitle%20Astra). Use Chinese or English. Keep the `[Astra]` prefix. The issue is public, so only include material that can be shared publicly. No code changes are needed to submit. @jaccen reviews attribution, sources, preview rights, duplicates and the model’s role before inclusion.
+
+**For maintainers** — Follow the [review and publication steps](astra/README.md#review). Issues, comments and labels never publish a case automatically.
+
 Add a case to [the showcase data](data/specials/gpt-6.3-astra.json) using an existing entry as a template. Keep the ID stable for inbound links. Include the creator's X post or GitHub project, a credited preview, the UTC publication date, and any public video, demo, prompt, or code. Label related tools and later versions explicitly. Write both language versions with one observable result, a source-backed explanation, and a specific check readers can try.
 
 Use the optional `prompt` field in both languages for an original practice exercise. Link the creator's own prompt under `links`. Run `python scripts/sync_carriers.py` and `python scripts/validate_kb.py`. The two gallery pages share a source and stay separate from the six library totals.

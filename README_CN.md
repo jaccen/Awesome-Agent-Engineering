@@ -12,7 +12,7 @@
 | [评测](#评测) | 哪个 benchmark 能测到我关心的能力？ | [GUI Agent 评测选型与模板](docs/gui-agent-benchmarks-cn.md) |
 | [工程](#工程) | 哪些框架和组件能满足实现与部署需求？ | [框架与工具](#框架与工具) |
 | [产业与生态](#产业与生态) | 哪些场景已经落地？有哪些产品可参考？ | [行业案例](docs/industries.md) · [产品目录](docs/startups.md) |
-| [GPT-6.3 Astra 专栏](docs/gpt-6.3-astra-cn.md) | 哪些作品值得看？如何复用做法、检验效果？ | [湖上晚归](docs/gpt-6.3-astra-cn.md#hushang-wangui) · [案例画廊](docs/gpt-6.3-astra-cn.md#gallery) · [多智能体短片](docs/gpt-6.3-astra-cn.md#lanternfall) |
+| [GPT-6.3 Astra 专栏](docs/gpt-6.3-astra-cn.md) | 哪些作品值得看？如何复用做法、检验效果？ | [案例管理网页](astra/README.md) · [湖上晚归](docs/gpt-6.3-astra-cn.md#hushang-wangui) · [案例画廊](docs/gpt-6.3-astra-cn.md#gallery) · [多智能体短片](docs/gpt-6.3-astra-cn.md#lanternfall) · [作品投稿](https://github.com/jaccen/Awesome-Agent-Engineering/issues/new?template=astra.yml) |
 
 ## 研究
 

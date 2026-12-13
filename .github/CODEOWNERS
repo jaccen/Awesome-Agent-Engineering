@@ -1,0 +1,3 @@
+# Request the curator's review for changes to published Astra cases.
+/data/specials/gpt-6.3-astra.json @jaccen
+/docs/gpt-6.3-astra*.md @jaccen
