@@ -1,12 +1,14 @@
 # GPT-6.3 Astra 专栏
 
-[返回首页](../README_CN.md) · [English](gpt-6.3-astra.md) · [案例数据](../data/specials/gpt-6.3-astra.json) · [案例管理网页](../astra/README.md) · [作品投稿](https://github.com/jaccen/Awesome-Agent-Engineering/issues/new?template=astra.yml) · [待审投稿](https://github.com/jaccen/Awesome-Agent-Engineering/issues?q=is%3Aissue%20is%3Aopen%20in%3Atitle%20Astra)
+[返回首页](../README_CN.md) · [English](gpt-6.3-astra.md) · [案例数据](../data/specials/gpt-6.3-astra.json) · [在线浏览 Astra Lab](https://jaccen.github.io/Awesome-Agent-Engineering/) · [构建说明](../astra/README.md) · [作品投稿](https://github.com/jaccen/Awesome-Agent-Engineering/issues/new?template=astra.yml) · [待审投稿](https://github.com/jaccen/Awesome-Agent-Engineering/issues?q=is%3Aissue%20is%3Aopen%20in%3Atitle%20Astra)
 
 投稿会公开显示在 GitHub Issues 中。请附上创作者署名、原始链接和 Astra 的具体分工，经 @jaccen 审核通过后收录。
 
 从[《湖上晚归》](#hushang-wangui)开始，或直接看[案例画廊](#gallery)。点封面打开作品或视频，点作品名看解析。文中的试做提示词由本站编写，作者公开的原提示词另附链接。
 
-选题参考 [Flowith 的 Astra 作品集](https://github.com/flowith-ai/awesome-gpt-6.3-astra)。模型分工和成绩依据作者说明、项目文档或评测规则，本站未独立复跑。日期为原帖或项目的发布日期（UTC）。
+**12 月 13 日新增 18 例** · [风中的枫树](#living-trees) · [单手操作评审](#thumbsim) · [天文数据处理迁移](#astro-tree-rs) · [音画同步盲测](#sync-click)
+
+选题参考 [Flowith 作品集](https://github.com/flowith-ai/awesome-gpt-6.3-astra)和 [Coolbat 案例索引](https://github.com/coolbat/awesome-gpt-6-3-astra)。模型分工和成绩依据作者说明、项目文档或评测规则，本站未独立复跑。日期为原帖发布或仓库创建日期（UTC）。
 
 <!-- astra:gallery -->
 <!-- Generated from data/specials/gpt-6.3-astra.json by scripts/sync_carriers.py -->
@@ -29,9 +31,111 @@
 
 <a name="gallery"></a>
 
-## 案例画廊 (39)
+## 案例画廊 (57)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131543827337150464/vid/avc1/1920x1080/_o1t3ZjQX7x80kZI.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131543827337150464/img/8vqQ1jGBarC4bj8A.jpg" width="260" alt="Living Trees · 风中的枫树"></a><br>
+<strong><a href="#living-trees">Living Trees · 风中的枫树</a></strong> <a href="https://video.twimg.com/amplify_video/2131543827337150464/vid/avc1/1920x1080/_o1t3ZjQX7x80kZI.mp4">▶</a><br>
+<sub>两棵结构相同的枫树迎着不同强度的风，隐藏树叶就能看到枝干的弯曲应力。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131646226911358976/vid/avc1/1280x720/G--PTy_0rlufGqp4.mp4?tag=14"><img src="https://pbs.twimg.com/amplify_video_thumb/2131646226911358976/img/nZPCAn9DetDyRsSo.jpg" width="260" alt="九龙城寨 · 雨夜"></a><br>
+<strong><a href="#kowloon-rain">九龙城寨 · 雨夜</a></strong> <a href="https://video.twimg.com/amplify_video/2131646226911358976/vid/avc1/1280x720/G--PTy_0rlufGqp4.mp4?tag=14">▶</a><br>
+<sub>从掠过屋顶的镜头切到步行视角，沿着霓虹招牌和雨巷进入天井。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131749430747713536/vid/avc1/1920x1080/UPr_TG5rwpayjkn3.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131749430747713536/img/tXPMme5OAL4Sp5AJ.jpg" width="260" alt="方壶胜境 · 从古画到园林漫游"></a><br>
+<strong><a href="#fanghu">方壶胜境 · 从古画到园林漫游</a></strong> <a href="https://video.twimg.com/amplify_video/2131749430747713536/vid/avc1/1920x1080/UPr_TG5rwpayjkn3.mp4">▶</a><br>
+<sub>镜头沿水面进入圆明园，依次掠过石阶、亭台与琉璃屋顶。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://jaydev-27.github.io/india-follow-the-sun/film.mp4"><img src="https://raw.githubusercontent.com/JayDev-27/india-follow-the-sun/main/assets/hero.jpg" width="260" alt="Follow the Sun · 指尖旅行"></a><br>
+<strong><a href="#follow-the-sun">Follow the Sun · 指尖旅行</a></strong> <a href="https://jaydev-27.github.io/india-follow-the-sun/film.mp4">▶</a><br>
+<sub>在印度六地的插画间滑动，点击画面，花瓣就沿水波向外展开。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/StarKnightt/storm-run"><img src="https://raw.githubusercontent.com/StarKnightt/storm-run/master/checks/round-4/hero.jpg" width="260" alt="Storm Run · 风暴夜航"></a><br>
+<strong><a href="#storm-run">Storm Run · 风暴夜航</a></strong> <a href="https://github.com/StarKnightt/storm-run">↗</a><br>
+<sub>驾驶木船穿过夜间风浪，在驾驶舱与船后跟随视角之间切换，寻找灯塔和港口。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/cyanheads/pelagia"><img src="https://raw.githubusercontent.com/cyanheads/pelagia/main/preview.png" width="260" alt="Pelagia · 水母乐器"></a><br>
+<strong><a href="#pelagia">Pelagia · 水母乐器</a></strong> <a href="https://github.com/cyanheads/pelagia">↗</a><br>
+<sub>让发光的水母在海中游动，拖动和长按会改变音高、声像与和弦。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131682848595660800/vid/avc1/960x720/cA3o4i52h4mbtdO_.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131682848595660800/img/A0WulM6KN192sCst.jpg" width="260" alt="astro-tree-rs · 天文数据处理迁移"></a><br>
+<strong><a href="#astro-tree-rs">astro-tree-rs · 天文数据处理迁移</a></strong> <a href="https://video.twimg.com/amplify_video/2131682848595660800/vid/avc1/960x720/cA3o4i52h4mbtdO_.mp4">▶</a><br>
+<sub>将天文观测中的气体团块组织成层次树，对比 Rust 与 Python 实现的输出和耗时。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131728230638059521/vid/avc1/1564x1080/_gqzVRTRwgyIiQvr.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131728230638059521/img/RbQgBsgRXboKgUzV.jpg" width="260" alt="Thumbsim · 拇指挡住了什么？"></a><br>
+<strong><a href="#thumbsim">Thumbsim · 拇指挡住了什么？</a></strong> <a href="https://video.twimg.com/amplify_video/2131728230638059521/vid/avc1/1564x1080/_gqzVRTRwgyIiQvr.mp4">▶</a><br>
+<sub>从使用者视角回放单手操作，检查拇指能否够到按钮，以及触碰时是否挡住反馈。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131607945502740480/vid/avc1/1920x1080/HfzoaIv76jI-qIqs.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131607945502740480/img/AmPeuiCLbnritdE0.jpg" width="260" alt="Aether · 两百万粒子的编舞"></a><br>
+<strong><a href="#aether-metal">Aether · 两百万粒子的编舞</a></strong> <a href="https://video.twimg.com/amplify_video/2131607945502740480/vid/avc1/1920x1080/HfzoaIv76jI-qIqs.mp4">▶</a><br>
+<sub>拖动打散粒子，松开后粒子重新汇入原来的运动轨迹。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131684906703192064/vid/avc1/1920x1080/mXSbC29vB_VSMQfN.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131684906703192064/img/RcM5mh0DUWyeaduO.jpg" width="260" alt="一朵云的诞生"></a><br>
+<strong><a href="#birth-of-a-cloud">一朵云的诞生</a></strong> <a href="https://video.twimg.com/amplify_video/2131684906703192064/vid/avc1/1920x1080/mXSbC29vB_VSMQfN.mp4">▶</a><br>
+<sub>一分钟的儿童科普动画从云的形态讲到一滴雨落在叶尖。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131700524433178624/vid/avc1/1280x960/oXCJiDAkuEqmyr42.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131700524433178624/img/A1Uu8XDuUgqxb3FE.jpg" width="260" alt="鸢尾花 · 从标本到散点图"></a><br>
+<strong><a href="#iris-film">鸢尾花 · 从标本到散点图</a></strong> <a href="https://video.twimg.com/amplify_video/2131700524433178624/vid/avc1/1280x960/oXCJiDAkuEqmyr42.mp4">▶</a><br>
+<sub>在 24 秒内，拆开的花朵、游标卡尺和散点图把一朵花变成可比较的测量值。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131745009124978689/vid/avc1/1280x720/RtUEq5M8yZL8jfXi.mp4?tag=14"><img src="https://pbs.twimg.com/amplify_video_thumb/2131745009124978689/img/-M8FQbY4fDGvM81Z.jpg" width="260" alt="只听声音还原乒乓球回合"></a><br>
+<strong><a href="#audio-table-tennis">只听声音还原乒乓球回合</a></strong> <a href="https://video.twimg.com/amplify_video/2131745009124978689/vid/avc1/1280x720/RtUEq5M8yZL8jfXi.mp4?tag=14">▶</a><br>
+<sub>把只听比赛录音生成的动画与原始录像并排播放，逐次对照击球。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131742072390508544/vid/avc1/1920x1080/ZPJBwCF1iaQlByo8.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131742072390508544/img/Yinmv97ivZCyMkli.jpg" width="260" alt="Neural Atlas · 为三维知识地图拍导览"></a><br>
+<strong><a href="#neural-atlas-demo">Neural Atlas · 为三维知识地图拍导览</a></strong> <a href="https://video.twimg.com/amplify_video/2131742072390508544/vid/avc1/1920x1080/ZPJBwCF1iaQlByo8.mp4">▶</a><br>
+<sub>把可交互的机器学习知识地图剪成一段有观看顺序的导览视频。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131723090543431680/vid/avc1/1440x720/U7m_sSAiEx3dgEj3.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131723090543431680/img/8X4V7shwqa6WGk2Z.jpg" width="260" alt="日内瓦湖 · 像素地图作品集"></a><br>
+<strong><a href="#leman-map">日内瓦湖 · 像素地图作品集</a></strong> <a href="https://video.twimg.com/amplify_video/2131723090543431680/vid/avc1/1440x720/U7m_sSAiEx3dgEj3.mp4">▶</a><br>
+<sub>个人主页的页眉是一张可以点选地点的像素湖区地图。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131632099627286528/vid/avc1/1920x1080/SW4gWoywT8kc1OLf.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131632099627286528/img/TXFTtnVcLcFjyIu8.jpg" width="260" alt="机电竞赛模拟器 · 供料与输送"></a><br>
+<strong><a href="#feed-transfer">机电竞赛模拟器 · 供料与输送</a></strong> <a href="https://video.twimg.com/amplify_video/2131632099627286528/vid/avc1/1920x1080/SW4gWoywT8kc1OLf.mp4">▶</a><br>
+<sub>在浏览器里模拟供料工位，观察推料、回缩和传送带输送的次序。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131728520376209408/vid/avc1/1080x1920/cat6Tshp1qTMfRu0.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131728520376209408/img/ht7o_5QPCSjhm0Kg.jpg" width="260" alt="Trace · 视频变点云"></a><br>
+<strong><a href="#trace-point-cloud">Trace · 视频变点云</a></strong> <a href="https://video.twimg.com/amplify_video/2131728520376209408/vid/avc1/1080x1920/cat6Tshp1qTMfRu0.mp4">▶</a><br>
+<sub>载入视频后可以绕点云旋转、调整纵深，再导出无声片段。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131683282094071808/vid/avc1/1080x1350/CXXx0EaEevr2j3k4.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131683282094071808/img/EMF38rf8Qv7jmT0L.jpg" width="260" alt="哪一声点击和按钮变色同步？"></a><br>
+<strong><a href="#sync-click">哪一声点击和按钮变色同步？</a></strong> <a href="https://video.twimg.com/amplify_video/2131683282094071808/vid/avc1/1080x1350/CXXx0EaEevr2j3k4.mp4">▶</a><br>
+<sub>三段视频里，点击声分别提前、同步或滞后。作者报告 Astra 判断对了其中两段。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131678279841304577/vid/avc1/864x1080/bleF-2ynFUuqZ1sT.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131678279841304577/img/f3eWlmXWqJaSD7Wd.jpg" width="260" alt="Hyde · 用 WebAssembly 滚一颗球"></a><br>
+<strong><a href="#hyde-wasm">Hyde · 用 WebAssembly 滚一颗球</a></strong> <a href="https://video.twimg.com/amplify_video/2131678279841304577/vid/avc1/864x1080/bleF-2ynFUuqZ1sT.mp4">▶</a><br>
+<sub>一颗球沿旧金山的陡坡滚动，浏览器同步绘制街道并播放声音。</sub>
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2131334357331972096/vid/avc1/2560x1072/mf2bXjkInB9FdycM.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131334357331972096/img/yQlHhgNUkP7xpqKK.jpg" width="260" alt="墨落成山"></a><br>
@@ -254,6 +358,258 @@
 </td>
 </tr>
 </table>
+
+<a name="living-trees"></a>
+
+## Living Trees · 风中的枫树
+
+[@OdinLovis](https://x.com/OdinLovis/status/2131543913840459934) · 2026-12-12 · [视频](https://video.twimg.com/amplify_video/2131543827337150464/vid/avc1/1920x1080/_o1t3ZjQX7x80kZI.mp4) · [源码与实验](https://github.com/lovisdotio/living-trees) · [模型边界](https://github.com/lovisdotio/living-trees#equations-and-scope)
+
+两棵结构相同的枫树迎着不同强度的风，隐藏树叶就能看到枝干的弯曲应力。
+
+作者用 Astra 制作了 WebGL 模拟。切换到 Stress 视图只隐藏叶片，计算仍保留叶片的重量和风阻。色标在 20 MPa 处饱和，同色的两段枝条可能承受不同应力。
+
+**动手验证**　固定树种和视角，只改风速。切换到 Stress，对照树根曲线上的数值和单位，留意纵轴会自动缩放。
+
+[↑ 案例画廊](#gallery)
+
+<a name="kowloon-rain"></a>
+
+## 九龙城寨 · 雨夜
+
+[@agentyun](https://x.com/agentyun/status/2131647357418889453) · 2026-12-12 · [视频](https://video.twimg.com/amplify_video/2131646226911358976/vid/avc1/1280x720/G--PTy_0rlufGqp4.mp4?tag=14) · [夜游城寨](https://kowloon.dufengyun.xyz) · [源码](https://github.com/duliangkuan/kowloon-walled-city) · [制作记录](https://github.com/duliangkuan/kowloon-walled-city/blob/master/REPORT.md)
+
+从掠过屋顶的镜头切到步行视角，沿着霓虹招牌和雨巷进入天井。
+
+仓库将城寨的楼体、巷道细节和 Web Audio 声场分开生成。影片模式能切换线框，方便检查灯光和雨雾遮住了哪些几何细节。建筑布局属于作者的历史场景重建。
+
+**动手验证**　找一处招牌或电表箱，在线框模式查看它的轮廓，再到步行模式从侧面靠近，观察物体边缘与墙面的遮挡。
+
+[↑ 案例画廊](#gallery)
+
+<a name="fanghu"></a>
+
+## 方壶胜境 · 从古画到园林漫游
+
+[@trentct](https://x.com/trentct/status/2131751250756808803) · 2026-12-12 · [视频](https://video.twimg.com/amplify_video/2131749430747713536/vid/avc1/1920x1080/UPr_TG5rwpayjkn3.mp4)
+
+镜头沿水面进入圆明园，依次掠过石阶、亭台与琉璃屋顶。
+
+作者称以《圆明园四十景图》和档案为参考，让 Astra 在 Blender 中迭代了 18 版。画中可见的空间关系和根据档案推演的家具细节，所依据的材料不同。
+
+**动手验证**　挑一处水岸转角，对照原画标出建筑相对位置。再列出只有运镜后才看见的背面和室内细节，查找它们各自的依据。
+
+[↑ 案例画廊](#gallery)
+
+<a name="follow-the-sun"></a>
+
+## Follow the Sun · 指尖旅行
+
+[@JayDev-27](https://github.com/JayDev-27/india-follow-the-sun) · 2026-12-11 · [视频](https://jaydev-27.github.io/india-follow-the-sun/film.mp4) · [交互游览](https://jaydev-27.github.io/india-follow-the-sun/) · [着色器与交互](https://github.com/JayDev-27/india-follow-the-sun/blob/main/main.js) · [插画来源](https://x.com/imsethidev/status/2127660017847590983)
+
+在印度六地的插画间滑动，点击画面，花瓣就沿水波向外展开。
+
+作者用 Astra 搭建交互，原画来自 @imsethidev。着色器按像素到触点的距离推动波纹，用极坐标排列花瓣。系统开启减少动态效果后，页面改用短暂淡入淡出。
+
+**动手验证**　分别点击中心与边角，观察花瓣是否围绕触点展开。开启减少动态效果后重新载入，检查六个地点能否照常切换。
+
+[↑ 案例画廊](#gallery)
+
+<a name="storm-run"></a>
+
+## Storm Run · 风暴夜航
+
+[@StarKnightt](https://github.com/StarKnightt/storm-run) · 2026-12-12 · [驾驶体验](https://starknightt.github.io/storm-run/) · [任务原文](https://github.com/StarKnightt/storm-run/blob/master/PROMPT.md) · [迭代记录](https://github.com/StarKnightt/storm-run/blob/master/PROGRESS.md)
+
+驾驶木船穿过夜间风浪，在驾驶舱与船后跟随视角之间切换，寻找灯塔和港口。
+
+项目让船体运动和海面绘制共享长波的相位。船头、船尾和两舷采样到的水位决定起伏与倾斜。源码还记录了逐轮看图找问题的修改过程。演示含闪电。
+
+**动手验证**　按 C 切换视角，观察浪峰到达船头和船尾时的俯仰。按 R 重开，比较相同航向下驾驶舱和外部视角看到的起伏。
+
+[↑ 案例画廊](#gallery)
+
+<a name="pelagia"></a>
+
+## Pelagia · 水母乐器
+
+[@cyanheads](https://github.com/cyanheads/pelagia) · 2026-12-12 · [演奏](https://pelagia.caseyjhand.com/) · [最初版本](https://github.com/cyanheads/pelagia/tree/09aae8c3e8f0f1fd82ea452379028421906f3ea2)
+
+让发光的水母在海中游动，拖动和长按会改变音高、声像与和弦。
+
+作者提供了 Astra 初次生成的版本和当前在线版。操作中，垂直位置控制音高，水平位置改变左右声像，按住再松开会触发一串音符。
+
+**动手验证**　按 M 开声。先沿水平线移动，再竖直移动，对比声像与音高。回到同一点，用不同按压时长比较释放时的音符数量。
+
+[↑ 案例画廊](#gallery)
+
+<a name="astro-tree-rs"></a>
+
+## astro-tree-rs · 天文数据处理迁移
+
+[@yonidavidson](https://x.com/yonidavidson/status/2131683116062257597) · 2026-12-12 · [视频](https://video.twimg.com/amplify_video/2131682848595660800/vid/avc1/960x720/cA3o4i52h4mbtdO_.mp4) · [源码](https://github.com/yonidavidson/astro-tree-rs) · [验证条件](https://github.com/yonidavidson/astro-tree-rs/tree/main/validation) · [原始计时](https://github.com/yonidavidson/astro-tree-rs/blob/main/validation/end_to_end07.jsonl) · [交互星图](https://yonidavidson.github.io/astro-tree-rs/#explore)
+
+将天文观测中的气体团块组织成层次树，对比 Rust 与 Python 实现的输出和耗时。
+
+作者称 Astra 协助移植。按仓库 v0.7 的 HI4PI 日志复算，每种配置各 3 次，端到端耗时中位数为原版 10.744 秒、Rust 串行 0.590 秒、Rust 四工作线程 0.362 秒。项目报告 431 个结构匹配。计时包括文件读写，单个数据立方体的结果不能代表其他观测。
+
+**动手验证**　在日志里按 mode 分组，对 total 和 hdf5 分别取中位数。比较 serial 与 parallel，判断还剩多少时间花在写文件上。
+
+[↑ 案例画廊](#gallery)
+
+<a name="thumbsim"></a>
+
+## Thumbsim · 拇指挡住了什么？
+
+[@heavenOSK](https://x.com/heavenOSK/status/2131736096379912689) · 2026-12-12 · [视频](https://video.twimg.com/amplify_video/2131728230638059521/vid/avc1/1564x1080/_gqzVRTRwgyIiQvr.mp4) · [源码与示例](https://github.com/HeavenOSK/thumbsim) · [录像评审工具](https://github.com/HeavenOSK/thumbsim/tree/main/cli)
+
+从使用者视角回放单手操作，检查拇指能否够到按钮，以及触碰时是否挡住反馈。
+
+作者把模拟操作录像交给 Astra 检查可见性。程序另外估算拇指的触达范围。两种检查可以发现不同的问题，模拟结果仍需真人操作验证。
+
+**动手验证**　在音乐播放器示例切到 First person，看第 3 步拖动时进度是否被遮挡。第 5 步开启 Reach，换手或改变握持高度，比较关闭按钮的触达情况。
+
+[↑ 案例画廊](#gallery)
+
+<a name="aether-metal"></a>
+
+## Aether · 两百万粒子的编舞
+
+[@ivanfioravanti](https://x.com/ivanfioravanti/status/2131621317094875325) · 2026-12-12 · [视频](https://video.twimg.com/amplify_video/2131607945502740480/vid/avc1/1920x1080/HfzoaIv76jI-qIqs.mp4) · [工程源码](https://github.com/ivanfioravanti/aether) · [复建提示词](https://github.com/ivanfioravanti/aether/blob/main/PROMPT.md)
+
+拖动打散粒子，松开后粒子重新汇入原来的运动轨迹。
+
+作者称用 Astra 制作了这款 macOS 应用。项目用 Swift 和 Metal 绘制粒子，音乐由 C++ 在构建时合成。原帖的短片是剪辑版，仓库另有完整循环和用于重新制作的提示词。
+
+**动手验证**　在 Apple 芯片 Mac 上运行，按空格暂停编舞，再分别拖动和按住 Shift 拖动，比较排斥与吸引。恢复后观察粒子如何归队。
+
+[↑ 案例画廊](#gallery)
+
+<a name="birth-of-a-cloud"></a>
+
+## 一朵云的诞生
+
+[@xlcchun114zp114](https://x.com/xlcchun114zp114/status/2131687729834647844) · 2026-12-12 · [视频](https://video.twimg.com/amplify_video/2131684906703192064/vid/avc1/1920x1080/mXSbC29vB_VSMQfN.mp4)
+
+一分钟的儿童科普动画从云的形态讲到一滴雨落在叶尖。
+
+作者称 Astra 编写生成和渲染代码，调用本机 Blender 预渲染并制作分镜、配乐和雨声。短片提供了检查讲解节奏的样本，原帖没有给出每一轮修改记录。
+
+**动手验证**　先静音观察五种云形能否凭轮廓区分。再开声音，检查雨滴碰到叶片、叶尖弯曲和雨声出现的先后顺序。
+
+[↑ 案例画廊](#gallery)
+
+<a name="iris-film"></a>
+
+## 鸢尾花 · 从标本到散点图
+
+[@ZhengHaoQVQ](https://x.com/ZhengHaoQVQ/status/2131700578535550997) · 2026-12-12 · [视频](https://video.twimg.com/amplify_video/2131700524433178624/vid/avc1/1280x960/oXCJiDAkuEqmyr42.mp4)
+
+在 24 秒内，拆开的花朵、游标卡尺和散点图把一朵花变成可比较的测量值。
+
+作者称自己先提供结构化分镜，再由 Astra 用 Three.js 展示花的结构，用 Canvas 模拟四色套印，并以代码合成转场声。讲解能否成立，取决于花上的测量位置和图表坐标能否对应。
+
+**动手验证**　暂停在卡尺合拢的位置，记下测量的是长度还是宽度。到散点图再找对应的轴，检查单位与颜色图例是否足够清楚。
+
+[↑ 案例画廊](#gallery)
+
+<a name="audio-table-tennis"></a>
+
+## 只听声音还原乒乓球回合
+
+[@YijiaHE1019](https://x.com/YijiaHE1019/status/2131745854919004254) · 2026-12-12 · [视频](https://video.twimg.com/amplify_video/2131745009124978689/vid/avc1/1280x720/RtUEq5M8yZL8jfXi.mp4?tag=14)
+
+把只听比赛录音生成的动画与原始录像并排播放，逐次对照击球。
+
+作者称只向 Astra 提供音轨，并禁用联网检索。击球声可提示触球时刻，但相似的节奏可以对应不同的落点与步法。左右画面看起来同步，仍要另查空间轨迹。
+
+**动手验证**　选连续五次击球，先记录两侧触球时刻之差，再分别比较落点和选手位置。找出节奏相近但动作方向不同的一拍。
+
+[↑ 案例画廊](#gallery)
+
+<a name="neural-atlas-demo"></a>
+
+## Neural Atlas · 为三维知识地图拍导览
+
+[@HassamAbdulGani](https://x.com/HassamAbdulGani/status/2131742631126310952) · 2026-12-12 · [视频](https://video.twimg.com/amplify_video/2131742072390508544/vid/avc1/1920x1080/ZPJBwCF1iaQlByo8.mp4) · [作者原站](https://neuralatlas.weightlabs.ai/)
+
+把可交互的机器学习知识地图剪成一段有观看顺序的导览视频。
+
+作者明确说明网站由自己制作，交给 Astra 的任务是制作演示视频。读者可以同时打开原站，检查镜头是否把复杂的导航路径讲清楚。
+
+**动手验证**　在视频里选一次从全局到局部的跳转。回到原站，尝试只凭视频里的提示找到相同位置，记录缺失的点击或缩放步骤。
+
+[↑ 案例画廊](#gallery)
+
+<a name="leman-map"></a>
+
+## 日内瓦湖 · 像素地图作品集
+
+[@ceddc](https://x.com/ceddc/status/2131723434392707348) · 2026-12-12 · [视频](https://video.twimg.com/amplify_video/2131723090543431680/vid/avc1/1440x720/U7m_sSAiEx3dgEj3.mp4) · [交互地图](https://ceddc.ch/)
+
+个人主页的页眉是一张可以点选地点的像素湖区地图。
+
+作者把日内瓦湖简化成 16 位游戏风格的 WebGL 地图，并在原帖提示访客点击尼永。地图同时承担装饰与导航，值得检查交互入口是否足够明显。
+
+**动手验证**　先不看提示，找找哪些地点可以点击。再选 Nyon，对比桌面悬停和手机轻触时能看到的反馈。
+
+[↑ 案例画廊](#gallery)
+
+<a name="feed-transfer"></a>
+
+## 机电竞赛模拟器 · 供料与输送
+
+[@lorenics_ceo](https://x.com/lorenics_ceo/status/2131632253126205671) · 2026-12-12 · [视频](https://video.twimg.com/amplify_video/2131632099627286528/vid/avc1/1920x1080/SW4gWoywT8kc1OLf.mp4) · [模拟器](https://mechatronics-sta1.kento-0720.chatgpt.site)
+
+在浏览器里模拟供料工位，观察推料、回缩和传送带输送的次序。
+
+作者用 Astra 制作了技能竞赛模拟器。页面分别检查正常输送、料仓耗尽和输送中途停止。一次顺利送达只能覆盖正常流程。
+
+**动手验证**　在模拟器里分别运行正常供料和最后一颗电芯出仓的情形，比较动作停止的时间与空仓指示灯的变化。
+
+[↑ 案例画廊](#gallery)
+
+<a name="trace-point-cloud"></a>
+
+## Trace · 视频变点云
+
+[@AmirMushich](https://x.com/AmirMushich/status/2131752179845546132) · 2026-12-12 · [视频](https://video.twimg.com/amplify_video/2131728520376209408/vid/avc1/1080x1920/cat6Tshp1qTMfRu0.mp4) · [浏览器工具](https://amirmushich.com/lab/trace/)
+
+载入视频后可以绕点云旋转、调整纵深，再导出无声片段。
+
+作者展示了用 Astra 制作的浏览器工具。网页允许改变扫描深度，因此画面上的远近感可以随参数变化。演示没有提供真实尺度或几何误差的标定。
+
+**动手验证**　选一段前景经过背景的自有视频，固定帧和视角，只改变深度。侧转后检查物体边缘有没有拖长，原来被挡住的区域是否出现空洞。
+
+[↑ 案例画廊](#gallery)
+
+<a name="sync-click"></a>
+
+## 哪一声点击和按钮变色同步？
+
+[@xixi122098](https://x.com/xixi122098/status/2131683856353047017) · 2026-12-12 · [视频](https://video.twimg.com/amplify_video/2131683282094071808/vid/avc1/1080x1350/CXXx0EaEevr2j3k4.mp4) · [先做盲测](https://click-check.fresh-finch-6370.chatgpt.site)
+
+三段视频里，点击声分别提前、同步或滞后。作者报告 Astra 判断对了其中两段。
+
+作者把每段视频交给独立会话，各试一次。工具提供音频和每秒 10 帧的采样画面，错位量为半秒。三次判断不足以估计稳定准确率。
+
+**动手验证**　先打开盲测页，盯住按钮底色完全变橙的瞬间，别把外框当成提示。选完再看答案，用音频波形起点和视频帧核对。
+
+[↑ 案例画廊](#gallery)
+
+<a name="hyde-wasm"></a>
+
+## Hyde · 用 WebAssembly 滚一颗球
+
+[@notf](https://x.com/notf/status/2131681866696835389) · 2026-12-12 · [视频](https://video.twimg.com/amplify_video/2131678279841304577/vid/avc1/864x1080/bleF-2ynFUuqZ1sT.mp4) · [浏览器演示](https://hyde-street-ball-lab.notf0208.chatgpt.site/)
+
+一颗球沿旧金山的陡坡滚动，浏览器同步绘制街道并播放声音。
+
+作者要求 Astra 直接写 WebAssembly 文本。演示页面加载 hyde.wasm，从模块的线性内存读取像素和声音采样，再交给 Canvas 与 Web Audio 输出。页面本身仍有 JavaScript。
+
+**动手验证**　在浏览器开发者工具的网络面板里找到 hyde.wasm，分别记录模块大小和整页传输量。点击画布后再观察声音何时开始。
+
+[↑ 案例画廊](#gallery)
 
 <a name="openshanshui"></a>
 

@@ -48,6 +48,565 @@
     "category": "3d"
   },
   {
+    "id": "living-trees",
+    "category": "3d",
+    "author": "@OdinLovis",
+    "published": "2026-12-12",
+    "source": "https://x.com/OdinLovis/status/2131543913840459934",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131543827337150464/img/8vqQ1jGBarC4bj8A.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131543827337150464/vid/avc1/1920x1080/_o1t3ZjQX7x80kZI.mp4",
+    "duration": 24,
+    "links": [
+      {
+        "zh": "源码与实验",
+        "en": "Source and experiments",
+        "url": "https://github.com/lovisdotio/living-trees"
+      },
+      {
+        "zh": "模型边界",
+        "en": "Model limits",
+        "url": "https://github.com/lovisdotio/living-trees#equations-and-scope"
+      }
+    ],
+    "zh": {
+      "title": "Living Trees · 风中的枫树",
+      "result": "两棵结构相同的枫树迎着不同强度的风，隐藏树叶就能看到枝干的弯曲应力。",
+      "analysis": "作者用 Astra 制作了 WebGL 模拟。切换到 Stress 视图只隐藏叶片，计算仍保留叶片的重量和风阻。色标在 20 MPa 处饱和，同色的两段枝条可能承受不同应力。",
+      "check": "固定树种和视角，只改风速。切换到 Stress，对照树根曲线上的数值和单位，留意纵轴会自动缩放。"
+    },
+    "en": {
+      "title": "Living Trees · A maple in the wind",
+      "result": "Compare identical maples in different winds, then hide the leaves to see bending stress.",
+      "analysis": "The creator credits Astra for the WebGL simulation. Stress view hides the leaves while retaining their weight and drag. The color scale saturates at 20 MPa, so two branches of the same color may carry different loads.",
+      "check": "Keep the species and camera fixed and vary wind speed. Switch to Stress and read the root values directly because the plot rescales its vertical axis."
+    }
+  },
+  {
+    "id": "kowloon-rain",
+    "category": "3d",
+    "author": "@agentyun",
+    "published": "2026-12-12",
+    "source": "https://x.com/agentyun/status/2131647357418889453",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131646226911358976/img/nZPCAn9DetDyRsSo.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131646226911358976/vid/avc1/1280x720/G--PTy_0rlufGqp4.mp4?tag=14",
+    "duration": 52,
+    "links": [
+      {
+        "zh": "夜游城寨",
+        "en": "Explore",
+        "url": "https://kowloon.dufengyun.xyz"
+      },
+      {
+        "zh": "源码",
+        "en": "Source",
+        "url": "https://github.com/duliangkuan/kowloon-walled-city"
+      },
+      {
+        "zh": "制作记录",
+        "en": "Build report",
+        "url": "https://github.com/duliangkuan/kowloon-walled-city/blob/master/REPORT.md"
+      }
+    ],
+    "zh": {
+      "title": "九龙城寨 · 雨夜",
+      "result": "从掠过屋顶的镜头切到步行视角，沿着霓虹招牌和雨巷进入天井。",
+      "analysis": "仓库将城寨的楼体、巷道细节和 Web Audio 声场分开生成。影片模式能切换线框，方便检查灯光和雨雾遮住了哪些几何细节。建筑布局属于作者的历史场景重建。",
+      "check": "找一处招牌或电表箱，在线框模式查看它的轮廓，再到步行模式从侧面靠近，观察物体边缘与墙面的遮挡。"
+    },
+    "en": {
+      "title": "Kowloon Walled City · Rain at night",
+      "result": "Leave the rooftop tour and walk below neon signs through rain-soaked alleys.",
+      "analysis": "The project generates buildings, alley details and Web Audio ambience separately. A wireframe toggle reveals geometry obscured by rain and lighting. The historic layout is the creator’s interpretation.",
+      "check": "Find a sign or meter box in wireframe view. Approach it from the side on foot and inspect how its edge occludes the wall."
+    }
+  },
+  {
+    "id": "fanghu",
+    "category": "3d",
+    "author": "@trentct",
+    "published": "2026-12-12",
+    "source": "https://x.com/trentct/status/2131751250756808803",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131749430747713536/img/tXPMme5OAL4Sp5AJ.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131749430747713536/vid/avc1/1920x1080/UPr_TG5rwpayjkn3.mp4",
+    "duration": 100,
+    "links": [],
+    "zh": {
+      "title": "方壶胜境 · 从古画到园林漫游",
+      "result": "镜头沿水面进入圆明园，依次掠过石阶、亭台与琉璃屋顶。",
+      "analysis": "作者称以《圆明园四十景图》和档案为参考，让 Astra 在 Blender 中迭代了 18 版。画中可见的空间关系和根据档案推演的家具细节，所依据的材料不同。",
+      "check": "挑一处水岸转角，对照原画标出建筑相对位置。再列出只有运镜后才看见的背面和室内细节，查找它们各自的依据。"
+    },
+    "en": {
+      "title": "Fanghu Shengjing · A garden from a painting",
+      "result": "A water-level tour passes stone steps, pavilions and glazed roofs in the Old Summer Palace.",
+      "analysis": "The creator reports 18 Blender iterations with Astra, drawing on the Forty Views of Yuanmingyuan and archival material. The painting shows spatial relationships, while furnishings required additional interpretation.",
+      "check": "Choose a bend in the shore and compare building positions with the painting. List details revealed only by the moving camera and look for separate evidence for each."
+    }
+  },
+  {
+    "id": "follow-the-sun",
+    "category": "ui",
+    "author": "@JayDev-27",
+    "published": "2026-12-11",
+    "source": "https://github.com/JayDev-27/india-follow-the-sun",
+    "cover": "https://raw.githubusercontent.com/JayDev-27/india-follow-the-sun/main/assets/hero.jpg",
+    "video": "https://jaydev-27.github.io/india-follow-the-sun/film.mp4",
+    "duration": 36,
+    "links": [
+      {
+        "zh": "交互游览",
+        "en": "Explore",
+        "url": "https://jaydev-27.github.io/india-follow-the-sun/"
+      },
+      {
+        "zh": "着色器与交互",
+        "en": "Shader and controls",
+        "url": "https://github.com/JayDev-27/india-follow-the-sun/blob/main/main.js"
+      },
+      {
+        "zh": "插画来源",
+        "en": "Artwork credit",
+        "url": "https://x.com/imsethidev/status/2127660017847590983"
+      }
+    ],
+    "zh": {
+      "title": "Follow the Sun · 指尖旅行",
+      "result": "在印度六地的插画间滑动，点击画面，花瓣就沿水波向外展开。",
+      "analysis": "作者用 Astra 搭建交互，原画来自 @imsethidev。着色器按像素到触点的距离推动波纹，用极坐标排列花瓣。系统开启减少动态效果后，页面改用短暂淡入淡出。",
+      "check": "分别点击中心与边角，观察花瓣是否围绕触点展开。开启减少动态效果后重新载入，检查六个地点能否照常切换。"
+    },
+    "en": {
+      "title": "India · Follow the Sun",
+      "result": "Travel through six illustrated landscapes and tap to send a ring of petals across the scene.",
+      "analysis": "The creator credits Astra for the build and @imsethidev for the illustrations. A shader computes distance from the tap and uses polar coordinates to arrange petals. Reduced motion substitutes a brief fade.",
+      "check": "Tap the center and a corner to check where the ring starts. Enable reduced motion, reload and check that all six places remain accessible."
+    }
+  },
+  {
+    "id": "storm-run",
+    "category": "game",
+    "author": "@StarKnightt",
+    "published": "2026-12-12",
+    "source": "https://github.com/StarKnightt/storm-run",
+    "cover": "https://raw.githubusercontent.com/StarKnightt/storm-run/master/checks/round-4/hero.jpg",
+    "links": [
+      {
+        "zh": "驾驶体验",
+        "en": "Play",
+        "url": "https://starknightt.github.io/storm-run/"
+      },
+      {
+        "zh": "任务原文",
+        "en": "Brief",
+        "url": "https://github.com/StarKnightt/storm-run/blob/master/PROMPT.md"
+      },
+      {
+        "zh": "迭代记录",
+        "en": "Iteration log",
+        "url": "https://github.com/StarKnightt/storm-run/blob/master/PROGRESS.md"
+      }
+    ],
+    "zh": {
+      "title": "Storm Run · 风暴夜航",
+      "result": "驾驶木船穿过夜间风浪，在驾驶舱与船后跟随视角之间切换，寻找灯塔和港口。",
+      "analysis": "项目让船体运动和海面绘制共享长波的相位。船头、船尾和两舷采样到的水位决定起伏与倾斜。源码还记录了逐轮看图找问题的修改过程。演示含闪电。",
+      "check": "按 C 切换视角，观察浪峰到达船头和船尾时的俯仰。按 R 重开，比较相同航向下驾驶舱和外部视角看到的起伏。"
+    },
+    "en": {
+      "title": "Storm Run · Night passage",
+      "result": "Steer a fishing boat toward a lighthouse through a night squall. The game contains lightning flashes.",
+      "analysis": "Hull motion and ocean rendering share the phases of the long waves. Heights sampled at the bow, stern and sides drive the boat’s motion. The project also logs changes after successive rounds of visual review.",
+      "check": "Press C to switch cameras and watch the pitch as a crest reaches the bow and stern. Restart with R and compare the same heading from the wheel and chase views."
+    }
+  },
+  {
+    "id": "pelagia",
+    "category": "game",
+    "author": "@cyanheads",
+    "published": "2026-12-12",
+    "source": "https://github.com/cyanheads/pelagia",
+    "cover": "https://raw.githubusercontent.com/cyanheads/pelagia/main/preview.png",
+    "links": [
+      {
+        "zh": "演奏",
+        "en": "Play",
+        "url": "https://pelagia.caseyjhand.com/"
+      },
+      {
+        "zh": "最初版本",
+        "en": "Original build",
+        "url": "https://github.com/cyanheads/pelagia/tree/09aae8c3e8f0f1fd82ea452379028421906f3ea2"
+      }
+    ],
+    "zh": {
+      "title": "Pelagia · 水母乐器",
+      "result": "让发光的水母在海中游动，拖动和长按会改变音高、声像与和弦。",
+      "analysis": "作者提供了 Astra 初次生成的版本和当前在线版。操作中，垂直位置控制音高，水平位置改变左右声像，按住再松开会触发一串音符。",
+      "check": "按 M 开声。先沿水平线移动，再竖直移动，对比声像与音高。回到同一点，用不同按压时长比较释放时的音符数量。"
+    },
+    "en": {
+      "title": "Pelagia · Jellyfish instrument",
+      "result": "Guide a luminous jellyfish to play notes, pan the sound and release chords.",
+      "analysis": "The author links both the original Astra build and the current site. Vertical movement adjusts pitch, horizontal movement changes stereo position, and releasing a held gesture triggers notes.",
+      "check": "Press M to enable sound. Move horizontally and then vertically to separate panning from pitch. At a fixed point, compare the number of notes after short and long holds."
+    }
+  },
+  {
+    "id": "astro-tree-rs",
+    "category": "code",
+    "author": "@yonidavidson",
+    "published": "2026-12-12",
+    "source": "https://x.com/yonidavidson/status/2131683116062257597",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131682848595660800/img/A0WulM6KN192sCst.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131682848595660800/vid/avc1/960x720/cA3o4i52h4mbtdO_.mp4",
+    "duration": 58,
+    "links": [
+      {
+        "zh": "源码",
+        "en": "Source",
+        "url": "https://github.com/yonidavidson/astro-tree-rs"
+      },
+      {
+        "zh": "验证条件",
+        "en": "Validation",
+        "url": "https://github.com/yonidavidson/astro-tree-rs/tree/main/validation"
+      },
+      {
+        "zh": "原始计时",
+        "en": "Run logs",
+        "url": "https://github.com/yonidavidson/astro-tree-rs/blob/main/validation/end_to_end07.jsonl"
+      },
+      {
+        "zh": "交互星图",
+        "en": "Explore the map",
+        "url": "https://yonidavidson.github.io/astro-tree-rs/#explore"
+      }
+    ],
+    "zh": {
+      "title": "astro-tree-rs · 天文数据处理迁移",
+      "result": "将天文观测中的气体团块组织成层次树，对比 Rust 与 Python 实现的输出和耗时。",
+      "analysis": "作者称 Astra 协助移植。按仓库 v0.7 的 HI4PI 日志复算，每种配置各 3 次，端到端耗时中位数为原版 10.744 秒、Rust 串行 0.590 秒、Rust 四工作线程 0.362 秒。项目报告 431 个结构匹配。计时包括文件读写，单个数据立方体的结果不能代表其他观测。",
+      "check": "在日志里按 mode 分组，对 total 和 hdf5 分别取中位数。比较 serial 与 parallel，判断还剩多少时间花在写文件上。"
+    },
+    "en": {
+      "title": "astro-tree-rs · Porting astronomy code",
+      "result": "Compare a Rust port and its Python reference as they organize gas clouds into a hierarchy.",
+      "analysis": "The author credits Astra with help on the port. Recomputing the v0.7 HI4PI log gives median end-to-end times of 10.744 s upstream, 0.590 s serial Rust and 0.362 s with four workers, three runs each. The project reports 431 matching structures. The timings include file I/O and cover only one data cube.",
+      "check": "Group the log by mode and take the medians of total and hdf5 separately. Compare serial and parallel to see how much time still goes to writing the file."
+    }
+  },
+  {
+    "id": "thumbsim",
+    "category": "test",
+    "author": "@heavenOSK",
+    "published": "2026-12-12",
+    "source": "https://x.com/heavenOSK/status/2131736096379912689",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131728230638059521/img/RbQgBsgRXboKgUzV.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131728230638059521/vid/avc1/1564x1080/_gqzVRTRwgyIiQvr.mp4",
+    "duration": 25,
+    "links": [
+      {
+        "zh": "源码与示例",
+        "en": "Source and examples",
+        "url": "https://github.com/HeavenOSK/thumbsim"
+      },
+      {
+        "zh": "录像评审工具",
+        "en": "Video review CLI",
+        "url": "https://github.com/HeavenOSK/thumbsim/tree/main/cli"
+      }
+    ],
+    "zh": {
+      "title": "Thumbsim · 拇指挡住了什么？",
+      "result": "从使用者视角回放单手操作，检查拇指能否够到按钮，以及触碰时是否挡住反馈。",
+      "analysis": "作者把模拟操作录像交给 Astra 检查可见性。程序另外估算拇指的触达范围。两种检查可以发现不同的问题，模拟结果仍需真人操作验证。",
+      "check": "在音乐播放器示例切到 First person，看第 3 步拖动时进度是否被遮挡。第 5 步开启 Reach，换手或改变握持高度，比较关闭按钮的触达情况。"
+    },
+    "en": {
+      "title": "Thumbsim · What does a thumb hide?",
+      "result": "Replay a one-handed task to check both reach and whether the thumb obscures feedback.",
+      "analysis": "The creator uses Astra to review recordings for visibility problems. The simulator separately estimates thumb reach. These checks catch different issues, and the simulated grip still needs validation with real users.",
+      "check": "In First person, check the playback position during step 3 of the music demo. Turn on Reach at step 5 and switch hands or raise the grip to compare access to Close."
+    }
+  },
+  {
+    "id": "aether-metal",
+    "category": "code",
+    "author": "@ivanfioravanti",
+    "published": "2026-12-12",
+    "source": "https://x.com/ivanfioravanti/status/2131621317094875325",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131607945502740480/img/AmPeuiCLbnritdE0.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131607945502740480/vid/avc1/1920x1080/HfzoaIv76jI-qIqs.mp4",
+    "duration": 30,
+    "links": [
+      {
+        "zh": "工程源码",
+        "en": "Source",
+        "url": "https://github.com/ivanfioravanti/aether"
+      },
+      {
+        "zh": "复建提示词",
+        "en": "Rebuild prompt",
+        "url": "https://github.com/ivanfioravanti/aether/blob/main/PROMPT.md"
+      }
+    ],
+    "zh": {
+      "title": "Aether · 两百万粒子的编舞",
+      "result": "拖动打散粒子，松开后粒子重新汇入原来的运动轨迹。",
+      "analysis": "作者称用 Astra 制作了这款 macOS 应用。项目用 Swift 和 Metal 绘制粒子，音乐由 C++ 在构建时合成。原帖的短片是剪辑版，仓库另有完整循环和用于重新制作的提示词。",
+      "check": "在 Apple 芯片 Mac 上运行，按空格暂停编舞，再分别拖动和按住 Shift 拖动，比较排斥与吸引。恢复后观察粒子如何归队。"
+    },
+    "en": {
+      "title": "Aether · Two million particles",
+      "result": "Scatter particles with a drag and watch them return to the choreography.",
+      "analysis": "The macOS project uses Swift and Metal for the visuals and synthesizes music in C++ at build time. The post shows an edit. The repository describes the full loop and supplies a prompt for rebuilding it.",
+      "check": "On an Apple silicon Mac, pause with Space. Compare dragging with Shift-dragging for repulsion and attraction. Resume and watch how particles rejoin the scene."
+    }
+  },
+  {
+    "id": "birth-of-a-cloud",
+    "category": "video",
+    "author": "@xlcchun114zp114",
+    "published": "2026-12-12",
+    "source": "https://x.com/xlcchun114zp114/status/2131687729834647844",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131684906703192064/img/RcM5mh0DUWyeaduO.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131684906703192064/vid/avc1/1920x1080/mXSbC29vB_VSMQfN.mp4",
+    "duration": 60,
+    "links": [],
+    "zh": {
+      "title": "一朵云的诞生",
+      "result": "一分钟的儿童科普动画从云的形态讲到一滴雨落在叶尖。",
+      "analysis": "作者称 Astra 编写生成和渲染代码，调用本机 Blender 预渲染并制作分镜、配乐和雨声。短片提供了检查讲解节奏的样本，原帖没有给出每一轮修改记录。",
+      "check": "先静音观察五种云形能否凭轮廓区分。再开声音，检查雨滴碰到叶片、叶尖弯曲和雨声出现的先后顺序。"
+    },
+    "en": {
+      "title": "The Birth of a Cloud",
+      "result": "A one-minute science short moves from cloud shapes to a raindrop bending a leaf.",
+      "analysis": "The creator reports that Astra wrote generation and rendering code, ran previews in local Blender, and worked on shots, music and rain sounds. The film shows the pacing, while the post leaves individual revisions undocumented.",
+      "check": "Mute the film and try to distinguish the five cloud shapes by silhouette. Restore sound and compare the order of impact, leaf motion and rain audio."
+    }
+  },
+  {
+    "id": "iris-film",
+    "category": "video",
+    "author": "@ZhengHaoQVQ",
+    "published": "2026-12-12",
+    "source": "https://x.com/ZhengHaoQVQ/status/2131700578535550997",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131700524433178624/img/A1Uu8XDuUgqxb3FE.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131700524433178624/vid/avc1/1280x960/oXCJiDAkuEqmyr42.mp4",
+    "duration": 24,
+    "links": [],
+    "zh": {
+      "title": "鸢尾花 · 从标本到散点图",
+      "result": "在 24 秒内，拆开的花朵、游标卡尺和散点图把一朵花变成可比较的测量值。",
+      "analysis": "作者称自己先提供结构化分镜，再由 Astra 用 Three.js 展示花的结构，用 Canvas 模拟四色套印，并以代码合成转场声。讲解能否成立，取决于花上的测量位置和图表坐标能否对应。",
+      "check": "暂停在卡尺合拢的位置，记下测量的是长度还是宽度。到散点图再找对应的轴，检查单位与颜色图例是否足够清楚。"
+    },
+    "en": {
+      "title": "Iris · From specimen to scatterplot",
+      "result": "A 24-second short turns a flower into measurements using an exploded view, calipers and a scatterplot.",
+      "analysis": "The creator supplied a storyboard. Astra used Three.js for the flower, Canvas for four-color print registration and code for sound cues. The explanation depends on connecting physical measurements to chart axes.",
+      "check": "Pause when the calipers close and identify the dimension being measured. Find it on the scatterplot and check the units and color key."
+    }
+  },
+  {
+    "id": "audio-table-tennis",
+    "category": "test",
+    "author": "@YijiaHE1019",
+    "published": "2026-12-12",
+    "source": "https://x.com/YijiaHE1019/status/2131745854919004254",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131745009124978689/img/-M8FQbY4fDGvM81Z.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131745009124978689/vid/avc1/1280x720/RtUEq5M8yZL8jfXi.mp4?tag=14",
+    "duration": 31,
+    "links": [],
+    "zh": {
+      "title": "只听声音还原乒乓球回合",
+      "result": "把只听比赛录音生成的动画与原始录像并排播放，逐次对照击球。",
+      "analysis": "作者称只向 Astra 提供音轨，并禁用联网检索。击球声可提示触球时刻，但相似的节奏可以对应不同的落点与步法。左右画面看起来同步，仍要另查空间轨迹。",
+      "check": "选连续五次击球，先记录两侧触球时刻之差，再分别比较落点和选手位置。找出节奏相近但动作方向不同的一拍。"
+    },
+    "en": {
+      "title": "Table tennis from audio alone",
+      "result": "Compare an audio-driven reconstruction of a rally with the original match footage side by side.",
+      "analysis": "The creator reports supplying audio alone with web search disabled. Impact sounds can cue timing, but different placements and footwork can share a rhythm. Spatial agreement needs a separate check.",
+      "check": "Pick five consecutive hits. Record the timing offsets first, then compare bounce locations and player positions. Look for a beat that matches in time but differs in direction."
+    }
+  },
+  {
+    "id": "neural-atlas-demo",
+    "category": "video",
+    "author": "@HassamAbdulGani",
+    "published": "2026-12-12",
+    "source": "https://x.com/HassamAbdulGani/status/2131742631126310952",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131742072390508544/img/Yinmv97ivZCyMkli.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131742072390508544/vid/avc1/1920x1080/ZPJBwCF1iaQlByo8.mp4",
+    "duration": 119,
+    "links": [
+      {
+        "zh": "作者原站",
+        "en": "Creator’s site",
+        "url": "https://neuralatlas.weightlabs.ai/"
+      }
+    ],
+    "zh": {
+      "title": "Neural Atlas · 为三维知识地图拍导览",
+      "result": "把可交互的机器学习知识地图剪成一段有观看顺序的导览视频。",
+      "analysis": "作者明确说明网站由自己制作，交给 Astra 的任务是制作演示视频。读者可以同时打开原站，检查镜头是否把复杂的导航路径讲清楚。",
+      "check": "在视频里选一次从全局到局部的跳转。回到原站，尝试只凭视频里的提示找到相同位置，记录缺失的点击或缩放步骤。"
+    },
+    "en": {
+      "title": "Neural Atlas · A guided tour",
+      "result": "An interactive map of machine learning becomes a guided video walkthrough.",
+      "analysis": "The creator built the site and asked Astra to make the demo video. The original site lets viewers check how clearly the camera communicates a route through the map.",
+      "check": "Pick a transition from overview to detail. Try to reach that point on the site using only cues from the video. Note any missing clicks or zoom steps."
+    }
+  },
+  {
+    "id": "leman-map",
+    "category": "ui",
+    "author": "@ceddc",
+    "published": "2026-12-12",
+    "source": "https://x.com/ceddc/status/2131723434392707348",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131723090543431680/img/8X4V7shwqa6WGk2Z.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131723090543431680/vid/avc1/1440x720/U7m_sSAiEx3dgEj3.mp4",
+    "duration": 15,
+    "links": [
+      {
+        "zh": "交互地图",
+        "en": "Map",
+        "url": "https://ceddc.ch/"
+      }
+    ],
+    "zh": {
+      "title": "日内瓦湖 · 像素地图作品集",
+      "result": "个人主页的页眉是一张可以点选地点的像素湖区地图。",
+      "analysis": "作者把日内瓦湖简化成 16 位游戏风格的 WebGL 地图，并在原帖提示访客点击尼永。地图同时承担装饰与导航，值得检查交互入口是否足够明显。",
+      "check": "先不看提示，找找哪些地点可以点击。再选 Nyon，对比桌面悬停和手机轻触时能看到的反馈。"
+    },
+    "en": {
+      "title": "Lake Geneva · Pixel map portfolio",
+      "result": "A portfolio header turns the lakeshore into an interactive pixel map.",
+      "analysis": "The author describes a WebGL take on a 16-bit game map and invites visitors to click Nyon. A decorative header that doubles as navigation raises a question about how visitors discover clickable places.",
+      "check": "Try to identify interactive locations without hints, then select Nyon. Compare feedback on desktop hover and mobile tap."
+    }
+  },
+  {
+    "id": "feed-transfer",
+    "category": "game",
+    "author": "@lorenics_ceo",
+    "published": "2026-12-12",
+    "source": "https://x.com/lorenics_ceo/status/2131632253126205671",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131632099627286528/img/TXFTtnVcLcFjyIu8.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131632099627286528/vid/avc1/1920x1080/SW4gWoywT8kc1OLf.mp4",
+    "duration": 30,
+    "links": [
+      {
+        "zh": "模拟器",
+        "en": "Simulator",
+        "url": "https://mechatronics-sta1.kento-0720.chatgpt.site"
+      }
+    ],
+    "zh": {
+      "title": "机电竞赛模拟器 · 供料与输送",
+      "result": "在浏览器里模拟供料工位，观察推料、回缩和传送带输送的次序。",
+      "analysis": "作者用 Astra 制作了技能竞赛模拟器。页面分别检查正常输送、料仓耗尽和输送中途停止。一次顺利送达只能覆盖正常流程。",
+      "check": "在模拟器里分别运行正常供料和最后一颗电芯出仓的情形，比较动作停止的时间与空仓指示灯的变化。"
+    },
+    "en": {
+      "title": "Mechatronics · Feed and transfer",
+      "result": "Follow an ejector and conveyor through a simulated feed station in the browser.",
+      "analysis": "The creator used Astra to build a competition simulator. The page checks normal delivery, an empty magazine and a stop during transfer separately. A successful delivery covers only the normal cycle.",
+      "check": "Compare a normal cycle with delivery of the last cell in the simulator. Watch when motion stops and how the empty indicator changes."
+    }
+  },
+  {
+    "id": "trace-point-cloud",
+    "category": "ui",
+    "author": "@AmirMushich",
+    "published": "2026-12-12",
+    "source": "https://x.com/AmirMushich/status/2131752179845546132",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131728520376209408/img/ht7o_5QPCSjhm0Kg.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131728520376209408/vid/avc1/1080x1920/cat6Tshp1qTMfRu0.mp4",
+    "duration": 15,
+    "links": [
+      {
+        "zh": "浏览器工具",
+        "en": "Web tool",
+        "url": "https://amirmushich.com/lab/trace/"
+      }
+    ],
+    "zh": {
+      "title": "Trace · 视频变点云",
+      "result": "载入视频后可以绕点云旋转、调整纵深，再导出无声片段。",
+      "analysis": "作者展示了用 Astra 制作的浏览器工具。网页允许改变扫描深度，因此画面上的远近感可以随参数变化。演示没有提供真实尺度或几何误差的标定。",
+      "check": "选一段前景经过背景的自有视频，固定帧和视角，只改变深度。侧转后检查物体边缘有没有拖长，原来被挡住的区域是否出现空洞。"
+    },
+    "en": {
+      "title": "Trace · Video to point cloud",
+      "result": "Orbit a video as a point cloud, change scan depth and export a silent clip.",
+      "analysis": "The creator presents a browser tool built with Astra. The depth control changes the apparent spacing of surfaces. The demo provides no calibration for metric scale or geometric error.",
+      "check": "Use your own clip with a foreground object crossing the background. Hold the frame and camera fixed while adjusting depth, then rotate sideways to inspect stretched edges and gaps."
+    }
+  },
+  {
+    "id": "sync-click",
+    "category": "test",
+    "author": "@xixi122098",
+    "published": "2026-12-12",
+    "source": "https://x.com/xixi122098/status/2131683856353047017",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131683282094071808/img/EMF38rf8Qv7jmT0L.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131683282094071808/vid/avc1/1080x1350/CXXx0EaEevr2j3k4.mp4",
+    "duration": 29,
+    "links": [
+      {
+        "zh": "先做盲测",
+        "en": "Try it first",
+        "url": "https://click-check.fresh-finch-6370.chatgpt.site"
+      }
+    ],
+    "zh": {
+      "title": "哪一声点击和按钮变色同步？",
+      "result": "三段视频里，点击声分别提前、同步或滞后。作者报告 Astra 判断对了其中两段。",
+      "analysis": "作者把每段视频交给独立会话，各试一次。工具提供音频和每秒 10 帧的采样画面，错位量为半秒。三次判断不足以估计稳定准确率。",
+      "check": "先打开盲测页，盯住按钮底色完全变橙的瞬间，别把外框当成提示。选完再看答案，用音频波形起点和视频帧核对。"
+    },
+    "en": {
+      "title": "Which click is in sync?",
+      "result": "Three clips place a click early, on time or late. The author reports two correct judgments by Astra.",
+      "analysis": "Each clip got one attempt in a separate session with audio and video sampled at ten frames per second. The shifts were half a second. Three trials cannot establish a reliable accuracy rate.",
+      "check": "Try the blind test first. Watch for the button filling with orange and ignore its outline. Reveal the answer and compare the waveform onset with the first fully orange frame."
+    }
+  },
+  {
+    "id": "hyde-wasm",
+    "category": "code",
+    "author": "@notf",
+    "published": "2026-12-12",
+    "source": "https://x.com/notf/status/2131681866696835389",
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/2131678279841304577/img/f3eWlmXWqJaSD7Wd.jpg",
+    "video": "https://video.twimg.com/amplify_video/2131678279841304577/vid/avc1/864x1080/bleF-2ynFUuqZ1sT.mp4",
+    "duration": 13,
+    "links": [
+      {
+        "zh": "浏览器演示",
+        "en": "Browser demo",
+        "url": "https://hyde-street-ball-lab.notf0208.chatgpt.site/"
+      }
+    ],
+    "zh": {
+      "title": "Hyde · 用 WebAssembly 滚一颗球",
+      "result": "一颗球沿旧金山的陡坡滚动，浏览器同步绘制街道并播放声音。",
+      "analysis": "作者要求 Astra 直接写 WebAssembly 文本。演示页面加载 hyde.wasm，从模块的线性内存读取像素和声音采样，再交给 Canvas 与 Web Audio 输出。页面本身仍有 JavaScript。",
+      "check": "在浏览器开发者工具的网络面板里找到 hyde.wasm，分别记录模块大小和整页传输量。点击画布后再观察声音何时开始。"
+    },
+    "en": {
+      "title": "Hyde · A ball in WebAssembly",
+      "result": "A ball rolls downhill through San Francisco with graphics and sound in the browser.",
+      "analysis": "The creator asked Astra for WebAssembly text. The page loads hyde.wasm and uses JavaScript to read pixels and sound samples from its linear memory for Canvas and Web Audio.",
+      "check": "Find hyde.wasm in the browser network panel. Compare module size with the entire page transfer, then check when audio starts after interacting with the canvas."
+    }
+  },
+  {
     "id": "openshanshui",
     "author": "@DerekNee",
     "published": "2026-12-11",

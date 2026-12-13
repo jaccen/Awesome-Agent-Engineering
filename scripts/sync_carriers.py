@@ -7,6 +7,8 @@ import re
 from collections import Counter
 from pathlib import Path
 
+from astra_showcase import sync_showcase
+
 ROOT = Path(__file__).resolve().parents[1]
 LIBRARIES = ("methods", "papers", "frameworks", "industries", "startups", "benchmarks")
 GROUPS = {
@@ -62,6 +64,7 @@ def sync_markdown(libraries, *, check):
             else:
                 path.write_text(updated, encoding="utf-8", newline="\n")
                 print(f"Updated {relative}")
+    errors.extend(sync_showcase(ROOT, check=check))
     return errors
 
 

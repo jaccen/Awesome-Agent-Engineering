@@ -1,12 +1,14 @@
 # GPT-6.3 Astra showcase
 
-[Home](../README.md) · [中文](gpt-6.3-astra-cn.md) · [Case data](../data/specials/gpt-6.3-astra.json) · [Interactive gallery](../astra/README.md) · [Submit a project](https://github.com/jaccen/Awesome-Agent-Engineering/issues/new?template=astra.yml) · [Open submissions](https://github.com/jaccen/Awesome-Agent-Engineering/issues?q=is%3Aissue%20is%3Aopen%20in%3Atitle%20Astra)
+[Home](../README.md) · [中文](gpt-6.3-astra-cn.md) · [Case data](../data/specials/gpt-6.3-astra.json) · [Open Astra Lab](https://jaccen.github.io/Awesome-Agent-Engineering/?lang=en) · [Build guide](../astra/README.md) · [Submit a project](https://github.com/jaccen/Awesome-Agent-Engineering/issues/new?template=astra.yml) · [Open submissions](https://github.com/jaccen/Awesome-Agent-Engineering/issues?q=is%3Aissue%20is%3Aopen%20in%3Atitle%20Astra)
 
 Submissions appear in public GitHub Issues. Credit the creator, link the original work and explain Astra’s role. Projects enter the gallery after approval by @jaccen.
 
 Start with [An Evening on West Lake](#hushang-wangui) or browse the [gallery](#gallery). Click a cover for the project or video and a title for the breakdown. Practice prompts are original exercises. Links to creators’ prompts are marked separately.
 
-Inspired by [Flowith’s Astra collection](https://github.com/flowith-ai/awesome-gpt-6.3-astra). Model contributions and results come from creators, project notes and evaluation rules. We have not independently rerun these projects. Dates refer to the original posts or project releases in UTC.
+**18 additions on December 13** · [Living Trees](#living-trees) · [One-handed UI review](#thumbsim) · [Porting astronomy code](#astro-tree-rs) · [Click timing test](#sync-click)
+
+Discovery sources include [Flowith’s collection](https://github.com/flowith-ai/awesome-gpt-6.3-astra) and [Coolbat’s index](https://github.com/coolbat/awesome-gpt-6-3-astra). Model contributions and results come from creators, project notes and evaluation rules. We have not independently rerun these projects. Dates refer to the original posts or repository creation in UTC.
 
 <!-- astra:gallery -->
 <!-- Generated from data/specials/gpt-6.3-astra.json by scripts/sync_carriers.py -->
@@ -29,9 +31,111 @@ The creator submitted this project. The public repository documents the implemen
 
 <a name="gallery"></a>
 
-## Gallery (39)
+## Gallery (57)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131543827337150464/vid/avc1/1920x1080/_o1t3ZjQX7x80kZI.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131543827337150464/img/8vqQ1jGBarC4bj8A.jpg" width="260" alt="Living Trees · A maple in the wind"></a><br>
+<strong><a href="#living-trees">Living Trees · A maple in the wind</a></strong> <a href="https://video.twimg.com/amplify_video/2131543827337150464/vid/avc1/1920x1080/_o1t3ZjQX7x80kZI.mp4">▶</a><br>
+<sub>Compare identical maples in different winds, then hide the leaves to see bending stress.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131646226911358976/vid/avc1/1280x720/G--PTy_0rlufGqp4.mp4?tag=14"><img src="https://pbs.twimg.com/amplify_video_thumb/2131646226911358976/img/nZPCAn9DetDyRsSo.jpg" width="260" alt="Kowloon Walled City · Rain at night"></a><br>
+<strong><a href="#kowloon-rain">Kowloon Walled City · Rain at night</a></strong> <a href="https://video.twimg.com/amplify_video/2131646226911358976/vid/avc1/1280x720/G--PTy_0rlufGqp4.mp4?tag=14">▶</a><br>
+<sub>Leave the rooftop tour and walk below neon signs through rain-soaked alleys.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131749430747713536/vid/avc1/1920x1080/UPr_TG5rwpayjkn3.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131749430747713536/img/tXPMme5OAL4Sp5AJ.jpg" width="260" alt="Fanghu Shengjing · A garden from a painting"></a><br>
+<strong><a href="#fanghu">Fanghu Shengjing · A garden from a painting</a></strong> <a href="https://video.twimg.com/amplify_video/2131749430747713536/vid/avc1/1920x1080/UPr_TG5rwpayjkn3.mp4">▶</a><br>
+<sub>A water-level tour passes stone steps, pavilions and glazed roofs in the Old Summer Palace.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://jaydev-27.github.io/india-follow-the-sun/film.mp4"><img src="https://raw.githubusercontent.com/JayDev-27/india-follow-the-sun/main/assets/hero.jpg" width="260" alt="India · Follow the Sun"></a><br>
+<strong><a href="#follow-the-sun">India · Follow the Sun</a></strong> <a href="https://jaydev-27.github.io/india-follow-the-sun/film.mp4">▶</a><br>
+<sub>Travel through six illustrated landscapes and tap to send a ring of petals across the scene.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/StarKnightt/storm-run"><img src="https://raw.githubusercontent.com/StarKnightt/storm-run/master/checks/round-4/hero.jpg" width="260" alt="Storm Run · Night passage"></a><br>
+<strong><a href="#storm-run">Storm Run · Night passage</a></strong> <a href="https://github.com/StarKnightt/storm-run">↗</a><br>
+<sub>Steer a fishing boat toward a lighthouse through a night squall. The game contains lightning flashes.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/cyanheads/pelagia"><img src="https://raw.githubusercontent.com/cyanheads/pelagia/main/preview.png" width="260" alt="Pelagia · Jellyfish instrument"></a><br>
+<strong><a href="#pelagia">Pelagia · Jellyfish instrument</a></strong> <a href="https://github.com/cyanheads/pelagia">↗</a><br>
+<sub>Guide a luminous jellyfish to play notes, pan the sound and release chords.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131682848595660800/vid/avc1/960x720/cA3o4i52h4mbtdO_.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131682848595660800/img/A0WulM6KN192sCst.jpg" width="260" alt="astro-tree-rs · Porting astronomy code"></a><br>
+<strong><a href="#astro-tree-rs">astro-tree-rs · Porting astronomy code</a></strong> <a href="https://video.twimg.com/amplify_video/2131682848595660800/vid/avc1/960x720/cA3o4i52h4mbtdO_.mp4">▶</a><br>
+<sub>Compare a Rust port and its Python reference as they organize gas clouds into a hierarchy.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131728230638059521/vid/avc1/1564x1080/_gqzVRTRwgyIiQvr.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131728230638059521/img/RbQgBsgRXboKgUzV.jpg" width="260" alt="Thumbsim · What does a thumb hide?"></a><br>
+<strong><a href="#thumbsim">Thumbsim · What does a thumb hide?</a></strong> <a href="https://video.twimg.com/amplify_video/2131728230638059521/vid/avc1/1564x1080/_gqzVRTRwgyIiQvr.mp4">▶</a><br>
+<sub>Replay a one-handed task to check both reach and whether the thumb obscures feedback.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131607945502740480/vid/avc1/1920x1080/HfzoaIv76jI-qIqs.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131607945502740480/img/AmPeuiCLbnritdE0.jpg" width="260" alt="Aether · Two million particles"></a><br>
+<strong><a href="#aether-metal">Aether · Two million particles</a></strong> <a href="https://video.twimg.com/amplify_video/2131607945502740480/vid/avc1/1920x1080/HfzoaIv76jI-qIqs.mp4">▶</a><br>
+<sub>Scatter particles with a drag and watch them return to the choreography.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131684906703192064/vid/avc1/1920x1080/mXSbC29vB_VSMQfN.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131684906703192064/img/RcM5mh0DUWyeaduO.jpg" width="260" alt="The Birth of a Cloud"></a><br>
+<strong><a href="#birth-of-a-cloud">The Birth of a Cloud</a></strong> <a href="https://video.twimg.com/amplify_video/2131684906703192064/vid/avc1/1920x1080/mXSbC29vB_VSMQfN.mp4">▶</a><br>
+<sub>A one-minute science short moves from cloud shapes to a raindrop bending a leaf.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131700524433178624/vid/avc1/1280x960/oXCJiDAkuEqmyr42.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131700524433178624/img/A1Uu8XDuUgqxb3FE.jpg" width="260" alt="Iris · From specimen to scatterplot"></a><br>
+<strong><a href="#iris-film">Iris · From specimen to scatterplot</a></strong> <a href="https://video.twimg.com/amplify_video/2131700524433178624/vid/avc1/1280x960/oXCJiDAkuEqmyr42.mp4">▶</a><br>
+<sub>A 24-second short turns a flower into measurements using an exploded view, calipers and a scatterplot.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131745009124978689/vid/avc1/1280x720/RtUEq5M8yZL8jfXi.mp4?tag=14"><img src="https://pbs.twimg.com/amplify_video_thumb/2131745009124978689/img/-M8FQbY4fDGvM81Z.jpg" width="260" alt="Table tennis from audio alone"></a><br>
+<strong><a href="#audio-table-tennis">Table tennis from audio alone</a></strong> <a href="https://video.twimg.com/amplify_video/2131745009124978689/vid/avc1/1280x720/RtUEq5M8yZL8jfXi.mp4?tag=14">▶</a><br>
+<sub>Compare an audio-driven reconstruction of a rally with the original match footage side by side.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131742072390508544/vid/avc1/1920x1080/ZPJBwCF1iaQlByo8.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131742072390508544/img/Yinmv97ivZCyMkli.jpg" width="260" alt="Neural Atlas · A guided tour"></a><br>
+<strong><a href="#neural-atlas-demo">Neural Atlas · A guided tour</a></strong> <a href="https://video.twimg.com/amplify_video/2131742072390508544/vid/avc1/1920x1080/ZPJBwCF1iaQlByo8.mp4">▶</a><br>
+<sub>An interactive map of machine learning becomes a guided video walkthrough.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131723090543431680/vid/avc1/1440x720/U7m_sSAiEx3dgEj3.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131723090543431680/img/8X4V7shwqa6WGk2Z.jpg" width="260" alt="Lake Geneva · Pixel map portfolio"></a><br>
+<strong><a href="#leman-map">Lake Geneva · Pixel map portfolio</a></strong> <a href="https://video.twimg.com/amplify_video/2131723090543431680/vid/avc1/1440x720/U7m_sSAiEx3dgEj3.mp4">▶</a><br>
+<sub>A portfolio header turns the lakeshore into an interactive pixel map.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131632099627286528/vid/avc1/1920x1080/SW4gWoywT8kc1OLf.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131632099627286528/img/TXFTtnVcLcFjyIu8.jpg" width="260" alt="Mechatronics · Feed and transfer"></a><br>
+<strong><a href="#feed-transfer">Mechatronics · Feed and transfer</a></strong> <a href="https://video.twimg.com/amplify_video/2131632099627286528/vid/avc1/1920x1080/SW4gWoywT8kc1OLf.mp4">▶</a><br>
+<sub>Follow an ejector and conveyor through a simulated feed station in the browser.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131728520376209408/vid/avc1/1080x1920/cat6Tshp1qTMfRu0.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131728520376209408/img/ht7o_5QPCSjhm0Kg.jpg" width="260" alt="Trace · Video to point cloud"></a><br>
+<strong><a href="#trace-point-cloud">Trace · Video to point cloud</a></strong> <a href="https://video.twimg.com/amplify_video/2131728520376209408/vid/avc1/1080x1920/cat6Tshp1qTMfRu0.mp4">▶</a><br>
+<sub>Orbit a video as a point cloud, change scan depth and export a silent clip.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131683282094071808/vid/avc1/1080x1350/CXXx0EaEevr2j3k4.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131683282094071808/img/EMF38rf8Qv7jmT0L.jpg" width="260" alt="Which click is in sync?"></a><br>
+<strong><a href="#sync-click">Which click is in sync?</a></strong> <a href="https://video.twimg.com/amplify_video/2131683282094071808/vid/avc1/1080x1350/CXXx0EaEevr2j3k4.mp4">▶</a><br>
+<sub>Three clips place a click early, on time or late. The author reports two correct judgments by Astra.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://video.twimg.com/amplify_video/2131678279841304577/vid/avc1/864x1080/bleF-2ynFUuqZ1sT.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131678279841304577/img/f3eWlmXWqJaSD7Wd.jpg" width="260" alt="Hyde · A ball in WebAssembly"></a><br>
+<strong><a href="#hyde-wasm">Hyde · A ball in WebAssembly</a></strong> <a href="https://video.twimg.com/amplify_video/2131678279841304577/vid/avc1/864x1080/bleF-2ynFUuqZ1sT.mp4">▶</a><br>
+<sub>A ball rolls downhill through San Francisco with graphics and sound in the browser.</sub>
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://video.twimg.com/amplify_video/2131334357331972096/vid/avc1/2560x1072/mf2bXjkInB9FdycM.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131334357331972096/img/yQlHhgNUkP7xpqKK.jpg" width="260" alt="Ink, Then Mountains"></a><br>
@@ -254,6 +358,258 @@ The creator submitted this project. The public repository documents the implemen
 </td>
 </tr>
 </table>
+
+<a name="living-trees"></a>
+
+## Living Trees · A maple in the wind
+
+[@OdinLovis](https://x.com/OdinLovis/status/2131543913840459934) · 2026-12-12 · [Video](https://video.twimg.com/amplify_video/2131543827337150464/vid/avc1/1920x1080/_o1t3ZjQX7x80kZI.mp4) · [Source and experiments](https://github.com/lovisdotio/living-trees) · [Model limits](https://github.com/lovisdotio/living-trees#equations-and-scope)
+
+Compare identical maples in different winds, then hide the leaves to see bending stress.
+
+The creator credits Astra for the WebGL simulation. Stress view hides the leaves while retaining their weight and drag. The color scale saturates at 20 MPa, so two branches of the same color may carry different loads.
+
+**Try it** — Keep the species and camera fixed and vary wind speed. Switch to Stress and read the root values directly because the plot rescales its vertical axis.
+
+[↑ Gallery](#gallery)
+
+<a name="kowloon-rain"></a>
+
+## Kowloon Walled City · Rain at night
+
+[@agentyun](https://x.com/agentyun/status/2131647357418889453) · 2026-12-12 · [Video](https://video.twimg.com/amplify_video/2131646226911358976/vid/avc1/1280x720/G--PTy_0rlufGqp4.mp4?tag=14) · [Explore](https://kowloon.dufengyun.xyz) · [Source](https://github.com/duliangkuan/kowloon-walled-city) · [Build report](https://github.com/duliangkuan/kowloon-walled-city/blob/master/REPORT.md)
+
+Leave the rooftop tour and walk below neon signs through rain-soaked alleys.
+
+The project generates buildings, alley details and Web Audio ambience separately. A wireframe toggle reveals geometry obscured by rain and lighting. The historic layout is the creator’s interpretation.
+
+**Try it** — Find a sign or meter box in wireframe view. Approach it from the side on foot and inspect how its edge occludes the wall.
+
+[↑ Gallery](#gallery)
+
+<a name="fanghu"></a>
+
+## Fanghu Shengjing · A garden from a painting
+
+[@trentct](https://x.com/trentct/status/2131751250756808803) · 2026-12-12 · [Video](https://video.twimg.com/amplify_video/2131749430747713536/vid/avc1/1920x1080/UPr_TG5rwpayjkn3.mp4)
+
+A water-level tour passes stone steps, pavilions and glazed roofs in the Old Summer Palace.
+
+The creator reports 18 Blender iterations with Astra, drawing on the Forty Views of Yuanmingyuan and archival material. The painting shows spatial relationships, while furnishings required additional interpretation.
+
+**Try it** — Choose a bend in the shore and compare building positions with the painting. List details revealed only by the moving camera and look for separate evidence for each.
+
+[↑ Gallery](#gallery)
+
+<a name="follow-the-sun"></a>
+
+## India · Follow the Sun
+
+[@JayDev-27](https://github.com/JayDev-27/india-follow-the-sun) · 2026-12-11 · [Video](https://jaydev-27.github.io/india-follow-the-sun/film.mp4) · [Explore](https://jaydev-27.github.io/india-follow-the-sun/) · [Shader and controls](https://github.com/JayDev-27/india-follow-the-sun/blob/main/main.js) · [Artwork credit](https://x.com/imsethidev/status/2127660017847590983)
+
+Travel through six illustrated landscapes and tap to send a ring of petals across the scene.
+
+The creator credits Astra for the build and @imsethidev for the illustrations. A shader computes distance from the tap and uses polar coordinates to arrange petals. Reduced motion substitutes a brief fade.
+
+**Try it** — Tap the center and a corner to check where the ring starts. Enable reduced motion, reload and check that all six places remain accessible.
+
+[↑ Gallery](#gallery)
+
+<a name="storm-run"></a>
+
+## Storm Run · Night passage
+
+[@StarKnightt](https://github.com/StarKnightt/storm-run) · 2026-12-12 · [Play](https://starknightt.github.io/storm-run/) · [Brief](https://github.com/StarKnightt/storm-run/blob/master/PROMPT.md) · [Iteration log](https://github.com/StarKnightt/storm-run/blob/master/PROGRESS.md)
+
+Steer a fishing boat toward a lighthouse through a night squall. The game contains lightning flashes.
+
+Hull motion and ocean rendering share the phases of the long waves. Heights sampled at the bow, stern and sides drive the boat’s motion. The project also logs changes after successive rounds of visual review.
+
+**Try it** — Press C to switch cameras and watch the pitch as a crest reaches the bow and stern. Restart with R and compare the same heading from the wheel and chase views.
+
+[↑ Gallery](#gallery)
+
+<a name="pelagia"></a>
+
+## Pelagia · Jellyfish instrument
+
+[@cyanheads](https://github.com/cyanheads/pelagia) · 2026-12-12 · [Play](https://pelagia.caseyjhand.com/) · [Original build](https://github.com/cyanheads/pelagia/tree/09aae8c3e8f0f1fd82ea452379028421906f3ea2)
+
+Guide a luminous jellyfish to play notes, pan the sound and release chords.
+
+The author links both the original Astra build and the current site. Vertical movement adjusts pitch, horizontal movement changes stereo position, and releasing a held gesture triggers notes.
+
+**Try it** — Press M to enable sound. Move horizontally and then vertically to separate panning from pitch. At a fixed point, compare the number of notes after short and long holds.
+
+[↑ Gallery](#gallery)
+
+<a name="astro-tree-rs"></a>
+
+## astro-tree-rs · Porting astronomy code
+
+[@yonidavidson](https://x.com/yonidavidson/status/2131683116062257597) · 2026-12-12 · [Video](https://video.twimg.com/amplify_video/2131682848595660800/vid/avc1/960x720/cA3o4i52h4mbtdO_.mp4) · [Source](https://github.com/yonidavidson/astro-tree-rs) · [Validation](https://github.com/yonidavidson/astro-tree-rs/tree/main/validation) · [Run logs](https://github.com/yonidavidson/astro-tree-rs/blob/main/validation/end_to_end07.jsonl) · [Explore the map](https://yonidavidson.github.io/astro-tree-rs/#explore)
+
+Compare a Rust port and its Python reference as they organize gas clouds into a hierarchy.
+
+The author credits Astra with help on the port. Recomputing the v0.7 HI4PI log gives median end-to-end times of 10.744 s upstream, 0.590 s serial Rust and 0.362 s with four workers, three runs each. The project reports 431 matching structures. The timings include file I/O and cover only one data cube.
+
+**Try it** — Group the log by mode and take the medians of total and hdf5 separately. Compare serial and parallel to see how much time still goes to writing the file.
+
+[↑ Gallery](#gallery)
+
+<a name="thumbsim"></a>
+
+## Thumbsim · What does a thumb hide?
+
+[@heavenOSK](https://x.com/heavenOSK/status/2131736096379912689) · 2026-12-12 · [Video](https://video.twimg.com/amplify_video/2131728230638059521/vid/avc1/1564x1080/_gqzVRTRwgyIiQvr.mp4) · [Source and examples](https://github.com/HeavenOSK/thumbsim) · [Video review CLI](https://github.com/HeavenOSK/thumbsim/tree/main/cli)
+
+Replay a one-handed task to check both reach and whether the thumb obscures feedback.
+
+The creator uses Astra to review recordings for visibility problems. The simulator separately estimates thumb reach. These checks catch different issues, and the simulated grip still needs validation with real users.
+
+**Try it** — In First person, check the playback position during step 3 of the music demo. Turn on Reach at step 5 and switch hands or raise the grip to compare access to Close.
+
+[↑ Gallery](#gallery)
+
+<a name="aether-metal"></a>
+
+## Aether · Two million particles
+
+[@ivanfioravanti](https://x.com/ivanfioravanti/status/2131621317094875325) · 2026-12-12 · [Video](https://video.twimg.com/amplify_video/2131607945502740480/vid/avc1/1920x1080/HfzoaIv76jI-qIqs.mp4) · [Source](https://github.com/ivanfioravanti/aether) · [Rebuild prompt](https://github.com/ivanfioravanti/aether/blob/main/PROMPT.md)
+
+Scatter particles with a drag and watch them return to the choreography.
+
+The macOS project uses Swift and Metal for the visuals and synthesizes music in C++ at build time. The post shows an edit. The repository describes the full loop and supplies a prompt for rebuilding it.
+
+**Try it** — On an Apple silicon Mac, pause with Space. Compare dragging with Shift-dragging for repulsion and attraction. Resume and watch how particles rejoin the scene.
+
+[↑ Gallery](#gallery)
+
+<a name="birth-of-a-cloud"></a>
+
+## The Birth of a Cloud
+
+[@xlcchun114zp114](https://x.com/xlcchun114zp114/status/2131687729834647844) · 2026-12-12 · [Video](https://video.twimg.com/amplify_video/2131684906703192064/vid/avc1/1920x1080/mXSbC29vB_VSMQfN.mp4)
+
+A one-minute science short moves from cloud shapes to a raindrop bending a leaf.
+
+The creator reports that Astra wrote generation and rendering code, ran previews in local Blender, and worked on shots, music and rain sounds. The film shows the pacing, while the post leaves individual revisions undocumented.
+
+**Try it** — Mute the film and try to distinguish the five cloud shapes by silhouette. Restore sound and compare the order of impact, leaf motion and rain audio.
+
+[↑ Gallery](#gallery)
+
+<a name="iris-film"></a>
+
+## Iris · From specimen to scatterplot
+
+[@ZhengHaoQVQ](https://x.com/ZhengHaoQVQ/status/2131700578535550997) · 2026-12-12 · [Video](https://video.twimg.com/amplify_video/2131700524433178624/vid/avc1/1280x960/oXCJiDAkuEqmyr42.mp4)
+
+A 24-second short turns a flower into measurements using an exploded view, calipers and a scatterplot.
+
+The creator supplied a storyboard. Astra used Three.js for the flower, Canvas for four-color print registration and code for sound cues. The explanation depends on connecting physical measurements to chart axes.
+
+**Try it** — Pause when the calipers close and identify the dimension being measured. Find it on the scatterplot and check the units and color key.
+
+[↑ Gallery](#gallery)
+
+<a name="audio-table-tennis"></a>
+
+## Table tennis from audio alone
+
+[@YijiaHE1019](https://x.com/YijiaHE1019/status/2131745854919004254) · 2026-12-12 · [Video](https://video.twimg.com/amplify_video/2131745009124978689/vid/avc1/1280x720/RtUEq5M8yZL8jfXi.mp4?tag=14)
+
+Compare an audio-driven reconstruction of a rally with the original match footage side by side.
+
+The creator reports supplying audio alone with web search disabled. Impact sounds can cue timing, but different placements and footwork can share a rhythm. Spatial agreement needs a separate check.
+
+**Try it** — Pick five consecutive hits. Record the timing offsets first, then compare bounce locations and player positions. Look for a beat that matches in time but differs in direction.
+
+[↑ Gallery](#gallery)
+
+<a name="neural-atlas-demo"></a>
+
+## Neural Atlas · A guided tour
+
+[@HassamAbdulGani](https://x.com/HassamAbdulGani/status/2131742631126310952) · 2026-12-12 · [Video](https://video.twimg.com/amplify_video/2131742072390508544/vid/avc1/1920x1080/ZPJBwCF1iaQlByo8.mp4) · [Creator’s site](https://neuralatlas.weightlabs.ai/)
+
+An interactive map of machine learning becomes a guided video walkthrough.
+
+The creator built the site and asked Astra to make the demo video. The original site lets viewers check how clearly the camera communicates a route through the map.
+
+**Try it** — Pick a transition from overview to detail. Try to reach that point on the site using only cues from the video. Note any missing clicks or zoom steps.
+
+[↑ Gallery](#gallery)
+
+<a name="leman-map"></a>
+
+## Lake Geneva · Pixel map portfolio
+
+[@ceddc](https://x.com/ceddc/status/2131723434392707348) · 2026-12-12 · [Video](https://video.twimg.com/amplify_video/2131723090543431680/vid/avc1/1440x720/U7m_sSAiEx3dgEj3.mp4) · [Map](https://ceddc.ch/)
+
+A portfolio header turns the lakeshore into an interactive pixel map.
+
+The author describes a WebGL take on a 16-bit game map and invites visitors to click Nyon. A decorative header that doubles as navigation raises a question about how visitors discover clickable places.
+
+**Try it** — Try to identify interactive locations without hints, then select Nyon. Compare feedback on desktop hover and mobile tap.
+
+[↑ Gallery](#gallery)
+
+<a name="feed-transfer"></a>
+
+## Mechatronics · Feed and transfer
+
+[@lorenics_ceo](https://x.com/lorenics_ceo/status/2131632253126205671) · 2026-12-12 · [Video](https://video.twimg.com/amplify_video/2131632099627286528/vid/avc1/1920x1080/SW4gWoywT8kc1OLf.mp4) · [Simulator](https://mechatronics-sta1.kento-0720.chatgpt.site)
+
+Follow an ejector and conveyor through a simulated feed station in the browser.
+
+The creator used Astra to build a competition simulator. The page checks normal delivery, an empty magazine and a stop during transfer separately. A successful delivery covers only the normal cycle.
+
+**Try it** — Compare a normal cycle with delivery of the last cell in the simulator. Watch when motion stops and how the empty indicator changes.
+
+[↑ Gallery](#gallery)
+
+<a name="trace-point-cloud"></a>
+
+## Trace · Video to point cloud
+
+[@AmirMushich](https://x.com/AmirMushich/status/2131752179845546132) · 2026-12-12 · [Video](https://video.twimg.com/amplify_video/2131728520376209408/vid/avc1/1080x1920/cat6Tshp1qTMfRu0.mp4) · [Web tool](https://amirmushich.com/lab/trace/)
+
+Orbit a video as a point cloud, change scan depth and export a silent clip.
+
+The creator presents a browser tool built with Astra. The depth control changes the apparent spacing of surfaces. The demo provides no calibration for metric scale or geometric error.
+
+**Try it** — Use your own clip with a foreground object crossing the background. Hold the frame and camera fixed while adjusting depth, then rotate sideways to inspect stretched edges and gaps.
+
+[↑ Gallery](#gallery)
+
+<a name="sync-click"></a>
+
+## Which click is in sync?
+
+[@xixi122098](https://x.com/xixi122098/status/2131683856353047017) · 2026-12-12 · [Video](https://video.twimg.com/amplify_video/2131683282094071808/vid/avc1/1080x1350/CXXx0EaEevr2j3k4.mp4) · [Try it first](https://click-check.fresh-finch-6370.chatgpt.site)
+
+Three clips place a click early, on time or late. The author reports two correct judgments by Astra.
+
+Each clip got one attempt in a separate session with audio and video sampled at ten frames per second. The shifts were half a second. Three trials cannot establish a reliable accuracy rate.
+
+**Try it** — Try the blind test first. Watch for the button filling with orange and ignore its outline. Reveal the answer and compare the waveform onset with the first fully orange frame.
+
+[↑ Gallery](#gallery)
+
+<a name="hyde-wasm"></a>
+
+## Hyde · A ball in WebAssembly
+
+[@notf](https://x.com/notf/status/2131681866696835389) · 2026-12-12 · [Video](https://video.twimg.com/amplify_video/2131678279841304577/vid/avc1/864x1080/bleF-2ynFUuqZ1sT.mp4) · [Browser demo](https://hyde-street-ball-lab.notf0208.chatgpt.site/)
+
+A ball rolls downhill through San Francisco with graphics and sound in the browser.
+
+The creator asked Astra for WebAssembly text. The page loads hyde.wasm and uses JavaScript to read pixels and sound samples from its linear memory for Canvas and Web Audio.
+
+**Try it** — Find hyde.wasm in the browser network panel. Compare module size with the entire page transfer, then check when audio starts after interacting with the canvas.
+
+[↑ Gallery](#gallery)
 
 <a name="openshanshui"></a>
 

@@ -1,6 +1,6 @@
 # Astra Lab · GPT-6.3 案例库
 
-[中文专栏](../docs/gpt-6.3-astra-cn.md) · [English gallery](../docs/gpt-6.3-astra.md) · [案例数据](../data/specials/gpt-6.3-astra.json)
+[在线浏览](https://jaccen.github.io/Awesome-Agent-Engineering/) · [English site](https://jaccen.github.io/Awesome-Agent-Engineering/?lang=en) · [中文专栏](../docs/gpt-6.3-astra-cn.md) · [English gallery](../docs/gpt-6.3-astra.md) · [案例数据](../data/specials/gpt-6.3-astra.json)
 
 ## 作品投稿
 
@@ -44,14 +44,14 @@ python scripts/validate_kb.py
 python scripts/build_astra.py
 ```
 
-案例线索来自 [Flowith 作品集](https://github.com/flowith-ai/awesome-gpt-6.3-astra)，交互设计参考 [Astra 6.3 Case Atlas](https://chrishkai.github.io/astra63-cases/?lang=zh-Hans)。每条记录的原帖或项目地址见详情。新增记录的帖文与媒体信息通过 FxTwitter 读取，日期按 UTC 记录。模型分工与运行条件采用作者说明，未独立复跑。作品和媒体由原作者或相应权利人持有。
+案例线索包括 [Flowith 作品集](https://github.com/flowith-ai/awesome-gpt-6.3-astra)和 [Coolbat 案例索引](https://github.com/coolbat/awesome-gpt-6-3-astra)，交互设计参考 [Astra 6.3 Case Atlas](https://chrishkai.github.io/astra63-cases/?lang=zh-Hans)。详情链接到作者原帖或 GitHub 项目。X 帖文与媒体可通过公开嵌入信息和 FxTwitter 交叉核对，日期按 UTC 记录。模型分工与运行条件采用作者说明，未独立复跑。作品和媒体由原作者或相应权利人持有。
 
 ## GitHub Pages 发布
 
 1. 将改动合入默认分支。请包含 `astra/`、`data/specials/gpt-6.3-astra.json`、`scripts/build_astra.py`、`scripts/astra_showcase.py`、`scripts/sync_carriers.py`、双语专栏和 [发布工作流](../.github/workflows/astra-pages.yml)。
 2. 打开仓库 **Settings → Pages → Build and deployment**，将 **Source** 设为 **GitHub Actions**。
 3. 从 **Actions → Publish Astra Lab → Run workflow** 选择 `main` 并运行。工作流只发布 `dist/astra`，它会占用本仓库的 Pages 根路径。首次上线和后续更新均需手动运行。
-4. 从部署摘要进入生成的网址。当前仓库的默认地址预计为 `https://jaccen.github.io/Awesome-Agent-Engineering/`。验证英文链接、案例直达、收藏刷新和视频播放。
+4. 从部署摘要进入生成的网址。本站地址为 [Astra Lab](https://jaccen.github.io/Awesome-Agent-Engineering/)。验证英文链接、案例直达、收藏刷新和视频播放。
 
 若已有其他网站使用当前 Pages 根路径，可把生成的 `index.html` 放到现有站点的独立子目录。参考 [GitHub Pages 自定义工作流说明](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。
 
