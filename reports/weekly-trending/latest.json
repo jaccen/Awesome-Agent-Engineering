@@ -1,16 +1,34 @@
 {
-  "date": "2026-12-07",
-  "retrieved_at": "2026-12-07T17:55:40.915310+00:00",
+  "date": "2026-12-14",
+  "retrieved_at": "2026-12-14T23:56:57.235128+00:00",
   "github_repos_count": 186,
-  "hf_models_count": 0,
+  "hf_models_count": 160,
   "github_repos": [
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "stars": 337874,
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "pushed_at": "2026-12-12",
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ]
+    },
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 318202,
+      "stars": 322928,
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "ai-agents",
         "anthropic",
@@ -25,10 +43,10 @@
     {
       "name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 268959,
+      "stars": 272279,
       "description": "The agent that grows with you",
       "language": "Python",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "ai",
         "ai-agent",
@@ -43,19 +61,19 @@
     {
       "name": "anomalyco/opencode",
       "url": "https://github.com/anomalyco/opencode",
-      "stars": 231598,
+      "stars": 233095,
       "description": "The open source coding agent.",
-      "language": "TypeScript",
-      "pushed_at": "2026-12-07",
+      "language": "Rust",
+      "pushed_at": "2026-12-14",
       "topics": []
     },
     {
       "name": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 217914,
+      "stars": 220416,
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "ai",
         "ai-agents",
@@ -68,21 +86,39 @@
       ]
     },
     {
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "stars": 213166,
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "pushed_at": "2026-12-14",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
+        "llm"
+      ]
+    },
+    {
       "name": "ultraworkers/claw-code",
       "url": "https://github.com/ultraworkers/claw-code",
-      "stars": 194635,
+      "stars": 194483,
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "language": "Rust",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": []
     },
     {
       "name": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
-      "stars": 162580,
+      "stars": 163070,
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb",
       "language": "Python",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "agent",
         "agentic-ai",
@@ -97,19 +133,19 @@
     {
       "name": "anthropics/claude-code",
       "url": "https://github.com/anthropics/claude-code",
-      "stars": 158417,
+      "stars": 159289,
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows ",
       "language": "TypeScript",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": []
     },
     {
       "name": "langchain-ai/langchain",
       "url": "https://github.com/langchain-ai/langchain",
-      "stars": 150477,
+      "stars": 150803,
       "description": "The agent engineering platform.",
       "language": "Python",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "agents",
         "ai",
@@ -124,10 +160,10 @@
     {
       "name": "Shubhamsaboo/awesome-llm-apps",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-      "stars": 147150,
+      "stars": 148096,
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "language": "Python",
-      "pushed_at": "2026-12-05",
+      "pushed_at": "2026-12-11",
       "topics": [
         "agents",
         "llms",
@@ -138,10 +174,10 @@
     {
       "name": "garrytan/gstack",
       "url": "https://github.com/garrytan/gstack",
-      "stars": 142807,
+      "stars": 144034,
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "language": "TypeScript",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -151,21 +187,12 @@
       ]
     },
     {
-      "name": "openai/codex",
-      "url": "https://github.com/openai/codex",
-      "stars": 137533,
-      "description": "Lightweight coding agent that runs in your terminal",
-      "language": "Rust",
-      "pushed_at": "2026-12-07",
-      "topics": []
-    },
-    {
       "name": "VoltAgent/awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
-      "stars": 136647,
+      "stars": 140556,
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
-      "pushed_at": "2026-12-06",
+      "pushed_at": "2026-12-11",
       "topics": [
         "awesome-list",
         "design-md",
@@ -178,12 +205,21 @@
       ]
     },
     {
+      "name": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "stars": 138487,
+      "description": "Lightweight coding agent that runs in your terminal",
+      "language": "Rust",
+      "pushed_at": "2026-12-14",
+      "topics": []
+    },
+    {
       "name": "Leonxlnx/taste-skill",
       "url": "https://github.com/Leonxlnx/taste-skill",
-      "stars": 126713,
+      "stars": 129313,
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "language": "JavaScript",
-      "pushed_at": "2026-12-04",
+      "pushed_at": "2026-12-14",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -198,34 +234,19 @@
     {
       "name": "earendil-works/pi",
       "url": "https://github.com/earendil-works/pi",
-      "stars": 126068,
+      "stars": 127156,
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": []
-    },
-    {
-      "name": "TauricResearch/TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "stars": 125706,
-      "description": "TradingAgents: Towards Agentic Finance Research",
-      "language": "TypeScript",
-      "pushed_at": "2026-12-04",
-      "topics": [
-        "agent",
-        "finance",
-        "llm",
-        "multiagent",
-        "trading"
-      ]
     },
     {
       "name": "JuliusBrussee/caveman",
       "url": "https://github.com/JuliusBrussee/caveman",
-      "stars": 125407,
+      "stars": 126772,
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-08",
       "topics": [
         "ai",
         "anthropic",
@@ -240,10 +261,10 @@
     {
       "name": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
-      "stars": 123449,
+      "stars": 126561,
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "agent-skills",
         "ai",
@@ -253,46 +274,46 @@
       ]
     },
     {
-      "name": "addyosmani/agent-skills",
-      "url": "https://github.com/addyosmani/agent-skills",
-      "stars": 123246,
-      "description": "Production-grade engineering skills for AI coding agents.",
-      "language": "JavaScript",
-      "pushed_at": "2026-12-03",
+      "name": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "stars": 126351,
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "pushed_at": "2026-12-13",
       "topics": [
-        "agent-skills",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "cursor",
-        "skills"
+        "agent",
+        "finance",
+        "investment",
+        "llm",
+        "multiagent",
+        "trading"
       ]
     },
     {
       "name": "browser-use/browser-use",
       "url": "https://github.com/browser-use/browser-use",
-      "stars": 122971,
-      "description": "Browser Use: open source browser agent infrastructure",
+      "stars": 123478,
+      "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
       "language": "Python",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "ai-agents",
         "ai-tools",
         "browser-agent",
         "browser-automation",
+        "browser-infrastructure",
         "browser-use",
         "cdp",
-        "cloud-browser",
-        "computer-use"
+        "cloud-browser"
       ]
     },
     {
       "name": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": 122124,
+      "stars": 122926,
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Cla",
       "language": "TypeScript",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "ai",
         "ai-agents",
@@ -307,10 +328,10 @@
     {
       "name": "paperclipai/paperclip",
       "url": "https://github.com/paperclipai/paperclip",
-      "stars": 120197,
+      "stars": 121926,
       "description": "The open-source app everyone uses to manage agents at work",
       "language": "TypeScript",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "acpx",
         "agent-orchestration",
@@ -325,10 +346,10 @@
     {
       "name": "tt-a1i/archify",
       "url": "https://github.com/tt-a1i/archify",
-      "stars": 105169,
+      "stars": 110328,
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso",
       "language": "JavaScript",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -343,40 +364,22 @@
     {
       "name": "punkpeye/awesome-mcp-servers",
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
-      "stars": 98911,
+      "stars": 99180,
       "description": "A collection of MCP servers.",
       "language": "",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "ai",
         "mcp"
       ]
     },
     {
-      "name": "infiniflow/ragflow",
-      "url": "https://github.com/infiniflow/ragflow",
-      "stars": 95277,
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "language": "Go",
-      "pushed_at": "2026-12-07",
-      "topics": [
-        "agent-harness",
-        "agent-native-database",
-        "agentic-ai",
-        "agentic-retrieval",
-        "agentic-search",
-        "ai",
-        "ai-agents",
-        "context-engine"
-      ]
-    },
-    {
       "name": "OpenHands/OpenHands",
       "url": "https://github.com/OpenHands/OpenHands",
-      "stars": 95072,
+      "stars": 95554,
       "description": "🙌 OpenHands: AI-Driven Development",
       "language": "TypeScript",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "agent",
         "artificial-intelligence",
@@ -389,12 +392,30 @@
       ]
     },
     {
+      "name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "stars": 95543,
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "pushed_at": "2026-12-14",
+      "topics": [
+        "agent-harness",
+        "agent-native-database",
+        "agentic-ai",
+        "agentic-retrieval",
+        "agentic-search",
+        "ai",
+        "ai-agents",
+        "context-engine"
+      ]
+    },
+    {
       "name": "koala73/worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
-      "stars": 91593,
+      "stars": 94750,
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "agent",
         "ai",
@@ -407,26 +428,30 @@
       ]
     },
     {
-      "name": "datawhalechina/hello-agents",
-      "url": "https://github.com/datawhalechina/hello-agents",
-      "stars": 89188,
-      "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+      "name": "unclecode/crawl4ai",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "stars": 89008,
+      "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powe",
       "language": "Python",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
-        "agent",
+        "ai",
+        "ai-agents",
+        "crawl4ai-cloud",
+        "crawler",
+        "data-extraction",
         "llm",
-        "rag",
-        "tutorial"
+        "markdown",
+        "mcp"
       ]
     },
     {
       "name": "career-ops-hq/career-ops",
       "url": "https://github.com/career-ops-hq/career-ops",
-      "stars": 87140,
+      "stars": 88545,
       "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an applicat",
       "language": "JavaScript",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "agent-skills",
         "ai-agent",
@@ -439,12 +464,21 @@
       ]
     },
     {
+      "name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "stars": 87654,
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "pushed_at": "2026-12-14",
+      "topics": []
+    },
+    {
       "name": "bytedance/deer-flow",
       "url": "https://github.com/bytedance/deer-flow",
-      "stars": 86226,
+      "stars": 86459,
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of ta",
       "language": "Python",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "agent",
         "agentic",
@@ -457,30 +491,12 @@
       ]
     },
     {
-      "name": "OpenMontageInc/OpenMontage",
-      "url": "https://github.com/OpenMontageInc/OpenMontage",
-      "stars": 86117,
-      "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video produc",
-      "language": "Python",
-      "pushed_at": "2026-12-01",
-      "topics": [
-        "agent",
-        "agentic-ai",
-        "ai",
-        "claude",
-        "copilot",
-        "cursor",
-        "elevenlabs",
-        "ffmpeg"
-      ]
-    },
-    {
       "name": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
-      "stars": 84837,
+      "stars": 85199,
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "ai4science",
         "document-analysis",
@@ -495,10 +511,10 @@
     {
       "name": "ruvnet/ruflo",
       "url": "https://github.com/ruvnet/ruflo",
-      "stars": 83080,
+      "stars": 84336,
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federa",
       "language": "TypeScript",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "agent-memory",
         "agent-orchestration",
@@ -513,10 +529,10 @@
     {
       "name": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
-      "stars": 82010,
+      "stars": 84033,
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "agent",
         "ai",
@@ -531,10 +547,10 @@
     {
       "name": "headroomlabs-ai/headroom",
       "url": "https://github.com/headroomlabs-ai/headroom",
-      "stars": 81674,
+      "stars": 82087,
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "language": "Python",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "agent",
         "ai",
@@ -547,21 +563,39 @@
       ]
     },
     {
+      "name": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "stars": 80743,
+      "description": "Agent skill that removes signs of AI-generated writing from text",
+      "language": "Python",
+      "pushed_at": "2026-12-13",
+      "topics": [
+        "agent-skills",
+        "ai-humanizer",
+        "ai-writing",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "cursor"
+      ]
+    },
+    {
       "name": "colbymchenry/codegraph",
       "url": "https://github.com/colbymchenry/codegraph",
-      "stars": 79743,
+      "stars": 80203,
       "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% loca",
       "language": "TypeScript",
-      "pushed_at": "2026-12-05",
+      "pushed_at": "2026-12-13",
       "topics": []
     },
     {
       "name": "hiyouga/LlamaFactory",
       "url": "https://github.com/hiyouga/LlamaFactory",
-      "stars": 76433,
+      "stars": 76567,
       "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
       "language": "Python",
-      "pushed_at": "2026-12-01",
+      "pushed_at": "2026-12-11",
       "topics": [
         "agent",
         "ai",
@@ -576,19 +610,19 @@
     {
       "name": "cline/cline",
       "url": "https://github.com/cline/cline",
-      "stars": 72105,
+      "stars": 72254,
       "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
       "language": "TypeScript",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-13",
       "topics": []
     },
     {
       "name": "ansible/ansible",
       "url": "https://github.com/ansible/ansible",
-      "stars": 71799,
+      "stars": 71730,
       "description": "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud ",
       "language": "Python",
-      "pushed_at": "2026-12-04",
+      "pushed_at": "2026-12-11",
       "topics": [
         "ansible",
         "python"
@@ -597,10 +631,10 @@
     {
       "name": "mem0ai/mem0",
       "url": "https://github.com/mem0ai/mem0",
-      "stars": 70171,
+      "stars": 70494,
       "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
       "language": "Python",
-      "pushed_at": "2026-12-04",
+      "pushed_at": "2026-12-11",
       "topics": [
         "agentic-memory",
         "agentic-memory-system",
@@ -615,10 +649,10 @@
     {
       "name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "stars": 69725,
+      "stars": 69893,
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "agentic-ai",
         "agentic-coding",
@@ -631,29 +665,12 @@
       ]
     },
     {
-      "name": "openinterpreter/openinterpreter",
-      "url": "https://github.com/openinterpreter/openinterpreter",
-      "stars": 69037,
-      "description": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
-      "language": "Rust",
-      "pushed_at": "2026-12-07",
-      "topics": [
-        "acp",
-        "coding-agent",
-        "deepseek",
-        "kimi",
-        "python",
-        "qwen",
-        "rust"
-      ]
-    },
-    {
       "name": "Mintplex-Labs/anything-llm",
       "url": "https://github.com/Mintplex-Labs/anything-llm",
-      "stars": 68983,
+      "stars": 69233,
       "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
       "language": "JavaScript",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "agent-computer",
         "agent-harness",
@@ -666,26 +683,29 @@
       ]
     },
     {
-      "name": "upstash/context7",
-      "url": "https://github.com/upstash/context7",
-      "stars": 66041,
-      "description": "Context7 Platform -- Up-to-date docs for AI agents",
-      "language": "TypeScript",
-      "pushed_at": "2026-12-07",
+      "name": "openinterpreter/openinterpreter",
+      "url": "https://github.com/openinterpreter/openinterpreter",
+      "stars": 69070,
+      "description": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
+      "language": "Rust",
+      "pushed_at": "2026-12-14",
       "topics": [
-        "llm",
-        "mcp",
-        "mcp-server",
-        "vibe-coding"
+        "acp",
+        "coding-agent",
+        "deepseek",
+        "kimi",
+        "python",
+        "qwen",
+        "rust"
       ]
     },
     {
       "name": "ayghri/i-have-adhd",
       "url": "https://github.com/ayghri/i-have-adhd",
-      "stars": 65201,
+      "stars": 66494,
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "language": "Python",
-      "pushed_at": "2026-12-06",
+      "pushed_at": "2026-12-10",
       "topics": [
         "adhd",
         "claude-",
@@ -696,12 +716,26 @@
       ]
     },
     {
+      "name": "upstash/context7",
+      "url": "https://github.com/upstash/context7",
+      "stars": 66418,
+      "description": "Context7 Platform -- Up-to-date docs for AI agents",
+      "language": "TypeScript",
+      "pushed_at": "2026-12-14",
+      "topics": [
+        "llm",
+        "mcp",
+        "mcp-server",
+        "vibe-coding"
+      ]
+    },
+    {
       "name": "coreyhaines31/marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills",
-      "stars": 64961,
+      "stars": 66332,
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
-      "pushed_at": "2026-12-06",
+      "pushed_at": "2026-12-14",
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -716,10 +750,10 @@
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": 61690,
+      "stars": 63654,
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "browser",
         "chrome",
@@ -734,10 +768,10 @@
     {
       "name": "bojieli/ai-agent-book",
       "url": "https://github.com/bojieli/ai-agent-book",
-      "stars": 60990,
+      "stars": 61518,
       "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
       "language": "Python",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-10",
       "topics": [
         "agent",
         "agent-memory",
@@ -752,10 +786,10 @@
     {
       "name": "K-Dense-AI/scientific-agent-skills",
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "stars": 59851,
+      "stars": 60555,
       "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biolog",
       "language": "Python",
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-14",
       "topics": [
         "agent-skills",
         "ai-scientist",
@@ -766,35 +800,519 @@
         "claudecode",
         "clinical-research"
       ]
-    },
+    }
+  ],
+  "hf_models": [
     {
-      "name": "hesreallyhim/awesome-claude-code",
-      "url": "https://github.com/hesreallyhim/awesome-claude-code",
-      "stars": 59563,
-      "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliatio",
-      "language": "Python",
-      "pushed_at": "2026-12-07",
-      "topics": [
-        "agent-skills",
-        "agentic-code",
-        "agentic-coding",
-        "ai-workflow-optimization",
-        "ai-workflows",
-        "anthropic",
-        "anthropic-claude",
-        "awesome"
+      "model_id": "Nanbeige/Nanbeige4.3-3B",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "likes": 1505,
+      "downloads": 12974,
+      "trending_score": 597,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "nanbeige",
+        "text-generation",
+        "llm",
+        "agent",
+        "conversational",
+        "custom_code"
       ]
     },
     {
-      "name": "multica-ai/multica",
-      "url": "https://github.com/multica-ai/multica",
-      "stars": 59433,
-      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
-      "language": "Go",
-      "pushed_at": "2026-12-07",
-      "topics": []
+      "model_id": "ukisai/Swift-Qwen4-35B-A3B",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "likes": 485,
+      "downloads": 3300,
+      "trending_score": 410,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen4_moe",
+        "image-text-to-text",
+        "qwen4",
+        "moe",
+        "reasoning",
+        "efficient-thinking"
+      ]
+    },
+    {
+      "model_id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "likes": 1192,
+      "downloads": 6274954,
+      "trending_score": 263.2,
+      "tags": [
+        "gguf",
+        "llama-cpp",
+        "abliterated",
+        "uncensored",
+        "quantization",
+        "tensor-transplant",
+        "unsloth",
+        "dynamic"
+      ]
+    },
+    {
+      "model_id": "SteelmanLabs/Dexter-1-0.8B",
+      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "likes": 341,
+      "downloads": 1250,
+      "trending_score": 247,
+      "tags": [
+        "safetensors",
+        "computer use",
+        "browser use",
+        "gui agents",
+        "vla",
+        "action",
+        "robotics",
+        "en"
+      ]
+    },
+    {
+      "model_id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "likes": 1649,
+      "downloads": 447540,
+      "trending_score": 187.6,
+      "tags": [
+        "gguf",
+        "llama.cpp",
+        "local",
+        "qwen",
+        "qwen4",
+        "moe",
+        "reasoning",
+        "coding"
+      ]
+    },
+    {
+      "model_id": "Nanbeige/Nanbeige4.3-3B-GGUF",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF",
+      "likes": 316,
+      "downloads": 133026,
+      "trending_score": 171,
+      "tags": [
+        "gguf",
+        "llama.cpp",
+        "ollama",
+        "quantization",
+        "qat",
+        "llm",
+        "nanbeige",
+        "agent"
+      ]
+    },
+    {
+      "model_id": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+      "url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+      "likes": 400,
+      "downloads": 1366082,
+      "trending_score": 165.2,
+      "tags": [
+        "transformers",
+        "gguf",
+        "abliterated",
+        "uncensored",
+        "huihui",
+        "unsloth",
+        "qwen",
+        "qwen4_moe"
+      ]
+    },
+    {
+      "model_id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+      "url": "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+      "likes": 495,
+      "downloads": 674223,
+      "trending_score": 156.79999999999998,
+      "tags": [
+        "transformers",
+        "gguf",
+        "text-generation-inference",
+        "unsloth",
+        "qwen3_5",
+        "reasoning",
+        "distillation",
+        "deepseek"
+      ]
+    },
+    {
+      "model_id": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "likes": 218,
+      "downloads": 194686,
+      "trending_score": 153,
+      "tags": [
+        "gguf",
+        "llama.cpp",
+        "qwen4",
+        "moe",
+        "swift",
+        "gsq",
+        "rco",
+        "quantization"
+      ]
+    },
+    {
+      "model_id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "likes": 203,
+      "downloads": 77815,
+      "trending_score": 135,
+      "tags": [
+        "gguf",
+        "qwen4",
+        "qwen4-35b-a3b",
+        "fable-5",
+        "coding",
+        "distilled",
+        "moe",
+        "llama.cpp"
+      ]
+    },
+    {
+      "model_id": "oracomputing/Qwen4-35B-A3B-Ora-GGUF",
+      "url": "https://huggingface.co/oracomputing/Qwen4-35B-A3B-Ora-GGUF",
+      "likes": 229,
+      "downloads": 96760,
+      "trending_score": 114,
+      "tags": [
+        "gguf",
+        "llama.cpp",
+        "quantized",
+        "moe",
+        "reasoning",
+        "tool-use",
+        "image-text-to-text",
+        "base_model:Qwen/Qwen4-35B-A3B"
+      ]
+    },
+    {
+      "model_id": "ukisai/Swift-Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF",
+      "likes": 165,
+      "downloads": 355896,
+      "trending_score": 106,
+      "tags": [
+        "gguf",
+        "quantized",
+        "llama.cpp",
+        "qwen4",
+        "moe",
+        "reasoning",
+        "efficient-thinking",
+        "token-efficient"
+      ]
+    },
+    {
+      "model_id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "likes": 869,
+      "downloads": 465854,
+      "trending_score": 95.19999999999999,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "gguf",
+        "qwen4_moe",
+        "image-text-to-text",
+        "qwen4",
+        "moe",
+        "obliteratus"
+      ]
+    },
+    {
+      "model_id": "adventists-ai/Sophon-Realtime-v2-29B",
+      "url": "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B",
+      "likes": 249,
+      "downloads": 847,
+      "trending_score": 87,
+      "tags": [
+        "vllm",
+        "onnx",
+        "safetensors",
+        "sophon_realtime",
+        "full-duplex",
+        "speech-to-speech",
+        "realtime",
+        "voice-agent"
+      ]
+    },
+    {
+      "model_id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata",
+      "likes": 693,
+      "downloads": 787547,
+      "trending_score": 81.19999999999999,
+      "tags": [
+        "gguf",
+        "strata",
+        "strata-v1.2",
+        "q4-lite",
+        "abliterated",
+        "uncensored",
+        "quantization",
+        "tensor-transplant"
+      ]
+    },
+    {
+      "model_id": "ukisai/Swift-Qwen4-35B-A3B-Basalt",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt",
+      "likes": 97,
+      "downloads": 135415,
+      "trending_score": 74,
+      "tags": [
+        "basalt",
+        "nvfp4",
+        "mxfp8",
+        "blackwell",
+        "qwen4",
+        "moe",
+        "reasoning",
+        "efficient-thinking"
+      ]
+    },
+    {
+      "model_id": "dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+      "url": "https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+      "likes": 590,
+      "downloads": 1659900,
+      "trending_score": 67.19999999999999,
+      "tags": [
+        "llama.cpp",
+        "gguf",
+        "qwen4",
+        "qwen4-moe",
+        "imatrix",
+        "vision-language",
+        "video",
+        "mmproj"
+      ]
+    },
+    {
+      "model_id": "Rhine-AI/basil-1b",
+      "url": "https://huggingface.co/Rhine-AI/basil-1b",
+      "likes": 62,
+      "downloads": 1338,
+      "trending_score": 61,
+      "tags": [
+        "safetensors",
+        "basil_duodit",
+        "diffusion",
+        "block-diffusion",
+        "uniform-state-diffusion",
+        "looped-transformer",
+        "reasoning",
+        "math"
+      ]
+    },
+    {
+      "model_id": "QUASAR-QAT/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF",
+      "likes": 62,
+      "downloads": 50080,
+      "trending_score": 56,
+      "tags": [
+        "gguf",
+        "llama.cpp",
+        "ollama",
+        "lm-studio",
+        "quantized",
+        "qat",
+        "quantization-aware-training",
+        "quasar"
+      ]
+    },
+    {
+      "model_id": "SC117/Qwen4-35B-A3B-abliterated-Basalt",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Basalt",
+      "likes": 101,
+      "downloads": 673692,
+      "trending_score": 54.599999999999994,
+      "tags": [
+        "basalt",
+        "nvfp4",
+        "dflash2",
+        "mtp",
+        "abliterated",
+        "uncensored",
+        "tensor-transplant",
+        "delta-patch"
+      ]
+    },
+    {
+      "model_id": "Blackfrost-AI/Cyber-Frost-35B",
+      "url": "https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B",
+      "likes": 479,
+      "downloads": 3122,
+      "trending_score": 54,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen4_moe",
+        "image-text-to-text",
+        "qwen4",
+        "moe",
+        "bf16",
+        "1m-context"
+      ]
+    },
+    {
+      "model_id": "DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF",
+      "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF",
+      "likes": 216,
+      "downloads": 263364,
+      "trending_score": 49,
+      "tags": [
+        "gguf",
+        "Mixture of Experts",
+        "MOE",
+        "Qwen4",
+        "qwen4_moe",
+        "Turbo-Brilliance V 2.0",
+        "54 instruct modes",
+        "54 low reasoning modes"
+      ]
+    },
+    {
+      "model_id": "rapid-mlx/Adaptive-Looped-Qwen4-35B-A3B",
+      "url": "https://huggingface.co/rapid-mlx/Adaptive-Looped-Qwen4-35B-A3B",
+      "likes": 48,
+      "downloads": 0,
+      "trending_score": 47,
+      "tags": [
+        "vllm",
+        "sglang",
+        "transformers",
+        "qwen4",
+        "looped-transformer",
+        "test-time-compute",
+        "adaptive-compute",
+        "code"
+      ]
+    },
+    {
+      "model_id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+      "url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+      "likes": 3795,
+      "downloads": 2369963,
+      "trending_score": 40.599999999999994,
+      "tags": [
+        "gguf",
+        "unsloth",
+        "fine tune",
+        "heretic",
+        "uncensored",
+        "abliterated",
+        "ara",
+        "MTP GGUF Quants"
+      ]
+    },
+    {
+      "model_id": "orcarouter/Qwen4-35B-A3B-abliterated",
+      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated",
+      "likes": 156,
+      "downloads": 2645,
+      "trending_score": 39.9,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "qwen4_moe",
+        "image-text-to-text",
+        "qwen",
+        "qwen4",
+        "moe",
+        "reasoning"
+      ]
+    },
+    {
+      "model_id": "Blackfrost-AI/K3.1-Cyber",
+      "url": "https://huggingface.co/Blackfrost-AI/K3.1-Cyber",
+      "likes": 36,
+      "downloads": 130,
+      "trending_score": 36,
+      "tags": [
+        "transformers",
+        "safetensors",
+        "kimi_k31",
+        "text-generation",
+        "kimi",
+        "moe",
+        "mxfp4",
+        "bf16-lora-merge"
+      ]
+    },
+    {
+      "model_id": "orcarouter/DeepSeek-V4.1-Flash-1017-abliterated-GGUF",
+      "url": "https://huggingface.co/orcarouter/DeepSeek-V4.1-Flash-1017-abliterated-GGUF",
+      "likes": 642,
+      "downloads": 227298,
+      "trending_score": 32.199999999999996,
+      "tags": [
+        "gguf",
+        "llama.cpp",
+        "local",
+        "deepseek",
+        "deepseek-v4",
+        "deepseek-v4.1-flash",
+        "deepseek-v4.1-flash-1017",
+        "moe"
+      ]
+    },
+    {
+      "model_id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
+      "url": "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF",
+      "likes": 404,
+      "downloads": 1432131,
+      "trending_score": 30.799999999999997,
+      "tags": [
+        "transformers",
+        "gguf",
+        "text-generation-inference",
+        "unsloth",
+        "qwen3_5",
+        "reasoning",
+        "distillation",
+        "deepseek"
+      ]
+    },
+    {
+      "model_id": "orcarouter/Qwen4-35B-A3B-abliterated-MLX",
+      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-MLX",
+      "likes": 333,
+      "downloads": 0,
+      "trending_score": 30.099999999999998,
+      "tags": [
+        "mlx",
+        "safetensors",
+        "apple-silicon",
+        "qwen",
+        "qwen4",
+        "moe",
+        "reasoning",
+        "coding"
+      ]
+    },
+    {
+      "model_id": "Nanbeige/Nanbeige4.3-3B-Dflash2",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-Dflash2",
+      "likes": 28,
+      "downloads": 1157,
+      "trending_score": 28,
+      "tags": [
+        "safetensors",
+        "qwen3",
+        "dflash2",
+        "speculative-decoding",
+        "draft-model",
+        "sglang",
+        "vllm",
+        "llm"
+      ]
     }
   ],
-  "hf_models": [],
   "note": "Weekly trend candidates for frameworks and startups KBs. Review before admission."
 }
