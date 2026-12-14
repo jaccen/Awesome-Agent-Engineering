@@ -1,6 +1,14 @@
-# Astra Lab · GPT-6.3 案例库
+# Astra Lab · GPT-6.3 案例库与使用规范
 
 [在线浏览](https://jaccen.github.io/Awesome-Agent-Engineering/) · [English site](https://jaccen.github.io/Awesome-Agent-Engineering/?lang=en) · [中文专栏](../docs/gpt-6.3-astra-cn.md) · [English gallery](../docs/gpt-6.3-astra.md) · [案例数据](../data/specials/gpt-6.3-astra.json)
+
+## 使用规范
+
+从顶部导航打开「使用规范」。两份三维制作协议分别根据 Director’s 3D Production Protocol v4.0 和 v3.0 整理。还可按任务选择建模、材质、布光、验真、终帧检查和性能测试模板。工程改造与同题对照由 Astra Lab 编写。全部为社区实践模板，画质与帧率是验收目标。
+
+- 在「项目需求」中写明场景、工具和交付要求，也可点「填入示例」再修改。复制全文和下载 TXT 会将需求放在开头。章节旁的复制按钮只复制该节。
+- 输入内容按模板和语言分别保留在当前页面内，刷新即清空。复制权限不足时可在弹窗内手动复制。
+- 新增规范时，编辑[规范数据](../data/specials/astra-guides.json)，复用现有条目结构、图标和分组。使用唯一的英文短 ID，保留已有 ID。提供双语标题、简介和分节正文，可选填双语示例。重新构建后用 `guides.html#director-v4` 或 `guides.html?lang=en#director-v3` 检查直达链接。
 
 ## 作品投稿
 
@@ -24,7 +32,7 @@
 python scripts/build_astra.py
 ```
 
-双击 `dist/astra/index.html` 即可浏览。这个单文件包含界面、案例文本和绘图代码。封面与视频直接从原站加载，需联网。原站不可用时仍可阅读文字和打开来源。构建产物由 Git 忽略。
+双击 `dist/astra/index.html` 浏览案例，或打开 `dist/astra/guides.html` 离线使用规范。两个文件都自带界面和文本，请放在同一目录以便互相跳转。封面与视频直接从原站加载，需联网。原站不可用时仍可阅读文字和打开来源。构建产物由 Git 忽略。
 
 开发时可在仓库根目录运行 `python -m http.server 8000 --bind 127.0.0.1`，打开 [本地页面](http://127.0.0.1:8000/astra/)。此模式直接读取仓库 JSON。线上版和本地服务支持 `?lang=en#sky-circuit` 形式的链接。双击版复制作者原文链接，以免分享本机路径。
 
@@ -48,13 +56,15 @@ python scripts/build_astra.py
 
 ## GitHub Pages 发布
 
-1. 将改动合入默认分支。请包含 `astra/`、`data/specials/gpt-6.3-astra.json`、`scripts/build_astra.py`、`scripts/astra_showcase.py`、`scripts/sync_carriers.py`、双语专栏和 [发布工作流](../.github/workflows/astra-pages.yml)。
+1. 将改动合入默认分支。请包含 `astra/`、`data/specials/gpt-6.3-astra.json`、`data/specials/astra-guides.json`、`scripts/build_astra.py`、`scripts/astra_showcase.py`、`scripts/sync_carriers.py`、双语专栏和 [发布工作流](../.github/workflows/astra-pages.yml)。
 2. 打开仓库 **Settings → Pages → Build and deployment**，将 **Source** 设为 **GitHub Actions**。
 3. 从 **Actions → Publish Astra Lab → Run workflow** 选择 `main` 并运行。工作流只发布 `dist/astra`，它会占用本仓库的 Pages 根路径。首次上线和后续更新均需手动运行。
 4. 从部署摘要进入生成的网址。本站地址为 [Astra Lab](https://jaccen.github.io/Awesome-Agent-Engineering/)。验证英文链接、案例直达、收藏刷新和视频播放。
 
-若已有其他网站使用当前 Pages 根路径，可把生成的 `index.html` 放到现有站点的独立子目录。参考 [GitHub Pages 自定义工作流说明](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。
+若已有其他网站使用当前 Pages 根路径，可把生成的两个 HTML 文件一起放到现有站点的独立子目录。参考 [GitHub Pages 自定义工作流说明](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。
 
 ## Quick start
+
+Open `dist/astra/guides.html?lang=en` after building to browse the community templates. Add a brief, copy the prompt or a section, or download a text file. Keep both HTML files together for navigation.
 
 Run `python scripts/build_astra.py` and open `dist/astra/index.html`. For English, choose **EN** or append `?lang=en` to the deployed URL. Covers and videos load from their original hosts. Bookmarks, review status and notes stay in the current browser. For deployment, enable GitHub Actions in the repository’s Pages settings and run **Publish Astra Lab** manually on the default branch.

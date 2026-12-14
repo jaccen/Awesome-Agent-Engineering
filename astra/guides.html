@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Astra Lab 的 GPT-6.3 使用规范与可复制提示词，涵盖真三维建模、材质、灯光、交互与验收。">
+<title>GPT-6.3 Astra 使用规范 · Astra Lab</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="guides.css">
+<script defer src="guides.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="brand" href="index.html" data-home=""><img src="mark.svg" width="39" height="39" alt="">Astra<span>Lab</span></a>
+  <nav>
+    <a data-home="" href="index.html" data-ui="explore">案例探索</a>
+    <a class="active" aria-current="page" href="guides.html" data-ui="guides">使用规范</a>
+    <a data-home="#bookmarks" href="index.html#bookmarks" data-ui="saved">我的收藏</a>
+  </nav>
+  <div class="tools">
+    <a id="submit-case" class="primary" data-home="#submit" href="index.html#submit"><span aria-hidden="true">＋</span><span data-ui="submit">投稿</span></a>
+    <button id="lang"></button>
+    <a class="github" aria-label="GitHub" href="https://github.com/jaccen/Awesome-Agent-Engineering" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.57.1.78-.25.78-.55v-2.15c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.27-1.68-1.27-1.68-1.04-.72.08-.7.08-.7 1.16.09 1.76 1.19 1.76 1.19 1.02 1.75 2.69 1.24 3.35.95.1-.74.4-1.24.73-1.53-2.56-.29-5.25-1.28-5.25-5.7 0-1.25.45-2.29 1.19-3.1-.12-.3-.52-1.48.11-3.06 0 0 .97-.3 3.16 1.18a11 11 0 0 1 5.75 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.76.11 3.05.74.82 1.19 1.86 1.19 3.12 0 4.42-2.7 5.39-5.26 5.68.42.36.78 1.06.78 2.14v3.15c0 .3.2.66.79.55A11.5 11.5 0 0 0 12 .8Z"/></svg><span>GitHub</span></a>
+  </div>
+</div></header>
+<main>
+  <section class="hero">
+    <div class="wrap guide-intro">
+      <h1>GPT-6.3 <em>Astra</em> <span data-ui="guides">使用规范</span></h1>
+      <p data-ui="intro">选择一份规范，填入项目需求，复制到新对话或已有工程中使用。</p>
+      <svg class="blueprint" viewBox="0 0 520 184" aria-hidden="true" fill="none">
+        <defs>
+          <linearGradient id="face" x2=".88" y2=".85">
+            <stop stop-color="#98f4ff"/><stop offset=".5" stop-color="#318eff"/><stop offset="1" stop-color="#2346f5"/>
+          </linearGradient>
+          <linearGradient id="edge">
+            <stop stop-color="#90dcff"/><stop offset=".48" stop-color="#3068fa"/><stop offset=".51" stop-color="#1036da"/><stop offset="1" stop-color="#6fdaff"/>
+          </linearGradient>
+          <pattern id="net" width="32" height="14" patternUnits="userSpaceOnUse">
+            <path stroke="#fff" stroke-width=".6" d="M0 0L32 14M0 14L32 0"/>
+          </pattern>
+          <g id="pane" stroke="#f3ffff" stroke-width="1.2" stroke-linejoin="round">
+            <path fill="url(#edge)" d="M154 52v8q0 3 6 6l92 40q8 4 16 0l92-40q6-3 6-6v-8z"/>
+            <path fill="url(#face)" d="M159 47l93-41q8-3 16 0l93 41q10 5 0 10l-93 41q-8 3-16 0l-93-41q-10-5 0-10z"/>
+            <path fill="url(#net)" stroke="none" opacity=".35" d="M154 52L260 5l106 47-106 48z"/>
+          </g>
+        </defs>
+        <g stroke="#3483ff" opacity=".5">
+          <path d="M0 107h90l52-23h55m160 1h28l58 23h80M40 47h75l62 29m160 0 64-29h64M71 142h52l75-33m120-2 80 35h58"/>
+          <path stroke-dasharray="4 5" d="M145 0v184M375 0v184M0 127h101l35-15M520 127h-101l-35-15M110 95l150 67 150-67-150-67Z"/>
+          <path d="M76 77h12m-6-6v12m338-3h12m-6-6v12M135 27h12m-6-6v12m242 0h12m-6-6v12"/>
+        </g>
+        <g fill="#377cff" stroke="white" stroke-width="2">
+          <circle cx="90" cy="107" r="4"/><circle cx="115" cy="47" r="4"/>
+          <circle cx="401" cy="47" r="4"/><circle cx="398" cy="142" r="4"/><circle cx="123" cy="142" r="4"/>
+        </g>
+        <use href="#pane" y="68" opacity=".45"/>
+        <use href="#pane" y="39" opacity=".72"/>
+        <use href="#pane" y="10"/>
+        <path stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M237 52l-24 10 24 10m46-20 24 10-24 10m-12-26-22 32"/>
+      </svg>
+    </div>
+  </section>
+  <div class="wrap library">
+    <aside>
+      <div class="find-row">
+        <label id="lookup" class="search"><input type="search" autocomplete="off" id="find"><kbd>/</kbd></label>
+        <button id="toggle-menu" aria-expanded="false" aria-controls="catalog"></button>
+      </div>
+      <div id="catalog"></div>
+    </aside>
+    <section id="reader" aria-labelledby="guide-title" hidden>
+      <div class="actions">
+        <div class="title-line"><h2 id="guide-title"></h2><span id="version"></span></div>
+        <button id="copy-all" class="primary"></button>
+      </div>
+      <div class="guide-body">
+        <p id="description"></p>
+        <div class="brief">
+          <div><label for="task" data-ui="task"></label><button id="example"></button></div>
+          <textarea id="task" rows="2" maxlength="3000" spellcheck="false"></textarea>
+        </div>
+        <div class="prompt-bar">
+          <h3 data-ui="prompt"></h3><span id="length"></span>
+          <button id="export"></button>
+        </div>
+        <div id="sections"></div>
+        <p id="source"></p>
+      </div>
+    </section>
+    <section id="no-results" hidden><p data-ui="none"></p><button data-ui="clear" id="clear"></button></section>
+  </div>
+</main>
+<footer class="wrap"><span data-ui="credit"></span><a href="index.html" data-home="" data-ui="back"></a></footer>
+<div id="toast" role="status"></div>
+<dialog id="manual"><form method="dialog"><p data-ui="manual"></p><textarea readonly rows="10"></textarea><button class="primary" data-ui="close"></button></form></dialog>
+<noscript>请启用 JavaScript 以浏览和复制规范。</noscript>
+</body>
+</html>

@@ -25,6 +25,7 @@ function icon(key) {
   return `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="${paths[key]}"/></svg>`;
 }
 const labels = {
+  guides:['使用规范','Guides'],
   explore:['案例探索','Explore'], saved:['我的收藏','Bookmarks'], heading:['案例库','Gallery'],
   all:['全部案例','All'], game:['游戏互动','Games'], '3d':['3D 世界','3D'], video:['影音创作','Media'],
   ui:['界面设计','Design'], code:['编程开发','Code'], test:['能力评测','Tests'],
@@ -100,6 +101,7 @@ function notify(msg) {
   timer=setTimeout(()=>$('#toast').textContent='',2200);
 }
 function setup() {
+  $('#guides-link').href=lang==='en'?'guides.html?lang=en':'guides.html';
   document.documentElement.lang = lang==='zh'?'zh-Hans':'en';
   document.title='GPT-6.3 Astra '+t('heading')+' · Astra Lab';
   for(const el of document.querySelectorAll('[data-key]')) el.textContent=t(el.dataset.key);
@@ -324,7 +326,13 @@ async function start() {
   const order=c=>priority.includes(c.id)?priority.indexOf(c.id):priority.length;
   cases=data.map(c=>({...c,search:JSON.stringify([c.id,c.zh,c.en,c.author,c.links,labels[c.category]]).toLowerCase()}));
   cases.sort((a,b)=>order(a)-order(b));
+  const entry=location.hash;
+  if(entry==='#bookmarks'||entry==='#submit') {
+    bookmarks=entry==='#bookmarks';
+    history.replaceState(null,'',location.href.split('#')[0]);
+  }
   listen();setup();syncHash();
+  if(entry==='#submit') submission.showModal();
 }
 start().catch(error=>{console.error(error);gallery.textContent=t('load');});
 

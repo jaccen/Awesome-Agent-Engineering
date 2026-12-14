@@ -1,0 +1,472 @@
+[
+  {
+    "id": "director-v4",
+    "group": "protocol",
+    "icon": "cube",
+    "title": {
+      "zh": "真三维 AAA 电影级与交互世界",
+      "en": "AAA cinematic 3D and interactive worlds"
+    },
+    "version": "v4.0",
+    "summary": {
+      "zh": "适合从零搭建场景或升级现有工程。按设备与交付形式选择管线，核验几何、画质和实测性能。",
+      "en": "Build or upgrade a scene. Choose a pipeline for the intended device and verify geometry, image quality and measured performance."
+    },
+    "example": {
+      "zh": "用 Three.js 制作雨后山寺。以重檐大殿为主景，允许自由漫游和拍照，交付可在桌面浏览器运行的工程。",
+      "en": "Build a mountain temple after rain in Three.js. Focus on the tiered hall, include free exploration and photo mode, and deliver a desktop browser project."
+    },
+    "sections": [
+      {
+        "title": {
+          "zh": "明确目标与约束",
+          "en": "Define the brief"
+        },
+        "text": {
+          "zh": "请按导演、建模、材质、灯光和技术美术的职责完成本次真三维项目。先读取我提供的参考图、代码和运行条件，保留已有有效功能。以 AAA 游戏实机或电影定帧为视觉目标，按实际结果验收。\n缺少主题或交付形式时先问清。将工作优先级分为建模与材质 55%、灯光与环境 25%、构图与后期 20%。这组比例不代表 GPU 用量。",
+          "en": "Take responsibility for direction, modeling, shading, lighting and technical art on this 3D project. Inspect my references, code and runtime constraints. Preserve working features. Aim for a cinematic still or AAA gameplay and evaluate the delivered result.\nAsk for the subject or deliverable if missing. Prioritize modeling and materials at 55%, lighting and environment at 25%, framing and finishing at 20%. These weights describe effort, not measured GPU use."
+        }
+      },
+      {
+        "title": {
+          "zh": "锁定管线与场景蓝图",
+          "en": "Choose one pipeline and write the blueprint"
+        },
+        "text": {
+          "zh": "先检查工具、依赖和设备，选定一条管线并说明原因。实时项目有 Blender 时，用本地脚本建模、展开 UV、烘焙并导出 GLB，再由 Three.js 加载。按设备与项目选择 WebGL 或 WebGPU，先跑通最小场景。\n无 Blender 的网页项目用参数曲面、样条放样或 SDF 构造实体，离屏生成材质。离线静帧优先用 Blender Cycles，单独记录采样、反弹与降噪。工具不满足关键要求时先列明障碍，确认替代方案后再改动相关部分。\n将 SCENE_BLUEPRINT 写入工程。设 1 单位为 1 米，列出主资产、子件、贴图、前中远景范围、风格、机位、分辨率和性能预算。大场景先试 24–35 mm，近景先试 35–65 mm，注明传感器尺寸。",
+          "en": "Check tools, dependencies and devices. Choose one pipeline and explain why. For real time with Blender, script the geometry, unwrap UVs, bake and export GLB locally. Load it in Three.js. Test a minimal WebGL or WebGPU scene on the target first.\nFor the web without Blender, build solids with parametric surfaces, lofts or SDFs and bake materials offscreen. Prefer Blender Cycles for offline stills. Record samples, bounces and denoising. Flag blocking tool limitations and confirm any substitute before using it.\nCreate SCENE_BLUEPRINT in the project. Use meters. List hero assets, components, maps, depth layers, style, cameras, resolution and budgets. Try 24–35 mm for wide scenes or 35–65 mm for closer views and specify the sensor size."
+        }
+      },
+      {
+        "title": {
+          "zh": "自建资产与五级造型",
+          "en": "Build original assets at five scales"
+        },
+        "text": {
+          "zh": "模型、动画、贴图、环境反射与音效全部在本地通过代码或 Blender 生成。记录并锁定软件依赖。禁止运行时拉取外部美术资产。参考图仅用于构图、尺度和光色，禁止把主体投影到面片、浅浮雕或广告牌上替代实体。\n逐件完成 Macro 剪影与尺度、Primary 主体分件、Secondary 连接与倒角、Tertiary 磨损与附属物、Micro-Relief 微浮雕。用已知尺寸物体锚定尺度，检查接地与遮挡，打破机械重复。\n按题材细化。古建做出重檐、瓦垄、斗拱和内凹门窗，巨像拆分体块、冠饰、叠甲和莲座，都市与载具落实窗框、管线、板缝和内饰，自然环境区分分枝、树冠、地被和湿岸。",
+          "en": "Generate models, animation, maps, environment reflections and sound locally in code or Blender. Pin software dependencies. Load no remote art at runtime. Use references for framing, scale and light only. Never substitute a projected image, shallow relief or billboard for the subject.\nBuild each asset through Macro silhouette and scale, Primary masses, Secondary joints and bevels, Tertiary wear and attachments, and Micro-Relief. Anchor scale with a known object, inspect contact and occlusion, and vary repetitions.\nChoose relevant details. Build layered eaves, tiles, brackets and inset windows for temples. Separate anatomy, crowns, armor and pedestals for statues. Model window frames, pipes, panels and cabins in cities. Vary branches, canopies, ground cover and wet banks outdoors."
+        }
+      },
+      {
+        "title": {
+          "zh": "材质、光照与空间层次",
+          "en": "Materials, light and depth"
+        },
+        "text": {
+          "zh": "核心材质生成至少 1024×1024 的基础色、法线、高度或凹凸、粗糙度、金属度和 AO 贴图。分开制作凹槽积垢与凸棱磨损遮罩。先试凹处粗糙度 0.75–0.95、磨亮边缘 0.08–0.35，在转动光源后按材质修正。\n用本地程序化天空或光棚提供反射。以方向主光塑形，负补光保留暗部，窄轮廓光分离边缘，灯笼或窗光照亮邻近表面。按需制作有遮挡的体积光、云影、深度雾、水面反射折射和岸边泡沫，避免单张特效贴片。",
+          "en": "Generate base color, normal, height or bump, roughness, metallic and AO maps at 1024×1024 or above for core materials. Mask recess dirt separately from polished edges. Try roughness of 0.75–0.95 in dirty grooves and 0.08–0.35 at polished edges. Tune under a moving light.\nProvide reflections from a local procedural sky or studio. Shape forms with a key, negative fill, narrow rim and motivated practicals that affect nearby surfaces. Add occluded light shafts, cloud shadows, depth fog, water reflection, refraction and foam only where needed. Avoid single-plane effects."
+        }
+      },
+      {
+        "title": {
+          "zh": "渲染与交互分档",
+          "en": "Rendering and interaction modes"
+        },
+        "text": {
+          "zh": "实时管线先验证线性 HDR 缓冲，再按需加入遮蔽、抗锯齿、景深和选择性 Bloom。仅做一次色调映射与显示转换。用关闭后期的对照帧检查暗部和高光。分别报告光栅抗锯齿采样和实际路径追踪采样。\n静帧关闭 HUD、物理、音效与无关模拟。交互场景按需加入碰撞、跟随相机、角色动画、环境行为和本地合成音。用实例化、LOD、剔除和动态步数争取目标设备上 60 FPS。拍照模式停稳后提高采样，移动时清空累积。",
+          "en": "For real time, validate linear HDR buffers before adding occlusion, antialiasing, depth of field or selective bloom. Apply tone mapping and display conversion once. Compare a frame without effects for shadow and highlight detail. Report raster AA and actual path-tracing samples separately.\nDisable HUD, physics, audio and irrelevant simulations for stills. For interaction add relevant collisions, follow cameras, animation, ambient behavior and locally synthesized sound. Target 60 FPS on the specified device with instancing, LOD, culling and adaptive steps. Accumulate samples when stationary in photo mode and reset on motion."
+        }
+      },
+      {
+        "title": {
+          "zh": "分两轮制作和验收",
+          "en": "Build and inspect in two passes"
+        },
+        "text": {
+          "zh": "第一轮跑通空间、光影、控制与加载流程，检查画布尺寸、时间步长、着色器数值和控制台。第二轮逐区替换占位资产，补全背面、接缝、接触阴影、表面细节和环境层次。\n提供 Final、Clay、Wireframe、World Normal 四种模式及自由环绕、主机位、90° 侧视和 180° 背视。诊断视图绕过风格化后期。实时版提供折叠控件、性能读数和 PNG 导出，离线版交付对应检查图。\n先查白模和网格中的贴片、穿插、悬空和缺面。再看 160 px 宽的灰度终帧，核对剪影、明暗和焦点。按影响列出最值得修复的三处问题，标明机位和坐标，返工后同机位复拍。问题不足三处时记录已检查项，禁止编造。",
+          "en": "First get layout, lighting, controls and loading working. Check canvas dimensions, time steps, shader values and console output. Then replace placeholders zone by zone. Finish rear surfaces, seams, contact shadows, material detail and atmosphere.\nProvide Final, Clay, Wireframe and World Normal views with free orbit, hero, 90° side and 180° rear cameras. Bypass stylized post effects in diagnostic modes. Supply collapsible controls, metrics and PNG capture in real time or the equivalent inspection renders offline.\nInspect clay and wireframe for cards, intersections, gaps and missing faces. Review a 160 px wide grayscale final for silhouette, value and focus. Locate up to three priority defects by view and coordinates. Repair and recapture from the same angles. If fewer appear, report what was checked without inventing defects."
+        }
+      },
+      {
+        "title": {
+          "zh": "交付可复核的结果",
+          "en": "Deliver evidence"
+        },
+        "text": {
+          "zh": "交付完整工程、运行步骤、资产生成脚本、检查图和修复前后对照。附表逐项列出资产、生成函数或 Blender 文件、贴图与尺寸、运动与声音、实际渲染步骤、设备和测量结果。不能运行或查看画面时，明确列出未验证项与本地检查步骤，禁止宣称已达标。",
+          "en": "Deliver the project, run instructions, generation scripts, diagnostic images and matched comparisons. Tabulate assets, functions or Blender files, map sizes, motion, sound, render stages, devices and measurements. If execution or inspection is unavailable, label unverified items and give local checks. Claim only demonstrated results."
+        }
+      }
+    ]
+  },
+  {
+    "id": "director-v3",
+    "group": "protocol",
+    "icon": "film",
+    "title": {
+      "zh": "真三维电影 CG 制作",
+      "en": "Cinematic 3D production"
+    },
+    "version": "v3.0",
+    "summary": {
+      "zh": "适合单幅作品或已有场景精修。优先解决侧背面穿帮、材质塑料感和过度辉光。",
+      "en": "For hero shots and existing scenes with missing geometry, plastic-looking materials or excessive bloom."
+    },
+    "example": {
+      "zh": "精修已有的海边灯塔场景，保留主机位。重点处理风化石墙、玻璃反射和黄昏的剪影，交付可环绕的场景。",
+      "en": "Refine my coastal lighthouse while preserving the hero camera. Focus on aged stone, glass reflections and dusk silhouettes. Deliver an orbitable scene."
+    },
+    "sections": [
+      {
+        "title": {
+          "zh": "导演与构图",
+          "en": "Direction and framing"
+        },
+        "text": {
+          "zh": "请基于我提供的参考图、场景说明或现有代码，制作可从任意方向检查的真三维电影 CG 场景。若主题和运行平台尚不明确，先询问。把 AAA 电影定帧作为目标，保留可编辑工程。\n按 55% 建模与材质、25% 灯光与环境、20% 构图与后期安排工作优先级。先确定前景框景、中景主体和远景轮廓，再用不对称的姿态、损耗和光向组织画面。",
+          "en": "Build a cinematic 3D scene from my references, description or code. It must withstand inspection from every side. Ask about the subject and platform if missing. Aim for a cinematic hero shot and keep the project editable.\nAllocate effort to modeling and materials (55%), lighting and environment (25%), and composition and post (20%). Frame a foreground, midground subject and distant silhouette. Vary pose, wear and lighting to avoid mechanical symmetry."
+        }
+      },
+      {
+        "title": {
+          "zh": "建模与材质",
+          "en": "Modeling and materials"
+        },
+        "text": {
+          "zh": "依次构造宏观剪影、主体分件、装饰与倒角、破损与铆钉、微浮雕。改变轮廓的结构必须建成实体，保留侧面厚度和背面。参考图只辅助设计，禁止用整张主体图贴在平面上充当模型。\n为核心材质生成至少 1024×1024 的程序化 PBR 纹理。让凹槽积垢和氧化，磨亮常接触的凸棱。结合 HDR 环境反射，通过扫光区分青铜、铁、鎏金与石材。",
+          "en": "Build the silhouette, structural parts, trim and bevels, wear and fasteners, then micro-relief. Model silhouette changes as solids with thickness and backs. Use references for design only. Never substitute a flat image for the subject.\nGenerate procedural PBR maps at 1024×1024 or above. Add dirt and oxidation in cavities. Polish frequently touched edges. Use HDR environment reflections and a moving light to distinguish bronze, iron, gilding and stone."
+        }
+      },
+      {
+        "title": {
+          "zh": "布光与后期",
+          "en": "Lighting and finishing"
+        },
+        "text": {
+          "zh": "先关闭 Bloom。用主光塑造体积，负补光压低杂散反射，轮廓光拉开主体与背景，场内可见光源给邻近物体投光。按光路和遮挡制作体积光。检查暗部构件和高光纹理后再少量加入辉光。",
+          "en": "Start with bloom off. Establish volume with a key, control spill with negative fill, separate the subject with a rim and illuminate nearby objects with practicals. Respect occlusion in light shafts. Inspect dark structures and bright textures before adding restrained bloom."
+        }
+      },
+      {
+        "title": {
+          "zh": "验收与返工",
+          "en": "Inspection and revision"
+        },
+        "text": {
+          "zh": "交付 Final、Clay、Wireframe、World Normal 四种可切换视图，支持 360° 环绕、90° 侧视和 180° 背视。先查白模的接地、穿插、空壳和粗糙占位。再把终帧缩至 160 px 宽并转成灰度，检查主体识别和明暗节奏。\n按影响排序记录至多三处具体缺陷，标明画面位置，修复后从同机位复验。交付可运行代码、可交互场景、操作说明和资产来源表。没有实际观察的项目标记为待验证。",
+          "en": "Supply switchable Final, Clay, Wireframe and World Normal views with 360° orbit, 90° side and 180° rear cameras. Inspect contact, intersections, shells and placeholders in clay. Then review the final at 160 px wide in grayscale for readability and values.\nLocate up to three specific defects by impact and frame position. Repair and check again from identical cameras. Deliver runnable code, an interactive scene, controls and asset provenance. Mark anything unseen as unverified."
+        }
+      }
+    ]
+  },
+  {
+    "id": "model",
+    "group": "craft",
+    "icon": "layers",
+    "title": {
+      "zh": "五级建模与结构拆解",
+      "en": "Five levels of geometry"
+    },
+    "version": null,
+    "summary": {
+      "zh": "修复只在主机位成立的模型，先从剪影和结构入手。",
+      "en": "Repair geometry that only works from the hero camera."
+    },
+    "example": {
+      "zh": "把现有山门从盒体改为可环绕的木构建筑，保留原有尺寸和行走路线。",
+      "en": "Replace the blockout gate with an orbitable timber structure. Preserve its footprint and walkway."
+    },
+    "sections": [
+      {
+        "title": {
+          "zh": "先锁定尺度与轮廓",
+          "en": "Lock scale and silhouette"
+        },
+        "text": {
+          "zh": "请检查我提供的场景或参考图，选出最影响画面的主资产。若未提供对象，先向我索取。用已知尺度物体校准尺寸，固定主机位。关闭复杂材质，从正、侧、背三面画出必须由几何实现的轮廓。",
+          "en": "Inspect my scene or reference and pick the main asset. Request it if missing. Calibrate dimensions with a known object and lock the hero camera. Disable detailed materials and outline the required front, side and rear geometry."
+        }
+      },
+      {
+        "title": {
+          "zh": "按五级清单直接改造",
+          "en": "Build in five passes"
+        },
+        "text": {
+          "zh": "Macro 建立整体姿态和负空间。Primary 划分承重、连接与活动部件。Secondary 处理厚度、转角、榫接与倒角。Tertiary 加入裂缝、铆钉和非对称损耗。Micro-Relief 用程序化法线与高度表达细纹。禁止用正面照片代替立体结构。\n古建逐层核对檐角、瓦垄、斗拱和窗洞。巨像核对解剖体量、叠甲、冠饰和底座接触。其他题材先给出等价分件。交付改造代码与三面白模对照，逐项注明几何或贴图承担的细节，以及尚未验证之处。",
+          "en": "Macro defines pose and negative space. Primary separates supports, joints and moving parts. Secondary adds thickness, joinery and bevels. Tertiary adds cracks, fasteners and irregular wear. Micro-Relief adds fine grain with procedural normal and height maps. Avoid photographic substitutes for geometry.\nFor temples inspect eaves, tiles, brackets and window openings. For statues inspect anatomy, armor, crowns and pedestal contact. Define equivalent parts for other subjects. Deliver code and three clay views. Identify modeled and mapped details and any missing checks."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pbr",
+    "group": "craft",
+    "icon": "sphere",
+    "title": {
+      "zh": "PBR 包浆与边缘磨损",
+      "en": "PBR patina and edge wear"
+    },
+    "version": null,
+    "summary": {
+      "zh": "让旧金属的凹槽、凸棱和大面在同一束光下呈现不同质感。",
+      "en": "Separate recesses, edges and broad surfaces under one light."
+    },
+    "example": {
+      "zh": "修复古铜钟表面像黑橡胶的问题，保留现有铭文和磨损分布。",
+      "en": "Fix the rubbery surface of my bronze bell. Preserve the inscriptions and existing wear."
+    },
+    "sections": [
+      {
+        "title": {
+          "zh": "区分几何与材质问题",
+          "en": "Isolate the cause"
+        },
+        "text": {
+          "zh": "请在我给出的工程中修复金属或石材发黑、过滑、像塑料的问题。先锁定相机和曝光，使用中性环境反射，检查表面法线、倒角、贴图色彩空间和粗糙度。一次只改一项并保留基线。",
+          "en": "Repair black, smooth or plastic-looking metal or stone in my project. Fix camera and exposure, use neutral reflections and check normals, bevels, map color spaces and roughness. Preserve a baseline and change one variable at a time."
+        }
+      },
+      {
+        "title": {
+          "zh": "分层制作与验证",
+          "en": "Layer and verify"
+        },
+        "text": {
+          "zh": "为主材质生成至少 1024×1024 的程序化贴图。分别输出基础色、粗糙度、金属度、法线和 AO。为凹槽包浆 Cavity Patina 与凸棱磨损 Edge Wear 分别生成遮罩，基于曲率、接触和暴露位置调制，避免整面均匀撒噪点。\n凹处积垢可从粗糙度 0.75–0.95 起试，磨亮金属边缘从 0.08–0.35 起试，按实际材质校正。做一次掠射扫光，交付两张遮罩、同机位前后对照、生成函数与参数。无法渲染时列出待测项。",
+          "en": "Generate procedural base color, roughness, metallic, normal and AO maps at 1024×1024 or higher. Build separate Cavity Patina and Edge Wear masks using curvature, contact and exposure. Avoid uniform noise.\nTry 0.75–0.95 roughness for dirty cavities and 0.08–0.35 for polished metal edges. Adjust to the material. Sweep a grazing light and deliver both masks, matched comparisons, generator functions and settings. Specify untested steps if rendering is unavailable."
+        }
+      }
+    ]
+  },
+  {
+    "id": "lighting",
+    "group": "craft",
+    "icon": "sun",
+    "title": {
+      "zh": "四层布光与辉光控制",
+      "en": "Four lighting layers and bloom"
+    },
+    "version": null,
+    "summary": {
+      "zh": "压住泛白的画面，找回暗部结构与高光细节。",
+      "en": "Recover shadow structure and highlight detail in a washed-out scene."
+    },
+    "example": {
+      "zh": "保持现有机位，改善夜间书房的暗部层次，让桌灯照亮书页但保留纸纹。",
+      "en": "Preserve the camera in my night study. Light the pages with a desk lamp while keeping paper grain and shadow detail."
+    },
+    "sections": [
+      {
+        "title": {
+          "zh": "逐层布光",
+          "en": "Light one layer at a time"
+        },
+        "text": {
+          "zh": "请在现有场景上保留机位与材质，锁定曝光。暂时关闭 Bloom、景深、暗角与颗粒，保存基线。先用方向主光建立受光面与背光面，再利用遮挡或减少补光控制暗面反射。用窄轮廓光分离背景，最后打开有来源的窗光、灯笼或车灯，确认周围表面也有受光。",
+          "en": "Keep camera and materials unchanged in the supplied scene. Lock exposure and save a baseline with bloom, depth of field, vignette and grain off. Add a directional key, reduce fill or flag spill, separate the silhouette with a narrow rim, then add practical sources such as windows or lanterns. Verify nearby surfaces receive their light."
+        }
+      },
+      {
+        "title": {
+          "zh": "验收与交付",
+          "en": "Verify and deliver"
+        },
+        "text": {
+          "zh": "只有光路中存在介质时才加入体积散射。移动镜头检查光束与遮挡是否一致。确认暗部有分件、高光有纹理后，只给强光核心加少量辉光。逐层保存对照图与灯位、强度、曝光、色调映射参数，交付实际修改及仍有剪切或漏光的位置。无法运行时给出检查步骤。",
+          "en": "Use volume scattering where a medium is present. Move the camera and verify occlusion. Preserve dark components and bright texture before adding restrained bloom to intense sources. Deliver edits, comparisons for each layer, light positions, intensity, exposure, tone mapping and any clipping or leaks. Provide a test procedure if execution is unavailable."
+        }
+      }
+    ]
+  },
+  {
+    "id": "inspection",
+    "group": "check",
+    "icon": "eye",
+    "title": {
+      "zh": "360° 真三维验真",
+      "en": "360° geometry inspection"
+    },
+    "version": null,
+    "summary": {
+      "zh": "用四种视图和固定机位，找出薄片、穿模、悬浮与缺面。",
+      "en": "Find cards, intersections, floating parts and holes using four views."
+    },
+    "example": {
+      "zh": "给现有 WebGL 展厅的陶瓷展品增加四种检查模式，优先检查瓶口厚度和底部封口。",
+      "en": "Add four inspection views for ceramics in my WebGL gallery. Inspect rim thickness and the closed base."
+    },
+    "sections": [
+      {
+        "title": {
+          "zh": "建立可复现的检查视图",
+          "en": "Set up reproducible views"
+        },
+        "text": {
+          "zh": "请为现有 Three.js、WebGL、WebGPU 或 Blender 场景添加可关闭的验真模式。先保存原镜头与渲染状态。固定同一时刻、物体姿态和焦距，围绕主体中心设置主视角、90° 侧视和 180° 背视，并允许连续环绕 360°。\n输出 Final 成片、Clay 中性白模、Wireframe 真实网格、World Normal 世界空间法线四种模式。诊断视图关闭辉光、景深与风格化调色。保留蒙皮与几何变形，额外说明位移和透明裁切对轮廓的影响。",
+          "en": "Add an optional inspection mode to my Three.js, WebGL, WebGPU or Blender scene. Save the original camera and rendering state. Freeze time, pose and focal length. Set up hero, 90° side and 180° rear views and allow a continuous 360° orbit.\nImplement Final, Clay, Wireframe and World Normal modes. Disable bloom, depth of field and creative grading in the diagnostics. Preserve skinning and geometric deformation. Explain any silhouettes from displacement or alpha cutouts."
+        }
+      },
+      {
+        "title": {
+          "zh": "记录证据",
+          "en": "Record evidence"
+        },
+        "text": {
+          "zh": "逐一检查 3 个机位 × 4 种模式，交付带标注的 12 格对照图或可运行的导出脚本。重点看侧面厚度、背面缺口、接地、互穿、法线突变和始终朝向相机的面片。逐项记录对象名、机位、证据和修复建议。退出后恢复原状态，无法检查的项目标为待验。",
+          "en": "Inspect three views across four modes. Deliver a labeled 12-frame sheet or runnable capture script. Check thickness, rear gaps, contact, intersections, normal discontinuities and camera-facing cards. Record object, view, evidence and fix. Restore original state on exit and flag unchecked items."
+        }
+      }
+    ]
+  },
+  {
+    "id": "review",
+    "group": "check",
+    "icon": "check",
+    "title": {
+      "zh": "终帧质检与返工",
+      "en": "Final frame review"
+    },
+    "version": null,
+    "summary": {
+      "zh": "用 160 px 灰度缩略图检查剪影、层次和视觉焦点。",
+      "en": "Test silhouette, depth and focus at 160 px in grayscale."
+    },
+    "example": {
+      "zh": "检查我上传的城市夜景终帧，重点看远处楼群是否抢走前景人物的视觉重心。",
+      "en": "Review my city night render. Check if the skyline draws attention away from the foreground figure."
+    },
+    "sections": [
+      {
+        "title": {
+          "zh": "先看结构，再看画面",
+          "en": "Check structure, then composition"
+        },
+        "text": {
+          "zh": "请独立审查当前场景，先记录版本与相机参数。第一轮在白模、线框、侧视和背视中排查悬浮、穿模、占位几何与重复阵列。第二轮把终帧等比缩至 160 px 宽并转成灰度，与原尺寸彩色图并排检查。判断主体能否一眼识别、轮廓是否粘连、最亮区域是否抢走焦点。",
+          "en": "Review the scene independently. Record version and camera settings. First check clay, wireframe, side and rear views for gaps, intersections, placeholders and repeated arrays. Then compare a 160 px wide grayscale thumbnail with the full color original. Check recognition, overlapping silhouettes and competing highlights."
+        }
+      },
+      {
+        "title": {
+          "zh": "修复并复拍",
+          "en": "Repair and recapture"
+        },
+        "text": {
+          "zh": "优先列出影响最大的三处真实缺陷。用左上角为原点的百分比坐标标记位置，写明现象、可能原因、最小修复和复验条件。有工程与修改授权时直接修复并在相同曝光、机位和分辨率下复拍。只有截图时明确无法判断的三维结构。不要为凑数虚构问题、截图或测试结果。",
+          "en": "Rank up to three observed defects. Use percentage coordinates from the top left. Give symptoms, likely cause, smallest fix and retest condition. With project access and editing permission, repair and recapture with the same exposure, camera and resolution. State what a screenshot alone cannot establish. Never invent issues, images or results."
+        }
+      }
+    ]
+  },
+  {
+    "id": "performance",
+    "group": "check",
+    "icon": "gauge",
+    "title": {
+      "zh": "实时性能与拍照模式",
+      "en": "Real-time and photo modes"
+    },
+    "version": null,
+    "summary": {
+      "zh": "区分运行帧率和静帧质量，留下同设备、同路径的实测记录。",
+      "en": "Separate gameplay speed from still quality with matched runs."
+    },
+    "example": {
+      "zh": "优化现有 WebGPU 森林漫游工程，在指定笔记本上以 1920×1080 测试，保留原有光照风格。",
+      "en": "Optimize my WebGPU forest at 1920×1080 on the target laptop while keeping the lighting style."
+    },
+    "sections": [
+      {
+        "title": {
+          "zh": "先测基线",
+          "en": "Measure a baseline"
+        },
+        "text": {
+          "zh": "请为我的实时三维项目建立两种画质模式。先记录设备、系统、浏览器、图形后端、像素比、实际渲染尺寸与质量设置。固定一段包含近景、远景和快速转向的相机路径。预热后重复三次，逐次记录帧时间中位数、P95、平均 FPS 和可见异常。",
+          "en": "Create two quality modes for my real-time 3D project. Log device, OS, browser, backend, pixel ratio, render resolution and quality settings. Fix a camera path with close, distant and fast turning shots. Warm up and repeat three times. Report median and p95 frame time, mean FPS and visible issues per run."
+        }
+      },
+      {
+        "title": {
+          "zh": "分档优化与复验",
+          "en": "Tune each mode and retest"
+        },
+        "text": {
+          "zh": "交互态以目标设备 60 FPS 为起点，按瓶颈逐项测试实例化、LOD、视锥剔除、阴影范围与体积步数。拍照态停稳后提高采样与分辨率，镜头或场景变化时清空过期累积。光栅抗锯齿采样和路径追踪 SPP 分开标记。\n交付切换控件、代码、同路径前后数据和同机位画质对照。列出丢失的细节、切换延迟与未测设备。没有运行条件时只给可执行测量脚本和目标，实测栏标记为未测。",
+          "en": "Target 60 FPS on the specified device during interaction. Test instancing, LOD, frustum culling, shadow bounds and volume steps one by one against observed bottlenecks. Raise sampling and resolution after motion stops in photo mode. Reset stale accumulation on changes. Label raster AA and path-traced SPP separately.\nDeliver controls, code, matched path measurements and same-camera quality comparisons. Note lost detail, switching latency and untested devices. Without a runtime, provide a measurement script and targets and mark results unmeasured."
+        }
+      }
+    ]
+  },
+  {
+    "id": "handoff",
+    "group": "general",
+    "icon": "code",
+    "title": {
+      "zh": "现有工程增量改造",
+      "en": "Upgrade an existing project"
+    },
+    "version": null,
+    "summary": {
+      "zh": "在保留既有功能的前提下，把目标、改动和回归验证写清楚。",
+      "en": "Scope changes and verify existing behavior before delivery."
+    },
+    "example": {
+      "zh": "在现有资料库中增加按标签筛选，保留搜索、收藏和旧链接。",
+      "en": "Add tag filters to my library. Preserve search, bookmarks and existing links."
+    },
+    "sections": [
+      {
+        "title": {
+          "zh": "读取现场并约定结果",
+          "en": "Inspect the project and define success"
+        },
+        "text": {
+          "zh": "请先检查当前工程的入口、运行方式、相关代码、已有测试和未提交改动。用一句话复述我的目标，列出需要保留的行为与可观察的验收条件。若缺少决定实现方向的关键输入，请集中提问。对可逆的小决策，说明假设并继续。",
+          "en": "Inspect entry points, run instructions, related code, tests and pending changes. Restate my goal in one sentence. List behavior to preserve and observable acceptance checks. Ask together for missing inputs that determine the design. State assumptions for small reversible decisions and proceed."
+        }
+      },
+      {
+        "title": {
+          "zh": "实施与交付",
+          "en": "Implement and deliver"
+        },
+        "text": {
+          "zh": "先复现现状或记录基线，再在现有结构中完成修改。保护无关改动，避免引入无关依赖。验证主要流程、一个边界输入和一个失败路径，再运行相关回归测试。交付修改文件、启动命令、实际结果、已知限制与未运行的检查项。",
+          "en": "Reproduce current behavior or record a baseline. Implement the change within the existing structure. Protect unrelated edits and avoid unrelated dependencies. Exercise the happy path, a boundary input and a failure path, then run relevant regression tests. Deliver files, start commands, observed results, limitations and skipped checks."
+        }
+      }
+    ]
+  },
+  {
+    "id": "compare",
+    "group": "general",
+    "icon": "compare",
+    "title": {
+      "zh": "同题对照与结果记录",
+      "en": "Compare matched tasks"
+    },
+    "version": null,
+    "summary": {
+      "zh": "在相同任务下比较不同提示词或模型，记录质量、时间和成本。",
+      "en": "Compare prompts or models with explicit quality, time and cost records."
+    },
+    "example": {
+      "zh": "在相同素材和工具权限下，对照两版提示词生成的展厅。每版独立运行三次，每次限制 20 分钟。",
+      "en": "Compare two prompts for a gallery with identical assets and tool access. Run each three times independently with 20 minutes per run."
+    },
+    "sections": [
+      {
+        "title": {
+          "zh": "设计公平对照",
+          "en": "Design the comparison"
+        },
+        "text": {
+          "zh": "请把当前任务整理为可重复对照。先明确要比较提示词还是模型，每次只改变一个主要因素。固定输入素材、工具权限、运行环境、输出规格和验收规则，提前写明时间、调用或费用上限及停止条件。无法对齐的配置单列。",
+          "en": "Turn the task into a repeatable comparison. Decide whether to compare prompts or models. Vary one main factor at a time. Fix assets, tools, environment, output requirements and evaluation rules. Define budget and stopping conditions in advance. List unmatched settings separately."
+        }
+      },
+      {
+        "title": {
+          "zh": "保留完整记录",
+          "en": "Keep complete records"
+        },
+        "text": {
+          "zh": "按预算安排独立重复，保存每次输入、版本、输出、耗时、实际费用和失败记录。对视觉作品隐藏来源并按相同机位评分，对代码使用相同测试。分别报告通过数、总次数、质量差异和成本。样本少时只描述这几次结果。没有实际运行权限时交付空白记录表和复现实验步骤。",
+          "en": "Plan independent repetitions within budget. Keep inputs, versions, outputs, runtime, actual cost and failures. Blind visual reviews with matched views and use identical tests for code. Report passes, total attempts, quality differences and costs. Limit small-sample claims to the observed runs. Without execution access, deliver an empty log and reproducible steps."
+        }
+      }
+    ]
+  }
+]

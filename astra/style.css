@@ -16,9 +16,9 @@ header{background:#ffffff;border-bottom:1px solid #dfeaf8}
 .brand img{margin-right:9px}
 .brand span,em,.stats .icon,.context button{color:var(--blue)}
 nav{gap:34px;height:100%;font-weight:550;color:#52617b}
-nav button{height:100%;position:relative}
-nav button.active{color:var(--blue)}
-nav button.active:after{content:'';position:absolute;bottom:0;height:3px;width:100%;background:var(--blue);border-radius:5px}
+nav :is(button,a){height:100%;position:relative;white-space:nowrap}
+nav .active{color:var(--blue)}
+nav .active:after{content:'';position:absolute;bottom:0;height:3px;width:100%;background:var(--blue);border-radius:5px}
 .tools{margin-left:auto;gap:24px;font-size:14px;font-weight:550}
 .github{border:1px solid #d4dfed;background:white;padding:7px 15px;border-radius:9px}
 .hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(106deg,#f6fbff,#e8f3ff 50%,#d7eaff 79%,#ecf6ff);border-bottom:1px solid #dae8fc}
@@ -235,3 +235,11 @@ article strong{color:var(--blue);font-weight:550}
   .submit-actions{flex-wrap:wrap;font-size:13px}
 }
 @media(max-width:380px){.brand img{display:none}.submit-pair{grid-template-columns:1fr}}
+@media(max-width:960px){.top{gap:22px}.tools{gap:14px}nav{gap:19px}}
+@media(max-width:735px){
+  .top{height:auto;display:grid;grid-template-columns:auto 1fr;gap:0;padding-top:12px}
+  .brand img{display:block}
+  .tools{gap:17px}
+  .github{display:flex}
+  nav{grid-column:1/-1;grid-row:2;height:42px;gap:26px;font-size:14px}
+}
