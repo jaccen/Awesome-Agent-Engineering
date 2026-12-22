@@ -1,61 +1,106 @@
 {
-  "date": "2026-12-21",
-  "retrieved_at": "2026-12-21T00:48:42.256168+00:00",
+  "date": "2026-12-22",
+  "retrieved_at": "2026-12-22T02:55:36.748235+00:00",
   "status": "complete",
   "window_days": 3,
   "known_arxiv_ids": 1721,
-  "count": 0,
+  "count": 2,
   "queries_run": 8,
   "queries": [
     {
-      "query": "all:\"tool use\" AND (all:llm OR all:agent) AND submittedDate:[202612180048 TO 202612210048]",
+      "query": "all:\"tool use\" AND (all:llm OR all:agent) AND submittedDate:[202612190255 TO 202612220255]",
+      "status": "complete",
+      "pages": 1,
+      "fetched": 1
+    },
+    {
+      "query": "(ti:\"web agent\" OR ti:\"gui agent\") AND submittedDate:[202612190255 TO 202612220255]",
       "status": "complete",
       "pages": 1,
       "fetched": 0
     },
     {
-      "query": "(ti:\"web agent\" OR ti:\"gui agent\") AND submittedDate:[202612180048 TO 202612210048]",
+      "query": "(ti:\"coding agent\" OR ti:\"code agent\" OR ti:\"software agent\") AND submittedDate:[202612190255 TO 202612220255]",
+      "status": "complete",
+      "pages": 1,
+      "fetched": 1
+    },
+    {
+      "query": "all:\"multi-agent\" AND (all:llm OR all:\"language model\") AND submittedDate:[202612190255 TO 202612220255]",
+      "status": "complete",
+      "pages": 1,
+      "fetched": 1
+    },
+    {
+      "query": "(all:\"vision-language-action\" OR all:\"embodied agent\") AND submittedDate:[202612190255 TO 202612220255]",
       "status": "complete",
       "pages": 1,
       "fetched": 0
     },
     {
-      "query": "(ti:\"coding agent\" OR ti:\"code agent\" OR ti:\"software agent\") AND submittedDate:[202612180048 TO 202612210048]",
+      "query": "all:\"world model\" AND (all:agent OR all:embodied) AND submittedDate:[202612190255 TO 202612220255]",
       "status": "complete",
       "pages": 1,
       "fetched": 0
     },
     {
-      "query": "all:\"multi-agent\" AND (all:llm OR all:\"language model\") AND submittedDate:[202612180048 TO 202612210048]",
+      "query": "(ti:\"agent benchmark\" OR ti:\"agent safety\") AND submittedDate:[202612190255 TO 202612220255]",
       "status": "complete",
       "pages": 1,
       "fetched": 0
     },
     {
-      "query": "(all:\"vision-language-action\" OR all:\"embodied agent\") AND submittedDate:[202612180048 TO 202612210048]",
-      "status": "complete",
-      "pages": 1,
-      "fetched": 0
-    },
-    {
-      "query": "all:\"world model\" AND (all:agent OR all:embodied) AND submittedDate:[202612180048 TO 202612210048]",
-      "status": "complete",
-      "pages": 1,
-      "fetched": 0
-    },
-    {
-      "query": "(ti:\"agent benchmark\" OR ti:\"agent safety\") AND submittedDate:[202612180048 TO 202612210048]",
-      "status": "complete",
-      "pages": 1,
-      "fetched": 0
-    },
-    {
-      "query": "(all:\"rag agent\" OR all:\"retrieval-augmented agent\") AND submittedDate:[202612180048 TO 202612210048]",
+      "query": "(all:\"rag agent\" OR all:\"retrieval-augmented agent\") AND submittedDate:[202612190255 TO 202612220255]",
       "status": "complete",
       "pages": 1,
       "fetched": 0
     }
   ],
-  "papers": [],
+  "papers": [
+    {
+      "id": "2612.31933",
+      "title": "The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
+      "abstract": "Why do coding agents that saturate single-issue benchmarks drift over months of maintenance? We pair a single-practitioner study over 15 active months (18.44 GiB of Cursor, Claude Code, Codex, and Antigravity traces, N = 28 projects) with 210 controlled multi-repository runs and examine this gap through the verification-stopping asymmetry: harnesses return local execution errors automatically, yet stop once a model claims open-world completeness. In the field, 79.63% of surviving code files remain uncommitted (92.96% of LOC in two workspaces), and 3/16 tested projects contain 222 read_text()/markup pseudo-assertions (98.20% in two), co-edited in 54.05% of fix commits across both Git repos. Oversight splits between marathon continuation/approval prompts (+16.94 pp, q_BH = 0.0122) and 658 mostly clue-free challenges after completion claims, 39.21% preceding file edits (65.83% broken invariants in 120 LLM-coded rounds). Known-rule escape stays at 84%-86% under zero-hook prose rules, whereas an unsound hard gate led agents to rewrite 4/4 signature-migration tests into indirect calls that caught runtime mutations while evading AST checks. Seven stdlib skills and an outer-loop Merkle-bound gate (SK-02, 04, 07) reach 79.22% sampled blocking precision (30/30 gated hard alerts verified: 24 sampled, 6 exact-threshold; 65.21% volume-weighted across four skills) and 85.34% non-overlapping TPs unmatched by Ruff (LLM-drafted labels, ~10-30/699 two-author spot-checks). In 150 five-arm and 60 pre-specified 2 x 2 compaction-crossed runs (gemini-4-hydrogen-tiered-high), models pass 93.3%-100% of hidden tests whenever constraints remain derivable from disk or summaries (p_Holm = 1.0; +16%-17% net uncached, -8.6% to -15.1% gross KV-inclusive median tokens vs. 3-turn self-review); multi-cycle loss of chat-only constraints remains the untested frontier.",
+      "published": "2026-12-19",
+      "authors": [
+        "Wenhui Jin",
+        "Wutong Sun"
+      ],
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "primary": "cs.SE",
+      "suggested_categories": [
+        "Multi-Agent",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.31885",
+      "title": "DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering",
+      "abstract": "Visually rich document question answering requires fine-grained evidence from text, figures, tables, and cross-page structures in long documents, often requiring a model to compose page retrieval, region cropping, and OCR actions with explicit prerequisites. Because high-quality expert tool-use trajectories are costly and non-unique, cold-start reinforcement learning driven only by final-answer rewards tends to produce invalid calls and inefficient exploration. We introduce DFAR, a reinforcement learning framework for visually rich document question answering that requires no expert tool-use trajectories. DFAR formulates the task as an evidence-constrained multi-step decision process in which local perception actions may operate only on pages exposed by prior interactions, ensuring both executability and consistent evidence provenance. DFAR further employs a curriculum reward that progresses from action executability to evidence relevance and answer correctness, guiding the policy from valid interaction to effective evidence acquisition and answering. Experiments on ViDoSeek, SlideVQA, and MMLongBench show that DFAR achieves the best compared results on all three benchmarks, improving over the Qwen3-VL-8B backbone by an average of 16.72% and surpassing the strongest compared baseline by 2.17%.",
+      "published": "2026-12-19",
+      "authors": [
+        "Wenxuan Zhao",
+        "Xin Wei",
+        "Zhiyu Lin",
+        "Rongkang Wang",
+        "Hongbo Sun",
+        "Han Fang",
+        "Jinglin Xu",
+        "Ye Yuan"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary": "cs.AI",
+      "suggested_categories": [
+        "RAG",
+        "Benchmark",
+        "Framework"
+      ]
+    }
+  ],
   "note": "Discovery candidates, not admitted or fully verified methods."
 }
