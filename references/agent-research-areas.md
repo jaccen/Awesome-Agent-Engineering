@@ -213,6 +213,12 @@
 - 安全/越狱专项评测
 - 评测的可复现性与污染控制
 
+**GUI Agent 评测实践**
+
+先按任务环境选择基准。网页流程可用 WebArena，依赖视觉线索的网页任务可用 VisualWebArena，桌面和跨应用操作可用 OSWorld。选型指南比较了三者的评分方式和运行条件，并附有浏览器评测复现示例。 [中文选型指南](../docs/gui-agent-benchmarks-cn.md) · [English guide](../docs/gui-agent-benchmarks.md)
+
+确定基准后，复制模板，先记录任务 ID、环境版本、动作预算和成功条件，再填写逐任务结果与失败轨迹。 [双语评测模板](../docs/gui-agent-eval-template.md)
+
 **代表性论文**：
 - AgentBench: Evaluating LLMs as Agents. 清华, ICLR 2024. `[核实]`
 - SWE-bench: Can Language Models Resolve Real-World GitHub Issues? 2023. `[公认]`
