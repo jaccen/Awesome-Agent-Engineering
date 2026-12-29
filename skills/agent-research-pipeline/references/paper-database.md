@@ -8,6 +8,17 @@
 
 ---
 
+## 2026-12-29 选读
+
+按研究问题对照[研究图谱](../../../references/agent-research-areas.md)和[本轮来源清单](../../../reports/daily-updates/2026-12-29-source-review.json)。预印本链接对应研究设计，引用定量结果前需核对原文及版本。
+
+| 研究问题 | 对照阅读 | 引用时记录 |
+| --- | --- | --- |
+| 用户改变任务后如何评分 | [Talk2Switch](https://arxiv.org/abs/2612.37610) · [EvolvingResearch](https://arxiv.org/abs/2612.41016) | 新目标生效时刻、保留约束、交互轮次 |
+| 历史记录是否提供了必要证据 | [Beyond Recall](https://arxiv.org/abs/2612.18117) · [GUI 像素记忆审计](https://arxiv.org/abs/2612.16433) | 是否可重访、文字能否替代视觉证据、检索命中后作答表现 |
+| 如何评价代码修改 | [Agentless](https://arxiv.org/abs/2407.01489) · [Repair-the-Repair](https://arxiv.org/abs/2612.41320) | 初始代码状态、原问题测试与回归测试 |
+| 如何对齐预算 | [ELPAC](https://arxiv.org/abs/2612.39676) · [PeakShift](https://arxiv.org/abs/2612.38940) | 发送与接收开销、并发数、内存峰值 |
+
 ## 1. 综述与基础
 
 | 论文 | venue | 核实 |
@@ -198,7 +209,7 @@
 | SWE-bench Verified | 2024 | `[公认]` |
 | SWE-agent | Princeton, GitHub | `[核实]` |
 | mini-SWE-agent（100行, SWE-bench verified 65%） | GitHub, 2026 | `[核实]` |
-| OpenHands（原 OpenDevin） | GitHub | `[公认]` |
+| [OpenHands（原 OpenDevin）](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html) | ICLR 2025 | `[核实]` |
 | Devin | Cognition, 2024 | `[公认]` |
 | CodeClash（SWE agent goals-based 评测） | SWE-bench 团队, 2026 | `[核实]` |
 | Group-in-Group Policy Optimization for LLM Agent Training | arXiv:2505.10978, 2025-05 | `[核实]` |
@@ -377,8 +388,8 @@
 
 | 项目 | 类型 | 核实 |
 |---|---|---|
-| SWE-agent / mini-SWE-agent | 代码 Agent（GitHub 高星） | `[核实]` |
-| OpenHands（原 OpenDevin） | 代码 Agent（GitHub 高星） | `[公认]` |
+| SWE-agent / mini-SWE-agent | 代码 Agent，支持操作文件和执行命令 | `[核实]` |
+| OpenHands（原 OpenDevin） | 代码 Agent，支持操作文件和执行命令 | `[公认]` |
 | LangGraph | Agent 框架（LangChain Team, 28.7K+ stars） | `[核实]` |
 | CrewAI | 多智能体框架（GitHub 高星，独立于 LangChain） | `[核实]` |
 | AutoGen | 多智能体框架（Microsoft） | `[公认]` |

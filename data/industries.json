@@ -1,50 +1,52 @@
 {
  "generated_at": "2026-10-28",
  "generator": "scripts/seed_kb.py",
- "count": 113,
+ "count": 125,
  "domain_count": 17,
  "domains": {
-  "Finance": 14,
+  "Finance": 15,
   "Healthcare": 10,
-  "Government": 8,
+  "Government": 11,
   "Manufacturing": 9,
-  "Customer Service": 8,
+  "Customer Service": 9,
   "Education": 7,
   "Legal": 7,
   "RPA & Automation": 6,
   "Research & Development": 6,
-  "IT Operations": 6,
+  "IT Operations": 10,
   "Logistics": 5,
   "Media & Content": 5,
-  "Retail & E-commerce": 5,
-  "Telecommunications": 5,
+  "Retail & E-commerce": 6,
+  "Telecommunications": 6,
   "Human Resources": 5,
   "Real Estate": 4,
-  "Energy": 3
+  "Energy": 4
  },
  "industries": [
   {
    "domain": "Customer Service",
    "project": "Ada AI",
    "organization": "Ada",
-   "desc": "No-code AI agent platform: resolves 70%+ of customer queries autonomously across 80+ brands",
-   "status": "production",
-   "url": "https://ada.support/",
+   "desc": "Ada’s AI Agent uses a configured knowledge base and business systems to answer customer emails.",
+   "status": "product",
+   "url": "https://developers.ada.cx/generative/docs/channels/email/email-onboarding",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://developers.ada.cx/generative/docs/channels/email/email-onboarding"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://ada.support/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://developers.ada.cx/generative/docs/channels/email/email-onboarding",
+    "status": "first-party-source-checked"
+   },
+   "desc_cn": "Ada 智能体根据已配置的知识库和业务系统信息答复客户邮件。"
   },
   {
    "domain": "Customer Service",
    "project": "Decagon AI",
    "organization": "Decagon",
    "desc": "Customer support agents can handle email through Zendesk and Intercom and hand off to staff.",
-   "status": "production",
+   "status": "product",
    "url": "https://decagon.ai/product/integrations",
    "sources": [
     "seed",
@@ -62,7 +64,7 @@
    "project": "Gladly AI",
    "organization": "Gladly",
    "desc": "Customer service platform with AI agent: unified customer timeline and proactive outreach",
-   "status": "production",
+   "status": "product",
    "url": "https://www.gladly.com/",
    "sources": [
     "seed-expansion"
@@ -77,24 +79,26 @@
    "domain": "Customer Service",
    "project": "Intercom Fin",
    "organization": "Intercom",
-   "desc": "AI agent for customer support: resolves 50%+ of queries autonomously with human handoff",
-   "status": "production",
-   "url": "https://www.intercom.com/fin",
+   "desc": "Fin answers support questions and hands conversations to staff according to configured escalation rules.",
+   "status": "product",
+   "url": "https://www.intercom.com/help/en/articles/12396892-manage-fin-ai-agent-s-escalation-guidance-and-rules",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.intercom.com/help/en/articles/12396892-manage-fin-ai-agent-s-escalation-guidance-and-rules"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.intercom.com/fin",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.intercom.com/help/en/articles/12396892-manage-fin-ai-agent-s-escalation-guidance-and-rules",
+    "status": "first-party-source-checked"
+   },
+   "desc_cn": "Fin 回答客服问题，并根据预设升级规则将对话转给人工客服。"
   },
   {
    "domain": "Customer Service",
    "project": "Salesforce Einstein",
    "organization": "Salesforce",
    "desc": "Einstein Case Routing applies assignment rules after Einstein Case Classification updates a case field.",
-   "status": "production",
+   "status": "product",
    "url": "https://help.salesforce.com/s/articleView?id=sf.omnichannel_einstein_case_routing.htm&language=en_US&type=5",
    "sources": [
     "seed",
@@ -112,7 +116,7 @@
    "project": "Sierra AI",
    "organization": "Sierra",
    "desc": "Conversational AI platform: enterprise customer service agents with voice and empathy",
-   "status": "production",
+   "status": "product",
    "url": "https://sierra.ai/",
    "sources": [
     "seed"
@@ -127,40 +131,47 @@
    "domain": "Customer Service",
    "project": "Zendesk AI Agents",
    "organization": "Zendesk",
-   "desc": "Autonomous resolution agent: resolves tickets without human intervention, intent detection at 95%+",
-   "status": "production",
-   "url": "https://www.zendesk.com/ai/",
+   "desc": "Zendesk agents answer support questions from knowledge sources and act in authorized business systems.",
+   "status": "product",
+   "url": "https://support.zendesk.com/hc/en-us/articles/6970583409690-About-AI-agents",
    "sources": [
-    "seed"
+    "seed",
+    "https://support.zendesk.com/hc/en-us/articles/6970583409690-About-AI-agents"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.zendesk.com/ai/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://support.zendesk.com/hc/en-us/articles/6970583409690-About-AI-agents",
+    "status": "first-party-source-checked"
+   },
+   "desc_cn": "Zendesk 智能体依据知识库回答客服问题，并在获得授权的业务系统中执行操作。"
   },
   {
    "domain": "Education",
-   "project": "BYJU'S AI Tutor",
+   "project": "BYJU'S TeacherGPT",
    "organization": "BYJU'S",
-   "desc": "Adaptive learning agent: personalized math/science tutoring for 150M+ students",
-   "status": "production",
-   "url": "https://byjus.com/",
+   "desc": "BYJU’S introduced TeacherGPT as a tutoring assistant that guides students toward answers.",
+   "status": "announced",
+   "url": "https://byjus.com/press/byjus-launches-byjus-wiz-a-suite-of-cutting-edge-ai-models-for-hyper-personalized-learning/",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://byjus.com/press/byjus-launches-byjus-wiz-a-suite-of-cutting-edge-ai-models-for-hyper-personalized-learning/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://byjus.com/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://byjus.com/press/byjus-launches-byjus-wiz-a-suite-of-cutting-edge-ai-models-for-hyper-personalized-learning/",
+    "status": "first-party-source-checked",
+    "published_at": "2023-06-07",
+    "previous_label": "BYJU'S AI Tutor",
+    "scope": "The 2023 announcement does not establish current availability or user numbers."
+   },
+   "desc_cn": "BYJU’S 发布了 TeacherGPT，旨在逐步引导学生解题。"
   },
   {
    "domain": "Education",
    "project": "Century Tech",
    "organization": "Century Tech",
    "desc": "AI learning platform: personalized pathways, real-time assessment, and teacher intervention signals",
-   "status": "production",
+   "status": "product",
    "url": "https://www.century.tech/",
    "sources": [
     "seed"
@@ -194,7 +205,7 @@
    "project": "Coursera AI Coach",
    "organization": "Coursera",
    "desc": "Personalized learning agent: course recommendation, progress nudges, and assignment feedback",
-   "status": "production",
+   "status": "product",
    "url": "https://www.coursera.org/",
    "sources": [
     "seed-expansion"
@@ -210,7 +221,7 @@
    "project": "Duolingo Max",
    "organization": "Duolingo/OpenAI",
    "desc": "AI-powered language learning: Roleplay conversations and Explain My Answer features",
-   "status": "production",
+   "status": "product",
    "url": "https://www.duolingo.com/efficiency",
    "sources": [
     "seed"
@@ -226,7 +237,7 @@
    "project": "Khanmigo",
    "organization": "Khan Academy",
    "desc": "AI tutor: Socratic-method tutoring, personalized practice, and teacher lesson planning assistant",
-   "status": "production",
+   "status": "product",
    "url": "https://www.khanmigo.ai/",
    "sources": [
     "seed"
@@ -241,33 +252,40 @@
    "domain": "Education",
    "project": "Squirrel AI",
    "organization": "Squirrel Ai Learning",
-   "desc": "Adaptive learning system: knowledge-point-level personalization for K-12 education across 2000+ centers",
-   "status": "production",
-   "url": "https://squirrelai.com/",
+   "desc": "Squirrel AI uses a skill map, answers and practice history to recommend review topics.",
+   "status": "product",
+   "url": "https://squirrelai.com/technology/",
    "sources": [
-    "seed"
+    "seed",
+    "https://squirrelai.com/technology/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://squirrelai.com/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://squirrelai.com/technology/",
+    "status": "first-party-source-checked"
+   },
+   "desc_cn": "松鼠 AI 根据技能图谱、作答记录与练习历史推荐复习内容。"
   },
   {
    "domain": "Energy",
-   "project": "Enel AI Grid",
+   "project": "Enel predictive maintenance",
    "organization": "Enel",
-   "desc": "Smart grid agent: load forecasting, renewable integration, and fault detection across 70M+ meters",
+   "desc": "Enel reports using machine learning to flag potential faults in its distribution grid and power stations.",
    "status": "production",
-   "url": "",
+   "url": "https://www.enel.com/company/stories/articles/2020/09/artificial-intelligence-circular-economy",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://www.enel.com/company/stories/articles/2020/09/artificial-intelligence-circular-economy"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.enel.com/company/stories/articles/2020/09/artificial-intelligence-circular-economy",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2020-09-15",
+    "previous_label": "Enel AI Grid",
+    "scope": "Enel describes historical use of predictive analytics. The source does not establish autonomous control."
+   },
+   "desc_cn": "Enel 报告使用机器学习识别配电网和发电站部件的潜在故障。"
   },
   {
    "domain": "Energy",
@@ -290,83 +308,102 @@
   },
   {
    "domain": "Energy",
-   "project": "Shell AI Refinery",
+   "project": "Shell predictive maintenance",
    "organization": "Shell",
-   "desc": "Refinery optimization agent: process control, predictive maintenance, and emissions reduction",
+   "desc": "Shell monitors control valves for deviations from expected behavior and alerts maintenance teams.",
    "status": "production",
-   "url": "",
+   "url": "https://www.shell.com/what-we-do/digitalisation.html",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://www.shell.com/what-we-do/digitalisation.html"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.shell.com/what-we-do/digitalisation.html",
+    "status": "first-party-deployment-reviewed",
+    "previous_label": "Shell AI Refinery"
+   },
+   "desc_cn": "壳牌用模型监测控制阀的运行状态，发现偏离预期的情况时发出维护告警。"
   },
   {
    "domain": "Finance",
-   "project": "Ant Group AI Risk",
+   "project": "支付宝家庭守护计划",
    "organization": "Ant Group",
-   "desc": "Real-time credit risk agent: multimodal fraud detection processing 100M+ transactions/day",
+   "desc": "Alipay can alert designated family members when its system detects a possible account risk.",
    "status": "production",
-   "url": "",
+   "url": "https://www.antgroup.com/news-media/press-releases/1668674735000",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://www.antgroup.com/news-media/press-releases/1668674735000"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.antgroup.com/news-media/press-releases/1668674735000",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2022-11-17",
+    "previous_label": "Ant Group AI Risk"
+   },
+   "desc_cn": "支付宝“家庭守护计划”在识别到账户风险后，可提醒用户指定的家人协助确认。"
   },
   {
    "domain": "Finance",
-   "project": "Anti-Fraud Agents",
+   "project": "Visa and Mastercard transaction risk scoring",
    "organization": "Visa/Mastercard",
-   "desc": "Real-time transaction monitoring agents: anomaly detection and risk scoring across millions of TPS",
-   "status": "production",
-   "url": "",
+   "desc": "Visa Advanced Authorization and Mastercard Decision Intelligence score transactions for fraud risk.",
+   "status": "product",
+   "url": "https://www.visa.com/en-us/products/visa-risk-models-cards",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.visa.com/en-us/products/visa-risk-models-cards",
+    "https://www.mastercard.com/global/en/business/cybersecurity-fraud-prevention/risk-decisioning/decision-intelligence.html"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.visa.com/en-us/products/visa-risk-models-cards",
+    "status": "first-party-source-checked",
+    "previous_label": "Anti-Fraud Agents",
+    "scope": "These are separate scoring products. The sources do not establish an autonomous agent or a shared throughput figure."
+   },
+   "desc_cn": "Visa Advanced Authorization 和 Mastercard Decision Intelligence 分别对交易的欺诈风险进行评分。"
   },
   {
    "domain": "Finance",
    "project": "BloombergGPT",
    "organization": "Bloomberg",
-   "desc": "50B parameter LLM fine-tuned on financial data for sentiment analysis, named entity recognition, and Q&A",
+   "desc": "Bloomberg trained its language model on a mixture of financial and general text and evaluated financial NLP tasks.",
    "status": "research",
    "url": "https://arxiv.org/abs/2303.17564",
    "sources": [
-    "seed"
+    "seed",
+    "https://arxiv.org/abs/2303.17564"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://arxiv.org/abs/2303.17564",
-    "status": "seed-verified"
-   }
+    "status": "author-or-participant-report-reviewed",
+    "published_at": "2023-03-30"
+   },
+   "desc_cn": "彭博用金融与通用文本混合训练语言模型，并在金融自然语言处理任务上评估。"
   },
   {
    "domain": "Finance",
-   "project": "BloombergGPT-Agent",
+   "project": "ASKB by Bloomberg AI",
    "organization": "Bloomberg",
-   "desc": "Financial agent: terminal natural language queries, earnings analysis, market sentiment",
-   "status": "production",
-   "url": "",
+   "desc": "ASKB coordinates agents to search Bloomberg Terminal data, news and research, with links to sources.",
+   "status": "product",
+   "url": "https://professional.bloomberg.com/products/bloomberg-terminal/ai/askb/",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://professional.bloomberg.com/products/bloomberg-terminal/ai/askb/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://professional.bloomberg.com/products/bloomberg-terminal/ai/askb/",
+    "status": "first-party-source-checked",
+    "previous_label": "BloombergGPT-Agent",
+    "scope": "Bloomberg documents ASKB on the Terminal. It does not establish a link to the BloombergGPT model."
+   },
+   "desc_cn": "ASKB 调用多个智能体检索彭博终端数据、新闻和研究资料，提供出处。"
   },
   {
    "domain": "Finance",
@@ -386,180 +423,220 @@
   },
   {
    "domain": "Finance",
-   "project": "Goldman Sachs AI Assistant",
+   "project": "GS AI Assistant",
    "organization": "Goldman Sachs",
-   "desc": "Internal AI assistant for bankers: code writing, document summarization, and market analysis",
+   "desc": "Goldman Sachs reports that employees across the firm regularly use its internal AI assistant.",
    "status": "production",
-   "url": "",
+   "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2026-12-02",
+    "previous_label": "Goldman Sachs AI Assistant"
+   },
+   "desc_cn": "高盛披露，内部智能助手已向全公司员工开放，并有员工持续使用。"
   },
   {
    "domain": "Finance",
    "project": "JPMorgan COiN",
    "organization": "JPMorgan Chase",
-   "desc": "Contract Intelligence: AI reviews commercial loan agreements in seconds vs 360k lawyer-hours/year",
+   "desc": "JPMorgan reported using machine learning to extract clauses and data from commercial credit agreements.",
    "status": "production",
-   "url": "https://www.jpmorgan.com/technology/artificial-intelligence",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2016-annualreport.pdf#page=51",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2016-annualreport.pdf#page=51"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.jpmorgan.com/technology/artificial-intelligence",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2016-annualreport.pdf#page=51",
+    "status": "first-party-deployment-reviewed",
+    "scope": "2016 annual report, initial implementation. The estimate concerns manual review hours, not measured job losses."
+   },
+   "desc_cn": "摩根大通在 2016 年年报中披露，COiN 用机器学习从商业信贷协议提取条款和数据。"
   },
   {
    "domain": "Finance",
    "project": "Klarna AI Assistant",
    "organization": "Klarna",
-   "desc": "Customer service AI agent handling 2.3M conversations in first month, replacing 700 human agents",
+   "desc": "Klarna reported 2.3 million customer service conversations in the assistant’s first month in 2024.",
    "status": "production",
-   "url": "https://www.klarna.com/international/press/klarna-ai-assistant/",
+   "url": "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.klarna.com/international/press/klarna-ai-assistant/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2024-02-27",
+    "scope": "The comparison to 700 full-time agents estimates equivalent workload. It does not measure staffing changes."
+   },
+   "desc_cn": "Klarna 披露，2024 年客服助手上线首月处理了 230 万次对话。"
   },
   {
    "domain": "Finance",
-   "project": "Morgan Stanley AI @ Morgan Stanley",
+   "project": "AI @ Morgan Stanley Assistant",
    "organization": "Morgan Stanley",
-   "desc": "GPT-4-powered assistant for 16k+ wealth advisors: research retrieval and document Q&A",
+   "desc": "Wealth management advisors use the assistant to query internal content and retrieve links to source documents.",
    "status": "production",
-   "url": "https://www.morganstanley.com/press-releases/key-milestone-in-innovation-journey-with-openai",
+   "url": "https://www.morganstanley.com/press-releases/morgan-stanley-research-announces-askresearchgpt",
    "sources": [
     "seed-expansion",
+    "https://www.morganstanley.com/press-releases/morgan-stanley-research-announces-askresearchgpt",
     "https://www.morganstanley.com/press-releases/key-milestone-in-innovation-journey-with-openai"
    ],
    "evidence": {
-    "checked_at": "2026-12-11",
-    "source_url": "https://www.morganstanley.com/press-releases/key-milestone-in-innovation-journey-with-openai",
-    "status": "first-party-source-checked"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.morganstanley.com/press-releases/morgan-stanley-research-announces-askresearchgpt",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2024-10-23",
+    "previous_label": "Morgan Stanley AI @ Morgan Stanley",
+    "scope": "The 2024 release confirms rollout of the assistant described in the March 2023 announcement."
+   },
+   "desc_cn": "财富管理顾问通过助手检索内部资料并查看原文链接。"
   },
   {
    "domain": "Finance",
-   "project": "Robo-Advisor Agents",
+   "project": "Wealthfront and Betterment rebalancing",
    "organization": "Wealthfront/Betterment",
-   "desc": "Automated investment management: risk assessment, portfolio rebalancing, and tax-loss harvesting",
-   "status": "production",
-   "url": "",
+   "desc": "Wealthfront and Betterment document automatic portfolio rebalancing when holdings drift from target weights.",
+   "status": "product",
+   "url": "https://support.wealthfront.com/hc/en-us/articles/209353766-How-often-do-you-rebalance-Wealthfront-Portfolio-accounts",
    "sources": [
-    "seed"
+    "seed",
+    "https://support.wealthfront.com/hc/en-us/articles/209353766-How-often-do-you-rebalance-Wealthfront-Portfolio-accounts",
+    "https://www.betterment.com/help/portfolio-rebalancing-methods"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://support.wealthfront.com/hc/en-us/articles/209353766-How-often-do-you-rebalance-Wealthfront-Portfolio-accounts",
+    "status": "first-party-source-checked",
+    "previous_label": "Robo-Advisor Agents",
+    "scope": "The sources describe rules for rebalancing. Neither establishes use of an autonomous language agent."
+   },
+   "desc_cn": "Wealthfront 和 Betterment 各自提供在持仓偏离目标权重时自动再平衡的功能。"
   },
   {
    "domain": "Finance",
-   "project": "Truist AI Assistant",
+   "project": "Truist Assist",
    "organization": "Truist Financial",
-   "desc": "Internal employee AI assistant for operations, compliance lookup, and process automation",
+   "desc": "Truist Assist answers client questions in the bank’s mobile app and online banking platform.",
    "status": "production",
-   "url": "",
+   "url": "https://media.truist.com/2022-09-15-Truist-launches-Truist-Assist",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://media.truist.com/2022-09-15-Truist-launches-Truist-Assist"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://media.truist.com/2022-09-15-Truist-launches-Truist-Assist",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2022-09-15",
+    "previous_label": "Truist AI Assistant",
+    "scope": "Truist announced availability for personal banking clients, including wealth clients."
+   },
+   "desc_cn": "Truist Assist 在银行手机应用和网银平台回答客户问题。"
   },
   {
    "domain": "Government",
-   "project": "Australia Service NSW",
-   "organization": "NSW Government",
-   "desc": "AI virtual assistant for citizen services: 24/7 multilingual support across 40+ service types",
+   "project": "Service NSW Eva",
+   "organization": "Service NSW",
+   "desc": "Eva answers questions for Service NSW customers and transfers complex requests to staff.",
    "status": "production",
-   "url": "",
+   "url": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact/Service%20NSW%20Annual%20Report%202024-25.pdf?serverRelativeUrl=%2Ftp%2Ffiles%2F192129%2FService+NSW+Annual+Report+2024-25.pdf#page=14",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact/Service%20NSW%20Annual%20Report%202024-25.pdf?serverRelativeUrl=%2Ftp%2Ffiles%2F192129%2FService+NSW+Annual+Report+2024-25.pdf#page=14"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact/Service%20NSW%20Annual%20Report%202024-25.pdf?serverRelativeUrl=%2Ftp%2Ffiles%2F192129%2FService+NSW+Annual+Report+2024-25.pdf#page=14",
+    "status": "first-party-deployment-reviewed",
+    "previous_label": "Australia Service NSW",
+    "scope": "Service NSW annual report for 2024–25, page 14."
+   },
+   "desc_cn": "Eva 回答新南威尔士州政务服务用户的问题，并将复杂请求转交工作人员。"
   },
   {
    "domain": "Government",
-   "project": "Dubai AI Government",
+   "project": "Dubai AI",
    "organization": "Digital Dubai",
-   "desc": "City-wide AI agent: 100+ government services via natural language across departments",
+   "desc": "Dubai AI answers questions using official government sources through the DubaiNow app and Dubai.ae.",
    "status": "production",
-   "url": "https://www.digitaldubai.ae/",
+   "url": "https://www.digitaldubai.ae/newsroom/news/digital-dubai-unveils-a-new-era-of-ai-agent-powered-government-at-gitex-global-2026",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://www.digitaldubai.ae/newsroom/news/digital-dubai-unveils-a-new-era-of-ai-agent-powered-government-at-gitex-global-2026"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.digitaldubai.ae/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.digitaldubai.ae/newsroom/news/digital-dubai-unveils-a-new-era-of-ai-agent-powered-government-at-gitex-global-2026",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2026-12-09",
+    "previous_label": "Dubai AI Government"
+   },
+   "desc_cn": "迪拜 AI 助手经 DubaiNow 应用与 Dubai.ae 网站提供基于官方资料的问答。"
   },
   {
    "domain": "Government",
-   "project": "Estonia AI Burokratt",
-   "organization": "Estonia",
-   "desc": "Citizen AI assistant: proactive government services, voice-based interactions, 30+ agencies",
+   "project": "Bürokratt",
+   "organization": "Estonian Information System Authority",
+   "desc": "Bürokratt answers questions about public services and can direct users to human support.",
    "status": "production",
-   "url": "https://www.kratid.ee/",
+   "url": "https://ria.ee/en/state-information-system/artificial-intelligence/burokratt",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://ria.ee/en/state-information-system/artificial-intelligence/burokratt"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.kratid.ee/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://ria.ee/en/state-information-system/artificial-intelligence/burokratt",
+    "status": "first-party-deployment-reviewed",
+    "previous_label": "Estonia AI Burokratt"
+   },
+   "desc_cn": "Bürokratt 解答公共服务问题，必要时引导用户转接人工服务。"
   },
   {
    "domain": "Government",
    "project": "GovGPT",
-   "organization": "Singapore GovTech",
-   "desc": "Government services assistant: answers citizen queries across 70+ agencies in natural language",
-   "status": "production",
+   "organization": "Unconfirmed",
+   "desc": "No official source confirmed the catalog’s attribution of this name to a Singapore public service.",
+   "status": "unverified",
    "url": "",
    "sources": [
     "seed"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "",
+    "status": "source-review-needed",
+    "scope": "The original Singapore GovTech attribution remains unconfirmed. VICA has its own record."
+   },
+   "desc_cn": "暂无官方材料证明新加坡以此名称提供所述政务服务。"
   },
   {
    "domain": "Government",
    "project": "PolitiBot",
-   "organization": "Various",
-   "desc": "Constituent service agents: answer policy questions, track casework, and route requests",
-   "status": "pilot",
+   "organization": "Unconfirmed",
+   "desc": "The original entry lacks a named public agency and a source for a constituent service pilot.",
+   "status": "unverified",
    "url": "",
    "sources": [
     "seed"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "",
+    "status": "source-review-needed"
+   },
+   "desc_cn": "原条目缺少具体公共机构与选民服务试点的原始出处。"
   },
   {
    "domain": "Government",
@@ -582,89 +659,105 @@
   {
    "domain": "Government",
    "project": "智e办",
-   "organization": "中国多地政务",
-   "desc": "智能审批助手：材料预审、流程引导、一网通办智能问答",
-   "status": "production",
+   "organization": "待核实",
+   "desc": "The original entry lacks a specific jurisdiction and an official source for its application review service.",
+   "status": "unverified",
    "url": "",
    "sources": [
     "seed-expansion"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "",
+    "status": "source-review-needed"
+   },
+   "desc_cn": "原条目没有指明实施地区，暂未核实该名称对应的政务审批服务。"
   },
   {
    "domain": "Government",
-   "project": "智慧政务客服",
+   "project": "上海 12345 政务热线大模型",
    "organization": "中国电信",
-   "desc": "政务AI客服：12345热线智能分流、政策问答、工单自动派发",
+   "desc": "China Telecom reports using a hotline model to summarize calls and assist ticket routing for Shanghai 12345.",
    "status": "production",
-   "url": "",
+   "url": "https://www.chinatelecom.com.cn/shzr/2024SHZR/202506/P020250627514917852180.pdf#page=10",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.chinatelecom.com.cn/shzr/2024SHZR/202506/P020250627514917852180.pdf#page=10"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.chinatelecom.com.cn/shzr/2024SHZR/202506/P020250627514917852180.pdf#page=10",
+    "status": "first-party-deployment-reviewed",
+    "previous_label": "智慧政务客服",
+    "scope": "China Telecom 2024 sustainability report, Shanghai hotline case."
+   },
+   "desc_cn": "中国电信披露，上海 12345 热线项目采用政务热线大模型辅助通话总结和工单派发。"
   },
   {
    "domain": "Healthcare",
    "project": "Abridge AI",
-   "organization": "Abridge",
-   "desc": "Ambient AI scribe: clinical conversation to structured notes, 12k+ clinicians deployed",
+   "organization": "Johns Hopkins Community Physicians / Abridge",
+   "desc": "Johns Hopkins Community Physicians adopted Abridge to draft notes from consultations for clinician review.",
    "status": "production",
-   "url": "https://www.abridge.com/",
+   "url": "https://www.hopkinsmedicine.org/office-of-well-being/podcast/episodes-11-20",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://www.hopkinsmedicine.org/office-of-well-being/podcast/episodes-11-20",
+    "https://www.abridge.com/press-release/hopkins-abridge"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.abridge.com/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.hopkinsmedicine.org/office-of-well-being/podcast/episodes-11-20",
+    "status": "first-party-deployment-reviewed",
+    "scope": "Adoption is documented for JHCP. The broader deployment announcement does not establish a clinician count."
+   },
+   "desc_cn": "约翰斯·霍普金斯社区医疗团队采用 Abridge，根据问诊对话生成病历草稿，供临床人员审核。"
   },
   {
    "domain": "Healthcare",
    "project": "Aidoc AI",
-   "organization": "Aidoc",
-   "desc": "Radiology AI agent: triages CT/MRI for intracranial hemorrhage, pulmonary embolism, stroke",
+   "organization": "Mater Misericordiae University Hospital / Aidoc",
+   "desc": "Mater Hospital uses Aidoc software to alert radiologists to scans with suspected abnormalities.",
    "status": "production",
-   "url": "https://www.aidoc.com/",
+   "url": "https://www.aidoc.com/about/news/mater-hospital-ai-deployment/",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://www.aidoc.com/about/news/mater-hospital-ai-deployment/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.aidoc.com/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.aidoc.com/about/news/mater-hospital-ai-deployment/",
+    "status": "first-party-deployment-reviewed",
+    "scope": "The vendor reports clinical use as a notification tool. The case does not assess diagnostic accuracy."
+   },
+   "desc_cn": "Mater 医院使用 Aidoc 软件提示放射科医生查看疑似异常的影像。"
   },
   {
    "domain": "Healthcare",
-   "project": "Epic AI Hub",
-   "organization": "Epic Systems",
-   "desc": "EHR-integrated AI: draft chart replies, in-basket message triage, and clinical summarization",
+   "project": "Epic Art",
+   "organization": "Memorial Hermann Health System / Epic",
+   "desc": "Epic Art drafts patient explanations of test results for clinicians at Memorial Hermann to review and edit.",
    "status": "production",
-   "url": "",
+   "url": "https://www.epic.com/epic/post/memorial-hermann-health-system-clinicians-use-epics-ai-tool-to-help-patients-better-understand-test-results/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.epic.com/epic/post/memorial-hermann-health-system-clinicians-use-epics-ai-tool-to-help-patients-better-understand-test-results/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.epic.com/epic/post/memorial-hermann-health-system-clinicians-use-epics-ai-tool-to-help-patients-better-understand-test-results/",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2026-09-08",
+    "previous_label": "Epic AI Hub"
+   },
+   "desc_cn": "Memorial Hermann 的临床人员使用 Epic Art 起草面向患者的检查结果说明，再进行审阅和修改。"
   },
   {
    "domain": "Healthcare",
    "project": "Glass Health",
    "organization": "Glass Health",
    "desc": "AI clinical assistant: differential diagnosis generation and clinical plan drafting from patient presentations",
-   "status": "production",
+   "status": "product",
    "url": "https://glass.health/",
    "sources": [
     "seed"
@@ -678,57 +771,69 @@
   {
    "domain": "Healthcare",
    "project": "Hippocratic AI",
-   "organization": "Hippocratic AI",
-   "desc": "Healthcare-focused LLM for non-diagnostic patient interactions: pre-visit, post-discharge follow-up calls",
+   "organization": "Universal Health Services / Hippocratic AI",
+   "desc": "Two Universal Health Services hospitals use voice agents for telephone follow-up after discharge.",
    "status": "production",
-   "url": "https://www.hippocraticai.com/",
+   "url": "https://hippocraticai.com/universal-health-services-launches-hippocratic-ais-generative-ai-healthcare-agents-to-assist-with-post-discharge-patient-engagement/",
    "sources": [
-    "seed"
+    "seed",
+    "https://hippocraticai.com/universal-health-services-launches-hippocratic-ais-generative-ai-healthcare-agents-to-assist-with-post-discharge-patient-engagement/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.hippocraticai.com/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://hippocraticai.com/universal-health-services-launches-hippocratic-ais-generative-ai-healthcare-agents-to-assist-with-post-discharge-patient-engagement/",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2025-06-16",
+    "scope": "The reported initial sites are Summerlin Hospital Medical Center and Texoma Medical Center."
+   },
+   "desc_cn": "Universal Health Services 旗下两家医院使用语音智能体进行出院后电话回访。"
   },
   {
    "domain": "Healthcare",
    "project": "Med-PaLM",
    "organization": "Google Health",
-   "desc": "Medical knowledge LLM: USMLE-style Q&A, clinical reasoning, and long-form medical text generation",
+   "desc": "The authors evaluated Med-PaLM on medical questions and compared longer answers with clinician responses.",
    "status": "research",
-   "url": "https://arxiv.org/abs/2307.14334",
+   "url": "https://arxiv.org/abs/2212.13138",
    "sources": [
-    "seed"
+    "seed",
+    "https://arxiv.org/abs/2212.13138"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://arxiv.org/abs/2307.14334",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://arxiv.org/abs/2212.13138",
+    "status": "author-or-participant-report-reviewed",
+    "published_at": "2022-12-26",
+    "scope": "The paper evaluates model responses. It does not establish clinical deployment."
+   },
+   "desc_cn": "研究团队在医学问答任务上评估 Med-PaLM，并将长篇回答与临床人员的答复进行比较。"
   },
   {
    "domain": "Healthcare",
    "project": "Nabla Copilot",
-   "organization": "Nabla",
-   "desc": "AI medical scribe: real-time clinical note generation from consultations, 45k+ clinicians",
-   "status": "production",
-   "url": "https://www.nabla.com/",
+   "organization": "Children’s Hospital Los Angeles / Nabla",
+   "desc": "Children’s Hospital Los Angeles piloted Nabla Copilot with note templates adapted for pediatric visits.",
+   "status": "pilot",
+   "url": "https://www.nabla.com/press-release/childrens-hospital-los-angeles-rolls-out-nabla-after-successful-pilot-program",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.nabla.com/press-release/childrens-hospital-los-angeles-rolls-out-nabla-after-successful-pilot-program"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.nabla.com/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.nabla.com/press-release/childrens-hospital-los-angeles-rolls-out-nabla-after-successful-pilot-program",
+    "status": "author-or-participant-report-reviewed",
+    "published_at": "2024-03-13",
+    "scope": "The vendor reports a completed pilot and announces a wider rollout. Its completion was not established."
+   },
+   "desc_cn": "洛杉矶儿童医院试用 Nabla Copilot，采用为儿科问诊调整的病历模板。"
   },
   {
    "domain": "Healthcare",
    "project": "Nuance DAX",
    "organization": "Microsoft/Nuance",
    "desc": "Ambient clinical intelligence: auto-generates clinical notes from patient-physician conversations",
-   "status": "production",
+   "status": "product",
    "url": "https://www.nuance.com/healthcare/dragon-ai.html",
    "sources": [
     "seed"
@@ -744,7 +849,7 @@
    "project": "Qventus AI",
    "organization": "Qventus",
    "desc": "Hospital operations agent: OR scheduling, discharge planning, and length-of-stay optimization",
-   "status": "production",
+   "status": "product",
    "url": "https://qventus.com/",
    "sources": [
     "seed-expansion"
@@ -760,7 +865,7 @@
    "project": "Suki AI",
    "organization": "Suki",
    "desc": "Voice AI assistant for clinicians: ambient note generation, dictation, and coding",
-   "status": "production",
+   "status": "product",
    "url": "https://suki.ai/",
    "sources": [
     "seed-expansion"
@@ -776,7 +881,7 @@
    "project": "Eightfold AI",
    "organization": "Eightfold",
    "desc": "Talent intelligence platform: skills-based hiring, internal mobility, and workforce transformation",
-   "status": "production",
+   "status": "product",
    "url": "https://eightfold.ai/",
    "sources": [
     "seed"
@@ -792,7 +897,7 @@
    "project": "HireVue AI",
    "organization": "HireVue",
    "desc": "Hiring intelligence: structured interview analysis, candidate scoring, and bias mitigation",
-   "status": "production",
+   "status": "product",
    "url": "https://www.hirevue.com/",
    "sources": [
     "seed-expansion"
@@ -806,25 +911,27 @@
   {
    "domain": "Human Resources",
    "project": "Paradox Olivia",
-   "organization": "Paradox",
-   "desc": "Conversational recruiting agent: schedules interviews, screens candidates, 100M+ interactions",
+   "organization": "Meritage / Paradox",
+   "desc": "Meritage uses Olivia at Wendy’s franchises to screen applicants, schedule interviews and send reminders.",
    "status": "production",
-   "url": "https://paradox.ai/",
+   "url": "https://www.paradox.ai/case-studies/wendys",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://www.paradox.ai/case-studies/wendys"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://paradox.ai/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.paradox.ai/case-studies/wendys",
+    "status": "first-party-deployment-reviewed"
+   },
+   "desc_cn": "Meritage 在温迪汉堡加盟店使用 Olivia 初筛求职者、安排面试并发送提醒。"
   },
   {
    "domain": "Human Resources",
    "project": "Workday AI",
    "organization": "Workday",
    "desc": "HR agent: resume screening, interview scheduling, employee Q&A, and workforce planning insights",
-   "status": "production",
+   "status": "product",
    "url": "https://www.workday.com/en-us/artificial-intelligence.html",
    "sources": [
     "seed",
@@ -852,7 +959,7 @@
    "project": "Datadog AI",
    "organization": "Datadog",
    "desc": "Observability + AI: anomaly detection, root cause analysis, and natural language query for infrastructure",
-   "status": "production",
+   "status": "product",
    "url": "https://www.datadoghq.com/product/ai/",
    "sources": [
     "seed"
@@ -868,7 +975,7 @@
    "project": "New Relic AI",
    "organization": "New Relic",
    "desc": "Observability + AI: natural language queries, anomaly detection, and root cause analysis",
-   "status": "production",
+   "status": "product",
    "url": "https://newrelic.com/platform/new-relic-ai",
    "sources": [
     "seed-expansion",
@@ -885,7 +992,7 @@
    "project": "PagerDuty AIOps",
    "organization": "PagerDuty",
    "desc": "AI agent for incident response: auto-grouping, noise reduction, and runbook automation",
-   "status": "production",
+   "status": "product",
    "url": "https://www.pagerduty.com/platform/aiops/",
    "sources": [
     "seed"
@@ -898,26 +1005,31 @@
   },
   {
    "domain": "IT Operations",
-   "project": "SRE Agent",
+   "project": "Google SRE AI",
    "organization": "Google",
-   "desc": "Site reliability engineering agent: automated incident triage, rollback decisions, and postmortem drafting",
-   "status": "pilot",
-   "url": "",
+   "desc": "Google SRE describes agents that summarize incidents, prepare handoffs and draft postmortems.",
+   "status": "experience-report",
+   "url": "https://cloud.google.com/blog/products/devops-sre/how-google-sre-is-using-agentic-ai-to-improve-operations",
    "sources": [
-    "seed"
+    "seed",
+    "https://cloud.google.com/blog/products/devops-sre/how-google-sre-is-using-agentic-ai-to-improve-operations"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://cloud.google.com/blog/products/devops-sre/how-google-sre-is-using-agentic-ai-to-improve-operations",
+    "status": "author-or-participant-report-reviewed",
+    "published_at": "2026-05-28",
+    "previous_label": "SRE Agent",
+    "scope": "Google describes incident response workflows without establishing universal automatic rollback."
+   },
+   "desc_cn": "谷歌 SRE 团队介绍了用于汇总故障情况、准备交接文档和起草复盘报告的智能体。"
   },
   {
    "domain": "IT Operations",
    "project": "Splunk AI Assistant",
    "organization": "Splunk",
    "desc": "SPL Copilot: natural language to SPL queries, anomaly investigation, and automated alerting",
-   "status": "production",
+   "status": "product",
    "url": "https://www.splunk.com/",
    "sources": [
     "seed-expansion"
@@ -930,43 +1042,48 @@
   },
   {
    "domain": "Legal",
-   "project": "Casetext CoCounsel",
-   "organization": "Casetext/Thomson Reuters",
-   "desc": "AI legal assistant: document review, deposition prep, and contract analysis powered by GPT-4",
-   "status": "production",
-   "url": "https://www.thomsonreuters.com/en-us/help/cocounsel/legal/get-started.html",
+   "project": "CoCounsel",
+   "organization": "Thomson Reuters",
+   "desc": "CoCounsel reviews uploaded files and returns a table of answers organized by document and question.",
+   "status": "product",
+   "url": "https://www.thomsonreuters.com/en-ca/help/cocounsel/legal/skills/understanding-cocounsel-skills/review-documents",
    "sources": [
     "seed",
-    "https://www.thomsonreuters.com/en-us/help/cocounsel/legal/get-started.html"
+    "https://www.thomsonreuters.com/en-ca/help/cocounsel/legal/skills/understanding-cocounsel-skills/review-documents"
    ],
    "evidence": {
-    "checked_at": "2026-12-11",
-    "source_url": "https://www.thomsonreuters.com/en-us/help/cocounsel/legal/get-started.html",
-    "status": "first-party-source-checked"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.thomsonreuters.com/en-ca/help/cocounsel/legal/skills/understanding-cocounsel-skills/review-documents",
+    "status": "first-party-source-checked",
+    "previous_label": "Casetext CoCounsel"
+   },
+   "desc_cn": "CoCounsel 审阅上传的文件，按文档和问题整理成答案表。"
   },
   {
    "domain": "Legal",
    "project": "DoNotPay",
    "organization": "DoNotPay",
-   "desc": "AI legal chatbot: parking tickets, small claims, and consumer rights automation for individuals",
-   "status": "production",
-   "url": "https://donotpay.com/",
+   "desc": "A US FTC order bars DoNotPay from claiming lawyer-equivalent performance without sufficient evidence.",
+   "status": "product",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://donotpay.com/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.ftc.gov/news-events/news/press-releases/2025/02/ftc-finalizes-order-donotpay-prohibits-deceptive-ai-lawyer-claims-imposes-monetary-relief-requires",
+    "status": "regulator-source-checked",
+    "scope": "The FTC order concerns advertising claims. It does not establish current availability or legal competence."
+   },
+   "desc_cn": "美国联邦贸易委员会的命令禁止 DoNotPay 在证据不足时宣称其聊天机器人具有与律师同等的能力。"
   },
   {
    "domain": "Legal",
    "project": "Harvey AI",
    "organization": "Harvey",
    "desc": "Legal AI for Big Law: contract analysis, due diligence, and regulatory research at Allen & Overy, PwC",
-   "status": "production",
+   "status": "product",
    "url": "https://www.harvey.ai/",
    "sources": [
     "seed"
@@ -979,26 +1096,29 @@
   },
   {
    "domain": "Legal",
-   "project": "Harvey Due Diligence",
+   "project": "Harvey Vault",
    "organization": "Harvey",
-   "desc": "M&A due diligence agent: 1000s of contracts reviewed in hours at Allen & Overy, Linklaters",
-   "status": "production",
-   "url": "https://www.harvey.ai/",
+   "desc": "Harvey Vault extracts provisions across contracts for reviewers conducting M&A due diligence.",
+   "status": "product",
+   "url": "https://www.harvey.ai/blog/data-room-due-diligence",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://www.harvey.ai/blog/data-room-due-diligence"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.harvey.ai/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.harvey.ai/blog/data-room-due-diligence",
+    "status": "first-party-source-checked",
+    "previous_label": "Harvey Due Diligence"
+   },
+   "desc_cn": "Harvey Vault 从多份合同中提取条款，供并购尽职调查人员审核。"
   },
   {
    "domain": "Legal",
    "project": "Lexis+ AI",
    "organization": "LexisNexis",
    "desc": "Legal research assistant: case summarization, citation verification, and legal memo drafting",
-   "status": "production",
+   "status": "product",
    "url": "https://www.lexisnexis.com/en-us/products/lexis-plus-ai.page",
    "sources": [
     "seed"
@@ -1011,26 +1131,29 @@
   },
   {
    "domain": "Legal",
-   "project": "Robin AI",
+   "project": "Robin Review",
    "organization": "Robin AI",
-   "desc": "Contract review agent: 12k+ contracts/month automated review at 2x speed, 30% cost reduction",
-   "status": "production",
-   "url": "https://robinai.com/",
+   "desc": "Robin Review checks contracts against a predefined playbook and returns suggested edits in a redlined document.",
+   "status": "product",
+   "url": "https://robinai.com/help/review-documents-with-playbook",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://robinai.com/help/review-documents-with-playbook"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://robinai.com/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://robinai.com/help/review-documents-with-playbook",
+    "status": "first-party-source-checked",
+    "previous_label": "Robin AI"
+   },
+   "desc_cn": "Robin Review 按预设规则检查合同，在文档中标出建议修改。"
   },
   {
    "domain": "Legal",
    "project": "vLex Vincent AI",
    "organization": "vLex",
    "desc": "Legal research agent: cross-jurisdiction case search, argument generation, citation verification",
-   "status": "production",
+   "status": "product",
    "url": "https://vlex.com/vincent",
    "sources": [
     "seed-expansion"
@@ -1043,204 +1166,243 @@
   },
   {
    "domain": "Logistics",
-   "project": "Amazon Logistics AI",
+   "project": "Amazon Wellspring",
    "organization": "Amazon",
-   "desc": "Last-mile delivery optimization: route planning, demand forecasting, and inventory allocation agents",
-   "status": "production",
-   "url": "",
+   "desc": "Amazon tested Wellspring in the US to match apartment addresses to buildings and identify delivery entrances.",
+   "status": "pilot",
+   "url": "https://www.aboutamazon.com/news/operations/amazon-ai-innovations-delivery-forecasting-robotics",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.aboutamazon.com/news/operations/amazon-ai-innovations-delivery-forecasting-robotics"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.aboutamazon.com/news/operations/amazon-ai-innovations-delivery-forecasting-robotics",
+    "status": "author-or-participant-report-reviewed",
+    "published_at": "2025-06-11",
+    "previous_label": "Amazon Logistics AI",
+    "scope": "The report identifies a US test starting in October 2024. It does not establish global deployment."
+   },
+   "desc_cn": "亚马逊在美国测试 Wellspring，用于将公寓地址对应到楼栋并识别配送入口。"
   },
   {
    "domain": "Logistics",
-   "project": "DHL AI",
-   "organization": "DHL",
-   "desc": "Supply chain AI agent: demand forecasting, route optimization, and customs documentation",
+   "project": "DHL Supply Chain / HappyRobot",
+   "organization": "DHL Supply Chain",
+   "desc": "DHL Supply Chain uses HappyRobot agents to schedule appointments, call drivers and coordinate warehouse tasks.",
    "status": "production",
-   "url": "https://www.dhl.com/ai",
+   "url": "https://group.dhl.com/en/media-relations/press-releases/2025/dhl-boosts-operational-efficiency-and-customer-communications-with-happyrobots-ai-agents.html",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://group.dhl.com/en/media-relations/press-releases/2025/dhl-boosts-operational-efficiency-and-customer-communications-with-happyrobots-ai-agents.html"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.dhl.com/ai",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://group.dhl.com/en/media-relations/press-releases/2025/dhl-boosts-operational-efficiency-and-customer-communications-with-happyrobots-ai-agents.html",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2025-11-11",
+    "previous_label": "DHL AI"
+   },
+   "desc_cn": "DHL 供应链使用 HappyRobot 智能体安排预约、回访司机并协调仓库任务。"
   },
   {
    "domain": "Logistics",
-   "project": "FedEx AI Routing",
+   "project": "FedEx Route Optimization (FRO)",
    "organization": "FedEx",
-   "desc": "Delivery optimization agent: real-time route adjustment, weather adaptation, 15% fuel savings",
+   "desc": "FedEx uses RouteSmart in ground operations and reports rolling out its FedEx Route Optimization tool.",
    "status": "production",
-   "url": "",
+   "url": "https://investors.fedex.com/news-and-events/investor-news/investor-news-details/2025/FedEx-Acquires-RouteSmart-Technologies-Further-Strengthening-Global-Pickup-and-Delivery-Optimization/default.aspx",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://investors.fedex.com/news-and-events/investor-news/investor-news-details/2025/FedEx-Acquires-RouteSmart-Technologies-Further-Strengthening-Global-Pickup-and-Delivery-Optimization/default.aspx"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://investors.fedex.com/news-and-events/investor-news/investor-news-details/2025/FedEx-Acquires-RouteSmart-Technologies-Further-Strengthening-Global-Pickup-and-Delivery-Optimization/default.aspx",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2025-02-05",
+    "previous_label": "FedEx AI Routing",
+    "scope": "The announcement supports operational routing software, without quantifying fuel savings or establishing agent autonomy."
+   },
+   "desc_cn": "联邦快递在地面运输中使用 RouteSmart，并披露正在推广内部路线优化工具 FRO。"
   },
   {
    "domain": "Logistics",
    "project": "Flexport AI",
    "organization": "Flexport",
-   "desc": "Flexport announced agents for customs document checks and logistics operations in its 2026 Winter Release.",
-   "status": "production",
+   "desc": "Flexport’s 2026 Winter Release announced agents to audit customs entries and flag potential errors.",
+   "status": "announced",
    "url": "https://www.flexport.com/technology/product-release/winter-2026/",
    "sources": [
     "seed",
     "https://www.flexport.com/technology/product-release/winter-2026/"
    ],
    "evidence": {
-    "checked_at": "2026-12-11",
+    "checked_at": "2026-12-29",
     "source_url": "https://www.flexport.com/technology/product-release/winter-2026/",
-    "status": "first-party-source-checked"
+    "status": "first-party-source-checked",
+    "scope": "The release describes capabilities, with no named customer deployment for this entry."
    },
-   "desc_cn": "Flexport 在 2026 年冬季发布中公布用于海关文件检查和物流操作的智能体。"
+   "desc_cn": "Flexport 在 2026 年冬季发布中公布了可审核报关记录和标记潜在错误的智能体。"
   },
   {
    "domain": "Logistics",
-   "project": "Maersk AI Route",
+   "project": "Maersk StarConnect",
    "organization": "Maersk",
-   "desc": "Shipping route optimization agent: weather, fuel, and port congestion prediction for global fleet",
+   "desc": "Maersk reports using machine learning in StarConnect to forecast and optimize vessel fuel consumption.",
    "status": "production",
-   "url": "",
+   "url": "https://www.maersk.com/~/media_sc9/maersk/corporate/sustainability/files/resources/2024/2023-maersk-sustainability-report.pdf#page=45",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.maersk.com/~/media_sc9/maersk/corporate/sustainability/files/resources/2024/2023-maersk-sustainability-report.pdf#page=45"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.maersk.com/~/media_sc9/maersk/corporate/sustainability/files/resources/2024/2023-maersk-sustainability-report.pdf#page=45",
+    "status": "first-party-deployment-reviewed",
+    "previous_label": "Maersk AI Route",
+    "scope": "Maersk 2023 sustainability report, page 45."
+   },
+   "desc_cn": "马士基报告在 StarConnect 中使用机器学习预测并优化船舶燃油消耗。"
   },
   {
    "domain": "Manufacturing",
-   "project": "ABB Ability AI",
+   "project": "ABB Ability Digital Powertrain Insights",
    "organization": "ABB",
-   "desc": "Industrial AI: motor anomaly detection, robotics path optimization, and asset health monitoring",
-   "status": "production",
-   "url": "https://new.abb.com/ability",
+   "desc": "ABB software monitors the condition of motors and drives and flags anomalies for maintenance teams.",
+   "status": "product",
+   "url": "https://www.abb.com/global/en/areas/motion/services/asset-health-and-monitoring/abb-ability-digital-powertrain-insights",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://www.abb.com/global/en/areas/motion/services/asset-health-and-monitoring/abb-ability-digital-powertrain-insights"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://new.abb.com/ability",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.abb.com/global/en/areas/motion/services/asset-health-and-monitoring/abb-ability-digital-powertrain-insights",
+    "status": "first-party-source-checked",
+    "previous_label": "ABB Ability AI"
+   },
+   "desc_cn": "ABB 软件监测电机和驱动装置的状态，向维护团队提示异常。"
   },
   {
    "domain": "Manufacturing",
-   "project": "BMW AI Production",
+   "project": "BMW Automated Surface Processing",
    "organization": "BMW Group",
-   "desc": "Quality inspection agent: computer vision + LLM reasoning for paint defect detection at 100% rate",
+   "desc": "At Regensburg, robots use paint inspection data to sand and polish specific spots on each vehicle.",
    "status": "production",
-   "url": "",
+   "url": "https://www.press.bmwgroup.com/belux/article/attachment/T0414940FR/581245#page=1",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.press.bmwgroup.com/belux/article/attachment/T0414940FR/581245#page=1"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.press.bmwgroup.com/belux/article/attachment/T0414940FR/581245#page=1",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2023-05-02",
+    "previous_label": "BMW AI Production",
+    "scope": "Processing each vehicle does not imply a 100% defect detection rate. The source does not describe LLM reasoning."
+   },
+   "desc_cn": "宝马雷根斯堡工厂的机器人根据漆面检测结果，对每辆车的特定位置进行打磨和抛光。"
   },
   {
    "domain": "Manufacturing",
-   "project": "Bosch AI Production",
+   "project": "Bosch stator inspection",
    "organization": "Bosch",
-   "desc": "Manufacturing AI agents: quality inspection, process optimization, and supply chain prediction",
+   "desc": "Bosch uses image recognition to inspect electric motor stators during production in Hildesheim.",
    "status": "production",
-   "url": "",
+   "url": "https://www.bosch.com/stories/ai-image-recognition-production/",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://www.bosch.com/stories/ai-image-recognition-production/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.bosch.com/stories/ai-image-recognition-production/",
+    "status": "first-party-deployment-reviewed",
+    "previous_label": "Bosch AI Production"
+   },
+   "desc_cn": "博世希尔德斯海姆工厂用图像识别技术检测生产中的电机定子。"
   },
   {
    "domain": "Manufacturing",
-   "project": "FANUC AI Servo",
+   "project": "FANUC AI Servo Monitor",
    "organization": "FANUC",
-   "desc": "Predictive maintenance agent: motor current analysis predicts CNC machine failures before they occur",
-   "status": "production",
-   "url": "",
+   "desc": "AI Servo Monitor analyzes servo and spindle motor data to flag potential drive system failures.",
+   "status": "product",
+   "url": "https://www.fanucamerica.com/products/software/cnc/ai-servo-monitor",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.fanucamerica.com/products/software/cnc/ai-servo-monitor"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.fanucamerica.com/products/software/cnc/ai-servo-monitor",
+    "status": "first-party-source-checked",
+    "previous_label": "FANUC AI Servo"
+   },
+   "desc_cn": "AI Servo Monitor 分析伺服电机和主轴电机数据，提示潜在的驱动系统故障。"
   },
   {
    "domain": "Manufacturing",
    "project": "Foxconn AI Factory",
    "organization": "Foxconn",
-   "desc": "Production line agents: yield prediction, SPC anomaly detection, and automated root-cause analysis",
+   "desc": "NVIDIA reports that Foxconn runs factory simulations and agent workflows on servers at the production line.",
    "status": "production",
-   "url": "",
+   "url": "https://www.nvidia.com/en-us/case-studies/foxconn-ai-factory-manufacturing/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.nvidia.com/en-us/case-studies/foxconn-ai-factory-manufacturing/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.nvidia.com/en-us/case-studies/foxconn-ai-factory-manufacturing/",
+    "status": "first-party-deployment-reviewed"
+   },
+   "desc_cn": "据英伟达介绍，富士康在产线侧的服务器上运行工厂仿真和智能体工作流。"
   },
   {
    "domain": "Manufacturing",
    "project": "NVIDIA Omniverse + Metropolis",
-   "organization": "NVIDIA",
-   "desc": "Digital twin agents: factory floor monitoring, defect detection, and autonomous quality inspection",
+   "organization": "Pegatron / NVIDIA",
+   "desc": "Pegatron uses NVIDIA Omniverse for virtual factory planning and Metropolis for video analysis on the assembly line.",
    "status": "production",
-   "url": "https://www.nvidia.com/en-us/omniverse/",
+   "url": "https://www.nvidia.com/en-sg/case-studies/pegatron-scales-factory-operations-with-visual-ai-digital-twins/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.nvidia.com/en-sg/case-studies/pegatron-scales-factory-operations-with-visual-ai-digital-twins/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.nvidia.com/en-us/omniverse/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.nvidia.com/en-sg/case-studies/pegatron-scales-factory-operations-with-visual-ai-digital-twins/",
+    "status": "first-party-deployment-reviewed"
+   },
+   "desc_cn": "和硕通过英伟达 Omniverse 规划虚拟工厂，并使用 Metropolis 分析装配线视频。"
   },
   {
    "domain": "Manufacturing",
-   "project": "Schneider EcoStruxure AI",
-   "organization": "Schneider Electric",
-   "desc": "Plant asset performance agent: predictive maintenance and energy optimization across 50k+ sites",
+   "project": "EcoStruxure Asset Advisor at BASF",
+   "organization": "BASF / Schneider Electric",
+   "desc": "BASF monitors the condition of electrical substation equipment using EcoStruxure Asset Advisor.",
    "status": "production",
-   "url": "https://www.se.com/ww/en/work/campaign/innovation/platform/",
+   "url": "https://www.se.com/ww/en/about-us/newsroom/news/press-releases/schneider-electric-and-basf-increase-visibility-into-operations-with-the-implementation-of-ecostruxure-asset-advisor-for-new-electrical-substation-5da97dd91416ef69830f9855/",
    "sources": [
     "seed-expansion",
-    "https://www.se.com/ww/en/work/campaign/innovation/platform/"
+    "https://www.se.com/ww/en/about-us/newsroom/news/press-releases/schneider-electric-and-basf-increase-visibility-into-operations-with-the-implementation-of-ecostruxure-asset-advisor-for-new-electrical-substation-5da97dd91416ef69830f9855/"
    ],
    "evidence": {
-    "checked_at": "2026-12-11",
-    "source_url": "https://www.se.com/ww/en/work/campaign/innovation/platform/",
-    "status": "first-party-source-checked"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.se.com/ww/en/about-us/newsroom/news/press-releases/schneider-electric-and-basf-increase-visibility-into-operations-with-the-implementation-of-ecostruxure-asset-advisor-for-new-electrical-substation-5da97dd91416ef69830f9855/",
+    "status": "first-party-deployment-reviewed",
+    "previous_label": "Schneider EcoStruxure AI"
+   },
+   "desc_cn": "巴斯夫使用 EcoStruxure Asset Advisor 监测变电站设备的运行状态。"
   },
   {
    "domain": "Manufacturing",
    "project": "Siemens Industrial Copilot",
-   "organization": "Siemens/Microsoft",
-   "desc": "Industrial AI assistant: PLC code generation, maintenance guidance, and fault diagnosis for factories",
+   "organization": "Siemens",
+   "desc": "At Siemens’ Erlangen factory, the copilot explains soldering machine error codes and suggests fixes using manuals.",
    "status": "production",
    "url": "https://press.siemens.com/global/en/pressrelease/siemens-industrial-copilot-expanded-adopted-thyssenkrupp",
    "sources": [
@@ -1248,17 +1410,20 @@
     "https://press.siemens.com/global/en/pressrelease/siemens-industrial-copilot-expanded-adopted-thyssenkrupp"
    ],
    "evidence": {
-    "checked_at": "2026-12-11",
+    "checked_at": "2026-12-29",
     "source_url": "https://press.siemens.com/global/en/pressrelease/siemens-industrial-copilot-expanded-adopted-thyssenkrupp",
-    "status": "first-party-source-checked"
-   }
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2024-11-12",
+    "scope": "The release describes use in Erlangen and distinguishes it from planned expansion at thyssenkrupp."
+   },
+   "desc_cn": "西门子埃尔朗根工厂使用助手解释焊接设备的错误代码，并依据手册给出排查建议。"
   },
   {
    "domain": "Media & Content",
    "project": "Adobe Firefly Agents",
    "organization": "Adobe",
    "desc": "Creative AI agents: image generation, content-aware fill, and design suggestions integrated in Creative Cloud",
-   "status": "production",
+   "status": "product",
    "url": "https://www.adobe.com/products/firefly.html",
    "sources": [
     "seed"
@@ -1271,27 +1436,29 @@
   },
   {
    "domain": "Media & Content",
-   "project": "Canva Magic Studio",
+   "project": "Canva Magic Design",
    "organization": "Canva",
-   "desc": "Creative AI agents: Magic Write, Magic Design, Magic Edit for 200M+ users",
-   "status": "production",
-   "url": "https://www.canva.com/newsroom/news/magic-studio/",
+   "desc": "Canva’s Magic Design generates design drafts from a prompt or uploaded media.",
+   "status": "product",
+   "url": "https://www.canva.com/magic-design/",
    "sources": [
     "seed-expansion",
-    "https://www.canva.com/newsroom/news/magic-studio/"
+    "https://www.canva.com/magic-design/"
    ],
    "evidence": {
-    "checked_at": "2026-12-11",
-    "source_url": "https://www.canva.com/newsroom/news/magic-studio/",
-    "status": "first-party-source-checked"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.canva.com/magic-design/",
+    "status": "first-party-source-checked",
+    "previous_label": "Canva Magic Studio"
+   },
+   "desc_cn": "Canva 的 Magic Design 根据文字提示或上传的素材生成设计初稿。"
   },
   {
    "domain": "Media & Content",
    "project": "Jasper AI",
    "organization": "Jasper",
    "desc": "Marketing content agent: brand voice, campaign copy, and multi-channel content generation at enterprise scale",
-   "status": "production",
+   "status": "product",
    "url": "https://www.jasper.ai/",
    "sources": [
     "seed"
@@ -1307,7 +1474,7 @@
    "project": "Sudowrite AI",
    "organization": "Sudowrite",
    "desc": "Fiction writing agent: plot generation, character development, and prose expansion for novelists",
-   "status": "production",
+   "status": "product",
    "url": "https://www.sudowrite.com/",
    "sources": [
     "seed-expansion"
@@ -1323,7 +1490,7 @@
    "project": "Synthesia AI",
    "organization": "Synthesia",
    "desc": "Video generation agent: text-to-video with AI avatars for training, marketing, and corporate comms",
-   "status": "production",
+   "status": "product",
    "url": "https://www.synthesia.io/",
    "sources": [
     "seed"
@@ -1336,26 +1503,29 @@
   },
   {
    "domain": "RPA & Automation",
-   "project": "AA AI Copilot",
+   "project": "Automation Co-Pilot",
    "organization": "Automation Anywhere",
-   "desc": "AI Copilot for business users: natural language to automation bots, document understanding",
-   "status": "production",
-   "url": "",
+   "desc": "Automation Co-Pilot embeds workflows in business apps and helps developers turn natural language into code.",
+   "status": "product",
+   "url": "https://docs.automationanywhere.com/r/automation-360/about-automation-co-pilot",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://docs.automationanywhere.com/r/automation-360/about-automation-co-pilot"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://docs.automationanywhere.com/r/automation-360/about-automation-co-pilot",
+    "status": "first-party-source-checked",
+    "previous_label": "AA AI Copilot"
+   },
+   "desc_cn": "Automation Co-Pilot 将工作流嵌入业务应用，并帮助开发者将自然语言转为自动化代码。"
   },
   {
    "domain": "RPA & Automation",
    "project": "Automation Anywhere AI Agent",
    "organization": "Automation Anywhere",
    "desc": "AI Agent Studio lets developers assemble agents for Automation 360 workflows.",
-   "status": "production",
+   "status": "product",
    "url": "https://docs.automationanywhere.com/r/automation-360/ai-studio-overview",
    "sources": [
     "seed",
@@ -1373,7 +1543,7 @@
    "project": "Bardeen AI",
    "organization": "Bardeen",
    "desc": "No-code workflow automation agent: browser extension turns natural language into multi-app workflows",
-   "status": "production",
+   "status": "product",
    "url": "https://bardeen.ai/",
    "sources": [
     "seed-expansion"
@@ -1389,7 +1559,7 @@
    "project": "Microsoft Copilot Studio",
    "organization": "Microsoft",
    "desc": "Build custom AI agents and copilots with low-code: integrate with Power Automate and M365",
-   "status": "production",
+   "status": "product",
    "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/",
    "sources": [
     "seed"
@@ -1405,7 +1575,7 @@
    "project": "Power Automate AI",
    "organization": "Microsoft",
    "desc": "AI-powered workflows: natural language to automation, document processing, and task mining",
-   "status": "production",
+   "status": "product",
    "url": "https://powerautomate.microsoft.com/",
    "sources": [
     "seed"
@@ -1421,7 +1591,7 @@
    "project": "UiPath AI Center",
    "organization": "UiPath",
    "desc": "Automation Cloud service for deploying ML models and using them in Studio RPA workflows.",
-   "status": "production",
+   "status": "product",
    "url": "https://docs.uipath.com/ai-center/automation-cloud/latest/user-guide/about-ai-center",
    "sources": [
     "seed",
@@ -1439,7 +1609,7 @@
    "project": "Compass AI",
    "organization": "Compass",
    "desc": "Real estate agent assistant: listing description generation, market analysis, and lead qualification",
-   "status": "production",
+   "status": "product",
    "url": "https://www.compass.com/",
    "sources": [
     "seed-expansion"
@@ -1455,7 +1625,7 @@
    "project": "JLL AI",
    "organization": "JLL",
    "desc": "Commercial real estate AI: property valuation, tenant matching, and portfolio optimization",
-   "status": "production",
+   "status": "product",
    "url": "https://www.jll.com/",
    "sources": [
     "seed-expansion"
@@ -1471,7 +1641,7 @@
    "project": "Redfin AI",
    "organization": "Redfin",
    "desc": "Home search assistant: natural language queries, market analysis, and personalized recommendations",
-   "status": "production",
+   "status": "product",
    "url": "https://www.redfin.com/ai",
    "sources": [
     "seed"
@@ -1484,35 +1654,42 @@
   },
   {
    "domain": "Real Estate",
-   "project": "Zillow AI",
+   "project": "Zillow Zestimate",
    "organization": "Zillow",
-   "desc": "Property valuation agent: Zestimate model + natural language search and neighborhood insights",
-   "status": "production",
+   "desc": "Zillow’s Zestimate model estimates home values from property records, tax data and real estate listings.",
+   "status": "product",
    "url": "https://www.zillow.com/zestimate/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.zillow.com/zestimate/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://www.zillow.com/zestimate/",
-    "status": "seed-verified"
-   }
+    "status": "first-party-source-checked",
+    "previous_label": "Zillow AI"
+   },
+   "desc_cn": "Zillow 的 Zestimate 模型根据房产记录、税务数据和房源信息估算房屋价值。"
   },
   {
    "domain": "Research & Development",
-   "project": "Atomwise AI",
+   "project": "Atomwise AIMS",
    "organization": "Atomwise",
-   "desc": "Drug discovery agent: AI screens billions of compounds for target binding, 750+ collaborations",
-   "status": "production",
-   "url": "https://atomwise.com/",
+   "desc": "Atomwise’s AIMS program offered virtual screening to researchers studying potential drug candidates.",
+   "status": "research",
+   "url": "https://www.atomwise.com/wp-content/uploads/2019/03/Request-for-Proposal-RFP-March-2019_extended.pdf#page=1",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://www.atomwise.com/wp-content/uploads/2019/03/Request-for-Proposal-RFP-March-2019_extended.pdf#page=1"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://atomwise.com/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.atomwise.com/wp-content/uploads/2019/03/Request-for-Proposal-RFP-March-2019_extended.pdf#page=1",
+    "status": "author-or-participant-report-reviewed",
+    "previous_label": "Atomwise AI",
+    "scope": "A 2019 call for proposals describes the research program. The source does not verify clinical efficacy or current availability."
+   },
+   "desc_cn": "Atomwise 的 AIMS 计划面向研究人员提供候选药物虚拟筛选支持。"
   },
   {
    "domain": "Research & Development",
@@ -1532,26 +1709,30 @@
   },
   {
    "domain": "Research & Development",
-   "project": "DeepMind AlphaFold Team",
+   "project": "AlphaFold Server",
    "organization": "Google DeepMind",
-   "desc": "AI research agents: protein structure prediction, AlphaFold 3, and scientific discovery at scale",
-   "status": "production",
-   "url": "https://deepmind.google/technologies/alphafold/",
+   "desc": "AlphaFold Server uses AlphaFold 3 to predict the structures and interactions of proteins and other molecules.",
+   "status": "product",
+   "url": "https://deepmind.google/science/alphafold/",
    "sources": [
-    "seed"
+    "seed",
+    "https://deepmind.google/science/alphafold/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://deepmind.google/technologies/alphafold/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://deepmind.google/science/alphafold/",
+    "status": "first-party-source-checked",
+    "previous_label": "DeepMind AlphaFold Team",
+    "scope": "This is a prediction service. The source does not describe the model as an autonomous research agent."
+   },
+   "desc_cn": "AlphaFold Server 使用 AlphaFold 3 预测蛋白质等分子的结构与相互作用。"
   },
   {
    "domain": "Research & Development",
    "project": "Insilico Medicine",
    "organization": "Insilico Medicine",
    "desc": "End-to-end drug discovery AI: target identification, molecule generation, clinical trial prediction",
-   "status": "production",
+   "status": "product",
    "url": "https://insilico.com/",
    "sources": [
     "seed-expansion"
@@ -1564,19 +1745,23 @@
   },
   {
    "domain": "Research & Development",
-   "project": "OpenAI o-series Research",
+   "project": "OpenAI o1 evaluations",
    "organization": "OpenAI",
-   "desc": "Reasoning models for scientific discovery: math olympiad, theorem proving, and research-level problem solving",
-   "status": "production",
-   "url": "",
+   "desc": "OpenAI evaluated o1 reasoning models on mathematics, programming and science tasks.",
+   "status": "research",
+   "url": "https://openai.com/o1/",
    "sources": [
-    "seed"
+    "seed",
+    "https://openai.com/o1/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://openai.com/o1/",
+    "status": "author-or-participant-report-reviewed",
+    "previous_label": "OpenAI o-series Research",
+    "scope": "Model evaluations do not establish a deployed scientific discovery agent."
+   },
+   "desc_cn": "OpenAI 在数学、编程和科学任务上评估了 o1 系列推理模型。"
   },
   {
    "domain": "Research & Development",
@@ -1596,163 +1781,204 @@
   },
   {
    "domain": "Retail & E-commerce",
-   "project": "Alibaba Tongyi Qianwen",
-   "organization": "Alibaba Cloud",
-   "desc": "E-commerce agents: product description generation, customer service, and supply chain optimization",
+   "project": "Qwen shopping assistant on Taobao",
+   "organization": "Alibaba Group",
+   "desc": "Shoppers in China can compare products, place orders and manage Taobao deliveries through Qwen.",
    "status": "production",
-   "url": "https://www.alibabacloud.com/product/bailian",
+   "url": "https://www.alibabagroup.com/en-US/document-1991231293551017984",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.alibabagroup.com/en-US/document-1991231293551017984"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.alibabacloud.com/product/bailian",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.alibabagroup.com/en-US/document-1991231293551017984",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2026-05-11",
+    "previous_label": "Alibaba Tongyi Qianwen"
+   },
+   "desc_cn": "中国用户可通过千问比较淘宝商品、下单并管理配送。"
   },
   {
    "domain": "Retail & E-commerce",
-   "project": "Amazon Rufus",
+   "project": "Alexa for Shopping",
    "organization": "Amazon",
-   "desc": "Shopping assistant: product Q&A, comparisons, and recommendations powered by in-house LLM",
+   "desc": "Alexa for Shopping, formerly Rufus, compares products and builds carts on Amazon’s app and website.",
    "status": "production",
-   "url": "https://www.aboutamazon.com/news/retail/amazon-rufus",
+   "url": "https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant",
+    "https://www.aboutamazon.com/news/retail/amazon-rufus-ai-assistant-personalized-shopping-features"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.aboutamazon.com/news/retail/amazon-rufus",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2026-05-13",
+    "previous_label": "Amazon Rufus",
+    "scope": "Amazon’s earlier article carries a dated name-change notice."
+   },
+   "desc_cn": "亚马逊将 Rufus 更名为 Alexa for Shopping，在购物应用与网站中提供商品对比和购物车整理功能。"
   },
   {
    "domain": "Retail & E-commerce",
-   "project": "Instacart AI Shopping",
+   "project": "Instacart Clementine",
    "organization": "Instacart",
-   "desc": "AI shopping assistant: recipe-to-cart, smart substitutions, and conversational product search",
+   "desc": "Clementine turns recipes, conversations and grocery lists into carts on Instacart in the US and Canada.",
    "status": "production",
-   "url": "https://www.instacart.com/ai",
+   "url": "https://company.instacart.com/pressreleases/meet-clementine-instacart-s-ai-shopping-assistant-that-takes-what-s-for-dinner-off-your-plate",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://company.instacart.com/pressreleases/meet-clementine-instacart-s-ai-shopping-assistant-that-takes-what-s-for-dinner-off-your-plate"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.instacart.com/ai",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://company.instacart.com/pressreleases/meet-clementine-instacart-s-ai-shopping-assistant-that-takes-what-s-for-dinner-off-your-plate",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2026-09-09",
+    "previous_label": "Instacart AI Shopping"
+   },
+   "desc_cn": "Instacart 在美国和加拿大推出 Clementine，可根据食谱、对话和购物清单生成购物车。"
   },
   {
    "domain": "Retail & E-commerce",
    "project": "Shopify Sidekick",
    "organization": "Shopify",
-   "desc": "Merchant AI assistant: store setup, campaign creation, and data-driven business advice",
-   "status": "production",
-   "url": "https://www.shopify.com/magic",
+   "desc": "Sidekick uses store data to propose changes for the merchant to review before they take effect.",
+   "status": "product",
+   "url": "https://help.shopify.com/en/manual/ai-powered-tools/sidekick/index",
    "sources": [
-    "seed"
+    "seed",
+    "https://help.shopify.com/en/manual/ai-powered-tools/sidekick/index"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.shopify.com/magic",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://help.shopify.com/en/manual/ai-powered-tools/sidekick/index",
+    "status": "first-party-source-checked"
+   },
+   "desc_cn": "Sidekick 根据商店数据提出更改方案，在生效前交由商家审核。"
   },
   {
    "domain": "Retail & E-commerce",
-   "project": "eBay AI Listing",
+   "project": "eBay camera-first listing",
    "organization": "eBay",
-   "desc": "Seller AI agent: auto-generates listing descriptions, pricing suggestions, and image enhancement",
+   "desc": "eBay fills listing details from photos. Sellers review and approve the listing before publication.",
    "status": "production",
-   "url": "https://www.ebay.com/",
+   "url": "https://www.ebayinc.com/stories/news/ebay-makes-selling-easier-with-a-new-camera-first-experience/",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://www.ebayinc.com/stories/news/ebay-makes-selling-easier-with-a-new-camera-first-experience/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.ebay.com/",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.ebayinc.com/stories/news/ebay-makes-selling-easier-with-a-new-camera-first-experience/",
+    "status": "first-party-deployment-reviewed",
+    "previous_label": "eBay AI Listing",
+    "scope": "The release covers consumer sellers in Australia, France, Germany, Italy, the UK and the US."
+   },
+   "desc_cn": "eBay 根据照片预填商品信息，由卖家审阅并确认发布。"
   },
   {
    "domain": "Telecommunications",
-   "project": "AT&T Ask AT&T",
+   "project": "Ask AT&T",
    "organization": "AT&T",
-   "desc": "Enterprise AI assistant: internal knowledge retrieval, customer support, and network ops",
+   "desc": "AT&T employees use Ask AT&T to summarize calls and documents, write code and query databases.",
    "status": "production",
-   "url": "",
+   "url": "https://about.att.com/blogs/2024/ask-att-drives-business-value.html",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://about.att.com/blogs/2024/ask-att-drives-business-value.html"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://about.att.com/blogs/2024/ask-att-drives-business-value.html",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2024-09-25",
+    "previous_label": "AT&T Ask AT&T"
+   },
+   "desc_cn": "AT&T 员工用 Ask AT&T 总结通话和文档、编写代码及查询数据库。"
   },
   {
    "domain": "Telecommunications",
-   "project": "BT AI Assistant",
-   "organization": "British Telecom",
-   "desc": "Network fault prediction and customer service agent handling 5M+ interactions monthly",
+   "project": "EE Aimee",
+   "organization": "BT Group / EE",
+   "desc": "EE uses Aimee to answer customer questions about billing and mobile service for international travel.",
    "status": "production",
-   "url": "",
+   "url": "https://newsroom.bt.com/bt-group-leans-on-ai-to-transform-customer-service-experience/",
    "sources": [
-    "seed"
+    "seed",
+    "https://newsroom.bt.com/bt-group-leans-on-ai-to-transform-customer-service-experience/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://newsroom.bt.com/bt-group-leans-on-ai-to-transform-customer-service-experience/",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2024-12-12",
+    "previous_label": "BT AI Assistant"
+   },
+   "desc_cn": "英国 EE 使用 Aimee 回答账单和出境使用移动通信服务的问题。"
   },
   {
    "domain": "Telecommunications",
-   "project": "Deutsche Telekom AI",
+   "project": "RAN Guardian Agent",
    "organization": "Deutsche Telekom",
-   "desc": "Network optimization agent: traffic prediction, capacity planning, and automated provisioning",
+   "desc": "RAN Guardian Agent monitors mobile network performance and helps operations staff diagnose issues.",
    "status": "production",
-   "url": "",
+   "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2025/11/deutsche-telekom-ai-agents-for-mobile-network",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.telekom.com/en/newsroom/latest-updates/media-information/2025/11/deutsche-telekom-ai-agents-for-mobile-network"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2025/11/deutsche-telekom-ai-agents-for-mobile-network",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2025-11-11",
+    "previous_label": "Deutsche Telekom AI"
+   },
+   "desc_cn": "RAN Guardian Agent 监测移动网络性能，辅助运维人员诊断故障。"
   },
   {
    "domain": "Telecommunications",
-   "project": "SK Telecom AI Agent",
+   "project": "SK Telecom A.",
    "organization": "SK Telecom",
-   "desc": "A. agent: personal AI assistant integrating calls, scheduling, and service management for 30M users",
+   "desc": "SK Telecom added call recording and summaries to the Android version of its A. personal assistant.",
    "status": "production",
-   "url": "",
+   "url": "https://news.sktelecom.com/en/582",
    "sources": [
-    "seed-expansion"
+    "seed-expansion",
+    "https://news.sktelecom.com/en/582"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://news.sktelecom.com/en/582",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2024-04-01",
+    "previous_label": "SK Telecom AI Agent"
+   },
+   "desc_cn": "SK 电讯为其个人助手 A. 的安卓版本加入通话录音和摘要功能。"
   },
   {
    "domain": "Telecommunications",
-   "project": "TeleAgent Platform",
+   "project": "广东电信 10000 号智能客服",
    "organization": "中国电信",
-   "desc": "电信客服智能体：话费查询、套餐推荐、故障诊断、工单全流程自动化",
+   "desc": "China Telecom reports that its AI customer service system handles calls to the Guangdong 10000 helpline.",
    "status": "production",
-   "url": "",
+   "url": "https://www.chinatelecom.com.cn/ct/news/lddt/169780.html",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.chinatelecom.com.cn/ct/news/lddt/169780.html"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "industry-known",
-    "status": "seed-verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.chinatelecom.com.cn/ct/news/lddt/169780.html",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2026-12-04",
+    "previous_label": "TeleAgent Platform",
+    "scope": "The reported rollout covers Guangdong. The source does not establish national deployment or full ticket automation."
+   },
+   "desc_cn": "中国电信披露，端到端智能客服系统已在广东 10000 号热线接听用户来电。"
   },
   {
    "domain": "Finance",
@@ -1878,6 +2104,243 @@
     "source_url": "https://arxiv.org/abs/2612.15607",
     "status": "author-or-participant-report-reviewed",
     "published_at": "2026-12-09"
+   }
+  },
+  {
+   "domain": "IT Operations",
+   "project": "WEX MCP Gateway",
+   "organization": "WEX",
+   "desc": "WEX routes agent calls through a shared gateway and applies user permissions to calls made on their behalf.",
+   "desc_cn": "WEX 通过共享网关转发智能体的工具调用，代用户执行时沿用该用户的权限。",
+   "status": "production",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+   "sources": [
+    "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2026-12-28",
+    "scope": "WEX and AWS describe the gateway in operation. This case covers access control for agent calls."
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "domain": "IT Operations",
+   "project": "Zuora CRE agent",
+   "organization": "Zuora",
+   "desc": "Zuora’s on-call team uses the CRE agent to query telemetry and classify potential incidents by severity.",
+   "desc_cn": "Zuora 值班团队使用 CRE 智能体查询监控数据，判断是否发生故障并划分严重程度。",
+   "status": "production",
+   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "sources": [
+    "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2026-12-22",
+    "scope": "The team reports operational use of the agent. Offline tests and online model evaluations have separate cohorts."
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "domain": "Energy",
+   "project": "GS Caltex agent-driven MLOps",
+   "organization": "GS Caltex / GS Neotek",
+   "desc": "The agent investigates model pipeline issues via read-only tools. Production releases require human approval.",
+   "desc_cn": "智能体通过只读工具排查模型流水线问题，发布到生产环境须经人工批准。",
+   "status": "production",
+   "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+   "sources": [
+    "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2026-12-17",
+    "scope": "The agent supports ML operations. The team also changed its templates and pipeline, limiting attribution of time savings."
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "domain": "Finance",
+   "project": "Amazon FinTech bank account workflow",
+   "organization": "Amazon Finance Technology",
+   "desc": "Agents prepare account forms. Treasury staff approve bank submissions and updates to the system of record.",
+   "desc_cn": "智能体准备企业开户表单，资金管理人员审批对银行的提交和内部系统的记录更新。",
+   "status": "experience-report",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+   "sources": [
+    "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+    "status": "author-or-participant-report-reviewed",
+    "published_at": "2026-12-15",
+    "scope": "The team describes the implementation and forecasts processing time savings. The report gives no measured end-to-end saving."
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "domain": "IT Operations",
+   "project": "Jamf AI assistant",
+   "organization": "Jamf",
+   "desc": "IT administrators query Apple device records through Jamf APIs within their existing permissions.",
+   "desc_cn": "IT 管理员以自然语言查询苹果设备记录，智能体按原有权限调用 Jamf 接口。",
+   "status": "production",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+   "sources": [
+    "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2026-12-10",
+    "scope": "The authors report general availability and administrator usage."
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "domain": "Retail & E-commerce",
+   "project": "GUESS virtual styling assistant",
+   "organization": "GUESS",
+   "desc": "The assistant converts outfit requests into search criteria and checks product availability in the GUESS catalog.",
+   "desc_cn": "搭配助手将穿搭需求转为商品检索条件，并核对 GUESS 目录中的商品可售状态。",
+   "status": "experience-report",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+   "sources": [
+    "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+    "status": "author-or-participant-report-reviewed",
+    "published_at": "2026-12-10",
+    "scope": "The authors describe the implementation using live catalog data. Customer rollout and conversion effects are unverified."
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "domain": "Government",
+   "project": "深小i",
+   "organization": "深圳市政务服务和数据管理局",
+   "desc": "Shenzhen’s assistant answers policy questions, books appointments and guides applicants through online forms.",
+   "desc_cn": "深圳市政务助手提供政策问答、办事预约和在线申报引导。",
+   "status": "production",
+   "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_13090642.html",
+   "sources": [
+    "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_13090642.html"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/bmdt/content/post_13090642.html",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2026-12-01",
+    "scope": "The city describes existing functions separately from its proposed architecture for future services."
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "domain": "Government",
+   "project": "智聊通办",
+   "organization": "哈尔滨市营商环境建设监督局",
+   "desc": "Harbin’s e冰城 app guides users through form filling, document prechecks and application tracking in one chat.",
+   "desc_cn": "哈尔滨市民通过“e冰城”应用的对话入口填写表单、预审材料、查询办理进度。",
+   "status": "production",
+   "url": "https://www.hlj.gov.cn/hlj/c107858/202607/c00_31962265.shtml",
+   "sources": [
+    "https://www.hlj.gov.cn/hlj/c107858/202607/c00_31962265.shtml"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.hlj.gov.cn/hlj/c107858/202607/c00_31962265.shtml",
+    "status": "first-party-deployment-reviewed",
+    "published_at": "2026-07-29",
+    "scope": "The provincial government portal reports launch in Harbin, citing the municipal authority."
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "domain": "Telecommunications",
+   "project": "mobilezone Mia and Supporto",
+   "organization": "mobilezone",
+   "desc": "Mia handles customer queries about devices and orders. Supporto opens IT tickets for employees.",
+   "desc_cn": "Mia 回答顾客的设备和订单问题，Supporto 为员工创建 IT 工单。",
+   "status": "production",
+   "url": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/mobilezone-modernizes-service-delivery",
+   "sources": [
+    "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/mobilezone-modernizes-service-delivery"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://learn.microsoft.com/en-us/power-platform/guidance/case-studies/mobilezone-modernizes-service-delivery",
+    "status": "first-party-deployment-reviewed",
+    "scope": "Microsoft documents customer and employee usage. The page gives a revision date."
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "domain": "Customer Service",
+   "project": "Smyths Toys Codie",
+   "organization": "Smyths Toys",
+   "desc": "Codie checks order records and carrier APIs to answer delivery questions by email, web and social media.",
+   "desc_cn": "Codie 查询订单记录和承运商接口，通过邮件、网页和社交媒体答复配送问题。",
+   "status": "production",
+   "url": "https://cloud.google.com/customers/smyths-toys-ge",
+   "sources": [
+    "https://cloud.google.com/customers/smyths-toys-ge"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://cloud.google.com/customers/smyths-toys-ge",
+    "status": "first-party-deployment-reviewed",
+    "scope": "Google Cloud describes the expansion beyond the initial order-tracking proof of concept by the end of 2025."
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "domain": "Government",
+   "project": "Virtual Intelligent Chat Assistant (VICA)",
+   "organization": "GovTech Singapore",
+   "desc": "Singapore agencies use VICA to answer staff and public inquiries using both language rules and generative AI.",
+   "desc_cn": "新加坡政府机构通过 VICA 平台结合传统自然语言处理与生成式 AI，回答内部人员和公众的咨询。",
+   "status": "production",
+   "url": "https://www.tech.gov.sg/products-and-services/for-government-agencies/informational-services/vica/",
+   "sources": [
+    "https://www.tech.gov.sg/products-and-services/for-government-agencies/informational-services/vica/"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.tech.gov.sg/products-and-services/for-government-agencies/informational-services/vica/",
+    "status": "first-party-deployment-reviewed",
+    "scope": "GovTech describes deployed agency chatbots. No product identity link to the legacy GovGPT entry has been established."
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "project": "AIRun",
+   "organization": "eBay",
+   "domain": "IT Operations",
+   "desc": "The team describes how on-call engineers use AIRun to query messaging telemetry during incident investigations.",
+   "desc_cn": "团队介绍了值班工程师如何通过 AIRun 查询消息系统的运行数据，并根据超时和参数遗漏改进工具。",
+   "status": "experience-report",
+   "url": "https://arxiv.org/abs/2612.21382",
+   "sources": [
+    "https://arxiv.org/abs/2612.21382"
+   ],
+   "discovered_at": "2026-12-15",
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://arxiv.org/abs/2612.21382",
+    "status": "author-or-participant-report-reviewed",
+    "published_at": "2026-12-14",
+    "scope": "Authors report six months of operation. Deployment and effects not independently confirmed."
    }
   }
  ]

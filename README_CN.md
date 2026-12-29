@@ -4,6 +4,8 @@
 
 [English](README.md) · 中文 · [核验更新](https://github.com/jaccen/Awesome-Agent-Engineering/releases)
 
+[12 月 29 日核验更新](docs/reviewed-updates-2026-12-29.md) · [部署检查](docs/deployment-security-2026-12-29.md) · [审核范围与待办](reports/daily-updates/2026-12-29.md)
+
 ## 总览
 
 | 模块 | 可以解决什么问题 | 从这里开始 |
@@ -23,22 +25,24 @@
 <details>
 <summary>方法分类与研究资料</summary>
 
-<!-- kb:methods -->361<!-- /kb --> 条方法与项目记录，分为 <!-- kb:methods-categories -->12<!-- /kb --> 类。
+<!-- kb:methods -->415<!-- /kb --> 条方法与项目记录，分为 <!-- kb:methods-categories -->12<!-- /kb --> 类。
 
 | 类别 | 数量 | 代表方法 |
 |------|------|----------|
-| 基础架构 | <!-- kb:methods/Foundation & Architecture -->41<!-- /kb --> | ReAct、Reflexion、AutoGPT、Toolformer、Voyager、MetaGPT、AutoGen |
-| 规划与推理 | <!-- kb:methods/Planning & Reasoning -->22<!-- /kb --> | Chain-of-Thought、Tree of Thoughts、LLM+P、Self-Refine |
-| 工具使用 | <!-- kb:methods/Tool Use & Function Calling -->26<!-- /kb --> | Gorilla、ToolLLM、ToolkenGPT、AnyTool |
-| 记忆与上下文 | <!-- kb:methods/Memory & Context -->25<!-- /kb --> | MemGPT、Mem0、Letta、A-MEM、CoALA |
-| 多智能体系统 | <!-- kb:methods/Multi-Agent Systems -->28<!-- /kb --> | ChatDev、AgentVerse、MoA、AgentScope、Camel-AI OWL |
-| 代码与软件 Agent | <!-- kb:methods/Code & Software Agents -->37<!-- /kb --> | SWE-agent、Devin、OpenHands、Agentless、SWE-bench |
-| 具身与机器人 Agent | <!-- kb:methods/Embodied & Robotics Agents -->39<!-- /kb --> | RT-1/2、OpenVLA、π0、GR00T N1、RDT-1B |
-| 世界模型与仿真 | <!-- kb:methods/World Models & Simulation -->30<!-- /kb --> | DreamerV3、Genie、DIAMOND、Sora、Oasis |
-| Web 与 GUI Agent | <!-- kb:methods/Web & GUI Agents -->45<!-- /kb --> | Mind2Web、WebArena、OSWorld、Browser Use、OmniParser |
-| 知识与 RAG Agent | <!-- kb:methods/Knowledge & RAG Agents -->20<!-- /kb --> | RAG、Self-RAG、GraphRAG、RAPTOR、LightRAG |
-| 安全对齐与评估 | <!-- kb:methods/Safety, Alignment & Evaluation -->23<!-- /kb --> | GAIA、AgentBench、ToolEmu、InjecAgent |
-| 框架与基础设施 | <!-- kb:methods/Agent Frameworks & Infrastructure -->25<!-- /kb --> | LangChain、LangGraph、AutoGen、Swarm、Smolagents, Pydantic AI, Strands Harness SDK, Paperclip |
+| 基础架构 | <!-- kb:methods/Foundation & Architecture -->50<!-- /kb --> | ReAct、Reflexion、Toolformer、Voyager、MetaGPT、DuplexOne |
+| 规划与推理 | <!-- kb:methods/Planning & Reasoning -->23<!-- /kb --> | Chain-of-Thought、Tree of Thoughts、LLM+P、Intent2Query |
+| 工具使用 | <!-- kb:methods/Tool Use & Function Calling -->28<!-- /kb --> | Gorilla、ToolLLM、ToolPlanner、ToolNet、API-Bank |
+| 记忆与上下文 | <!-- kb:methods/Memory & Context -->31<!-- /kb --> | MemGPT、Mem0、A-MEM、Cyrene、WeaveMem、Remnant |
+| 多智能体系统 | <!-- kb:methods/Multi-Agent Systems -->33<!-- /kb --> | AgentScope、AgentVerse、Ramulus、ProcEvo、RoMem |
+| 代码与软件 Agent | <!-- kb:methods/Code & Software Agents -->38<!-- /kb --> | SWE-agent、OpenHands、Agentless、CodeAct、Hinge |
+| 具身与机器人 Agent | <!-- kb:methods/Embodied & Robotics Agents -->45<!-- /kb --> | OpenVLA、RDT-1B、CRANE、GroundedRUA、π1 |
+| 世界模型与仿真 | <!-- kb:methods/World Models & Simulation -->38<!-- /kb --> | DreamerV3、Genie、World2Code、SplatWorlds、Trace2World |
+| Web 与 GUI Agent | <!-- kb:methods/Web & GUI Agents -->45<!-- /kb --> | Mind2Web、WebArena、OSWorld、Browser Use、ColorGUI |
+| 知识与 RAG Agent | <!-- kb:methods/Knowledge & RAG Agents -->25<!-- /kb --> | GraphRAG、RAPTOR、LightRAG、Agentic-DocVQA、PaperTrail |
+| 安全对齐与评估 | <!-- kb:methods/Safety, Alignment & Evaluation -->28<!-- /kb --> | GAIA、AgentBench、Agent-SafetyBench、AgentDAM、DiffScope |
+| 框架与基础设施 | <!-- kb:methods/Agent Frameworks & Infrastructure -->31<!-- /kb --> | LangChain、LangGraph、PydanticAI、BenchSage、PeakShift |
+
+其中 <!-- kb:methods-unverified -->56<!-- /kb --> 条历史方法仍待核对来源。引用时请排除标为 `source-review-needed` 的记录。
 
 [方法库](data/methods.json) · [研究图谱](references/agent-research-areas.md) · [科研审阅分工](references/agent-research-expert-team.md)
 
@@ -63,27 +67,30 @@
 <details>
 <summary>各类评测基准</summary>
 
-**<!-- kb:benchmarks -->72<!-- /kb --> 个评测基准**，按任务类型查看。
+**<!-- kb:benchmarks -->92<!-- /kb --> 个评测基准**，按任务类型查看。
 
 | 任务类型 | 代表基准 |
 |--------|-----------|
-| 通用 Agent | GAIA, AgentBench, MINT-Bench, AgentBench-Multi |
-| 软件工程 | SWE-bench, SWE-bench Verified, HumanEval, MBPP, LiveCodeBench, BigCodeBench, MLE-Bench |
-| 网页与 GUI | Mind2Web、WebArena、OSWorld、WebShop、VisualWebArena、WorkArena、GUI-World |
+| 通用 Agent | GAIA, AgentBench, MINT-Bench, Agent Planning Benchmark (APB) |
+| 软件工程 | SWE-bench, SWE-bench Verified, HumanEval, MBPP, LiveCodeBench, BigCodeBench, Senior SWE-bench, Repair-the-Repair |
+| 网页与 GUI | Mind2Web、WebArena、OSWorld、WebShop、VisualWebArena、AndroidArena、PrefGUI-Bench |
 | 工具使用 | ToolBench, API-Bank, Tau-Bench |
 | 具身 Agent | VLABench, CALVIN, RoboCasa, LIBERO, ALFRED |
-| 安全 | Agent-SafetyBench, AdvBench, HarmBench, InjecAgent, GreyZone |
-| 科研 Agent | MLAgentBench, DS-1000, TheAgentCompany |
-| 多 Agent 编排 | WorkflowArena |
+| 安全 | Agent-SafetyBench, AdvBench, HarmBench, AgentDAM, AILuminate Agentic Security 1.0 |
+| 科研 Agent | MLAgentBench, MLE-Bench, EvolvingResearch, AutoResearch Arena |
+| 数据科学 | DS-1000 |
+| 多 Agent 编排 | WorkflowArena, SwarmZoo |
 | 工具与用户交互 | AudioAgentBench |
-| 专业工作流 | Agents’ Last Exam |
-| 多模态知识工作 | MKA (Multimodal Knowledge Agent) |
+| 专业工作流 | Agents’ Last Exam, TheAgentCompany, CADFlow |
+| 多模态知识工作 | MKA, Beyond Recall, LifeTrail |
 
 会议与原始链接见 [评测基准数据](data/benchmarks.json)。
 
 </details>
 
 ## 工程
+
+[部署前核对依赖版本和共享权限](docs/deployment-security-2026-12-29.md) · [框架版本与归档状态](docs/reviewed-updates-2026-12-29.md#engineering)
 
 先确定需求落在哪一层，例如编排、记忆或可观测性。用 [框架与工具库](data/frameworks.json) 筛选候选方案，再在相同的 [评测条件](#评测) 下比较。
 
@@ -94,20 +101,20 @@
 <details>
 <summary>按层查看框架与工具</summary>
 
-**<!-- kb:frameworks -->67<!-- /kb --> 个框架与工具**，按工程层级查看。
+**<!-- kb:frameworks -->80<!-- /kb --> 个框架与工具**，按工程层级查看。
 
 | 层级 | 框架 |
 |------|------|
-| 编排 | LangChain、LangGraph、AutoGen、CrewAI、AgentScope、OpenAI Agents SDK、Microsoft Agent Framework、DSPy、Swarm、Pydantic AI、Strands Harness SDK、Paperclip |
+| 编排 | LangChain、LangGraph、AutoGen（已归档）、CrewAI、AgentScope、OpenAI Agents SDK、Microsoft Agent Framework、Google ADK、DSPy、smolagents、Pydantic AI、Strands Harness SDK、Paperclip |
 | RAG | LlamaIndex、Haystack、RAGFlow、Dify、AnythingLLM |
-| 代码 Agent | OpenHands、SWE-agent、Aider、Cline、OpenCode、DeerFlow |
+| 代码 Agent | OpenHands、SWE-agent、Aider、Cline、OpenCode、Codex CLI、Pi、DeerFlow |
 | Web 自动化 | Browser Use、Playwright、Crawl4AI、Firecrawl |
-| 记忆 | Mem0、Letta、Zep |
-| 工具与 MCP | MCP、Composio |
+| 记忆 | Mem0、Letta、Graphiti、Headroom |
+| 工具与 MCP | MCP、MCP Registry、MCP Reference Servers、Playwright MCP、Chrome DevTools MCP、Context7、Composio |
 | 推理服务 | vLLM、Ollama、LiteLLM |
-| 可观测性 | Phoenix、LangSmith、Helicone |
+| 可观测性 | Phoenix、LangSmith、Langfuse、Helicone |
 | 安全 | Guardrails AI、NeMo Guardrails、Llama Guard |
-| 界面 | OpenWebUI、LibreChat、LobeChat |
+| 界面 | Open WebUI、LibreChat、LobeHub |
 | 通用智能体 | Goose、Hermes Agent、Nanobot、OpenClaw |
 
 </details>
@@ -116,55 +123,55 @@
 
 在 [行业案例](docs/industries.md) 里找相近流程并核对部署状态，在 [创业公司与产品目录](docs/startups.md) 里按类别找产品。把案例里的运行条件带回自己的 [工程选型](#工程)。
 
-### 行业应用 — 真实部署
+### 行业应用与产品
 
 <details>
 <summary>按领域查看行业案例</summary>
 
-**<!-- kb:industries -->113<!-- /kb --> 个行业案例**，覆盖 <!-- kb:industries-domains -->17<!-- /kb --> 个领域，其中 <!-- kb:industries-production -->102<!-- /kb --> 个标记为生产部署。
+**<!-- kb:industries -->125<!-- /kb --> 条行业记录**，覆盖 <!-- kb:industries-domains -->17<!-- /kb --> 个领域，其中 <!-- kb:industries-production -->50<!-- /kb --> 条有来源报告的实际使用或上线记录。该数字不代表目前仍在运行，也不代表已验证收益。
 
 | 领域 | 数量 | 亮点 |
 |------|------|------|
-| 金融 | <!-- kb:industries/Finance -->14<!-- /kb --> | 摩根大通 COiN、Klarna AI、DBS 企业授信评估智能体 |
-| 医疗 | <!-- kb:industries/Healthcare -->10<!-- /kb --> | Nuance DAX、Epic AI Hub、Hippocratic AI、Nabla |
-| 政务 | <!-- kb:industries/Government -->8<!-- /kb --> | 新加坡 GovGPT、英国 GOV.UK Chat、爱沙尼亚 Burokratt |
+| 金融 | <!-- kb:industries/Finance -->15<!-- /kb --> | 摩根大通 COiN、Klarna AI、DBS 企业授信评估智能体 |
+| 医疗 | <!-- kb:industries/Healthcare -->10<!-- /kb --> | Nuance DAX、Epic Art、Hippocratic AI、Nabla |
+| 政务 | <!-- kb:industries/Government -->11<!-- /kb --> | 新加坡 VICA、哈尔滨智聊通办、英国 GOV.UK Chat |
 | 制造 | <!-- kb:industries/Manufacturing -->9<!-- /kb --> | 西门子 Industrial Copilot、NVIDIA Omniverse、AskBosch Gemini Enterprise |
-| 法律 | <!-- kb:industries/Legal -->7<!-- /kb --> | Harvey AI、Lexis+ AI、Casetext CoCounsel |
+| 法律 | <!-- kb:industries/Legal -->7<!-- /kb --> | Harvey AI、Lexis+ AI、CoCounsel |
 | 教育 | <!-- kb:industries/Education -->7<!-- /kb --> | Khanmigo、Duolingo Max、松鼠 AI |
-| 客服 | <!-- kb:industries/Customer Service -->8<!-- /kb --> | Salesforce Einstein、Zendesk AI、Sierra AI |
+| 客服 | <!-- kb:industries/Customer Service -->9<!-- /kb --> | Salesforce Einstein、Zendesk AI、Sierra AI |
 | RPA | <!-- kb:industries/RPA & Automation -->6<!-- /kb --> | UiPath AI Center、Automation Anywhere、微软 Copilot Studio |
-| 零售电商 | <!-- kb:industries/Retail & E-commerce -->5<!-- /kb --> | Amazon Rufus、Shopify Sidekick、阿里通义千问 |
-| 研发 | <!-- kb:industries/Research & Development -->6<!-- /kb --> | DeepMind AlphaFold、Sakana AI Scientist、OpenAI o 系列 |
+| 零售电商 | <!-- kb:industries/Retail & E-commerce -->6<!-- /kb --> | Alexa for Shopping、Shopify Sidekick、淘宝千问购物助手 |
+| 研发 | <!-- kb:industries/Research & Development -->6<!-- /kb --> | AlphaFold Server、Sakana AI Scientist、OpenAI o1 评估 |
 | 人力 | <!-- kb:industries/Human Resources -->5<!-- /kb --> | Workday AI、Eightfold AI |
-| IT 运维 | <!-- kb:industries/IT Operations -->6<!-- /kb --> | PagerDuty AIOps、Datadog AI、Ingram Micro Xvantage Virtual DBA |
-| 物流 | <!-- kb:industries/Logistics -->5<!-- /kb --> | 马士基 AI、Flexport AI、DHL AI |
-| 房地产 | <!-- kb:industries/Real Estate -->4<!-- /kb --> | Zillow AI、Redfin AI、Compass AI |
+| IT 运维 | <!-- kb:industries/IT Operations -->10<!-- /kb --> | PagerDuty AIOps、Datadog AI、WEX MCP Gateway、Zuora CRE agent |
+| 物流 | <!-- kb:industries/Logistics -->5<!-- /kb --> | Maersk StarConnect、Flexport AI、DHL Supply Chain |
+| 房地产 | <!-- kb:industries/Real Estate -->4<!-- /kb --> | Zillow Zestimate、Redfin AI、Compass AI |
 | 媒体内容 | <!-- kb:industries/Media & Content -->5<!-- /kb --> | Adobe Firefly、Jasper AI、Synthesia、Canva |
-| 电信 | <!-- kb:industries/Telecommunications -->5<!-- /kb --> | 中国电信 TeleAgent、SK Telecom、BT、AT&T |
-| 能源 | <!-- kb:industries/Energy -->3<!-- /kb --> | Google DeepMind 数据中心冷却、壳牌、Enel |
+| 电信 | <!-- kb:industries/Telecommunications -->6<!-- /kb --> | 广东电信 10000 号、SK Telecom A.、Ask AT&T、mobilezone |
+| 能源 | <!-- kb:industries/Energy -->4<!-- /kb --> | Google DeepMind 数据中心冷却、壳牌、GS Caltex、Enel |
 
 完整数据见 [`data/industries.json`](data/industries.json)。
 
 </details>
 
-### 创意创业 — 创业公司库
+### 创业公司与产品
 
 <details>
 <summary>按类别查看创业公司与产品</summary>
 
-**<!-- kb:startups -->64<!-- /kb --> 条创业公司与产品记录**，涵盖基础模型到机器人。以下为部分分类，[完整目录](docs/startups.md)列出全部分类。
+**<!-- kb:startups -->72<!-- /kb --> 条创业公司与产品记录**，涵盖基础模型到机器人。以下为部分分类，[完整目录](docs/startups.md)列出全部分类。
 
 | 分类 | 数量 | 代表公司 |
 |------|------|----------|
 | 基础模型 | <!-- kb:startups/Foundation Models -->12<!-- /kb --> | OpenAI、Anthropic、xAI、Mistral AI、DeepSeek |
-| 代码 Agent | <!-- kb:startups/Code Agents -->7<!-- /kb --> | Cognition（Devin）、Anysphere（Cursor）、Magic.dev |
+| 代码 Agent | <!-- kb:startups/Code Agents -->8<!-- /kb --> | Cognition（Devin）、Anysphere（Cursor）、Amp |
 | 客服 Agent | <!-- kb:startups/Customer Service Agents -->4<!-- /kb --> | Sierra AI、Decagon、Forethought |
 | 行动 Agent | <!-- kb:startups/Action Agents -->3<!-- /kb --> | Adept AI、MultiOn AI、Imbue |
 | Agent 记忆 | <!-- kb:startups/Agent Memory -->3<!-- /kb --> | Mem0、Zep、Letta |
-| 基础设施 | <!-- kb:startups/Agent Infrastructure -->6<!-- /kb --> | LangChain、CrewAI、LlamaIndex、Nebuly |
+| 基础设施 | <!-- kb:startups/Agent Infrastructure -->10<!-- /kb --> | LangChain、CrewAI、LlamaIndex、Langfuse、Daytona |
 | 机器人 Agent | <!-- kb:startups/Robotics Agents -->6<!-- /kb --> | Physical Intelligence、Figure AI、1X |
-| 自动驾驶 | <!-- kb:startups/Autonomous Agents -->3<!-- /kb --> | Wayve、Waabi |
-| 角色 Agent | <!-- kb:startups/Character Agents -->2<!-- /kb --> | Inworld AI、Replika、Character.AI |
+| 自动驾驶与自主任务 | <!-- kb:startups/Autonomous Agents -->3<!-- /kb --> | Wayve、Waabi、Manus |
+| 角色 Agent | <!-- kb:startups/Character Agents -->2<!-- /kb --> | Inworld AI、Character.AI |
 
 完整数据见 [`data/startups.json`](data/startups.json)。
 
@@ -182,7 +189,7 @@ git submodule update --init --recursive
 
 在 [GitHub Releases](https://github.com/jaccen/Awesome-Agent-Engineering/releases) 查看核验更新。选择 **Watch → Custom → Releases** 订阅发布通知。点 Star 可以把仓库留到下次做评测时使用。
 
-六个知识库共有 <!-- kb:total -->2357<!-- /kb --> 条机器可读 JSON 记录，部分条目出现在多个库。定期扫描用于发现候选条目，由维护者核对来源后收录。可查阅 [12 月 11 日更新](docs/reviewed-updates-2026-12-11.md)、[准确性核查记录](docs/accuracy-audit-2026-12-11.md)和[更新日志](changelog/)。
+六个知识库共有 <!-- kb:total -->2564<!-- /kb --> 条机器可读 JSON 记录，部分条目出现在多个库。定期扫描用于发现候选条目，由维护者核对来源后收录。可查阅 [12 月 29 日更新](docs/reviewed-updates-2026-12-29.md)、[准确性核查记录](docs/accuracy-audit-2026-12-11.md)和[更新日志](changelog/)。
 
 ### 快速开始
 
@@ -211,8 +218,9 @@ python scripts/validate_kb.py
 
 ```bash
 # 手动运行扫描
-python scripts/daily_arxiv_scan.py 3        # 扫描最近 3 天的 arXiv
-python scripts/weekly_industry_scan.py      # 扫描 GitHub + HuggingFace 趋势
+python scripts/daily_arxiv_scan.py 3 --output-dir .temp/arxiv  # 扫描最近 3 天的 arXiv
+python scripts/review_arxiv_candidates.py --limit 5 --output-dir .temp/review
+python scripts/weekly_industry_scan.py --output-dir .temp/weekly  # 扫描 GitHub + HuggingFace 趋势
 python scripts/validate_kb.py               # 校验全部六个知识库
 ```
 
@@ -235,6 +243,6 @@ python scripts/validate_kb.py               # 校验全部六个知识库
 
 [Apache-2.0](LICENSE) 适用于本项目以该许可证发布的材料。引用和随附的第三方材料按各自权利声明使用。[数据产品登记说明](docs/data-registration.md#数据产品登记)。
 
-审核收录记录：[2026-10-30](docs/reviewed-updates-2026-10-30.md) | [2026-11-06](changelog/2026-11-06.md) | [2026-11-15](docs/reviewed-updates-2026-11-15.md) | [2026-12-06](docs/reviewed-updates-2026-12-06.md) | [2026-12-11](docs/reviewed-updates-2026-12-11.md).
+审核收录记录：[2026-10-30](docs/reviewed-updates-2026-10-30.md) | [2026-11-06](changelog/2026-11-06.md) | [2026-11-15](docs/reviewed-updates-2026-11-15.md) | [2026-12-06](docs/reviewed-updates-2026-12-06.md) | [2026-12-11](docs/reviewed-updates-2026-12-11.md) | [2026-12-29](docs/reviewed-updates-2026-12-29.md).
 
 相关项目 · [Awesome-Gaussian-Skills](https://github.com/jaccen/Awesome-Gaussian-Skills)

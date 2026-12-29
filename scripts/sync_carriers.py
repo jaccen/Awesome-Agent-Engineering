@@ -28,6 +28,10 @@ def counts_by(rows, field):
 def metrics_for(libraries):
     metrics = {name: len(libraries[name][name]) for name in LIBRARIES}
     metrics["total"] = sum(metrics.values())
+    metrics["methods-unverified"] = sum(
+        (row.get("evidence") or {}).get("metadata") == "source-review-needed"
+        for row in libraries["methods"]["methods"]
+    )
     metrics["industries-production"] = sum(
         row.get("status") == "production" for row in libraries["industries"]["industries"]
     )

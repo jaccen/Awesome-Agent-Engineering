@@ -1,24 +1,34 @@
 {
  "generated_at": "2026-10-28",
  "generator": "scripts/seed_kb.py",
- "count": 67,
+ "count": 80,
  "frameworks": [
   {
    "name": "Arthur Deckard",
    "repo_url": "https://github.com/arthur-ai/deckard",
    "license": "MIT",
    "language": "Shell",
-   "desc": "Read-only scanner that discovers AI agents across endpoints, cloud AI platforms and network logs, then forwards findings to a SIEM or webhook.",
+   "desc": "Scans endpoints, cloud platforms and network logs for agents and sends findings to a SIEM or webhook.",
    "active_since": "2026-",
    "sources": [
     "https://github.com/arthur-ai/deckard",
-    "https://github.com/arthur-ai/deckard/releases/tag/v0.2.1"
+    "https://github.com/arthur-ai/deckard/releases/tag/v0.2.1",
+    "https://github.com/arthur-ai/deckard/releases/tag/v0.2.3"
    ],
    "evidence": {
-    "checked_at": "2026-11-06",
-    "source_url": "https://github.com/arthur-ai/deckard/releases/tag/v0.2.1",
-    "status": "official-release-and-readme-reviewed",
-    "published_at": "2026-10-27T22:02:05Z"
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/arthur-ai/deckard",
+    "status": "official-repository-reviewed",
+    "release_checked_at": "2026-12-29",
+    "release_source_url": "https://github.com/arthur-ai/deckard/releases/tag/v0.2.3",
+    "release_status": "official-release-page-verified"
+   },
+   "latest_verified_release": {
+    "tag": "v0.2.3",
+    "published_at": "2026-12-04T18:17:51Z",
+    "discovered_at": "2026-12-29",
+    "url": "https://github.com/arthur-ai/deckard/releases/tag/v0.2.3",
+    "summary": "Replaces Kibana with a built-in viewer that can run scans and manage sources."
    }
   },
   {
@@ -26,17 +36,19 @@
    "repo_url": "https://github.com/obra/superpowers",
    "license": "MIT",
    "language": "Shell",
-   "desc": "Composable skills and a structured development workflow for coding agents, covering design, planning, implementation and review.",
-   "stars": "307569",
+   "desc": "Guides coding agents through design, planning, implementation and review with reusable skills.",
+   "stars": "344865",
    "active_since": "2025-",
    "sources": [
+    "https://github.com/obra/superpowers",
     "https://github.com/obra/superpowers/blob/main/README.md"
    ],
    "evidence": {
-    "checked_at": "2026-10-29",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/obra/superpowers",
-    "status": "official-repository-and-readme-reviewed",
-    "note": "Existing public project discovered in this run; not a new launch. Stars are a dated snapshot."
+    "status": "official-repository-reviewed",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
    }
   },
   {
@@ -45,32 +57,35 @@
    "license": "MIT",
    "language": "Python",
    "desc": "Nous Research agent with persistent memory, reusable skills, terminal tools, messaging integrations and scheduled tasks.",
-   "stars": "258126",
+   "stars": "276873",
    "active_since": "2025-",
    "sources": [
+    "https://github.com/NousResearch/hermes-agent",
     "https://github.com/NousResearch/hermes-agent/blob/main/README.md",
-    "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1"
+    "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
+    "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+    "https://github.com/NousResearch/hermes-agent/blob/main/LICENSE"
    ],
    "evidence": {
-    "checked_at": "2026-10-29",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/NousResearch/hermes-agent",
-    "status": "official-repository-and-readme-reviewed",
-    "note": "Existing public project discovered in this run; not a new launch. Stars are a dated snapshot.",
-    "release_checked_at": "2026-12-11",
-    "release_source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
-    "release_status": "official-release-page-verified"
+    "status": "official-repository-reviewed",
+    "release_checked_at": "2026-12-29",
+    "release_source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+    "release_status": "official-release-page-verified",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
    },
    "latest_verified_release": {
-    "tag": "v1.0.1",
-    "published_at": "2026-12-11T00:41:13Z",
-    "discovered_at": "2026-12-11",
-    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
-    "summary": "Stable patch for the CLI, desktop distribution, Docker and Hermes Cloud.",
-    "version": "v1.0.1",
-    "release_notes_date": "2026-12-10",
-    "checked_at": "2026-12-11",
-    "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
-    "note": "Stable patch for the CLI, desktop distribution, Docker and Hermes Cloud."
+    "tag": "v1.1.2",
+    "published_at": "2026-12-28T02:40:07Z",
+    "discovered_at": "2026-12-29",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+    "summary": "Tests scheduling suggestions after finished tasks on some new installs with usage metrics enabled.",
+    "version": "v1.1.2",
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+    "note": "Tests scheduling suggestions after finished tasks on some new installs with usage metrics enabled."
    }
   },
   {
@@ -78,16 +93,16 @@
    "repo_url": "https://github.com/reworkd/AgentGPT",
    "license": "GPL-3.0",
    "language": "TS",
-   "desc": "Browser-based autonomous agent: name a goal, watch it plan and execute",
-   "stars": "35k+",
-   "active_since": "2023-",
+   "desc": "Archived web application for configuring and running goal-directed agents.",
+   "active_since": "2023-2026",
    "sources": [
-    "seed"
+    "https://github.com/reworkd/AgentGPT"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/reworkd/AgentGPT",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed",
+    "archived_at": "2026-01-28"
    }
   },
   {
@@ -95,50 +110,55 @@
    "repo_url": "https://github.com/Mintplex-Labs/anything-llm",
    "license": "MIT",
    "language": "Node/Python",
-   "desc": "Full-stack RAG app: document chat, agent workflows, and multi-user support",
-   "stars": "50k+",
+   "desc": "Lets users chat with documents and run agent workflows in a shared or local workspace.",
+   "stars": "69722",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/Mintplex-Labs/anything-llm"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/Mintplex-Labs/anything-llm",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
    }
   },
   {
    "name": "AutoGen",
    "repo_url": "https://github.com/microsoft/autogen",
-   "license": "MIT",
+   "license": "MIT (code), CC-BY-4.0 (documentation)",
    "language": "Python",
-   "desc": "Microsoft's multi-agent conversation framework with event-driven orchestration (v0.4)",
-   "stars": "60k+",
-   "active_since": "2023-",
+   "desc": "Archived multi-agent framework. Microsoft recommends Microsoft Agent Framework for new projects.",
+   "active_since": "2023-2026",
    "sources": [
-    "seed"
+    "https://github.com/microsoft/autogen",
+    "https://github.com/microsoft/agent-framework",
+    "https://github.com/microsoft/autogen/blob/main/LICENSE-CODE",
+    "https://github.com/microsoft/autogen/blob/main/LICENSE"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/microsoft/autogen",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed",
+    "archived_at": "2026-11-20"
    }
   },
   {
    "name": "AutoGPT",
    "repo_url": "https://github.com/Significant-Gravitas/AutoGPT",
-   "license": "MIT",
+   "license": "PolyForm Shield 1.0.0 (autogpt_platform), MIT (remainder)",
    "language": "Python",
-   "desc": "Original autonomous agent platform: goal decomposition and self-execution",
-   "stars": "170k+",
+   "desc": "Builds and runs agent workflows on the managed or self-hosted AutoGPT Platform.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/Significant-Gravitas/AutoGPT",
+    "https://github.com/Significant-Gravitas/AutoGPT/blob/master/LICENSE"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/Significant-Gravitas/AutoGPT",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
@@ -146,33 +166,34 @@
    "repo_url": "https://github.com/yoheinakajima/babyagi",
    "license": "MIT",
    "language": "Python",
-   "desc": "Task-driven autonomous agent: create, prioritize, and execute tasks in a loop",
-   "stars": "25k+",
+   "desc": "Experimental agent framework that stores functions and their dependencies in a graph and executes them.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/yoheinakajima/babyagi",
+    "https://github.com/yoheinakajima/babyagi_archive"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/yoheinakajima/babyagi",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed",
+    "note": "The original 2023 task loop is preserved separately in babyagi_archive."
    }
   },
   {
    "name": "Braintrust",
    "repo_url": "https://github.com/braintrustdata/braintrust-sdk-javascript",
-   "license": "MIT",
-   "language": "Python/JS",
-   "desc": "Evaluation and prompt playground for LLM apps: scores, datasets, and experiments",
-   "stars": "3k+",
+   "license": "Apache-2.0",
+   "language": "JavaScript/TypeScript",
+   "desc": "JavaScript SDK for tracing model calls and running evaluations.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/braintrustdata/braintrust-sdk-javascript"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/braintrustdata/braintrust-sdk-javascript",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed",
+    "scope": "JavaScript SDK repository only. Hosted service terms are separate."
    }
   },
   {
@@ -180,17 +201,19 @@
    "repo_url": "https://github.com/browser-use/browser-use",
    "license": "MIT",
    "language": "Python",
-   "desc": "LLM-driven browser automation with visual and DOM-based web interaction",
-   "stars": "119.6k",
+   "desc": "Runs browser tasks with a Python agent and browser controls.",
+   "stars": "124561",
    "active_since": "2025-",
    "sources": [
-    "seed"
+    "https://github.com/browser-use/browser-use"
    ],
    "evidence": {
-    "checked_at": "2026-10-30",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/browser-use/browser-use",
-    "status": "seed-verified",
-    "note": "Stars snapshot re-verified via official repo page 2026-10-30."
+    "status": "official-repository-reviewed",
+    "note": "The CLI and Python API use a browser harness to interact with web pages.",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
    }
   },
   {
@@ -198,33 +221,33 @@
    "repo_url": "https://github.com/camel-ai/owl",
    "license": "Apache-2.0",
    "language": "Python",
-   "desc": "Multi-agent workforce framework: top general agent on GAIA benchmark",
-   "stars": "20k+",
+   "desc": "Coordinates agents with web browsing, document and multimodal tools for task automation.",
    "active_since": "2024-",
    "sources": [
-    "seed"
+    "https://github.com/camel-ai/owl"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/camel-ai/owl",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
    "name": "Composio",
    "repo_url": "https://github.com/ComposioHQ/composio",
-   "license": "ELv2",
-   "language": "Python",
-   "desc": "Tool platform: 250+ app integrations with auth management for agent tool-use",
-   "stars": "20k+",
+   "license": "MIT",
+   "language": "Python/TypeScript",
+   "desc": "Provides agents with tool discovery, managed authentication and application integrations.",
    "active_since": "2024-",
    "sources": [
-    "seed"
+    "https://github.com/ComposioHQ/composio",
+    "https://github.com/ComposioHQ/composio/blob/next/LICENSE"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/ComposioHQ/composio",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed",
+    "scope": "Repository license only. Hosted services have separate terms."
    }
   },
   {
@@ -232,16 +255,18 @@
    "repo_url": "https://www.coze.com/",
    "license": "Proprietary",
    "language": "SaaS",
-   "desc": "ByteDance's agent building platform: visual bot creation with plugins and workflows",
-   "stars": "N/A",
+   "desc": "Builds hosted agents and adds API tools to their workflows through plugins.",
    "active_since": "2024-",
    "sources": [
-    "seed"
+    "https://www.coze.com/",
+    "https://docs.coze.com/guides/agent_plugin",
+    "https://docs.coze.com/guides/plugin_node"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.coze.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://docs.coze.com/guides/plugin_node",
+    "status": "official-documentation-reviewed",
+    "scope": "Hosted product and plugin workflows. Coze Studio is a separate repository."
    }
   },
   {
@@ -249,16 +274,18 @@
    "repo_url": "https://github.com/unclecode/crawl4ai",
    "license": "Apache-2.0",
    "language": "Python",
-   "desc": "LLM-friendly web crawler: structured extraction optimized for RAG and agents",
-   "stars": "40k+",
+   "desc": "Crawls web pages and extracts Markdown or structured data for agent and retrieval pipelines.",
+   "stars": "89532",
    "active_since": "2024-",
    "sources": [
-    "seed"
+    "https://github.com/unclecode/crawl4ai"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/unclecode/crawl4ai",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
    }
   },
   {
@@ -267,61 +294,67 @@
    "license": "MIT",
    "language": "Python",
    "desc": "Role-playing multi-agent orchestration: sequential and hierarchical crew coordination",
-   "stars": "30k+",
    "active_since": "2024-",
    "sources": [
-    "seed",
+    "https://github.com/crewAIInc/crewAI",
     "https://github.com/crewAIInc/crewAI/releases/tag/1.15.41",
     "https://github.com/crewAIInc/crewAI/releases/tag/1.15.51",
-    "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52"
+    "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52",
+    "https://github.com/crewAIInc/crewAI/releases/tag/1.15.56"
    ],
    "evidence": {
-    "checked_at": "2026-12-12",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/crewAIInc/crewAI",
-    "status": "seed-verified",
-    "release_source_url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52",
-    "release_status": "github-api-verified"
+    "status": "official-repository-reviewed",
+    "release_source_url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.56",
+    "release_status": "official-release-page-verified",
+    "release_checked_at": "2026-12-29"
    },
    "latest_verified_release": {
-    "tag": "1.15.52",
-    "published_at": "2026-12-11T18:52:28Z",
-    "discovered_at": "2026-12-12",
-    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52",
-    "summary": "Graduates conversational agents and agent projects from experimental, adds read-only persisted-flow inspection and deterministic state comparison, and corrects ReAct tool usage accounting."
+    "tag": "1.15.56",
+    "published_at": "2026-12-27T21:56:28Z",
+    "discovered_at": "2026-12-29",
+    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.56",
+    "summary": "Adds per-model settings and preserves tool results across planned chat turns."
    }
   },
   {
    "name": "CrewAI Tools",
-   "repo_url": "https://github.com/crewAIInc/crewAI-tools",
+   "repo_url": "https://github.com/crewAIInc/crewAI/tree/main/lib/crewai-tools",
    "license": "MIT",
    "language": "Python",
-   "desc": "Tool collection for CrewAI agents: search, scraping, file I/O, and custom tools",
-   "stars": "5k+",
+   "desc": "Adds search, scraping and file tools to CrewAI agents. Maintained in the CrewAI monorepo.",
    "active_since": "2024-",
    "sources": [
-    "seed"
+    "https://github.com/crewAIInc/crewAI/tree/main/lib/crewai-tools",
+    "https://github.com/crewAIInc/crewAI-tools",
+    "https://github.com/crewAIInc/crewAI"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://github.com/crewAIInc/crewAI-tools",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/crewAIInc/crewAI/tree/main/lib/crewai-tools",
+    "status": "official-repository-reviewed",
+    "note": "The former standalone tools repository was archived on 2025-11-10."
    }
   },
   {
    "name": "Dify",
    "repo_url": "https://github.com/langgenius/dify",
-   "license": "Apache-2.0",
+   "license": "Dify Open Source License (modified Apache-2.0)",
    "language": "Python/TS",
-   "desc": "Open-source LLM app development platform: visual workflow, RAG, and agent orchestration",
-   "stars": "90k+",
+   "desc": "Builds agent workflows and retrieval pipelines in a visual workspace for cloud or self-hosted deployments.",
+   "stars": "163872",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/langgenius/dify",
+    "https://github.com/langgenius/dify/blob/main/LICENSE"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/langgenius/dify",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
    }
   },
   {
@@ -329,33 +362,32 @@
    "repo_url": "https://github.com/stanfordnlp/dspy",
    "license": "MIT",
    "language": "Python",
-   "desc": "Stanford's programming framework: declarative LM pipelines with automatic optimization",
-   "stars": "25k+",
+   "desc": "Defines modular language model programs and optimizes their behavior with data and metrics.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/stanfordnlp/dspy"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/stanfordnlp/dspy",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
    "name": "FastGPT",
    "repo_url": "https://github.com/labring/FastGPT",
-   "license": "Apache-2.0",
+   "license": "FastGPT Open Source License (modified Apache-2.0)",
    "language": "TS",
-   "desc": "Knowledge-based platform: visual workflow, RAG, and out-of-box agent deployment",
-   "stars": "20k+",
+   "desc": "Combines document processing and retrieval with a visual editor for question-answering workflows.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/labring/FastGPT",
+    "https://github.com/labring/FastGPT/blob/main/LICENSE"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/labring/FastGPT",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
@@ -363,33 +395,36 @@
    "repo_url": "https://github.com/firecrawl/firecrawl",
    "license": "AGPL-3.0",
    "language": "TS",
-   "desc": "Web scraping for LLMs: crawl, scrape, and convert sites to LLM-ready markdown",
-   "stars": "25k+",
+   "desc": "Searches, crawls and extracts web content for language models and agents.",
+   "stars": "224870",
    "active_since": "2024-",
    "sources": [
-    "seed"
+    "https://github.com/firecrawl/firecrawl"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/firecrawl/firecrawl",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
    }
   },
   {
    "name": "Flowise",
    "repo_url": "https://github.com/FlowiseAI/Flowise",
-   "license": "Apache-2.0",
+   "license": "Apache-2.0 with commercial and third-party exceptions",
    "language": "Node/TS",
-   "desc": "Visual LLM app builder: drag-and-drop LangChain agents and RAG flows",
-   "stars": "40k+",
-   "active_since": "2023-",
+   "desc": "Archived visual builder for agent workflows and retrieval pipelines.",
+   "active_since": "2023-2026",
    "sources": [
-    "seed"
+    "https://github.com/FlowiseAI/Flowise",
+    "https://github.com/FlowiseAI/Flowise/blob/main/LICENSE.md"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/FlowiseAI/Flowise",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed",
+    "archived_at": "2026-08-13"
    }
   },
   {
@@ -397,16 +432,15 @@
    "repo_url": "https://github.com/guardrails-ai/guardrails",
    "license": "Apache-2.0",
    "language": "Python",
-   "desc": "Input/output validation for LLM apps: schema enforcement and safety guards",
-   "stars": "5k+",
+   "desc": "Combines validators to check inputs and outputs in Python applications.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/guardrails-ai/guardrails"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/guardrails-ai/guardrails",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
@@ -414,33 +448,32 @@
    "repo_url": "https://github.com/deepset-ai/haystack",
    "license": "Apache-2.0",
    "language": "Python",
-   "desc": "Production-ready LLM framework: RAG, agents, and pipelines with 100+ components",
-   "stars": "20k+",
+   "desc": "Orchestrates agents and pipelines with explicit control over retrieval, routing, memory and generation.",
    "active_since": "2022-",
    "sources": [
-    "seed"
+    "https://github.com/deepset-ai/haystack"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/deepset-ai/haystack",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
    "name": "Helicone",
    "repo_url": "https://github.com/Helicone/helicone",
-   "license": "MIT",
+   "license": "Apache-2.0",
    "language": "TS",
-   "desc": "Open-source LLM observability: logging, caching, rate limiting, and cost tracking",
-   "stars": "3k+",
+   "desc": "Traces agent sessions, routes model requests and supports prompt experiments.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/Helicone/helicone",
+    "https://github.com/Helicone/helicone/blob/main/LICENSE"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/Helicone/helicone",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
@@ -448,16 +481,15 @@
    "repo_url": "https://github.com/567-labs/instructor",
    "license": "MIT",
    "language": "Python/TS",
-   "desc": "Structured extraction from LLMs: Pydantic-based function calling with retries",
-   "stars": "10k+",
+   "desc": "Extracts structured data with Pydantic and can retry failed validations with error feedback.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/567-labs/instructor"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/567-labs/instructor",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
@@ -465,16 +497,18 @@
    "repo_url": "https://github.com/langchain-ai/langchain",
    "license": "MIT",
    "language": "Python/JS",
-   "desc": "The most popular LLM app framework: chains, agents, memory, 600+ integrations",
-   "stars": "200k+",
+   "desc": "Combines models, tools and integrations to build agents and language model applications.",
+   "stars": "151292",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/langchain-ai/langchain"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/langchain-ai/langchain",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
    }
   },
   {
@@ -483,71 +517,77 @@
    "license": "MIT",
    "language": "Python/JS",
    "desc": "Stateful graph-based agent orchestration with cycles, persistence, and human-in-the-loop",
-   "stars": "25k+",
    "active_since": "2024-",
    "sources": [
-    "seed",
+    "https://github.com/langchain-ai/langgraph",
     "https://github.com/langchain-ai/langgraph/releases/tag/1.2.22",
     "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1",
-    "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1"
+    "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1",
+    "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
+    "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2"
    ],
    "evidence": {
-    "checked_at": "2026-11-16",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/langchain-ai/langgraph",
-    "status": "seed-verified",
-    "release_source_url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1",
+    "status": "official-repository-reviewed",
+    "release_source_url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
     "release_status": "official-release-page-verified",
-    "release_checked_at": "2026-12-11"
+    "release_checked_at": "2026-12-29"
    },
    "latest_verified_release": {
-    "tag": "1.3.1",
-    "published_at": "2026-12-10T01:28:12Z",
-    "discovered_at": "2026-12-11",
-    "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1",
-    "summary": "Avoids redundant message copies and maintains a message ID index across supersteps."
+    "tag": "1.3.6",
+    "published_at": "2026-12-22T18:54:43Z",
+    "discovered_at": "2026-12-29",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
+    "summary": "Preserves thread messages when switching to or from TranscriptChannel and supports per-entry search text."
    },
    "latest_verified_component_releases": {
     "langgraph-cli": {
-     "tag": "cli==0.5.1",
-     "published_at": "2026-12-11T00:26:40Z",
-     "discovered_at": "2026-12-11",
-     "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1",
-     "summary": "The inmem extra now requires langgraph-api 0.20.1 or newer. Data-plane image commands honor the server type."
+     "tag": "cli==0.5.2",
+     "published_at": "2026-12-15T17:57:10Z",
+     "discovered_at": "2026-12-29",
+     "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2",
+     "summary": "Warns that langgraph up is deprecated and patches minimatch in JavaScript examples."
     }
    }
   },
   {
    "name": "LangSmith",
-   "repo_url": "https://github.com/langchain-ai/langsmith-sdk",
+   "repo_url": "https://github.com/langchain-ai/langsmith-python",
    "license": "MIT",
    "language": "Python/JS",
-   "desc": "Observability and evaluation for LLM apps: trace, test, and monitor agents",
-   "stars": "10k+",
+   "desc": "Python and JavaScript SDKs for tracing and evaluating language model applications.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/langchain-ai/langsmith-python",
+    "https://github.com/langchain-ai/langsmith-sdk",
+    "https://github.com/langchain-ai/langsmith-javascript"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://github.com/langchain-ai/langsmith-sdk",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/langchain-ai/langsmith-python",
+    "status": "official-repository-reviewed",
+    "note": "The retired langsmith-sdk monorepo directs users to separate Python and JavaScript SDK repositories created in 2026.",
+    "scope": "MIT applies to the SDK repositories. The hosted service has separate terms."
    }
   },
   {
    "name": "Letta",
-   "repo_url": "https://github.com/letta-ai/letta",
+   "repo_url": "https://github.com/letta-ai/letta-code",
    "license": "Apache-2.0",
-   "language": "Python",
-   "desc": "Agent memory framework: block-based memory with sleep-time training",
-   "stars": "20k+",
+   "language": "TypeScript",
+   "desc": "Runs stateful agents with persistent memory through the Letta Code terminal interface or App Server.",
    "active_since": "2024-",
    "sources": [
-    "seed"
+    "https://github.com/letta-ai/letta-code",
+    "https://github.com/letta-ai/letta",
+    "https://github.com/letta-ai/letta-code/blob/main/package.json"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://github.com/letta-ai/letta",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/letta-ai/letta-code",
+    "status": "official-repository-reviewed",
+    "note": "The letta-ai/letta README directs users to letta-ai/letta-code for the current runtime. The linked repository was created in 2025."
    }
   },
   {
@@ -555,50 +595,52 @@
    "repo_url": "https://github.com/LibreChat-AI/LibreChat",
    "license": "MIT",
    "language": "Node/TS",
-   "desc": "Enhanced ChatGPT clone: multi-provider, plugins, and agent presets",
-   "stars": "25k+",
+   "desc": "Self-hosted interface for multiple model providers with agents, MCP tools, search and memory.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/LibreChat-AI/LibreChat"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/LibreChat-AI/LibreChat",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
    "name": "LiteLLM",
    "repo_url": "https://github.com/BerriAI/litellm",
-   "license": "MIT",
-   "language": "Python",
-   "desc": "Unified API for 100+ LLM providers: proxy, fallback, cost tracking, and rate limits",
-   "stars": "20k+",
+   "license": "MIT with separate terms for litellm/enterprise",
+   "language": "Rust/Python",
+   "desc": "Routes requests across model providers and tracks costs through a gateway and Python SDK.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/BerriAI/litellm",
+    "https://github.com/BerriAI/litellm/blob/main/LICENSE"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/BerriAI/litellm",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
    "name": "Llama Guard",
-   "repo_url": "https://github.com/meta-llama/PurpleLlama",
-   "license": "MIT",
+   "repo_url": "https://github.com/meta-llama/PurpleLlama/tree/main/Llama-Guard",
+   "license": "Version-specific Meta Llama community licenses",
    "language": "Python",
-   "desc": "Meta's LLM-based input/output safety classifier for agent guardrails",
-   "stars": "5k+",
+   "desc": "Meta model family that classifies prompts and model outputs for safety policy violations.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/meta-llama/PurpleLlama/tree/main/Llama-Guard",
+    "https://github.com/meta-llama/PurpleLlama",
+    "https://huggingface.co/meta-llama/Llama-Guard-3-8B",
+    "https://huggingface.co/meta-llama/Llama-Guard-4-12B"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://github.com/meta-llama/PurpleLlama",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/meta-llama/PurpleLlama/tree/main/Llama-Guard",
+    "status": "official-repository-reviewed",
+    "scope": "The 3-8B model card lists llama3.1 and 4-12B lists llama4. Check the selected weights separately."
    }
   },
   {
@@ -606,33 +648,34 @@
    "repo_url": "https://github.com/run-llama/llama_index",
    "license": "MIT",
    "language": "Python/TS",
-   "desc": "Data framework for LLM apps: RAG pipelines, agents, and document ingestion at scale",
-   "stars": "50k+",
+   "desc": "Provides tools for document ingestion, retrieval and agent applications.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/run-llama/llama_index"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/run-llama/llama_index",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed",
+    "note": "The framework remains available. The maintainers identify LlamaParse and document processing as the current focus."
    }
   },
   {
-   "name": "LobeChat",
+   "name": "LobeHub",
    "repo_url": "https://github.com/lobehub/lobehub",
-   "license": "MIT",
+   "license": "LobeHub Community License",
    "language": "TS",
-   "desc": "Open-source AI chat framework: plugins, agents, and multi-modal support",
-   "stars": "60k+",
+   "desc": "Provides team chat with agents that can carry out assigned tasks.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/lobehub/lobehub",
+    "https://github.com/lobehub/lobehub/blob/canary/LICENSE"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/lobehub/lobehub",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed",
+    "note": "The current repository uses LobeHub. Its license text also references LobeChat."
    }
   },
   {
@@ -640,50 +683,52 @@
    "repo_url": "https://github.com/1Panel-dev/MaxKB",
    "license": "GPL-3.0",
    "language": "Python",
-   "desc": "Ready-to-use RAG chatbot: multi-model support and enterprise knowledge base",
-   "stars": "20k+",
+   "desc": "Builds agents that retrieve information from enterprise knowledge bases.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/1Panel-dev/MaxKB"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/1Panel-dev/MaxKB",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
    "name": "MCP",
-   "repo_url": "https://github.com/modelcontextprotocol",
-   "license": "MIT",
-   "language": "TS/Python",
-   "desc": "Anthropic's Model Context Protocol: standard for connecting LLMs to external tools and data",
-   "stars": "20k+",
+   "repo_url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+   "license": "Apache-2.0 (new code and specifications), CC-BY-4.0 (other new docs), MIT (some earlier contributions)",
+   "language": "Specification",
+   "desc": "Defines the Model Context Protocol for connecting AI applications to tools, resources and prompts.",
    "active_since": "2024-",
    "sources": [
-    "seed"
+    "https://github.com/modelcontextprotocol/modelcontextprotocol",
+    "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/LICENSE"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://github.com/modelcontextprotocol",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+    "status": "official-repository-reviewed",
+    "scope": "Specification repository. SDK licenses must be checked separately."
    }
   },
   {
-   "name": "MCP Server Registry",
+   "name": "MCP Reference Servers",
    "repo_url": "https://github.com/modelcontextprotocol/servers",
-   "license": "MIT",
+   "license": "Apache-2.0 (new code and specifications), CC-BY-4.0 (other new docs), MIT (some earlier contributions)",
    "language": "TS/Python",
-   "desc": "Official MCP server collection: filesystem, Git, GitHub, Slack, Postgres, and more",
-   "stars": "50k+",
+   "desc": "Demonstrates MCP servers for filesystem access, web fetching, Git operations and other reference tasks.",
    "active_since": "2024-",
    "sources": [
-    "seed"
+    "https://github.com/modelcontextprotocol/servers",
+    "https://github.com/modelcontextprotocol/servers/blob/main/LICENSE",
+    "https://github.com/modelcontextprotocol/registry"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/modelcontextprotocol/servers",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed",
+    "note": "The server directory lives in the separate MCP Registry. GitHub, PostgreSQL and Slack are archived examples here."
    }
   },
   {
@@ -691,34 +736,33 @@
    "repo_url": "https://github.com/mem0ai/mem0",
    "license": "Apache-2.0",
    "language": "Python",
-   "desc": "Production memory layer for LLM apps: personalized, evolving memory across sessions",
+   "desc": "Persists context across sessions for AI agents and applications.",
    "stars": "68.1k",
    "active_since": "2024-",
    "sources": [
-    "seed"
+    "https://github.com/mem0ai/mem0"
    ],
    "evidence": {
-    "checked_at": "2026-10-30",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/mem0ai/mem0",
-    "status": "seed-verified",
-    "note": "Stars snapshot re-verified via official repo page 2026-10-30."
+    "status": "official-repository-reviewed",
+    "stars_checked_at": "2026-10-30"
    }
   },
   {
    "name": "n8n",
    "repo_url": "https://github.com/n8n-io/n8n",
-   "license": "Sustainable Use",
+   "license": "Sustainable Use License and n8n Enterprise License",
    "language": "TS",
-   "desc": "Workflow automation with LLM nodes: self-hostable agent pipelines with 400+ integrations",
-   "stars": "100k+",
+   "desc": "Builds self-hosted automation workflows with AI agents and app integrations.",
    "active_since": "2019-",
    "sources": [
-    "seed"
+    "https://github.com/n8n-io/n8n"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/n8n-io/n8n",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
@@ -726,16 +770,16 @@
    "repo_url": "https://github.com/NVIDIA-NeMo/Guardrails",
    "license": "Apache-2.0",
    "language": "Python",
-   "desc": "NVIDIA's toolkit for LLM guardrails: programmable dialogue flow and safety rules",
-   "stars": "6k+",
+   "desc": "Applies programmable controls to language model and agent interactions.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/NVIDIA-NeMo/Guardrails",
+    "https://github.com/NVIDIA-NeMo/Guardrails/blob/develop/LICENSE.md"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/NVIDIA-NeMo/Guardrails",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
@@ -743,67 +787,69 @@
    "repo_url": "https://github.com/ollama/ollama",
    "license": "MIT",
    "language": "Go",
-   "desc": "Local LLM runtime: run open models on any OS with one command, OpenAI-compatible API",
-   "stars": "100k+",
+   "desc": "Runs local models on macOS, Windows and Linux and serves requests through an API.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/ollama/ollama"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/ollama/ollama",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
    "name": "OpenHands",
    "repo_url": "https://github.com/OpenHands/OpenHands",
    "license": "MIT",
-   "language": "Python",
-   "desc": "Platform for autonomous coding agents with sandbox and multi-agent collaboration",
-   "stars": "50k+",
+   "language": "TypeScript/Python",
+   "desc": "Self-hosted workspace for running coding agents and automating software development tasks.",
+   "stars": "96583",
    "active_since": "2024-",
    "sources": [
-    "seed"
+    "https://github.com/OpenHands/OpenHands"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/OpenHands/OpenHands",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
    }
   },
   {
-   "name": "OpenWebUI",
+   "name": "Open WebUI",
    "repo_url": "https://github.com/open-webui/open-webui",
-   "license": "MIT",
+   "license": "Open WebUI License",
    "language": "Python",
-   "desc": "Self-hosted LLM interface: Ollama/OpenAI-compatible with RAG and agent support",
-   "stars": "90k+",
+   "desc": "Self-hosted interface for local and remote models with retrieval and tool integrations.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/open-webui/open-webui",
+    "https://github.com/open-webui/open-webui/blob/main/LICENSE",
+    "https://docs.openwebui.com/license/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/open-webui/open-webui",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
    "name": "Phoenix",
    "repo_url": "https://github.com/Arize-ai/phoenix",
-   "license": "MIT",
+   "license": "Elastic-2.0",
    "language": "Python",
-   "desc": "LLM observability: tracing, evaluation, and debugging for agent workflows",
-   "stars": "15k+",
+   "desc": "Traces and evaluates AI applications to help debug agent workflows.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/Arize-ai/phoenix",
+    "https://github.com/Arize-ai/phoenix/blob/main/LICENSE"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/Arize-ai/phoenix",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
@@ -811,50 +857,50 @@
    "repo_url": "https://github.com/microsoft/playwright",
    "license": "Apache-2.0",
    "language": "Node/Python/Java/C#",
-   "desc": "Browser automation: cross-browser end-to-end testing and web agent infrastructure",
-   "stars": "70k+",
+   "desc": "Automates Chromium, Firefox and WebKit through a common API for tests, scripts and agents.",
    "active_since": "2020-",
    "sources": [
-    "seed"
+    "https://github.com/microsoft/playwright"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/microsoft/playwright",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
    "name": "QAnything",
    "repo_url": "https://github.com/netease-youdao/QAnything",
-   "license": "MIT",
+   "license": "AGPL-3.0",
    "language": "Python",
-   "desc": "NetEase's RAG: multi-format document QA with local embedding and reranking",
-   "stars": "15k+",
+   "desc": "Answers questions over local documents using document retrieval and reranking.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/netease-youdao/QAnything"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/netease-youdao/QAnything",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
    "name": "RAGFlow",
    "repo_url": "https://github.com/infiniflow/ragflow",
    "license": "Apache-2.0",
-   "language": "Python",
-   "desc": "RAG engine with deep document understanding: chunking, citation, and agent workflows",
-   "stars": "40k+",
+   "language": "Go/Python",
+   "desc": "Indexes documents and retrieves context for agents and question-answering workflows.",
+   "stars": "96177",
    "active_since": "2024-",
    "sources": [
-    "seed"
+    "https://github.com/infiniflow/ragflow"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/infiniflow/ragflow",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
    }
   },
   {
@@ -862,16 +908,15 @@
    "repo_url": "https://github.com/searxng/searxng",
    "license": "AGPL-3.0",
    "language": "Python",
-   "desc": "Privacy-respecting metasearch engine: unified API for agent web search",
-   "stars": "20k+",
+   "desc": "Aggregates results from multiple search engines and databases for metasearch.",
    "active_since": "2021-",
    "sources": [
-    "seed"
+    "https://github.com/searxng/searxng"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/searxng/searxng",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
@@ -879,16 +924,16 @@
    "repo_url": "https://github.com/microsoft/semantic-kernel",
    "license": "MIT",
    "language": "C#/Python/Java",
-   "desc": "Microsoft SDK for AI orchestration: plugins, planners, and native function calling",
-   "stars": "25k+",
+   "desc": "Microsoft SDK for agent orchestration and plugins. Microsoft names Agent Framework as its successor.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/microsoft/semantic-kernel",
+    "https://github.com/microsoft/agent-framework"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/microsoft/semantic-kernel",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
@@ -896,16 +941,15 @@
    "repo_url": "https://github.com/TransformerOptimus/SuperAGI",
    "license": "MIT",
    "language": "Python",
-   "desc": "Open-source autonomous agent framework with tool library and vector memory",
-   "stars": "16k+",
+   "desc": "Provides a framework to build, manage and run autonomous agents.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/TransformerOptimus/SuperAGI"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/TransformerOptimus/SuperAGI",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
@@ -913,16 +957,16 @@
    "repo_url": "https://github.com/SWE-agent/SWE-agent",
    "license": "MIT",
    "language": "Python",
-   "desc": "Agent-Computer Interface for autonomous GitHub issue resolution",
-   "stars": "20k+",
+   "desc": "Attempts GitHub issue fixes with a language model. The maintainers now focus on mini-SWE-agent.",
    "active_since": "2024-",
    "sources": [
-    "seed"
+    "https://github.com/SWE-agent/SWE-agent",
+    "https://github.com/SWE-agent/mini-swe-agent"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/SWE-agent/SWE-agent",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
@@ -930,16 +974,15 @@
    "repo_url": "https://github.com/tavily-ai/tavily-python",
    "license": "MIT",
    "language": "Python",
-   "desc": "Search API designed for AI agents: real-time results with answer extraction",
-   "stars": "5k+",
+   "desc": "Python client for the Tavily search, extraction, crawling and research APIs.",
    "active_since": "2024-",
    "sources": [
-    "seed"
+    "https://github.com/tavily-ai/tavily-python"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/tavily-ai/tavily-python",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
@@ -947,33 +990,32 @@
    "repo_url": "https://github.com/Unstructured-IO/unstructured",
    "license": "Apache-2.0",
    "language": "Python",
-   "desc": "Document ingestion: 25+ file formats to structured JSON for RAG pipelines",
-   "stars": "15k+",
+   "desc": "Converts documents into structured elements for retrieval and language model pipelines.",
    "active_since": "2022-",
    "sources": [
-    "seed"
+    "https://github.com/Unstructured-IO/unstructured"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/Unstructured-IO/unstructured",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
    "name": "Verba",
    "repo_url": "https://github.com/weaviate/verba",
-   "license": "BSD-3",
+   "license": "BSD-3-Clause",
    "language": "Python",
-   "desc": "Weaviate's open-source RAG: golden RAG with multimodal and hybrid search",
-   "stars": "8k+",
-   "active_since": "2023-",
+   "desc": "Discontinued Weaviate chatbot for retrieval-augmented question answering. Repository archived.",
+   "active_since": "2023-2026",
    "sources": [
-    "seed"
+    "https://github.com/weaviate/verba"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/weaviate/verba",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed",
+    "archived_at": "2026-06-08"
    }
   },
   {
@@ -981,16 +1023,15 @@
    "repo_url": "https://github.com/vllm-project/vllm",
    "license": "Apache-2.0",
    "language": "Python",
-   "desc": "High-throughput LLM serving: PagedAttention, continuous batching, and OpenAI API",
-   "stars": "50k+",
+   "desc": "Serves language models with continuous batching and PagedAttention for key and value cache management.",
    "active_since": "2023-",
    "sources": [
-    "seed"
+    "https://github.com/vllm-project/vllm"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/vllm-project/vllm",
-    "status": "seed-verified"
+    "status": "official-repository-reviewed"
    }
   },
   {
@@ -998,17 +1039,19 @@
    "repo_url": "https://github.com/cline/cline",
    "license": "Apache-2.0",
    "language": "TypeScript",
-   "desc": "Autonomous coding agent as SDK, IDE extension (VS Code, JetBrains), CLI, and desktop app; multi-agent teams, scheduled agents, MCP and plugin extensibility, works with every LLM provider.",
-   "stars": "71.1k",
+   "desc": "Provides a coding agent through an SDK, IDE extension or command line.",
+   "stars": "72413",
    "active_since": "2024-",
    "sources": [
+    "https://github.com/cline/cline",
     "https://github.com/cline/cline/blob/main/README.md"
    ],
    "evidence": {
-    "checked_at": "2026-10-30",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/cline/cline",
-    "status": "official-repository-and-readme-reviewed",
-    "note": "Existing public project verified via official GitHub repository; stars are a dated snapshot."
+    "status": "official-repository-reviewed",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
    }
   },
   {
@@ -1016,21 +1059,23 @@
    "repo_url": "https://github.com/bytedance/deer-flow",
    "license": "MIT",
    "language": "Python",
-   "desc": "Open-source long-horizon SuperAgent harness by ByteDance that researches, codes, and creates using sandboxes, memories, tools, skills, subagents and a message gateway for tasks from minutes to hours.",
-   "stars": "84.7k",
+   "desc": "Coordinates research and coding tasks with sandboxes, memory, skills and subagents.",
+   "stars": "86988",
    "active_since": "2025-",
    "sources": [
+    "https://github.com/bytedance/deer-flow",
     "https://github.com/bytedance/deer-flow/blob/main/README.md",
     "https://github.com/bytedance/deer-flow/releases/tag/v2.2.0"
    ],
    "evidence": {
-    "checked_at": "2026-10-30",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/bytedance/deer-flow",
-    "status": "official-repository-and-readme-reviewed",
-    "note": "Existing public project verified via official GitHub repository; stars are a dated snapshot.",
-    "release_checked_at": "2026-12-11",
+    "status": "official-repository-reviewed",
+    "release_checked_at": "2026-12-29",
     "release_source_url": "https://github.com/bytedance/deer-flow/releases/tag/v2.2.0",
-    "release_status": "official-release-page-verified"
+    "release_status": "official-release-page-verified",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
    },
    "latest_verified_release": {
     "tag": "v2.2.0",
@@ -1045,17 +1090,19 @@
    "repo_url": "https://github.com/aaif-goose/goose",
    "license": "Apache-2.0",
    "language": "Rust",
-   "desc": "Open-source, extensible general-purpose AI agent (desktop app, CLI, API) built in Rust; works with 15+ providers and 70+ MCP extensions; part of the Agentic AI Foundation at the Linux Foundation.",
-   "stars": "56.0k",
+   "desc": "Runs tasks through desktop and command-line clients with tools connected via MCP.",
+   "stars": "58314",
    "active_since": "2024-",
    "sources": [
+    "https://github.com/aaif-goose/goose",
     "https://github.com/aaif-goose/goose/blob/main/README.md"
    ],
    "evidence": {
-    "checked_at": "2026-10-30",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/aaif-goose/goose",
-    "status": "official-repository-and-readme-reviewed",
-    "note": "Existing public project verified via official GitHub repository; stars are a dated snapshot."
+    "status": "official-repository-reviewed",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
    }
   },
   {
@@ -1063,17 +1110,18 @@
    "repo_url": "https://github.com/HKUDS/nanobot",
    "license": "MIT",
    "language": "Python",
-   "desc": "Ultra-lightweight, open-source, self-hosted personal AI agent framework with WebUI, TUI, and chat-app channels (Telegram, Discord, Slack, WeChat, etc.); built-in file tools, long-term memory, MCP, and scheduled automations.",
+   "desc": "Self-hosted Python agent with a web interface, terminal interface and messaging channels.",
    "stars": "49.7k",
    "active_since": "2025-",
    "sources": [
+    "https://github.com/HKUDS/nanobot",
     "https://github.com/HKUDS/nanobot/blob/main/README.md"
    ],
    "evidence": {
-    "checked_at": "2026-10-30",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/HKUDS/nanobot",
-    "status": "official-repository-and-readme-reviewed",
-    "note": "Existing public project verified via official GitHub repository; stars are a dated snapshot."
+    "status": "official-repository-reviewed",
+    "stars_checked_at": "2026-10-30"
    }
   },
   {
@@ -1082,34 +1130,37 @@
    "license": "MIT",
    "language": "TypeScript",
    "desc": "Self-hosted control plane for agent task assignment, spend tracking, and approval gates.",
-   "stars": "119883",
+   "stars": "124945",
    "active_since": "2026-",
    "sources": [
     "https://github.com/paperclipai/paperclip"
    ],
    "evidence": {
-    "checked_at": "2026-12-06",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/paperclipai/paperclip",
     "status": "official-repository-reviewed",
-    "scope": "Project scope and license checked against the repository. Stars are a dated GitHub API snapshot."
+    "scope": "Project scope and repository license. The star count is a dated GitHub API snapshot.",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
    }
   },
   {
    "name": "Strands Harness SDK",
    "repo_url": "https://github.com/strands-agents/harness-sdk",
    "license": "Apache-2.0",
-   "language": "TypeScript",
-   "desc": "Python and TypeScript SDK for building agent harnesses with a provider-independent runtime.",
+   "language": "Python/TypeScript/Rust",
+   "desc": "Builds agent runtimes with provider-independent SDKs and tools for Python, TypeScript and Rust.",
    "stars": "9407",
    "active_since": "2025-",
    "sources": [
     "https://github.com/strands-agents/harness-sdk"
    ],
    "evidence": {
-    "checked_at": "2026-12-06",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/strands-agents/harness-sdk",
     "status": "official-repository-reviewed",
-    "scope": "Project scope and license checked against the repository. Stars are a dated GitHub API snapshot."
+    "scope": "Project scope and repository license. The star count is a dated GitHub API snapshot.",
+    "stars_checked_at": "2026-12-06"
    }
   },
   {
@@ -1122,23 +1173,25 @@
    "active_since": "2024-",
    "sources": [
     "https://github.com/pydantic/pydantic-ai",
-    "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0"
+    "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
+    "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0"
    ],
    "evidence": {
-    "checked_at": "2026-12-06",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/pydantic/pydantic-ai",
     "status": "official-repository-reviewed",
-    "scope": "Project scope and license checked against the repository. Stars are a dated GitHub API snapshot.",
-    "release_checked_at": "2026-12-11",
-    "release_source_url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
-    "release_status": "official-release-page-verified"
+    "scope": "Project scope and repository license. The star count is a dated GitHub API snapshot.",
+    "release_checked_at": "2026-12-29",
+    "release_source_url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+    "release_status": "official-release-page-verified",
+    "stars_checked_at": "2026-12-06"
    },
    "latest_verified_release": {
-    "tag": "v2.80.0",
-    "published_at": "2026-12-09T00:06:06Z",
-    "discovered_at": "2026-12-11",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
-    "summary": "Adds history-processing hooks and ships fixes for browser egress and tool data handling."
+    "tag": "v2.85.0",
+    "published_at": "2026-12-28T17:07:56Z",
+    "discovered_at": "2026-12-29",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+    "summary": "Supports deferred MCP server skills and exposes the run error to deactivation hooks."
    }
   },
   {
@@ -1150,22 +1203,23 @@
    "active_since": "2025-",
    "sources": [
     "https://github.com/openai/openai-agents-python",
-    "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0"
+    "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
+    "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0"
    ],
    "evidence": {
-    "checked_at": "2026-12-11",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/openai/openai-agents-python",
-    "status": "official-repository-and-readme-reviewed",
-    "release_checked_at": "2026-12-11",
-    "release_source_url": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
+    "status": "official-repository-reviewed",
+    "release_checked_at": "2026-12-29",
+    "release_source_url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
     "release_status": "official-release-page-verified"
    },
    "latest_verified_release": {
-    "tag": "v0.27.0",
-    "published_at": "2026-12-09T18:22:19Z",
-    "discovered_at": "2026-12-11",
-    "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
-    "summary": "Adds call IDs to realtime tool events and tracing. Closes MCP connections in reverse order after a retry."
+    "tag": "v0.30.0",
+    "published_at": "2026-12-24T08:30:07Z",
+    "discovered_at": "2026-12-29",
+    "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+    "summary": "Configures initial guardrail inputs and allows additional input before a pending handoff on resume."
    }
   },
   {
@@ -1177,22 +1231,23 @@
    "active_since": "2025-",
    "sources": [
     "https://github.com/microsoft/agent-framework",
-    "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0"
+    "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0",
+    "https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0"
    ],
    "evidence": {
-    "checked_at": "2026-12-11",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/microsoft/agent-framework",
-    "status": "official-repository-and-readme-reviewed",
-    "release_checked_at": "2026-12-11",
-    "release_source_url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0",
+    "status": "official-repository-reviewed",
+    "release_checked_at": "2026-12-29",
+    "release_source_url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0",
     "release_status": "official-release-page-verified"
    },
    "latest_verified_release": {
-    "tag": "python-1.27.0",
-    "published_at": "2026-12-08T15:16:29Z",
-    "discovered_at": "2026-12-11",
-    "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0",
-    "summary": "Preserves MCP information-flow labels and rejects absolute file checkpoint identifiers.",
+    "tag": "python-1.29.0",
+    "published_at": "2026-12-18T15:29:55Z",
+    "discovered_at": "2026-12-29",
+    "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0",
+    "summary": "Adds token, cost and time budgets for agent loops and includes MCP server identity in tool and prompt traces.",
     "component": "Python"
    }
   },
@@ -1205,50 +1260,56 @@
    "active_since": "2026-",
    "sources": [
     "https://github.com/openclaw/openclaw",
-    "https://github.com/openclaw/openclaw/releases/tag/v2026.12.8"
+    "https://github.com/openclaw/openclaw/releases/tag/v2026.12.8",
+    "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
+    "https://github.com/openclaw/openclaw/blob/v2026.12.23/CHANGELOG/2026.12.23.md"
    ],
    "evidence": {
-    "checked_at": "2026-12-11",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/openclaw/openclaw",
-    "status": "official-repository-and-readme-reviewed",
-    "release_checked_at": "2026-12-11",
-    "release_source_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.8",
+    "status": "official-repository-reviewed",
+    "release_checked_at": "2026-12-29",
+    "release_source_url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
     "release_status": "official-release-page-verified"
    },
    "latest_verified_release": {
-    "tag": "v2026.12.8",
-    "published_at": "2026-12-10T21:49:18Z",
-    "discovered_at": "2026-12-11",
-    "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.8",
-    "summary": "Gateway release with published package and tag-pinned release verification records."
+    "tag": "v2026.12.23",
+    "published_at": "2026-12-29T06:20:53Z",
+    "discovered_at": "2026-12-29",
+    "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
+    "summary": "Queues offline messages for busy chats and uses configured fallback models when chat summarization is rate-limited."
    }
   },
   {
    "name": "OpenCode",
    "repo_url": "https://github.com/anomalyco/opencode",
    "license": "MIT",
-   "language": "TypeScript",
-   "desc": "Coding agent with terminal and desktop clients and support for multiple model providers.",
+   "language": "Rust/TypeScript",
+   "desc": "Coding agent for terminals and desktops with multiple model providers.",
    "active_since": "2025-",
    "sources": [
     "https://github.com/anomalyco/opencode",
-    "https://github.com/anomalyco/opencode/releases/tag/v2.5.1"
+    "https://github.com/anomalyco/opencode/releases/tag/v2.5.1",
+    "https://github.com/anomalyco/opencode/releases/tag/v2.6.7"
    ],
    "evidence": {
-    "checked_at": "2026-12-11",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/anomalyco/opencode",
-    "status": "official-repository-and-readme-reviewed",
-    "release_checked_at": "2026-12-11",
-    "release_source_url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1",
-    "release_status": "official-release-page-verified"
+    "status": "official-repository-reviewed",
+    "release_checked_at": "2026-12-29",
+    "release_source_url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+    "release_status": "official-release-page-verified",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
    },
    "latest_verified_release": {
-    "tag": "v2.5.1",
-    "published_at": "2026-12-09T20:39:51Z",
-    "discovered_at": "2026-12-11",
-    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1",
-    "summary": "Keeps model and agent picker state in sync across clients and improves desktop tab updates."
-   }
+    "tag": "v2.6.7",
+    "published_at": "2026-12-22T10:06:34Z",
+    "discovered_at": "2026-12-29",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+    "summary": "Adds screen reader controls and raises the Code Mode shell output limit to 1 MiB."
+   },
+   "stars": "237131"
   },
   {
    "name": "AgentScope",
@@ -1262,10 +1323,10 @@
     "https://github.com/agentscope-ai/agentscope/releases/tag/v2.0.13"
    ],
    "evidence": {
-    "checked_at": "2026-12-11",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/agentscope-ai/agentscope",
-    "status": "official-repository-and-readme-reviewed",
-    "release_checked_at": "2026-12-11",
+    "status": "official-repository-reviewed",
+    "release_checked_at": "2026-12-29",
     "release_source_url": "https://github.com/agentscope-ai/agentscope/releases/tag/v2.0.13",
     "release_status": "official-release-page-verified"
    },
@@ -1276,6 +1337,259 @@
     "url": "https://github.com/agentscope-ai/agentscope/releases/tag/v2.0.13",
     "summary": "Adds Qwen4-Max and Kimi-K3.1-Pro DashScope model cards and fixes retrieval document handling."
    }
+  },
+  {
+   "name": "Codex CLI",
+   "repo_url": "https://github.com/openai/codex",
+   "license": "Apache-2.0",
+   "language": "Rust",
+   "desc": "Runs OpenAI's coding agent locally in a terminal to work on a codebase.",
+   "active_since": "2025-",
+   "sources": [
+    "https://github.com/openai/codex"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/openai/codex",
+    "status": "official-repository-and-readme-reviewed",
+    "scope": "Repository scope and licensing. The starting year refers to repository creation.",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
+   },
+   "stars": "140402",
+   "discovered_at": "2026-10-29"
+  },
+  {
+   "name": "Pi",
+   "repo_url": "https://github.com/earendil-works/pi",
+   "license": "MIT",
+   "language": "TypeScript",
+   "desc": "Provides a coding agent CLI, agent loop and model API with extensions, skills and prompt templates.",
+   "active_since": "2025-",
+   "sources": [
+    "https://github.com/earendil-works/pi"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/earendil-works/pi",
+    "status": "official-repository-and-readme-reviewed",
+    "scope": "Repository scope and licensing. The starting year refers to repository creation.",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
+   },
+   "stars": "130171",
+   "discovered_at": "2026-10-29"
+  },
+  {
+   "name": "Headroom",
+   "repo_url": "https://github.com/headroomlabs-ai/headroom",
+   "license": "Apache-2.0",
+   "language": "Python",
+   "desc": "Compresses tool results, logs and retrieved text before they enter the model context.",
+   "active_since": "2026-",
+   "sources": [
+    "https://github.com/headroomlabs-ai/headroom"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/headroomlabs-ai/headroom",
+    "status": "official-repository-and-readme-reviewed",
+    "scope": "Repository scope and licensing. The starting year refers to repository creation.",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
+   },
+   "stars": "82694",
+   "discovered_at": "2026-10-29"
+  },
+  {
+   "name": "Context7",
+   "repo_url": "https://github.com/upstash/context7",
+   "license": "MIT",
+   "language": "TypeScript",
+   "desc": "Retrieves library documentation and code examples for coding agents, with optional version selection.",
+   "active_since": "2025-",
+   "sources": [
+    "https://github.com/upstash/context7"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/upstash/context7",
+    "status": "official-repository-and-readme-reviewed",
+    "scope": "Repository scope and licensing. The starting year refers to repository creation.",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
+   },
+   "stars": "67066",
+   "discovered_at": "2026-10-29"
+  },
+  {
+   "name": "Chrome DevTools MCP",
+   "repo_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "license": "BSD-3-Clause",
+   "language": "TypeScript",
+   "desc": "Lets agents drive and inspect Chrome and collect performance traces through an MCP server or CLI.",
+   "active_since": "2025-",
+   "sources": [
+    "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "status": "official-repository-and-readme-reviewed",
+    "scope": "Repository scope and licensing. The starting year refers to repository creation.",
+    "stars_checked_at": "2026-12-28",
+    "stars_source_url": "https://github.com/jaccen/Awesome-Agent-Engineering/blob/1d9db0fa238584b3dc117ce53d2f1ceeff0edf02/reports/weekly-trending/latest.json"
+   },
+   "stars": "64897",
+   "discovered_at": "2026-11-09"
+  },
+  {
+   "name": "MCP Registry",
+   "repo_url": "https://github.com/modelcontextprotocol/registry",
+   "license": "Apache-2.0 (new code and specifications), CC-BY-4.0 (other new docs), MIT (some earlier contributions)",
+   "language": "Go",
+   "desc": "Publishes server metadata and exposes an API for MCP clients to discover servers.",
+   "active_since": "2025-",
+   "sources": [
+    "https://github.com/modelcontextprotocol/registry",
+    "https://github.com/modelcontextprotocol/registry/blob/main/LICENSE"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/modelcontextprotocol/registry",
+    "status": "official-repository-and-readme-reviewed",
+    "scope": "Repository scope and licensing. The starting year refers to repository creation."
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "name": "Playwright MCP",
+   "repo_url": "https://github.com/microsoft/playwright-mcp",
+   "license": "Apache-2.0",
+   "language": "TypeScript",
+   "desc": "Exposes Playwright browser actions and structured accessibility snapshots to MCP clients.",
+   "active_since": "2025-",
+   "sources": [
+    "https://github.com/microsoft/playwright-mcp"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/microsoft/playwright-mcp",
+    "status": "official-repository-and-readme-reviewed",
+    "scope": "Repository scope and licensing. The starting year refers to repository creation."
+   },
+   "discovered_at": "2026-11-23"
+  },
+  {
+   "name": "Aider",
+   "repo_url": "https://github.com/Aider-AI/aider",
+   "license": "Apache-2.0",
+   "language": "Python",
+   "desc": "Pairs a developer with a coding model in the terminal and records edits in Git.",
+   "active_since": "2023-",
+   "sources": [
+    "https://github.com/Aider-AI/aider"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/Aider-AI/aider",
+    "status": "official-repository-and-readme-reviewed",
+    "scope": "Repository scope and licensing. The starting year refers to repository creation."
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "name": "smolagents",
+   "repo_url": "https://github.com/huggingface/smolagents",
+   "license": "Apache-2.0",
+   "language": "Python",
+   "desc": "Runs agents that act through generated code or structured tool calls, with optional sandboxed execution.",
+   "active_since": "2024-",
+   "sources": [
+    "https://github.com/huggingface/smolagents"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/huggingface/smolagents",
+    "status": "official-repository-and-readme-reviewed",
+    "scope": "Repository scope and licensing. The starting year refers to repository creation."
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "name": "Graphiti",
+   "repo_url": "https://github.com/getzep/graphiti",
+   "license": "Apache-2.0",
+   "language": "Python",
+   "desc": "Builds temporal knowledge graphs that track changing facts and preserve links to source data.",
+   "active_since": "2024-",
+   "sources": [
+    "https://github.com/getzep/graphiti"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/getzep/graphiti",
+    "status": "official-repository-and-readme-reviewed",
+    "scope": "Repository scope and licensing. The starting year refers to repository creation."
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "name": "Agent Development Kit (ADK, Python)",
+   "repo_url": "https://github.com/google/adk-python",
+   "license": "Apache-2.0",
+   "language": "Python",
+   "desc": "Google toolkit for writing, orchestrating, evaluating and deploying agents in Python.",
+   "active_since": "2025-",
+   "sources": [
+    "https://github.com/google/adk-python"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/google/adk-python",
+    "status": "official-repository-and-readme-reviewed",
+    "scope": "Repository scope and licensing. The starting year refers to repository creation."
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "name": "Deep Agents",
+   "repo_url": "https://github.com/langchain-ai/deepagents",
+   "license": "MIT",
+   "language": "Python",
+   "desc": "Combines planning, filesystem access and delegated tasks with isolated subagent contexts.",
+   "active_since": "2025-",
+   "sources": [
+    "https://github.com/langchain-ai/deepagents",
+    "https://github.com/langchain-ai/langgraph"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/langchain-ai/deepagents",
+    "status": "official-repository-and-readme-reviewed",
+    "scope": "Repository scope and licensing. The starting year refers to repository creation."
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "name": "Langfuse",
+   "repo_url": "https://github.com/langfuse/langfuse",
+   "license": "MIT (core), Enterprise License (designated directories)",
+   "language": "TypeScript",
+   "desc": "Captures agent traces with OpenTelemetry and manages evaluations, prompts and usage costs.",
+   "active_since": "2023-",
+   "sources": [
+    "https://github.com/langfuse/langfuse",
+    "https://github.com/langfuse/langfuse/blob/main/LICENSE",
+    "https://github.com/langfuse/langfuse/blob/main/ee/LICENSE"
+   ],
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://github.com/langfuse/langfuse",
+    "status": "official-repository-and-readme-reviewed",
+    "scope": "Repository scope and licensing. The starting year refers to repository creation."
+   },
+   "discovered_at": "2026-12-29"
   }
  ]
 }

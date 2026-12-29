@@ -1,1009 +1,1372 @@
 {
  "generated_at": "2026-10-28",
  "generator": "scripts/seed_kb.py",
- "count": 64,
+ "count": 72,
  "category_count": 18,
  "categories": {
   "Action Agents": 3,
-  "Agent Infrastructure": 6,
+  "Agent Infrastructure": 10,
   "Agent Memory": 3,
   "Agent Tools": 1,
   "Autonomous Agents": 3,
   "Character Agents": 2,
-  "Code Agents": 7,
+  "Code Agents": 8,
   "Companion Agents": 1,
   "Compliance Agents": 1,
   "Customer Service Agents": 4,
-  "Enterprise Agents": 7,
+  "Enterprise Agents": 8,
   "Enterprise Search & RAG": 1,
   "Foundation Models": 12,
-  "Healthcare Agents": 3,
+  "Healthcare Agents": 4,
   "Legal Agents": 1,
   "Research Agents": 1,
   "Robotics Agents": 6,
-  "Web Agents": 2
+  "Web Agents": 3
  },
  "startups": [
   {
    "name": "Adept AI",
    "category": "Action Agents",
    "founded": 2022,
-   "funding": "$415M+",
-   "desc": "ACT-1: model that takes actions on software — clicks, types, navigates real UIs",
+   "funding": "$350M Series B (announced 2023-03-14)",
+   "desc": "Introduced ACT-1, a model that translates user requests into actions across software tools.",
    "url": "https://www.adept.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.adept.ai/blog/series-b/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.adept.ai/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.adept.ai/blog/series-b/",
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2023-03-14"
    },
-   "desc_cn": "ACT-1：能操作软件的模型——点击、输入、导航真实 UI"
+   "desc_cn": "推出 ACT-1 模型，将用户请求转化为跨软件工具的操作。",
+   "legacy_funding_unverified": "$415M+",
+   "funding_round": {
+    "announced_at": "2023-03-14",
+    "source_url": "https://www.adept.ai/blog/series-b/",
+    "amount_usd": 350000000,
+    "stage": "Series B",
+    "checked_at": "2026-12-29"
+   }
   },
   {
    "name": "Imbue",
    "category": "Action Agents",
    "founded": 2021,
-   "funding": "$220M+",
-   "desc": "Building autonomous agents with reasoning and simulation for complex real-world tasks",
+   "funding": null,
+   "desc": "Develops Sculptor, a workspace for running coding agents in parallel and testing changes in sandboxes.",
    "url": "https://imbue.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://imbue.com/product/sculptor",
+    "https://imbue.com/blog/sculptor"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://imbue.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://imbue.com/product/sculptor",
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "面向复杂现实任务，构建具备推理与仿真能力的自主智能体"
+   "desc_cn": "开发 Sculptor 工作区，支持并行运行编码智能体并在沙箱中测试改动。",
+   "legacy_funding_unverified": "$220M+"
   },
   {
    "name": "MultiOn AI",
    "category": "Action Agents",
    "founded": 2023,
-   "funding": "$20M+",
-   "desc": "Browser agent: autonomous web task completion via natural language commands",
-   "url": "https://multion.ai/",
+   "funding": null,
+   "desc": "Documents browser automation through natural language commands. Check the service status before use.",
+   "url": "https://status.multion.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://docs.multion.ai/welcome",
+    "https://status.multion.ai/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://multion.ai/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://docs.multion.ai/welcome",
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "浏览器智能体：用自然语言指令自主完成网页任务"
+   "desc_cn": "文档介绍如何用自然语言指令驱动浏览器。接入前请查看服务状态。",
+   "legacy_funding_unverified": "$20M+"
   },
   {
    "name": "CrewAI",
    "category": "Agent Infrastructure",
    "founded": 2024,
-   "funding": "$25M+",
-   "desc": "Multi-agent orchestration platform: role-playing crews with deployment and monitoring",
-   "url": "https://www.crewai.com/",
+   "funding": null,
+   "desc": "Provides a runtime for deploying agents with memory and evaluation tools on infrastructure teams control.",
+   "url": "https://crewai.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://crewai.com/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.crewai.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://crewai.com/",
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "多智能体编排平台：角色扮演式智能体团队，含部署与监控"
+   "desc_cn": "提供智能体运行环境，支持团队在自己的基础设施中部署智能体、管理记忆和开展评测。",
+   "legacy_funding_unverified": "$25M+"
   },
   {
    "name": "LangChain",
    "category": "Agent Infrastructure",
    "founded": 2023,
-   "funding": "$460M total (announced 2026-11-13)",
-   "desc": "Company behind LangChain/LangGraph/LangSmith: the LLM app development stack",
+   "funding": "$300M round, $460M total (announced 2026-11-13)",
+   "desc": "Develops LangChain, LangGraph and LangSmith for building, deploying and evaluating agents.",
    "url": "https://www.langchain.com/",
    "sources": [
     "seed",
-    "https://www.sttinfo.fi/tiedote/72502600/langchain-raises-dollar300m-to-enable-every-company-to-own-their-intelligence?publisherId=58763726"
+    "https://www.sttinfo.fi/tiedote/72502600/langchain-raises-dollar300m-to-enable-every-company-to-own-their-intelligence?publisherId=58763726",
+    "https://www.langchain.com/"
    ],
    "evidence": {
-    "checked_at": "2026-11-14",
+    "checked_at": "2026-12-29",
     "source_url": "https://www.sttinfo.fi/tiedote/72502600/langchain-raises-dollar300m-to-enable-every-company-to-own-their-intelligence?publisherId=58763726",
-    "status": "issuer-press-release-reviewed"
+    "status": "issuer-press-release-reviewed",
+    "published_at": "2026-11-13"
    },
    "desc_cn": "LangChain、LangGraph 和 LangSmith 背后的公司，提供智能体开发、运行、评测与治理工具。",
    "funding_round": {
     "amount_usd": 300000000,
     "announced_at": "2026-11-13",
     "lead_investor": "CapitalG",
-    "post_money_valuation_usd": 3000000000
+    "post_money_valuation_usd": 3000000000,
+    "source_url": "https://www.sttinfo.fi/tiedote/72502600/langchain-raises-dollar300m-to-enable-every-company-to-own-their-intelligence?publisherId=58763726",
+    "checked_at": "2026-12-29"
    }
   },
   {
    "name": "LlamaIndex",
    "category": "Agent Infrastructure",
    "founded": 2023,
-   "funding": "$8.5M+",
-   "desc": "Data framework company: RAG pipelines, agents, and enterprise data connectors",
+   "funding": "$19M Series A (announced 2025-03-04)",
+   "desc": "Builds LlamaParse for parsing documents and extracting structured data for AI applications.",
    "url": "https://www.llamaindex.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.llamaindex.ai/",
+    "https://www.llamaindex.ai/blog/announcing-our-series-a-and-llamacloud-general-availability"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://www.llamaindex.ai/",
-    "status": "seed-verified"
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "数据框架公司：RAG 管线、智能体与企业数据连接器"
+   "desc_cn": "开发 LlamaParse，为 AI 应用解析文档并提取结构化数据。",
+   "legacy_funding_unverified": "$8.5M+",
+   "funding_round": {
+    "announced_at": "2025-03-04",
+    "source_url": "https://www.llamaindex.ai/blog/announcing-our-series-a-and-llamacloud-general-availability",
+    "amount_usd": 19000000,
+    "stage": "Series A",
+    "total_funding_usd": 27500000,
+    "checked_at": "2026-12-29"
+   }
   },
   {
    "name": "Letta",
    "category": "Agent Memory",
    "founded": 2024,
-   "funding": "$10M+",
-   "desc": "Agent memory framework spun out of UC Berkeley: MemGPT and block-based memory",
-   "url": "https://letta.com/",
+   "funding": null,
+   "desc": "Researches how agents learn from experience and benchmarks how memory affects task performance.",
+   "url": "https://www.letta.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.letta.com/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://letta.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.letta.com/",
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "源自 UC Berkeley 的智能体记忆框架：MemGPT 与分块记忆架构"
+   "desc_cn": "研究智能体如何从经验中学习，并评测记忆对任务表现的影响。",
+   "legacy_funding_unverified": "$10M+"
   },
   {
    "name": "Mem0",
    "category": "Agent Memory",
-   "founded": 2024,
-   "funding": "$30M+",
-   "desc": "Production memory layer for LLM apps: personalized, evolving memory across sessions",
+   "founded": 2023,
+   "funding": "$24M across Seed and Series A (announced 2025-10-28)",
+   "desc": "Stores and retrieves information across conversations to personalize agent responses.",
    "url": "https://mem0.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://mem0.ai/series-a",
+    "https://www.ycombinator.com/companies/mem0"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://mem0.ai/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://mem0.ai/series-a",
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2025-10-28"
    },
-   "desc_cn": "LLM 应用的生产级记忆层：跨会话的个性化、可演化记忆"
+   "desc_cn": "跨会话存储和检索信息，供智能体生成个性化回复。",
+   "legacy_funding_unverified": "$30M+",
+   "funding_round": {
+    "announced_at": "2025-10-28",
+    "source_url": "https://mem0.ai/series-a",
+    "amount_usd": 24000000,
+    "stage": "Seed and Series A combined",
+    "checked_at": "2026-12-29"
+   },
+   "founded_source_url": "https://www.ycombinator.com/companies/mem0"
   },
   {
    "name": "Zep",
    "category": "Agent Memory",
    "founded": 2022,
-   "funding": "$5M+",
-   "desc": "Long-term memory service for AI assistants: temporal knowledge graph and recall",
-   "url": "https://getzep.com/",
+   "funding": null,
+   "desc": "Provides agents with controlled access to company knowledge and skills derived from prior tasks.",
+   "url": "https://www.getzep.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.getzep.com/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://getzep.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.getzep.com/",
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "AI 助手的长期记忆服务：时序知识图谱与召回"
+   "desc_cn": "让智能体按权限访问企业知识，以及从既往任务中提炼的技能。",
+   "legacy_funding_unverified": "$5M+"
   },
   {
    "name": "Composio",
    "category": "Agent Tools",
    "founded": 2024,
-   "funding": "$8M+",
-   "desc": "Tool platform: 250+ app integrations with auth management for agent tool-use",
+   "funding": "$29M (announced 2025-07-22)",
+   "desc": "Connects agents to application tools and manages authentication for tool calls.",
    "url": "https://composio.dev/",
    "sources": [
-    "seed"
+    "seed",
+    "https://composio.dev/",
+    "https://composio.dev/blog/series-a"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://composio.dev/",
-    "status": "seed-verified"
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "工具平台：250+ 应用集成，含智能体工具调用的鉴权管理"
+   "desc_cn": "将智能体接入应用工具，并管理工具调用所需的身份认证。",
+   "legacy_funding_unverified": "$8M+",
+   "funding_round": {
+    "announced_at": "2025-07-22",
+    "source_url": "https://composio.dev/blog/series-a",
+    "amount_usd": 29000000,
+    "checked_at": "2026-12-29"
+   }
   },
   {
    "name": "Waabi",
    "category": "Autonomous Agents",
    "founded": 2021,
-   "funding": "$280M+",
-   "desc": "Generative AI for autonomous driving: simulation-first approach to self-driving trucks",
+   "funding": "$750M Series C (announced 2026-01-28)",
+   "desc": "Develops autonomous driving technology for trucks and robotaxis.",
    "url": "https://waabi.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.waabi.ai/insights/waabi-secures-1-billion-in-new-funding-to-lead-physical-ai-revolution"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://waabi.ai/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.waabi.ai/insights/waabi-secures-1-billion-in-new-funding-to-lead-physical-ai-revolution",
+    "status": "first-party-product-description-checked",
+    "published_at": "2026-01-28"
    },
-   "desc_cn": "自动驾驶生成式 AI：以仿真优先的自动驾驶卡车方案"
+   "desc_cn": "为卡车和无人驾驶出租车开发自动驾驶技术。",
+   "legacy_funding_unverified": "$280M+",
+   "funding_round": {
+    "announced_at": "2026-01-28",
+    "source_url": "https://www.waabi.ai/insights/waabi-secures-1-billion-in-new-funding-to-lead-physical-ai-revolution",
+    "amount_usd": 750000000,
+    "stage": "Series C",
+    "scope": "Excludes further milestone-based capital from Uber.",
+    "checked_at": "2026-12-29"
+   }
   },
   {
    "name": "Wayve",
    "category": "Autonomous Agents",
    "founded": 2017,
-   "funding": "$1B+",
-   "desc": "End-to-end autonomous driving: LINGO-2 language-driving model for AV explanation and control",
+   "funding": "$1.2B Series D (announced 2026-02-25)",
+   "desc": "Develops driving software for robotaxis and for passenger vehicles that require driver supervision.",
    "url": "https://wayve.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://wayve.ai/press/series-d/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://wayve.ai/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://wayve.ai/press/series-d/",
+    "status": "first-party-product-description-checked",
+    "published_at": "2026-02-25"
    },
-   "desc_cn": "端到端自动驾驶：LINGO-2 语言-驾驶模型，支持 AV 解释与控制"
+   "desc_cn": "为无人驾驶出租车和需要驾驶员监督的乘用车开发驾驶软件。",
+   "legacy_funding_unverified": "$1B+",
+   "funding_round": {
+    "announced_at": "2026-02-25",
+    "source_url": "https://wayve.ai/press/series-d/",
+    "amount_usd": 1200000000,
+    "stage": "Series D",
+    "scope": "Excludes further milestone-based capital from Uber.",
+    "checked_at": "2026-12-29"
+   }
   },
   {
    "name": "Character.AI",
    "category": "Character Agents",
    "founded": 2021,
-   "funding": "$2.7B+",
-   "desc": "Platform for creating and chatting with AI characters: 18M+ users, personalized models",
+   "funding": null,
+   "desc": "Lets users create characters and interact with them through chat.",
    "url": "https://character.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://book.character.ai/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://character.ai/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://book.character.ai/",
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "AI 角色创建与对话平台：1800万+ 用户，个性化模型"
+   "desc_cn": "用户可以创建角色并与其对话。",
+   "legacy_funding_unverified": "$2.7B+"
   },
   {
    "name": "Inworld AI",
    "category": "Character Agents",
    "founded": 2021,
-   "funding": "$125M+",
-   "desc": "AI NPCs for games and virtual worlds: character engine with personality and memory",
+   "funding": null,
+   "desc": "Provides speech synthesis and real-time voice tools for applications including game characters.",
    "url": "https://inworld.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://inworld.ai/",
+    "https://inworld.ai/customers/latitude"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://inworld.ai/",
-    "status": "seed-verified"
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "面向游戏与虚拟世界的 AI NPC：含人格与记忆的角色引擎"
+   "desc_cn": "提供语音合成与实时语音工具，应用场景包括游戏角色配音。",
+   "legacy_funding_unverified": "$125M+"
   },
   {
    "name": "Anysphere",
    "category": "Code Agents",
    "founded": 2022,
-   "funding": "$10B+",
-   "desc": "Cursor: AI-first code editor with agent mode, multi-file editing, and tab completion",
+   "funding": "$2.3B Series D (announced 2025-11-13)",
+   "desc": "Builds the Cursor code editor. Cursor announced that SpaceX completed its acquisition on 2026-08-14.",
    "url": "https://cursor.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://cursor.com/blog/joining-spacex",
+    "https://cursor.com/blog/series-d"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://cursor.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://cursor.com/blog/joining-spacex",
+    "status": "first-party-product-description-checked",
+    "published_at": "2026-08-14"
    },
-   "desc_cn": "Cursor：AI 优先的代码编辑器，含智能体模式、多文件编辑与 Tab 补全"
+   "desc_cn": "开发代码编辑器 Cursor。Cursor 于 2026-08-14 公告，SpaceX 已完成收购。",
+   "legacy_funding_unverified": "$10B+",
+   "funding_round": {
+    "announced_at": "2025-11-13",
+    "source_url": "https://cursor.com/blog/series-d",
+    "amount_usd": 2300000000,
+    "stage": "Series D",
+    "checked_at": "2026-12-29"
+   }
   },
   {
-   "name": "Codeium",
+   "name": "Windsurf Plugin (formerly Codeium)",
    "category": "Code Agents",
-   "founded": 2021,
-   "funding": "$1.5B+",
-   "desc": "Enterprise AI coding: in-IDE autocomplete, agentic chat, and codebase-aware context",
-   "url": "https://codeium.com/",
+   "funding": null,
+   "desc": "Windsurf Plugin assists coding in JetBrains IDEs. Cognition developed the Windsurf IDE into Devin Desktop.",
+   "url": "https://docs.devin.ai/windsurf/plugins/getting-started",
    "sources": [
-    "seed"
+    "seed",
+    "https://docs.devin.ai/windsurf/plugins/getting-started",
+    "https://open-vsx.org/extension/Codeium/codeium",
+    "https://cognition.com/blog/introducing-devin-desktop"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://codeium.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://docs.devin.ai/windsurf/plugins/getting-started",
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "企业级 AI 编程：IDE 内自动补全、智能体对话与代码库感知上下文"
+   "desc_cn": "Windsurf 插件为 JetBrains IDE 提供编程辅助。Cognition 将独立的 Windsurf 编辑器发展为 Devin Desktop。",
+   "legacy_funding_unverified": "$1.5B+"
   },
   {
    "name": "Cognition",
    "category": "Code Agents",
    "founded": 2024,
-   "funding": "$2B+",
-   "desc": "Devin: the first autonomous AI software engineer, now SWE-bench leader",
-   "url": "https://cognition.ai/",
+   "funding": "Over $3B (announced 2026-12-03)",
+   "desc": "Builds Devin Desktop for editing code, delegating tasks to cloud agents and reviewing their changes.",
+   "url": "https://cognition.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://cognition.com/blog/introducing-devin-desktop",
+    "https://cognition.com/blog/cognition-at-78b",
+    "https://cognition.com/blog/funding-growth-and-the-next-frontier-of-ai-coding-agents"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://cognition.ai/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://cognition.com/blog/introducing-devin-desktop",
+    "status": "first-party-product-description-checked",
+    "published_at": "2026-06-02"
    },
-   "desc_cn": "Devin：首个自主 AI 软件工程师，SWE-bench 领跑者"
+   "desc_cn": "开发 Devin Desktop，可编辑代码、向云端智能体分派任务并审查改动。",
+   "legacy_funding_unverified": "$2B+",
+   "funding_round": {
+    "announced_at": "2026-12-03",
+    "source_url": "https://cognition.com/blog/cognition-at-78b",
+    "amount_usd_exceeds": 3000000000,
+    "checked_at": "2026-12-29"
+   },
+   "founded_source_url": "https://cognition.com/blog/funding-growth-and-the-next-frontier-of-ai-coding-agents"
   },
   {
    "name": "Magic.dev",
    "category": "Code Agents",
    "founded": 2022,
-   "funding": "$1B+",
-   "desc": "Long-context AI software engineer: LTM models for repo-level code understanding",
+   "funding": "$320M investment, $515M total (announced 2024-08-29)",
+   "desc": "Previously developed long-context models for code. Magic now focuses on AI alignment and offers infrastructure tools.",
    "url": "https://magic.dev/",
    "sources": [
-    "seed"
+    "seed",
+    "https://magic.dev/",
+    "https://magic.dev/blog/100m-token-context-windows"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://magic.dev/",
-    "status": "seed-verified"
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "长上下文 AI 软件工程师：LTM 模型支持仓库级代码理解"
+   "desc_cn": "曾开发面向代码的长上下文模型。Magic 现专注于 AI 对齐研究，并提供基础设施工具。",
+   "legacy_funding_unverified": "$1B+",
+   "funding_round": {
+    "announced_at": "2024-08-29",
+    "source_url": "https://magic.dev/blog/100m-token-context-windows",
+    "amount_usd": 320000000,
+    "total_funding_usd": 515000000,
+    "checked_at": "2026-12-29"
+   }
   },
   {
    "name": "Poolside AI",
    "category": "Code Agents",
    "founded": 2023,
-   "funding": "$600M+",
-   "desc": "Code synthesis via reinforcement learning from execution feedback",
+   "funding": null,
+   "desc": "Offers the Laguna family of open-weight models for coding agents.",
    "url": "https://poolside.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://poolside.ai/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://poolside.ai/",
-    "status": "seed-verified"
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "通过执行反馈强化学习实现代码合成"
+   "desc_cn": "提供面向编码智能体的 Laguna 系列开放权重模型。",
+   "legacy_funding_unverified": "$600M+"
   },
   {
    "name": "Replit",
    "category": "Code Agents",
    "founded": 2016,
-   "funding": "$1.2B+",
-   "desc": "Cloud IDE with AI Agent: natural language to full applications, deploy from browser",
+   "funding": "$400M Series D (announced 2026-03-11)",
+   "desc": "Runs cloud agents in separate environments and lets them review GitHub pull requests.",
    "url": "https://replit.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://replit.com/blog/cloud-agents-code-review",
+    "https://replit.com/blog/replit-raises-400-million-dollars"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://replit.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://replit.com/blog/cloud-agents-code-review",
+    "status": "first-party-product-description-checked",
+    "published_at": "2026-12-16"
    },
-   "desc_cn": "云端 IDE + AI 智能体：自然语言生成完整应用，浏览器内部署"
+   "desc_cn": "在独立环境中运行云端智能体，支持审查 GitHub 拉取请求。",
+   "legacy_funding_unverified": "$1.2B+",
+   "funding_round": {
+    "announced_at": "2026-03-11",
+    "source_url": "https://replit.com/blog/replit-raises-400-million-dollars",
+    "amount_usd": 400000000,
+    "stage": "Series D",
+    "checked_at": "2026-12-29"
+   },
+   "founded_source_url": "https://replit.com/blog/replit-raises-400-million-dollars"
   },
   {
    "name": "Sourcegraph",
    "category": "Code Agents",
    "founded": 2013,
-   "funding": "$230M+",
-   "desc": "Cody: enterprise code intelligence and agent for large codebase navigation and fixes",
+   "funding": null,
+   "desc": "Provides Deep Search and MCP access to codebases. Sourcegraph plans to end support for Cody on 2027-01-31.",
    "url": "https://sourcegraph.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://sourcegraph.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence",
+    "status": "first-party-product-description-checked",
+    "published_at": "2026-11-09"
    },
-   "desc_cn": "Cody：企业级代码智能与智能体，支持大型代码库导航与修复"
+   "desc_cn": "通过 Deep Search 和 MCP 提供代码库检索。Sourcegraph 计划于 2027-01-31 终止对 Cody 的支持。",
+   "legacy_funding_unverified": "$230M+"
   },
   {
    "name": "Replika",
    "category": "Companion Agents",
    "founded": 2017,
-   "funding": "$10M+",
-   "desc": "AI companion app: empathetic chatbot with 10M+ users and long-term memory",
+   "funding": null,
+   "desc": "Uses profile details and past conversations to personalize chats. Users can view some saved memories.",
    "url": "https://replika.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://help.replika.com/hc/en-us/articles/37208679176077-How-does-Replika-s-memory-work/",
+    "https://help.replika.com/hc/en-us/articles/360000874712-What-does-my-Replika-remember-about-me"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://replika.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://help.replika.com/hc/en-us/articles/37208679176077-How-does-Replika-s-memory-work/",
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "AI 伴侣应用：共情聊天机器人，1000万+ 用户，含长期记忆"
+   "desc_cn": "根据用户资料和历史对话调整回复。用户可以查看部分已保存的记忆。",
+   "legacy_funding_unverified": "$10M+"
   },
   {
    "name": "Norm AI",
    "category": "Compliance Agents",
    "founded": 2023,
-   "funding": "$27M+",
-   "desc": "Regulatory compliance AI agents: automate compliance checks and reporting",
-   "url": "https://norm.ai/",
+   "funding": "$120M Series C (announced 2026-07-07)",
+   "desc": "Provides a compliance agent for Microsoft 365 Copilot to check work against policy requirements.",
+   "url": "https://www.norm.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.norm.ai/resources/norm-ai-launches-compliance-agent-for-microsoft-365-copilot",
+    "https://www.norm.ai/resources/norm-ai-raises-20-million-at-a-1-2-billion-valuation"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://norm.ai/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.norm.ai/resources/norm-ai-launches-compliance-agent-for-microsoft-365-copilot",
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "监管合规 AI 智能体：自动化合规检查与报告"
+   "desc_cn": "为 Microsoft 365 Copilot 提供合规智能体，帮助检查工作内容是否符合规定。",
+   "legacy_funding_unverified": "$27M+",
+   "funding_round": {
+    "announced_at": "2026-07-07",
+    "source_url": "https://www.norm.ai/resources/norm-ai-raises-20-million-at-a-1-2-billion-valuation",
+    "amount_usd": 120000000,
+    "stage": "Series C",
+    "checked_at": "2026-12-29"
+   }
   },
   {
    "name": "Aisera",
    "category": "Customer Service Agents",
-   "founded": 2012,
-   "funding": "$150M+",
-   "desc": "Agentic AI for IT and customer service: auto-resolve, assist, and automate",
+   "founded": 2017,
+   "funding": null,
+   "desc": "Provides IT and customer support agents. Automation Anywhere acquired Aisera.",
    "url": "https://aisera.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.automationanywhere.com/aisera-acquisition",
+    "https://aisera.com/products/",
+    "https://aisera.com/press-releases/inc-2025-best-workplaces-list/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://aisera.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.automationanywhere.com/aisera-acquisition",
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "面向 IT 与客服的智能体 AI：自动解决、辅助与自动化"
+   "desc_cn": "提供 IT 服务台与客服智能体。Automation Anywhere 已收购 Aisera。",
+   "legacy_funding_unverified": "$150M+",
+   "founded_source_url": "https://aisera.com/press-releases/inc-2025-best-workplaces-list/"
   },
   {
    "name": "Decagon AI",
    "category": "Customer Service Agents",
    "founded": 2023,
-   "funding": "$100M+",
-   "desc": "Customer support agents can handle email through Zendesk and Intercom and hand off to staff.",
+   "funding": "$250M Series D (announced 2026-01-27)",
+   "desc": "Connects customer service agents to help desks and CRM systems to retrieve records, act on requests and escalate issues.",
    "url": "https://decagon.ai/",
    "sources": [
     "seed",
-    "https://decagon.ai/product/integrations"
+    "https://decagon.ai/product/integrations",
+    "https://decagon.ai/blog/series-d-announcement"
    ],
    "evidence": {
-    "checked_at": "2026-12-11",
+    "checked_at": "2026-12-29",
     "source_url": "https://decagon.ai/product/integrations",
     "status": "first-party-product-description-checked"
    },
-   "desc_cn": "客服智能体可通过 Zendesk 和 Intercom 处理邮件，并转交人工。"
+   "desc_cn": "将客服智能体接入工单与客户管理系统，供其查询记录、处理请求并转交复杂问题。",
+   "legacy_funding_unverified": "$100M+",
+   "funding_round": {
+    "announced_at": "2026-01-27",
+    "source_url": "https://decagon.ai/blog/series-d-announcement",
+    "amount_usd": 250000000,
+    "stage": "Series D",
+    "checked_at": "2026-12-29"
+   }
   },
   {
    "name": "Forethought",
    "category": "Customer Service Agents",
    "founded": 2017,
-   "funding": "$90M+",
-   "desc": "AI agent for support: auto-resolution, agent assist, and workflow automation",
+   "funding": null,
+   "desc": "Develops customer service agents. Zendesk announced the completion of its acquisition of Forethought on 2026-03-26.",
    "url": "https://forethought.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.zendesk.com/newsroom/press-releases/zendesk-completes-acquisition-of-forethought/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://forethought.ai/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.zendesk.com/newsroom/press-releases/zendesk-completes-acquisition-of-forethought/",
+    "status": "first-party-product-description-checked",
+    "published_at": "2026-03-26"
    },
-   "desc_cn": "客服 AI 智能体：自动解决、坐席辅助与工作流自动化"
+   "desc_cn": "开发客服智能体。Zendesk 于 2026-03-26 公告已完成收购。",
+   "legacy_funding_unverified": "$90M+"
   },
   {
    "name": "Sierra AI",
    "category": "Customer Service Agents",
-   "founded": 2022,
-   "funding": "$1B+",
-   "desc": "Conversational AI for enterprise CX: voice + text agents with empathy and guardrails",
+   "founded": 2023,
+   "funding": "$1.75B Series F (announced 2026-11-23)",
+   "desc": "Builds agents that handle customer interactions on behalf of companies.",
    "url": "https://sierra.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://sierra.ai/blog/series-f-30b",
+    "https://sequoiacap.com/companies/sierra"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://sierra.ai/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://sierra.ai/blog/series-f-30b",
+    "status": "first-party-product-description-checked",
+    "published_at": "2026-11-23"
    },
-   "desc_cn": "企业级对话式 AI：语音+文本智能体，含共情与护栏机制"
+   "desc_cn": "为企业开发处理客户沟通的智能体。",
+   "legacy_funding_unverified": "$1B+",
+   "funding_round": {
+    "announced_at": "2026-11-23",
+    "source_url": "https://sierra.ai/blog/series-f-30b",
+    "amount_usd": 1750000000,
+    "stage": "Series F",
+    "checked_at": "2026-12-29"
+   },
+   "founded_source_url": "https://sequoiacap.com/companies/sierra"
   },
   {
    "name": "Sema4.ai",
    "category": "Enterprise Agents",
    "founded": 2021,
-   "funding": "$30M+",
-   "desc": "Enterprise AI agents built on open-source frameworks: automation with control",
+   "funding": null,
+   "desc": "Provides Agent Studio and a platform for developing enterprise agents that work in teams.",
    "url": "https://sema4.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://sema4.ai/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://sema4.ai/",
-    "status": "seed-verified"
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "基于开源框架构建的企业 AI 智能体：可控的自动化"
+   "desc_cn": "提供 Agent Studio 和企业智能体开发平台，支持多个智能体协作。",
+   "legacy_funding_unverified": "$30M+"
   },
   {
    "name": "Glean",
    "category": "Enterprise Search & RAG",
    "founded": 2019,
-   "funding": "$4.6B+",
-   "desc": "Enterprise AI search: connects all company apps with LLM-powered search and agents",
+   "funding": "$150M Series F (announced 2025-06-10)",
+   "desc": "Connects workplace data to enterprise search and agents that perform tasks across applications.",
    "url": "https://www.glean.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.glean.com/blog/glean-series-f-announcement"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.glean.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.glean.com/blog/glean-series-f-announcement",
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2025-06-10"
    },
-   "desc_cn": "企业 AI 搜索：连接所有公司应用，LLM 驱动的搜索与智能体"
+   "desc_cn": "连接工作数据，支持企业搜索和跨应用执行任务的智能体。",
+   "legacy_funding_unverified": "$4.6B+",
+   "funding_round": {
+    "announced_at": "2025-06-10",
+    "source_url": "https://www.glean.com/blog/glean-series-f-announcement",
+    "amount_usd": 150000000,
+    "stage": "Series F",
+    "checked_at": "2026-12-29"
+   }
   },
   {
    "name": "AI21 Labs",
    "category": "Foundation Models",
    "founded": 2017,
-   "funding": "$1.5B+",
-   "desc": "Jamba architecture: Mamba-Transformer hybrid for long-context enterprise NLP",
+   "funding": null,
+   "desc": "Tunes model weights and the software that runs agents together for specialized enterprise tasks.",
    "url": "https://www.ai21.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.ai21.com/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://www.ai21.com/",
-    "status": "seed-verified"
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "Jamba 架构：Mamba-Transformer 混合，面向长上下文企业 NLP"
+   "desc_cn": "针对企业特定任务，协同调优模型权重和智能体运行软件。",
+   "legacy_funding_unverified": "$1.5B+"
   },
   {
    "name": "Anthropic",
    "category": "Foundation Models",
    "founded": 2021,
-   "funding": "$60B+",
-   "desc": "Claude series with constitutional AI, computer use, and agent capabilities",
+   "funding": "$65B Series H (announced 2026-05-28)",
+   "desc": "Develops Claude and applications including Claude Code and Cowork.",
    "url": "https://www.anthropic.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.anthropic.com/news/series-h"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.anthropic.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.anthropic.com/news/series-h",
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2026-05-28"
    },
-   "desc_cn": "Claude 系列：宪法 AI、计算机操作与智能体能力"
+   "desc_cn": "开发 Claude 模型以及 Claude Code、Cowork 等应用。",
+   "legacy_funding_unverified": "$60B+",
+   "funding_round": {
+    "announced_at": "2026-05-28",
+    "source_url": "https://www.anthropic.com/news/series-h",
+    "amount_usd": 65000000000,
+    "stage": "Series H",
+    "checked_at": "2026-12-29"
+   }
   },
   {
    "name": "Cohere",
    "category": "Foundation Models",
    "founded": 2019,
-   "funding": "$5B+",
-   "desc": "Enterprise-focused LLMs: Command series, embeddings, and reranking for RAG",
+   "funding": "$100M additional capital at second close (announced 2025-09-24)",
+   "desc": "Develops enterprise AI systems. Cohere announced the completion of its combination with Aleph Alpha on 2026-12-23.",
    "url": "https://cohere.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+    "https://cohere.com/blog/september-2025-funding-round",
+    "https://cohere.com/about"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://cohere.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+    "status": "first-party-product-description-checked",
+    "published_at": "2026-12-23"
    },
-   "desc_cn": "面向企业的 LLM：Command 系列、嵌入与重排序，服务 RAG"
+   "desc_cn": "开发企业 AI 系统。Cohere 于 2026-12-23 公告，与 Aleph Alpha 的合并已完成。",
+   "legacy_funding_unverified": "$5B+",
+   "funding_round": {
+    "announced_at": "2025-09-24",
+    "source_url": "https://cohere.com/blog/september-2025-funding-round",
+    "amount_usd": 100000000,
+    "composition": "Second close only",
+    "checked_at": "2026-12-29"
+   },
+   "founded_source_url": "https://cohere.com/about"
   },
   {
    "name": "DeepSeek",
    "category": "Foundation Models",
    "founded": 2023,
-   "funding": "$2B+",
-   "desc": "DeepSeek-V3/R1 open models: MoE architecture, reasoning, and cost-efficient training",
+   "funding": null,
+   "desc": "Offers DeepSeek-V4.1-Flash-1214 through its web interface, app and API for multi-step agent tasks.",
    "url": "https://www.deepseek.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://api-docs.deepseek.com/news/news261214/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.deepseek.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://api-docs.deepseek.com/news/news261214/",
+    "status": "first-party-product-description-checked",
+    "published_at": "2026-12-14"
    },
-   "desc_cn": "DeepSeek-V3/R1 开源模型：MoE 架构、推理能力与高性价比训练"
+   "desc_cn": "通过网页、应用和 API 提供 DeepSeek-V4.1-Flash-1214，支持多步骤智能体任务。",
+   "legacy_funding_unverified": "$2B+"
   },
   {
    "name": "Mistral AI",
    "category": "Foundation Models",
    "founded": 2023,
-   "funding": "$5B+",
-   "desc": "European open-weight LLMs: Mistral, Mixtral, and Magistral models",
+   "funding": null,
+   "desc": "Develops Mistral models and Vibe, an agent for productivity and coding tasks across editors and terminals.",
    "url": "https://mistral.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://docs.mistral.ai/vibe",
+    "https://mistral.ai/products/vibe/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://mistral.ai/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://docs.mistral.ai/vibe",
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "欧洲开源权重 LLM：Mistral、Mixtral 与 Magistral 模型"
+   "desc_cn": "开发 Mistral 模型和 Vibe 智能体，支持办公任务以及在编辑器和终端中编程。",
+   "legacy_funding_unverified": "$5B+"
   },
   {
    "name": "OpenAI",
    "category": "Foundation Models",
    "founded": 2015,
-   "funding": "$157B+",
-   "desc": "GPT series, ChatGPT, o-series reasoning models, Sora video generation",
+   "funding": "$122B committed capital (announced 2026-03-31)",
+   "desc": "Develops GPT models, ChatGPT, the Codex coding agent and APIs for agent workflows.",
    "url": "https://openai.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://openai.com/index/accelerating-the-next-phase-ai/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://openai.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2026-03-31"
    },
-   "desc_cn": "GPT 系列、ChatGPT、o 系列推理模型、Sora 视频生成"
+   "desc_cn": "开发 GPT 模型、ChatGPT、编码智能体 Codex 和支持智能体工作流的 API。",
+   "legacy_funding_unverified": "$157B+",
+   "funding_round": {
+    "announced_at": "2026-03-31",
+    "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+    "amount_usd": 122000000000,
+    "composition": "Committed capital",
+    "checked_at": "2026-12-29"
+   }
   },
   {
    "name": "xAI",
    "category": "Foundation Models",
    "founded": 2023,
-   "funding": "$50B+",
-   "desc": "Grok series, Colossus supercomputer, real-time knowledge via X integration",
+   "funding": "$20B Series E (announced 2026-01-06)",
+   "desc": "Develops the Grok model family. SpaceX announced that it acquired xAI on 2026-02-02.",
    "url": "https://x.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://spacexsi.com/news/xai-joins-spacex",
+    "https://spacexsi.com/news/series-e"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://x.ai/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://spacexsi.com/news/xai-joins-spacex",
+    "status": "first-party-product-description-checked",
+    "published_at": "2026-02-02"
    },
-   "desc_cn": "Grok 系列、Colossus 超算、通过 X 集成实现实时知识"
+   "desc_cn": "开发 Grok 系列模型。SpaceX 于 2026-02-02 公告已收购 xAI。",
+   "legacy_funding_unverified": "$50B+",
+   "funding_round": {
+    "announced_at": "2026-01-06",
+    "source_url": "https://spacexsi.com/news/series-e",
+    "amount_usd": 20000000000,
+    "stage": "Series E",
+    "checked_at": "2026-12-29"
+   }
   },
   {
    "name": "Glass Health",
    "category": "Healthcare Agents",
    "founded": 2021,
-   "funding": "$50M+",
-   "desc": "Clinical AI: differential diagnosis and clinical plan generation for physicians",
+   "funding": null,
+   "desc": "Drafts clinical notes and suggests possible diagnoses for clinicians to review.",
    "url": "https://glass.health/",
    "sources": [
-    "seed"
+    "seed",
+    "https://glass.health/documentation",
+    "https://glass.health/for-practices",
+    "https://www.ycombinator.com/companies/glass-health"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://glass.health/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://glass.health/documentation",
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "临床 AI：为医生提供鉴别诊断与临床方案生成"
+   "desc_cn": "起草临床记录并提出候选诊断，供临床人员复核。",
+   "legacy_funding_unverified": "$50M+",
+   "founded_source_url": "https://www.ycombinator.com/companies/glass-health"
   },
   {
    "name": "Hippocratic AI",
    "category": "Healthcare Agents",
-   "founded": 2022,
-   "funding": "$278M+",
-   "desc": "Healthcare safety-focused LLM: non-diagnostic patient interactions, longitudinal care",
-   "url": "https://www.hippocraticai.com/",
+   "founded": 2023,
+   "funding": "$126M Series C (announced 2025-11-03)",
+   "desc": "Provides voice agents for healthcare communication. The company excludes diagnosis and prescribing from their scope.",
+   "url": "https://hippocraticai.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://hippocraticai.com/",
+    "https://hippocraticai.com/hippocratic-ai-announces-series-c-funding-126-million/",
+    "https://hippocraticai.com/munjal-shah/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.hippocraticai.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://hippocraticai.com/",
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "医疗安全 LLM：非诊断性患者交互与纵向护理"
+   "desc_cn": "提供医疗沟通语音智能体。公司声明其适用范围不含诊断与开具处方。",
+   "legacy_funding_unverified": "$278M+",
+   "funding_round": {
+    "announced_at": "2025-11-03",
+    "source_url": "https://hippocraticai.com/hippocratic-ai-announces-series-c-funding-126-million/",
+    "amount_usd": 126000000,
+    "stage": "Series C",
+    "total_funding_usd": 404000000,
+    "checked_at": "2026-12-29"
+   },
+   "founded_source_url": "https://hippocraticai.com/munjal-shah/"
   },
   {
    "name": "Harvey",
    "category": "Legal Agents",
    "founded": 2022,
-   "funding": "$1B+",
-   "desc": "AI for Big Law: contract analysis, due diligence — used by Allen & Overy, PwC, KPMG",
+   "funding": "$550M (announced 2026-09-09)",
+   "desc": "Helps legal teams research legal questions, analyze documents and coordinate work with agents.",
    "url": "https://www.harvey.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.harvey.ai/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence",
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2026-09-09"
    },
-   "desc_cn": "面向大律所的 AI：合同分析、尽调——Allen & Overy、PwC、KPMG 在用"
+   "desc_cn": "帮助法律团队检索法律资料、分析文档并通过智能体协调工作。",
+   "legacy_funding_unverified": "$1B+",
+   "funding_round": {
+    "announced_at": "2026-09-09",
+    "source_url": "https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence",
+    "amount_usd": 550000000,
+    "checked_at": "2026-12-29"
+   }
   },
   {
    "name": "Sakana AI",
    "category": "Research Agents",
    "founded": 2023,
-   "funding": "$200M+",
-   "desc": "Nature-inspired AI: AI Scientist, evolutionary model merging, and autonomous research",
+   "funding": "JPY 32B Series B (announced 2025-11-17)",
+   "desc": "Develops AI Scientist for automated research, from generating ideas and running experiments to writing reports.",
    "url": "https://sakana.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://sakana.ai/ai-scientist/",
+    "https://sakana.ai/series-b/",
+    "https://sakana.ai/company-info/?lang=en"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://sakana.ai/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://sakana.ai/ai-scientist/",
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "仿生 AI：AI 科学家、进化式模型融合与自主研究"
+   "desc_cn": "开发 AI Scientist，用于提出研究想法、开展实验并撰写报告。",
+   "legacy_funding_unverified": "$200M+",
+   "funding_round": {
+    "announced_at": "2025-11-17",
+    "source_url": "https://sakana.ai/series-b/",
+    "stage": "Series B",
+    "amount_jpy": 32000000000,
+    "source_updated_at": "2026-04-09",
+    "checked_at": "2026-12-29"
+   },
+   "founded_source_url": "https://sakana.ai/company-info/?lang=en"
   },
   {
    "name": "1X Technologies",
    "category": "Robotics Agents",
-   "founded": 2023,
-   "funding": "$100M+",
-   "desc": "NEO humanoid robot: home assistant with embodied AI and safe physical interaction",
-   "url": "https://1x.tech/",
+   "founded": 2014,
+   "funding": "$100M Series B (announced 2024-01-13)",
+   "desc": "Builds the NEO home robot. Users can schedule remote supervision by a 1X expert for unfamiliar tasks.",
+   "url": "https://www.1x.tech/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.1x.tech/neo",
+    "https://www.1x.tech/about",
+    "https://www.1x.tech/discover/1x-secures-100m-in-series-b-funding"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://1x.tech/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.1x.tech/neo",
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "NEO 人形机器人：具身 AI 家庭助手，安全物理交互"
+   "desc_cn": "开发 NEO 家用机器人。遇到机器人尚未掌握的任务时，用户可以预约 1X 专家远程监督。",
+   "legacy_funding_unverified": "$100M+",
+   "funding_round": {
+    "announced_at": "2024-01-13",
+    "source_url": "https://www.1x.tech/discover/1x-secures-100m-in-series-b-funding",
+    "amount_usd": 100000000,
+    "stage": "Series B",
+    "checked_at": "2026-12-29"
+   },
+   "founded_source_url": "https://www.1x.tech/about"
   },
   {
    "name": "Figure AI",
    "category": "Robotics Agents",
    "founded": 2022,
-   "funding": "$675M+",
-   "desc": "Autonomous humanoid robots: Figure 02 with OpenAI-powered reasoning for labor",
+   "funding": "Over $1B Series C committed capital (announced 2025-09-16)",
+   "desc": "Develops humanoid robots and the Helix AI system for embodied tasks.",
    "url": "https://www.figure.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.figure.ai/news/series-c"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.figure.ai/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.figure.ai/news/series-c",
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2025-09-16"
    },
-   "desc_cn": "自主人形机器人：Figure 02，OpenAI 驱动的推理劳动力"
+   "desc_cn": "研发人形机器人和面向具身任务的 Helix 系统。",
+   "legacy_funding_unverified": "$675M+",
+   "funding_round": {
+    "announced_at": "2025-09-16",
+    "source_url": "https://www.figure.ai/news/series-c",
+    "stage": "Series C",
+    "amount_usd_exceeds": 1000000000,
+    "composition": "Committed capital",
+    "checked_at": "2026-12-29"
+   }
   },
   {
    "name": "Physical Intelligence",
    "category": "Robotics Agents",
    "founded": 2024,
-   "funding": "$400M+",
-   "desc": "Universal robot brain: π0 and π0.5 VLA models for cross-embodiment manipulation",
-   "url": "https://physicalintelligence.company/",
+   "funding": null,
+   "desc": "Trains the π₁ robot model on actions alongside images, videos and language for multi-step manipulation.",
+   "url": "https://www.pi.website/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.pi.website/blog/pi1"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://physicalintelligence.company/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.pi.website/blog/pi1",
+    "status": "first-party-product-description-checked",
+    "published_at": "2026-12-16"
    },
-   "desc_cn": "通用机器人大脑：π0 与 π0.5 VLA 模型，跨本体操作"
+   "desc_cn": "将机器人动作与图像、视频和语言一同用于 π₁ 模型训练，支持多步骤操作。",
+   "legacy_funding_unverified": "$400M+"
   },
   {
    "name": "Sanctuary AI",
    "category": "Robotics Agents",
    "founded": 2018,
-   "funding": "$150M+",
-   "desc": "Phoenix humanoid robot with Carbon AI cognitive architecture for general-purpose work",
+   "funding": null,
+   "desc": "Develops industrial robotic automation systems and robotic hands.",
    "url": "https://sanctuary.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://sanctuary.ai/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://sanctuary.ai/",
-    "status": "seed-verified"
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "Phoenix 人形机器人：Carbon AI 认知架构，通用作业"
+   "desc_cn": "开发工业机器人自动化系统和机械手。",
+   "legacy_funding_unverified": "$150M+"
   },
   {
    "name": "Skild AI",
    "category": "Robotics Agents",
    "founded": 2023,
-   "funding": "$30M+",
-   "desc": "Scalable foundation model for robotics: single model across tasks and embodiments",
+   "funding": "$1.4B Series C (announced 2026-01-14)",
+   "desc": "Develops Skild Brain, a model for controlling robots including quadrupeds, humanoids and robotic arms.",
    "url": "https://skild.ai/",
    "sources": [
-    "seed"
+    "seed",
+    "https://www.skild.ai/blogs/series-c"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://skild.ai/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.skild.ai/blogs/series-c",
+    "status": "first-party-product-description-checked",
+    "published_at": "2026-01-14"
    },
-   "desc_cn": "可扩展机器人基础模型：单一模型跨任务与跨本体"
+   "desc_cn": "开发 Skild Brain 模型，面向四足机器人、人形机器人和机械臂等不同硬件。",
+   "legacy_funding_unverified": "$30M+",
+   "funding_round": {
+    "announced_at": "2026-01-14",
+    "source_url": "https://www.skild.ai/blogs/series-c",
+    "amount_usd": 1400000000,
+    "stage": "Series C",
+    "checked_at": "2026-12-29"
+   },
+   "founded_source_url": "https://www.skild.ai/blogs/series-c"
   },
   {
    "name": "Browser Use",
    "category": "Web Agents",
    "founded": 2024,
-   "funding": "Open Source",
-   "desc": "Open-source web automation: LLM-driven browser control, 60k+ GitHub stars",
+   "funding": "$17M Seed (announced 2025-03-22)",
+   "desc": "Provides an open-source framework for agents to operate web browsers.",
    "url": "https://browser-use.com/",
    "sources": [
-    "seed"
+    "seed",
+    "https://browser-use.com/posts/seed-round",
+    "https://www.ycombinator.com/companies/browser-use"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://browser-use.com/",
-    "status": "seed-verified"
+    "checked_at": "2026-12-29",
+    "source_url": "https://browser-use.com/posts/seed-round",
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2025-03-22"
    },
-   "desc_cn": "开源网页自动化：LLM 驱动的浏览器控制，GitHub 6万+ Star"
+   "desc_cn": "提供让智能体操作网页浏览器的开源框架。",
+   "legacy_funding_unverified": "Open Source",
+   "funding_round": {
+    "announced_at": "2025-03-22",
+    "source_url": "https://browser-use.com/posts/seed-round",
+    "amount_usd": 17000000,
+    "stage": "Seed",
+    "checked_at": "2026-12-29"
+   },
+   "founded_source_url": "https://www.ycombinator.com/companies/browser-use"
   },
   {
    "name": "Crawl4AI",
    "category": "Web Agents",
    "founded": 2024,
-   "funding": "Open Source",
-   "desc": "LLM-friendly web crawler optimized for RAG and agent data ingestion",
+   "funding": null,
+   "desc": "Provides a self-hosted web crawler and a hosted API for web search and extraction by agents.",
    "url": "https://github.com/unclecode/crawl4ai",
    "sources": [
-    "seed"
+    "seed",
+    "https://github.com/unclecode/crawl4ai"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://github.com/unclecode/crawl4ai",
-    "status": "seed-verified"
+    "status": "first-party-product-description-checked"
    },
-   "desc_cn": "面向 LLM 的网页爬虫：为 RAG 与智能体数据摄入优化"
+   "desc_cn": "提供可自行部署的网络爬虫和托管 API，支持智能体搜索网页和提取数据。",
+   "legacy_funding_unverified": "Open Source"
   },
   {
    "name": "智谱 (Zhipu AI)",
    "category": "Foundation Models",
    "founded": 2019,
-   "funding": "上市（港股02513，市值约2400亿港元）",
-   "desc": "GLM-4/5 series with AutoGLM agent: China's first listed LLM company, constitutional AI and agentic capabilities",
-   "desc_cn": "GLM-4/5 系列 + AutoGLM 智能体：国内首家上市大模型公司，宪法 AI 与智能体能力",
+   "funding": null,
+   "desc": "Develops GLM models. GLM-5.1 supports tool calls and long-running coding tasks.",
+   "desc_cn": "开发 GLM 系列模型，其中 GLM-5.1 支持调用工具和执行长程编程任务。",
    "url": "https://www.zhipuai.cn/",
    "sources": [
-    "verified-2026-10"
+    "verified-2026-10",
+    "https://docs.z.ai/guides/llm/glm-5.1"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.zhipuai.cn/",
-    "status": "verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://docs.z.ai/guides/llm/glm-5.1",
+    "status": "first-party-product-description-checked"
+   },
+   "legacy_funding_unverified": "上市（港股02513，市值约2400亿港元）"
   },
   {
    "name": "月之暗面 (Moonshot AI)",
    "category": "Foundation Models",
    "founded": 2023,
-   "funding": "$33B+（估值约500亿美元）",
-   "desc": "Kimi chatbot + trillion-param MoE open models: long-context pioneer, open-source Agent platform",
-   "desc_cn": "Kimi 助手 + 万亿参数 MoE 开源模型：长文本先锋，开源 Agent 平台",
+   "funding": null,
+   "desc": "Develops Kimi models for tasks including multi-step coding and tool use.",
+   "desc_cn": "开发 Kimi 系列模型，支持多步骤编程和工具调用。",
    "url": "https://www.moonshot.cn/",
    "sources": [
-    "verified-2026-10"
+    "verified-2026-10",
+    "https://forum.moonshot.ai/t/meet-kimi-k2-6-advancing-open-source-coding/369"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.moonshot.cn/",
-    "status": "verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://forum.moonshot.ai/t/meet-kimi-k2-6-advancing-open-source-coding/369",
+    "status": "first-party-product-description-checked"
+   },
+   "legacy_funding_unverified": "$33B+（估值约500亿美元）"
   },
   {
    "name": "MiniMax",
    "category": "Foundation Models",
    "founded": 2021,
-   "funding": "上市（港股00100，市值约700亿港元）",
-   "desc": "All-modal LLM (text/audio/video) + Talkie companion: omnimodal generation and agent platform",
-   "desc_cn": "全模态 LLM（文/音/视）+ Talkie 伴侣：全模态生成与智能体平台",
-   "url": "https://www.minimaxi.com/",
+   "funding": null,
+   "desc": "Provides language, image and speech models, a developer API and the MiniMax Code programming tool.",
+   "desc_cn": "提供语言、图像和语音模型、开发者 API 以及 MiniMax Code 编程工具。",
+   "url": "https://www.minimax.cn/",
    "sources": [
-    "verified-2026-10"
+    "verified-2026-10",
+    "https://www.minimax.cn/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.minimaxi.com/",
-    "status": "verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.minimax.cn/",
+    "status": "first-party-product-description-checked"
+   },
+   "legacy_funding_unverified": "上市（港股00100，市值约700亿港元）"
   },
   {
    "name": "阶跃星辰 (StepFun)",
    "category": "Foundation Models",
    "founded": 2023,
-   "funding": "$7B+（B+轮超50亿元，估值约100亿美元）",
-   "desc": "Step 3.7 Flash MoE model designed for production Agent: 196B params, sparse MoE, 400 tokens/s",
-   "desc_cn": "Step 3.7 Flash MoE 模型，专为生产级 Agent 设计：196B 参数，稀疏 MoE，400 tokens/s",
+   "funding": null,
+   "desc": "Provides Step 3.7 Flash for coding tasks, tool calls and multi-step agent workflows.",
+   "desc_cn": "提供 Step 3.7 Flash，支持编程、工具调用和多步骤智能体工作流。",
    "url": "https://www.stepfun.com/",
    "sources": [
-    "verified-2026-10"
+    "verified-2026-10",
+    "https://platform.stepfun.ai/docs/en/guides/models/step-3.7-flash"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.stepfun.com/",
-    "status": "verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://platform.stepfun.ai/docs/en/guides/models/step-3.7-flash",
+    "status": "first-party-product-description-checked"
+   },
+   "legacy_funding_unverified": "$7B+（B+轮超50亿元，估值约100亿美元）"
   },
   {
    "name": "零一万物 (01.AI)",
    "category": "Foundation Models",
    "founded": 2023,
-   "funding": "$1B+（估值超10亿美元）",
-   "desc": "Yi series open models + enterprise Agent platform: Li Kai-fu's LLM startup, focus on To-B services",
-   "desc_cn": "Yi 系列开源模型 + 企业级 Agent 平台：李开复创立的大模型公司，聚焦 To B 服务",
+   "funding": null,
+   "desc": "Builds enterprise agents for executive decision support and tracking follow-up work.",
+   "desc_cn": "开发支持企业管理决策与后续工作跟踪的智能体。",
    "url": "https://www.01.ai/",
    "sources": [
-    "verified-2026-10"
+    "verified-2026-10",
+    "https://www.01.ai/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://www.01.ai/",
-    "status": "verified"
-   }
+    "status": "first-party-product-description-checked"
+   },
+   "legacy_funding_unverified": "$1B+（估值超10亿美元）",
+   "founded_source_url": "https://www.01.ai/"
   },
   {
    "name": "百川智能 (Baichuan AI)",
    "category": "Healthcare Agents",
    "founded": 2023,
-   "funding": "$700M+（估值超50亿元）",
-   "desc": "Baichuan series LLM pivoted to medical AI: AI doctor with clinical reasoning and diagnosis support",
-   "desc_cn": "百川系列 LLM，全面转向医疗 AI：AI 医生，含临床推理与诊断辅助",
+   "funding": null,
+   "desc": "Provides the Baixiaoyi app for managing health information, preparing for appointments and asking health questions.",
+   "desc_cn": "百小医应用支持管理健康信息、准备就诊问题和查询医疗知识。",
    "url": "https://www.baichuan-ai.com/",
    "sources": [
-    "verified-2026-10"
+    "verified-2026-10",
+    "https://www.baichuan-ai.com/",
+    "https://policy.baichuan-ai.com/cooperation/authorization"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
+    "checked_at": "2026-12-29",
     "source_url": "https://www.baichuan-ai.com/",
-    "status": "verified"
-   }
+    "status": "first-party-product-description-checked"
+   },
+   "legacy_funding_unverified": "$700M+（估值超50亿元）"
   },
   {
    "name": "Manus (蝴蝶效应)",
    "category": "Autonomous Agents",
    "founded": 2022,
-   "funding": "$500M+（B+轮，估值约40亿美元）",
-   "desc": "World's first general-purpose AI agent: autonomous task planning and multi-model orchestration for complex workflows",
-   "desc_cn": "全球首款通用 AI 智能体：自主任务规划与多模型编排，完成复杂工作流",
+   "funding": null,
+   "desc": "Builds a general-purpose agent for research and automation. Manus announced its return to independent operations.",
+   "desc_cn": "开发面向研究与流程自动化的通用智能体。Manus 已宣布恢复独立运营。",
    "url": "https://manus.im/",
    "sources": [
-    "verified-2026-10"
+    "verified-2026-10",
+    "https://manus.im/blog/manus-resumes-independent-operations",
+    "https://manus.im/blog/manus-joins-meta-for-next-era-of-innovation"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://manus.im/",
-    "status": "verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://manus.im/blog/manus-resumes-independent-operations",
+    "status": "first-party-product-description-checked"
+   },
+   "legacy_funding_unverified": "$500M+（B+轮，估值约40亿美元）"
   },
   {
    "name": "宇树科技 (Unitree)",
    "category": "Robotics Agents",
    "founded": 2016,
-   "funding": "上市（科创板688836，市值约2700亿元）",
-   "desc": "G1/H2 humanoid robots: electric-driven actuators, 5500+ units shipped, global #1 in humanoid shipments",
-   "desc_cn": "G1/H2 人形机器人：电驱动方案，出货超5500台，全球人形机器人出货量第一",
+   "funding": null,
+   "desc": "Builds the G1 humanoid robot, available with optional force-controlled hands for manipulation.",
+   "desc_cn": "研制 G1 人形机器人，可选配力控灵巧手开展物体操作。",
    "url": "https://www.unitree.com/",
    "sources": [
-    "verified-2026-10"
+    "verified-2026-10",
+    "https://www.unitree.com/g1/"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.unitree.com/",
-    "status": "verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.unitree.com/g1/",
+    "status": "first-party-product-description-checked"
+   },
+   "legacy_funding_unverified": "上市（科创板688836，市值约2700亿元）"
   },
   {
-   "name": "Coze (扣子)",
+   "name": "TRAE 轻量版 (原扣子 / Coze China)",
    "category": "Agent Infrastructure",
    "founded": 2023,
-   "funding": "字节跳动旗下",
-   "desc": "Agent building platform by ByteDance: no-code/low-code agent creation, workflow orchestration, plugin ecosystem",
-   "desc_cn": "字节跳动旗下智能体搭建平台：无代码/低代码创建智能体，工作流编排与插件生态",
-   "url": "https://www.coze.cn/",
+   "funding": null,
+   "desc": "The Chinese Coze service became TRAE Lite on 2026-12-11. Its agents gather information and use tools for office tasks.",
+   "desc_cn": "中国市场的扣子于 2026-12-11 更名为 TRAE 轻量版，使用智能体检索资料、调用工具完成办公任务。",
+   "url": "https://lite.trae.cn/overview",
    "sources": [
-    "verified-2026-10"
+    "verified-2026-10",
+    "https://docs.coze.cn/coze-brand-upgrade-for-team-and-enterprise",
+    "https://lite.trae.cn/overview"
    ],
    "evidence": {
-    "checked_at": "2026-10-28",
-    "source_url": "https://www.coze.cn/",
-    "status": "verified"
-   }
+    "checked_at": "2026-12-29",
+    "source_url": "https://docs.coze.cn/coze-brand-upgrade-for-team-and-enterprise",
+    "status": "first-party-product-description-checked"
+   },
+   "legacy_funding_unverified": "字节跳动旗下"
   },
   {
    "name": "firmly",
    "category": "Agent Infrastructure",
-   "funding": "~$20M total (announced 2026-11-05)",
+   "funding": "$15M Series A, ~$20M total (announced 2026-11-05)",
    "funding_round": {
     "amount_usd": 15000000,
     "stage": "Series A",
     "announced_at": "2026-11-05",
-    "lead_investor": "Squarepoint Capital"
+    "lead_investor": "Squarepoint Capital",
+    "source_url": "https://www.globenewswire.com/news-release/2026/11/05/3396499/0/en/firmly-raises-15-million-series-a-and-launches-ask-agent-to-help-merchants-more-easily-adopt-agentic-commerce.html",
+    "checked_at": "2026-12-29"
    },
-   "desc": "Agentic commerce infrastructure connecting merchant catalogs and checkout to AI shopping channels, with the Ask Agent conversational shopping product.",
+   "desc": "Connects merchant catalogs and checkout systems to shopping agents and provides the Ask Agent shopping assistant.",
    "url": "https://www.firmly.ai/",
    "sources": [
     "https://www.globenewswire.com/news-release/2026/11/05/3396499/0/en/firmly-raises-15-million-series-a-and-launches-ask-agent-to-help-merchants-more-easily-adopt-agentic-commerce.html"
    ],
    "evidence": {
-    "checked_at": "2026-11-13",
+    "checked_at": "2026-12-29",
     "source_url": "https://www.globenewswire.com/news-release/2026/11/05/3396499/0/en/firmly-raises-15-million-series-a-and-launches-ask-agent-to-help-merchants-more-easily-adopt-agentic-commerce.html",
-    "status": "issuer-announcement-reviewed"
-   }
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2026-11-05"
+   },
+   "desc_cn": "连接商家商品目录、结账系统与购物智能体，并提供 Ask Agent 购物助手。"
   },
   {
    "name": "Traversal",
@@ -1013,7 +1376,9 @@
     "amount_usd": 120000000,
     "stage": "Series B",
     "announced_at": "2026-11-03",
-    "lead_investor": "Kleiner Perkins, Redpoint Ventures and Khosla Ventures"
+    "lead_investor": "Kleiner Perkins, Redpoint Ventures and Khosla Ventures",
+    "source_url": "https://www.traversal.com/blog/traversal-series-b-120-million-ai-sre",
+    "checked_at": "2026-12-29"
    },
    "desc": "AI SRE for incident investigation, root-cause analysis, and remediation workflows.",
    "desc_cn": "面向故障调查、根因分析和修复流程的 AI 站点可靠性工程智能体。",
@@ -1022,10 +1387,11 @@
     "https://www.traversal.com/blog/traversal-series-b-120-million-ai-sre"
    ],
    "evidence": {
-    "checked_at": "2026-12-06",
+    "checked_at": "2026-12-29",
     "source_url": "https://www.traversal.com/blog/traversal-series-b-120-million-ai-sre",
     "status": "issuer-announcement-reviewed",
-    "scope": "Announced round amount, announcement date, and stated product scope."
+    "scope": "Announced round amount, announcement date, and stated product scope.",
+    "published_at": "2026-11-03"
    }
   },
   {
@@ -1036,7 +1402,9 @@
     "amount_usd": 10000000,
     "stage": "Series A",
     "announced_at": "2026-11-04",
-    "lead_investor": "Lobby Capital"
+    "lead_investor": "Lobby Capital",
+    "source_url": "https://finpilot.ai/blog/finpilot-raises-10m-series-a",
+    "checked_at": "2026-12-29"
    },
    "desc": "AI agents for institutional investment research, document analysis, and recurring workflows.",
    "desc_cn": "用于机构投资研究、文档分析与周期性工作流的智能体。",
@@ -1045,10 +1413,11 @@
     "https://finpilot.ai/blog/finpilot-raises-10m-series-a"
    ],
    "evidence": {
-    "checked_at": "2026-12-06",
+    "checked_at": "2026-12-29",
     "source_url": "https://finpilot.ai/blog/finpilot-raises-10m-series-a",
     "status": "issuer-announcement-reviewed",
-    "scope": "Announced round amount, announcement date, and stated product scope."
+    "scope": "Announced round amount, announcement date, and stated product scope.",
+    "published_at": "2026-11-04"
    }
   },
   {
@@ -1059,7 +1428,9 @@
     "amount_usd": 21000000,
     "stage": "Series A",
     "announced_at": "2026-11-12",
-    "lead_investor": "Planven"
+    "lead_investor": "Planven",
+    "source_url": "https://www.nebuly.com/blog/nebuly-raises-21m-series-a",
+    "checked_at": "2026-12-29"
    },
    "desc": "Analyzes enterprise AI agent activity, task outcomes, and economic value across providers.",
    "desc_cn": "跨供应商分析企业 AI 智能体的使用情况、任务结果和经济价值。",
@@ -1068,10 +1439,11 @@
     "https://www.nebuly.com/blog/nebuly-raises-21m-series-a"
    ],
    "evidence": {
-    "checked_at": "2026-12-06",
+    "checked_at": "2026-12-29",
     "source_url": "https://www.nebuly.com/blog/nebuly-raises-21m-series-a",
     "status": "issuer-announcement-reviewed",
-    "scope": "Announced round amount, announcement date, and stated product scope."
+    "scope": "Announced round amount, announcement date, and stated product scope.",
+    "published_at": "2026-11-12"
    }
   },
   {
@@ -1085,7 +1457,7 @@
     "https://govai.com/press/govai-series-a-and-agents/"
    ],
    "evidence": {
-    "checked_at": "2026-12-11",
+    "checked_at": "2026-12-29",
     "source_url": "https://govai.com/press/govai-series-a-and-agents/",
     "status": "issuer-announcement-reviewed",
     "published_at": "2026-12-02"
@@ -1096,7 +1468,8 @@
     "announced_at": "2026-12-02",
     "source_url": "https://govai.com/press/govai-series-a-and-agents/",
     "total_funding_usd": 18000000,
-    "lead_investor": "Inovia Capital"
+    "lead_investor": "Inovia Capital",
+    "checked_at": "2026-12-29"
    }
   },
   {
@@ -1105,13 +1478,13 @@
    "funding": "$18M Seed (announced 2026-12-08)",
    "desc": "Develops Operator, a workplace agent configured with company goals and assigned tools.",
    "desc_cn": "开发 Operator，一款根据公司目标及分配的工具开展工作的智能体。",
-   "url": "https://www.fidelity.com/news/article/technology/202612081200BIZWIRE_USPR_____20261208_BW948158",
+   "url": "https://concept.dev/",
    "sources": [
-    "https://www.fidelity.com/news/article/technology/202612081200BIZWIRE_USPR_____20261208_BW948158"
+    "https://concept.dev/blog/introducing-operator"
    ],
    "evidence": {
-    "checked_at": "2026-12-11",
-    "source_url": "https://www.fidelity.com/news/article/technology/202612081200BIZWIRE_USPR_____20261208_BW948158",
+    "checked_at": "2026-12-29",
+    "source_url": "https://concept.dev/blog/introducing-operator",
     "status": "issuer-announcement-reviewed",
     "published_at": "2026-12-08"
    },
@@ -1119,8 +1492,9 @@
     "amount_usd": 18000000,
     "stage": "Seed",
     "announced_at": "2026-12-08",
-    "source_url": "https://www.fidelity.com/news/article/technology/202612081200BIZWIRE_USPR_____20261208_BW948158",
-    "lead_investor": "Andreessen Horowitz"
+    "source_url": "https://concept.dev/blog/introducing-operator",
+    "lead_investor": "Andreessen Horowitz",
+    "checked_at": "2026-12-29"
    }
   },
   {
@@ -1135,7 +1509,7 @@
     "https://reflexivity.com/en/blog/lseg-partnership"
    ],
    "evidence": {
-    "checked_at": "2026-12-11",
+    "checked_at": "2026-12-29",
     "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html",
     "status": "issuer-announcement-reviewed",
     "published_at": "2026-12-08"
@@ -1145,22 +1519,24 @@
     "stage": "Series C",
     "announced_at": "2026-12-08",
     "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html",
-    "lead_investor": "LSEG"
+    "lead_investor": "LSEG",
+    "checked_at": "2026-12-29"
    }
   },
   {
    "name": "Punctua",
    "category": "Enterprise Agents",
-   "funding": "Funding announced 2026-12-09; amount and stage undisclosed",
+   "funding": "Amount and stage undisclosed (announced 2026-12-09)",
    "desc": "Provides engineering teams and deployment tooling for enterprise Claude workflows.",
    "desc_cn": "为企业部署 Claude 工作流提供工程团队和部署工具。",
-   "url": "https://venturebeat.com/business/punctua-launches-to-put-claude-to-work-inside-the-worlds-largest-enterprises",
+   "url": "https://punctua.com/",
    "sources": [
-    "https://venturebeat.com/business/punctua-launches-to-put-claude-to-work-inside-the-worlds-largest-enterprises"
+    "https://venturebeat.com/business/punctua-launches-to-put-claude-to-work-inside-the-worlds-largest-enterprises",
+    "https://punctua.com/"
    ],
    "evidence": {
-    "checked_at": "2026-12-11",
-    "source_url": "https://venturebeat.com/business/punctua-launches-to-put-claude-to-work-inside-the-worlds-largest-enterprises",
+    "checked_at": "2026-12-29",
+    "source_url": "https://punctua.com/",
     "status": "issuer-announcement-reviewed",
     "published_at": "2026-12-09"
    },
@@ -1168,10 +1544,224 @@
     "amount_usd": null,
     "stage": "Undisclosed",
     "announced_at": "2026-12-09",
-    "source_url": "https://venturebeat.com/business/punctua-launches-to-put-claude-to-work-inside-the-worlds-largest-enterprises",
-    "lead_investor": "Lightspeed"
+    "source_url": "https://punctua.com/",
+    "lead_investor": "Lightspeed",
+    "checked_at": "2026-12-29"
    }
+  },
+  {
+   "name": "Formal",
+   "category": "Agent Infrastructure",
+   "funding": "$35M Series A (announced 2026-12-08)",
+   "url": "https://www.formal.ai/",
+   "sources": [
+    "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+    "https://www.formal.ai/",
+    "https://www.ycombinator.com/companies/formal"
+   ],
+   "desc": "Applies access policies to agent requests for databases, APIs and MCP servers through network proxies.",
+   "desc_cn": "通过网络代理对智能体发往数据库、API 和 MCP 服务器的请求执行访问策略。",
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2026-12-08"
+   },
+   "funding_round": {
+    "announced_at": "2026-12-08",
+    "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+    "amount_usd": 35000000,
+    "stage": "Series A",
+    "lead_investor": "Andreessen Horowitz",
+    "checked_at": "2026-12-29"
+   },
+   "founded": 2023,
+   "founded_source_url": "https://www.ycombinator.com/companies/formal",
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "name": "Encore",
+   "category": "Agent Infrastructure",
+   "funding": "€6M Seed+ (announced 2026-12-09)",
+   "url": "https://encore.dev/",
+   "sources": [
+    "https://encore.dev/blog/introducing-cloud-sdk",
+    "https://www.globenewswire.com/news-release/2026/12/09/3418156/0/en/encore-raises-7m-to-help-ai-coding-agents-safely-ship-to-production-in-your-own-cloud.html"
+   ],
+   "desc": "Provides a Cloud SDK for coding agents to define infrastructure in code and test services locally before deployment.",
+   "desc_cn": "提供 Cloud SDK，让编码智能体在代码中定义基础设施，部署前在本地测试服务。",
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://encore.dev/blog/introducing-cloud-sdk",
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2026-12-09"
+   },
+   "funding_round": {
+    "announced_at": "2026-12-09",
+    "source_url": "https://encore.dev/blog/introducing-cloud-sdk",
+    "stage": "Seed+",
+    "amount_eur": 6000000,
+    "lead_investor": "DIG Ventures",
+    "checked_at": "2026-12-29"
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "name": "SuperDial",
+   "category": "Healthcare Agents",
+   "funding": "$38.5M Series B including debt (announced 2026-12-16)",
+   "url": "https://www.superdial.com/",
+   "sources": [
+    "https://www.globenewswire.com/news-release/2026/12/16/3422624/0/en/superdial-raises-38-5m-to-scale-its-ai-platform-for-healthcare-revenue-cycle-teams.html",
+    "https://www.superdial.com/"
+   ],
+   "desc": "Retrieves insurance eligibility and claim status by phone and digital channels for billing teams to review.",
+   "desc_cn": "通过电话和数字渠道查询保险资格和理赔状态，供医疗结算人员复核。",
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/16/3422624/0/en/superdial-raises-38-5m-to-scale-its-ai-platform-for-healthcare-revenue-cycle-teams.html",
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2026-12-16"
+   },
+   "funding_round": {
+    "announced_at": "2026-12-16",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/16/3422624/0/en/superdial-raises-38-5m-to-scale-its-ai-platform-for-healthcare-revenue-cycle-teams.html",
+    "amount_usd": 38500000,
+    "stage": "Series B",
+    "composition": "Equity and debt combined",
+    "equity_lead_investor": "N47",
+    "debt_provider": "Customers Bank",
+    "checked_at": "2026-12-29"
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "name": "Solid",
+   "category": "Enterprise Agents",
+   "funding": "$6M Seed (announced 2026-12-17)",
+   "url": "https://solid.tech/",
+   "sources": [
+    "https://www.globenewswire.com/news-release/2026/12/17/3423370/0/en/solid-raises-6m-seed-to-deliver-autonomous-business-operations.html",
+    "https://solid.tech/"
+   ],
+   "desc": "Assigns each agent a computer, accounts and a budget. Teams can require approval for payments.",
+   "desc_cn": "为每个智能体分配电脑、账号和预算。团队可要求付款前由人审批。",
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/17/3423370/0/en/solid-raises-6m-seed-to-deliver-autonomous-business-operations.html",
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2026-12-17"
+   },
+   "funding_round": {
+    "announced_at": "2026-12-17",
+    "source_url": "https://www.globenewswire.com/news-release/2026/12/17/3423370/0/en/solid-raises-6m-seed-to-deliver-autonomous-business-operations.html",
+    "amount_usd": 6000000,
+    "stage": "Seed",
+    "lead_investor": "Glasswing Ventures and Runa Capital",
+    "checked_at": "2026-12-29"
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "name": "Daytona",
+   "category": "Agent Infrastructure",
+   "funding": "$60M Series B (announced 2026-10-20)",
+   "url": "https://www.daytona.com/",
+   "sources": [
+    "https://www.daytona.com/blog/daytona-raises-60m-series-b-to-build-the-agent-cloud"
+   ],
+   "desc": "Provides sandboxes where agents can run code, call tools and test changes on different operating systems.",
+   "desc_cn": "提供沙箱，让智能体在不同操作系统中运行代码、调用工具和测试改动。",
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.daytona.com/blog/daytona-raises-60m-series-b-to-build-the-agent-cloud",
+    "status": "issuer-announcement-reviewed",
+    "published_at": "2026-10-20"
+   },
+   "funding_round": {
+    "announced_at": "2026-10-20",
+    "source_url": "https://www.daytona.com/blog/daytona-raises-60m-series-b-to-build-the-agent-cloud",
+    "amount_usd": 60000000,
+    "stage": "Series B",
+    "total_funding_usd": 91000000,
+    "lead_investor": "FirstMark Growth",
+    "checked_at": "2026-12-29"
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "name": "Browserbase",
+   "category": "Web Agents",
+   "funding": "$40M Series B (announced 2025-06-18)",
+   "url": "https://www.browserbase.com/",
+   "sources": [
+    "https://www.browserbase.com/blog/how-replit-agent-completes-web-tasks-at-scale",
+    "https://www.browserbase.com/blog/series-b-and-beyond",
+    "https://www.browserbase.com/about"
+   ],
+   "desc": "Runs cloud browsers for agents. Replit uses Browserbase and Stagehand to test changes in a live preview.",
+   "desc_cn": "为智能体提供云浏览器。Replit 使用 Browserbase 和 Stagehand 在应用预览中测试改动。",
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://www.browserbase.com/blog/how-replit-agent-completes-web-tasks-at-scale",
+    "status": "first-party-product-description-checked",
+    "published_at": "2026-12-04"
+   },
+   "funding_round": {
+    "announced_at": "2025-06-18",
+    "source_url": "https://www.browserbase.com/blog/series-b-and-beyond",
+    "amount_usd": 40000000,
+    "stage": "Series B",
+    "lead_investor": "Notable Capital",
+    "checked_at": "2026-12-29"
+   },
+   "founded": 2024,
+   "founded_source_url": "https://www.browserbase.com/about",
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "name": "Amp",
+   "category": "Code Agents",
+   "funding": null,
+   "url": "https://ampcode.com/",
+   "sources": [
+    "https://ampcode.com/docs",
+    "https://ampcode.com/news/amp-frontier-corporation",
+    "https://ampcode.com/about"
+   ],
+   "desc": "Lets developers run a coding agent from the terminal and share task threads. The team spun out of Sourcegraph.",
+   "desc_cn": "开发者可以在终端运行编码智能体并分享任务会话。团队从 Sourcegraph 独立。",
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://ampcode.com/docs",
+    "status": "first-party-product-description-checked"
+   },
+   "discovered_at": "2026-12-29"
+  },
+  {
+   "name": "Langfuse",
+   "category": "Agent Infrastructure",
+   "funding": null,
+   "url": "https://langfuse.com/",
+   "sources": [
+    "https://langfuse.com/press",
+    "https://langfuse.com/blog/2026-01-31-langfuse-january-update",
+    "https://www.ycombinator.com/companies/langfuse"
+   ],
+   "desc": "Traces model and tool calls, compares evaluations and versions prompts. Langfuse is part of ClickHouse.",
+   "desc_cn": "追踪模型和工具调用，比较评测结果并管理提示词版本。Langfuse 已加入 ClickHouse。",
+   "evidence": {
+    "checked_at": "2026-12-29",
+    "source_url": "https://langfuse.com/press",
+    "status": "first-party-product-description-checked"
+   },
+   "founded": 2022,
+   "founded_source_url": "https://www.ycombinator.com/companies/langfuse",
+   "discovered_at": "2026-12-29"
   }
  ],
- "cn_translated_at": "2026-10-28"
+ "cn_translated_at": "2026-10-28",
+ "funding_note": "A dated issuer announcement is a snapshot. Null means this catalog lacks a sourced figure. Ignore legacy_funding_unverified in comparisons. It preserves old strings that mixed financing, valuations, listings and project labels.",
+ "funding_reviewed_at": "2026-12-29",
+ "founded_note": "Linked years are from company or investor records. A year without founded_source_url is an unverified legacy value and may refer to a product launch."
 }

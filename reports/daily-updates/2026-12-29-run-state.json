@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "79bf9d504996",
+  "status": "partial-review",
+  "global_success_watermark": null,
+  "prior_state": "2026-12-13-run-state.json",
+  "source_review": "2026-12-29-source-review.json",
+  "validation": "passed-2564",
+  "new_admissions": 215,
+  "merged_methods": 5,
+  "benchmarks_returned_to_candidates": 3,
+  "net_change": 207,
+  "counts": {
+    "papers": 1780,
+    "methods": 415,
+    "benchmarks": 92,
+    "frameworks": 80,
+    "industries": 125,
+    "startups": 72
+  },
+  "admissions": {
+    "papers": 100,
+    "methods": 59,
+    "benchmarks": 23,
+    "frameworks": 13,
+    "industries": 12,
+    "startups": 8
+  },
+  "arxiv_discovery": {
+    "queries": 8,
+    "last_actions_snapshot_utc": "2026-12-29T04:02:50Z",
+    "checked_through_utc_minute": "2026-12-29T09:47Z",
+    "new_candidates_in_extension": 0,
+    "scope": "SubmittedDate windows only. Delayed announcements may affect results. Reuse the rolling overlap."
+  },
+  "arxiv_review": {
+    "archive_candidates": 522,
+    "metadata_rechecked": 522,
+    "archive_admissions": 57,
+    "archive_metadata_only": 465,
+    "all_discovery_ids": 2129,
+    "not_in_papers_or_methods": 1548,
+    "oldest_ten_reviewed": 10,
+    "oldest_ten_admitted": 9,
+    "prior_dec13_followups": 5,
+    "prior_dec13_admitted": 5,
+    "distinct_arxiv_ids_resolved_in_catalogs": 1824,
+    "papers_title_and_date_matched": 1705
+  },
+  "weekly_discovery": {
+    "snapshot": "2026-12-28",
+    "github_reported": 185,
+    "github_retained": 50,
+    "hf_reported": 156,
+    "hf_retained": 30,
+    "review_watermark": null
+  },
+  "remaining": {
+    "method_identity": 56,
+    "industry_identity": 3,
+    "unverified_founding_year": 42,
+    "nonpaper_candidate_count": null
+  },
+  "pending_scope": [
+    "465 current arXiv candidates have metadata only. The 1,548 historical IDs outside papers and methods overlap this subset and include exclusions.",
+    "Prior per-source review state is incomplete. The existing weekly snapshots lack the unlisted candidates. No complete review watermark for industry, products, model releases, frameworks or deployment advisories.",
+    "No independent replication, financial audit or infrastructure inspection."
+  ]
+}

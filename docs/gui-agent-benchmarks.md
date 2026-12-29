@@ -24,6 +24,14 @@ To test whether screenshots help, compare accessibility tree only with accessibi
 
 Before a full run, pick a few tasks with known expected outcomes. Confirm that a completed task passes, an intentional failure fails, and a reset removes the previous run's state. Record the benchmark revision, task IDs, observation and action modes, and runtime budget with the results.
 
+## Testing visual memory and user preferences
+
+Check whether an agent can reopen the original image or answer from a text description saved at the time. Either route can explain success without retaining pixels. The [GUI memory audit](https://arxiv.org/abs/2612.16433) examines this distinction.
+
+- **Visual memory.** Report tasks with no revisit and insufficient text separately. Compare text alone with text plus saved screenshots on matched tasks, initial states and action budgets. Track storage and input costs.
+- **Information selection.** [PrefGUI-Bench](https://arxiv.org/abs/2612.20095) provides a fixed history up to the final message. Score required and unwanted facts separately. Full workflow completion requires a separate test.
+- **Cross-session memory.** [Beyond Recall](https://github.com/Moritze-Chenyu/BeyondRecall) requires separate media. Match files to task IDs and report missing items. Measure complete evidence retrieval first, then answer accuracy conditional on complete retrieval.
+
 ## Reproduce a small browser evaluation
 
 Use the [reusable evaluation template](gui-agent-eval-template.md) to record the task IDs, environment revision, budget, scorer, and failure traces for your own run.

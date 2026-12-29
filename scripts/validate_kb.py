@@ -4,6 +4,8 @@
 import json
 import re
 from collections import Counter
+from datetime import date
+from urllib.parse import urlsplit
 
 from sync_carriers import GROUPS, LIBRARIES, ROOT, counts_by, sync_markdown
 
@@ -16,6 +18,36 @@ REQUIRED = {
     "benchmarks": ("name", "domain", "desc"),
 }
 ARXIV_ID = re.compile(r"(?:\d{4}\.\d{4,5}|[a-z.-]+/\d{7})(?:v\d+)?", re.I)
+
+
+def public_url(value):
+    if not isinstance(value, str):
+        return False
+    try:
+        parts = urlsplit(value)
+        return parts.scheme in {"http", "https"} and bool(parts.hostname)
+    except ValueError:
+        return False
+
+
+def check_sources(name, row, errors, label):
+    field = "repo_url" if name == "frameworks" else "url"
+    if name in {"benchmarks", "frameworks", "startups", "industries"}:
+        if not (name == "industries" and row.get("status") == "unverified"):
+            if not public_url(row.get(field)):
+                errors.append(f"{label}: missing primary {field}")
+    if name == "startups" and row.get("funding"):
+        funding = row.get("funding_round")
+        if not isinstance(funding, dict):
+            errors.append(f"{label}: funding requires a dated announcement")
+            return
+        try:
+            date.fromisoformat(funding.get("announced_at", ""))
+        except (TypeError, ValueError):
+            errors.append(f"{label}: invalid funding announcement date")
+        url = funding.get("source_url")
+        if not public_url(url) or url not in (row.get("sources") or []):
+            errors.append(f"{label}: funding source must be listed in sources")
 
 
 def read_library(name, errors):
@@ -42,7 +74,16 @@ def validate_library(name, data, errors):
 
     seen = set()
     seen_arxiv = set()
+    repositories = set()
     for index, row in enumerate(rows):
+        check_sources(name, row, errors, f"{file}[{index}]")
+        if name == "frameworks" and public_url(row.get("repo_url")):
+            repo = urlsplit(row["repo_url"])
+            if repo.hostname in {"github.com", "www.github.com"}:
+                path = repo.path.rstrip("/").casefold().removesuffix(".git")
+                if path in repositories:
+                    errors.append(f"{file}[{index}]: duplicate GitHub project {path}")
+                repositories.add(path)
         for field in REQUIRED[name]:
             value = row.get(field)
             if value is None or not value or (isinstance(value, str) and not value.strip()):

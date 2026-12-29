@@ -10,6 +10,11 @@ on:
       - "docs/gpt-6.3-astra*.md"
       - "scripts/astra_showcase.py"
       - "data/*.json"
+      - "scripts/daily_arxiv_scan.py"
+      - "scripts/review_arxiv_candidates.py"
+      - "scripts/weekly_industry_scan.py"
+      - "scripts/research_tools.py"
+      - "tests/test_*.py"
       - "scripts/validate_kb.py"
       - "scripts/sync_carriers.py"
       - ".github/workflows/validate.yml"
@@ -25,6 +30,11 @@ on:
       - "docs/gpt-6.3-astra*.md"
       - "scripts/astra_showcase.py"
       - "data/*.json"
+      - "scripts/daily_arxiv_scan.py"
+      - "scripts/review_arxiv_candidates.py"
+      - "scripts/weekly_industry_scan.py"
+      - "scripts/research_tools.py"
+      - "tests/test_*.py"
       - "scripts/validate_kb.py"
       - "scripts/sync_carriers.py"
       - ".github/workflows/validate.yml"
@@ -48,6 +58,9 @@ jobs:
       - name: Validate all knowledge bases
         run: |
           python scripts/validate_kb.py
+
+      - name: Run offline regression tests
+        run: python -m unittest discover -s tests -p "test_*.py"
 
       - name: Check the Astra gallery
         run: |

@@ -2,10 +2,13 @@
 """Weekly industry trend scan for Agent ecosystem.
 
 Scans GitHub trending (LLM/agent repos), HuggingFace trending models, and
-generates a weekly trend report. Candidates need review before admission.
+generates a weekly trend report. The JSON retains all deduplicated candidates
+returned by the queries. Markdown shows the top 50 repositories and 30 models.
+Candidates need review before admission.
 
 Exit 0: complete, no candidates; 10: candidates found; 2: incomplete.
 """
+import argparse
 import json
 import os
 import time
@@ -13,6 +16,7 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -102,10 +106,12 @@ def scan_hf_trending(fetcher=None):
     return sorted(models_by_id.values(), key=lambda m: (-m['trending_score'], m['model_id']))
 
 
-def main():
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output-dir', type=Path, default=ROOT / 'reports/weekly-trending',
+                        help='Directory for latest.json and the dated Markdown report')
+    output_dir = parser.parse_args(argv).output_dir
     report_date = datetime.now(timezone.utc).date().isoformat()
-    output_dir = ROOT / 'reports/weekly-trending'
-    output_dir.mkdir(parents=True, exist_ok=True)
 
     try:
         print('[1/2] Scanning recently updated GitHub repositories...')
@@ -123,16 +129,12 @@ def main():
         'retrieved_at': datetime.now(timezone.utc).isoformat(),
         'github_repos_count': len(gh_repos),
         'hf_models_count': len(hf_models),
-        'github_repos': gh_repos[:50],
-        'hf_models': hf_models[:30],
+        'github_repos': gh_repos,
+        'hf_models': hf_models,
         'note': 'Weekly trend candidates for frameworks and startups KBs. Review before admission.',
     }
 
-    # Write JSON
-    (output_dir / 'latest.json').write_text(
-        json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-
-    # Write Markdown report
+    # Apply display limits only to the human-readable report.
     lines = [
         f"# Weekly Industry Trend Report — {report_date}", '',
         f'**GitHub repositories:** {len(gh_repos)} | **Hugging Face models:** {len(hf_models)}',
@@ -156,7 +158,22 @@ def main():
         )
     lines.append('')
 
-    (output_dir / (report_date + '.md')).write_text('\n'.join(lines) + '\n', encoding='utf-8')
+    # Replace the previous snapshot only once both reports have been written.
+    pending = None
+    try:
+        output_dir.mkdir(parents=True, exist_ok=True)
+        with NamedTemporaryFile('w', encoding='utf-8', dir=output_dir, delete=False) as tmp:
+            pending = Path(tmp.name)
+            json.dump(report, tmp, ensure_ascii=False, indent=2)
+            tmp.write('\n')
+        (output_dir / (report_date + '.md')).write_text('\n'.join(lines) + '\n', encoding='utf-8')
+        pending.replace(output_dir / 'latest.json')
+    except OSError as exc:
+        print(f'[INCOMPLETE] Cannot save report: {exc}')
+        return 2
+    finally:
+        if pending is not None:
+            pending.unlink(missing_ok=True)
     print(f'\n[COMPLETE] Report saved to {output_dir}/{report_date}.md')
     has_candidates = len(gh_repos) > 0 or len(hf_models) > 0
     return 10 if has_candidates else 0

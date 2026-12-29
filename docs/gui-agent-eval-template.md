@@ -15,6 +15,8 @@ Copy this file for a single evaluation. Choose the tasks and success rule before
 | Benchmark, URL, pinned revision, split / 基准、来源、版本、划分 | |
 | Candidate agent or control, model version, harness revision / 被测方案或对照、模型、执行器版本 | |
 | Observation and action modes / 观察和动作方式 | |
+| For memory tasks, can evidence be revisited or recovered from text? / 记忆任务中，能否重访证据或从文本恢复？ | |
+| Required media, missing files and exclusions / 必需媒体、缺失文件与排除项 | |
 | Initial state and reset procedure / 初始状态与重置方式 | |
 | Per-task step, time, and retry limits / 每题步数、时间与重试上限 | |
 | Scorer, version, and success threshold / 评分器、版本与成功阈值 | |

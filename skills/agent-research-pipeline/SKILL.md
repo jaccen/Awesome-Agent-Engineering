@@ -7,7 +7,7 @@ license: Apache-2.0
 metadata:
   version: 1.2.0
   created: '2026-10-28'
-  updated: '2026-11-18'
+  updated: '2026-12-29'
   domain: AI/Agent
   knowledge_base: data/methods.json, data/frameworks.json, data/benchmarks.json, data/papers.json
 ---
@@ -118,7 +118,9 @@ metadata:
 4. **核实纪律**（红线）：
    - arXiv ID 必须能 resolve（用 arXiv API 或 https://arxiv.org/abs/XXXX.XXXXX 验证）
    - 不凭记忆编造引用
-   - 会议/期刊名须核实官方全称
+   - 会议/期刊名须核实官方全称。分别记录 arXiv 首次提交、正式发表和本地发现日期。
+   - 先检查 `evidence` 的核验范围。跳过 `source-review-needed` 条目，按不带版本后缀的 arXiv 编号或 DOI 合并同一工作。
+   - 评测前确认公开任务子集、评分器、媒体文件和授权条件。摘录指标时记录表号、分母、预算和版本。
    - 不确定明确说"不知道"
 5. **输出**：文献清单（按子领域分组，含 arXiv ID / DOI / venue / 一句话概括）
 

@@ -72,9 +72,34 @@ AGENT_KEYWORDS = [
 ]
 
 
+def phrase_pattern(terms):
+    # Match phrases and their hyphenated forms without tagging "storage" as RAG.
+    alternatives = [re.escape(term).replace(r'\ ', r'[\s-]+') for term in terms]
+    return re.compile(r'\b(?:' + '|'.join(alternatives) + r')\b', re.I)
+
+
+AGENT_TOPIC = phrase_pattern(AGENT_KEYWORDS + [
+    'vlas', 'world models', 'tool calls', 'function calls', 'multiagents',
+])
+TOPICS = {
+    label: phrase_pattern(terms) for label, terms in [
+        ('Multi-Agent', ['multi agent', 'multiagent', 'multi agents', 'multiagents']),
+        ('Tool Use', ['tool use', 'tool calling', 'function calling', 'tool calls']),
+        ('Web/GUI', ['web agent', 'web agents', 'gui agent', 'gui agents', 'computer use']),
+        ('Code', ['code agent', 'code agents', 'coding agent', 'coding agents',
+                  'software agent', 'software agents']),
+        ('Embodied', ['embodied', 'vla', 'vlas', 'vision language action']),
+        ('World Model', ['world model', 'world models']),
+        ('RAG', ['rag', 'graphrag', 'retrieval augmented']),
+        ('Planning', ['planning']), ('Memory', ['memory', 'memories']),
+        ('Safety', ['safety']), ('Benchmark', ['benchmark', 'benchmarks']),
+        ('Framework', ['framework', 'frameworks']),
+    ]
+}
+
+
 def is_agent_paper(row):
-    text = (row['title'] + ' ' + row['abstract']).casefold()
-    return any(kw in text for kw in AGENT_KEYWORDS)
+    return bool(AGENT_TOPIC.search(row['title'] + ' ' + row['abstract']))
 
 
 # Query families — precise phrases, valid arXiv boolean grouping.
@@ -105,6 +130,8 @@ def scan(queries, known, fetcher=fetch, delay=2.5, max_pages=5):
     for query in queries:
         query_result = {'query': query, 'status': 'complete', 'pages': 0, 'fetched': 0}
         try:
+            seen = set()
+            expected = None
             for page in range(max_pages):
                 params = {'search_query': query, 'sortBy': 'submittedDate', 'sortOrder': 'descending',
                           'start': page * 100, 'max_results': 100}
@@ -114,6 +141,15 @@ def scan(queries, known, fetcher=fetch, delay=2.5, max_pages=5):
                 if total_text is None or not total_text.isdigit():
                     raise ValueError('Missing/invalid totalResults; completeness cannot be established')
                 total = int(total_text)
+                if expected is not None and total != expected:
+                    raise ValueError('totalResults changed during pagination')
+                expected = total
+                for row in entries:
+                    if row['id'] in seen:
+                        raise ValueError('Duplicate ID within paginated query')
+                    seen.add(row['id'])
+                if len(seen) > total:
+                    raise ValueError('More entries than totalResults')
                 query_result['pages'] += 1
                 query_result['fetched'] += len(entries)
                 for row in entries:
@@ -122,8 +158,8 @@ def scan(queries, known, fetcher=fetch, delay=2.5, max_pages=5):
                             found[row['id']] = row
                 if query_result['fetched'] >= total:
                     break
-                if not entries:
-                    raise ValueError('Empty page before totalResults reached')
+                if len(entries) < params['max_results']:
+                    raise ValueError('Short page before totalResults reached')
                 if page + 1 == max_pages:
                     raise ValueError('Pagination cap reached; search incomplete')
                 time.sleep(delay)
@@ -136,17 +172,8 @@ def scan(queries, known, fetcher=fetch, delay=2.5, max_pages=5):
 
 def categorize_candidate(row):
     """Lightly categorize a candidate for the report."""
-    text = (row['title'] + ' ' + row['abstract']).casefold()
-    cats = []
-    checks = [
-        ('Multi-Agent', 'multi-agent'), ('Tool Use', 'tool use'), ('Web/GUI', 'web agent'),
-        ('Code', 'code agent'), ('Embodied', 'embodied'), ('World Model', 'world model'),
-        ('RAG', 'rag'), ('Planning', 'planning'), ('Memory', 'memory'),
-        ('Safety', 'safety'), ('Benchmark', 'benchmark'), ('Framework', 'framework'),
-    ]
-    for label, kw in checks:
-        if kw in text:
-            cats.append(label)
+    text = row['title'] + ' ' + row['abstract']
+    cats = [label for label, pattern in TOPICS.items() if pattern.search(text)]
     return cats or ['General']
 
 

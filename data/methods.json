@@ -1,21 +1,21 @@
 {
   "generated_at": "2026-10-28",
   "generator": "scripts/seed_kb.py",
-  "count": 361,
+  "count": 415,
   "category_count": 12,
   "categories": {
+    "Agent Frameworks & Infrastructure": 31,
+    "Code & Software Agents": 38,
+    "Embodied & Robotics Agents": 45,
+    "Foundation & Architecture": 50,
+    "Knowledge & RAG Agents": 25,
+    "Memory & Context": 31,
+    "Multi-Agent Systems": 33,
+    "Planning & Reasoning": 23,
+    "Safety, Alignment & Evaluation": 28,
+    "Tool Use & Function Calling": 28,
     "Web & GUI Agents": 45,
-    "Code & Software Agents": 37,
-    "Foundation & Architecture": 41,
-    "Embodied & Robotics Agents": 39,
-    "Tool Use & Function Calling": 26,
-    "Multi-Agent Systems": 28,
-    "Agent Frameworks & Infrastructure": 25,
-    "Safety, Alignment & Evaluation": 23,
-    "Planning & Reasoning": 22,
-    "Memory & Context": 25,
-    "World Models & Simulation": 30,
-    "Knowledge & RAG Agents": 20
+    "World Models & Simulation": 38
   },
   "methods": [
     {
@@ -88,7 +88,7 @@
       "year": 2024,
       "category": "Agent Frameworks & Infrastructure",
       "desc": "Distributed multi-agent runtime with message hub, GUI builder, and state management",
-      "code_url": "https://github.com/agentscope-ai/agentscope",
+      "code_url": "",
       "sources": [
         "seed-expansion"
       ],
@@ -98,7 +98,8 @@
         "source_url": "",
         "venue": "unverified",
         "technical_claims": "unverified-seed-description",
-        "numerical_results": "not-audited"
+        "numerical_results": "not-audited",
+        "candidate_project_url": "https://github.com/agentscope-ai/agentscope"
       }
     },
     {
@@ -268,20 +269,21 @@
     {
       "name": "Llama-Agents",
       "arxiv_id": "",
-      "venue": "Unverified",
+      "venue": "Official project documentation",
       "year": 2024,
       "category": "Agent Frameworks & Infrastructure",
-      "desc": "LlamaIndex's agent framework: service-based agent orchestration with message queues",
+      "desc": "Runs event-driven workflows with asynchronous steps for agents and other LLM applications.",
       "code_url": "https://github.com/run-llama/llama-agents",
       "sources": [
-        "seed-expansion-3"
+        "https://github.com/run-llama/llama-agents",
+        "https://www.llamaindex.ai/blog/introducing-llama-agents-a-powerful-framework-for-building-production-multi-agent-ai-systems"
       ],
       "evidence": {
-        "metadata": "source-review-needed",
-        "checked_at": "2026-12-11",
-        "source_url": "",
-        "venue": "unverified",
-        "technical_claims": "unverified-seed-description",
+        "checked_at": "2026-12-29",
+        "source_url": "https://github.com/run-llama/llama-agents",
+        "status": "official-repository-reviewed",
+        "venue": "project-documentation",
+        "technical_claims": "project-description",
         "numerical_results": "not-audited"
       }
     },
@@ -411,42 +413,25 @@
     {
       "name": "Agentless",
       "arxiv_id": "2407.01489",
-      "venue": "arXiv 2024",
+      "venue": "arXiv 2024 (preprint)",
       "year": 2024,
       "category": "Code & Software Agents",
-      "desc": "Repairing bugs without agents: localization + repair two-phase approach beating agentic methods",
+      "desc": "Uses localization, repair and patch validation to address software issues without an autonomous action loop.",
       "code_url": "https://github.com/OpenAutoCoder/Agentless",
       "sources": [
-        "seed"
+        "https://arxiv.org/abs/2407.01489"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
+        "checked_at": "2026-12-29",
         "source_url": "https://arxiv.org/abs/2407.01489",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
         "numerical_results": "not-audited"
-      }
-    },
-    {
-      "name": "Agentless (Repair)",
-      "arxiv_id": "2407.01489",
-      "venue": "FSE 2025",
-      "year": 2025,
-      "category": "Code & Software Agents",
-      "desc": "Two-phase bug fixing: fault localization + program repair, no agent loop needed",
-      "code_url": "https://github.com/OpenAutoCoder/Agentless",
-      "sources": [
-        "seed-expansion"
-      ],
-      "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2407.01489",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
-        "numerical_results": "not-audited"
-      }
+      },
+      "aliases": [
+        "Agentless (Repair)"
+      ]
     },
     {
       "name": "Aider-Edit",
@@ -813,44 +798,28 @@
       }
     },
     {
-      "name": "OpenDevin",
-      "arxiv_id": "2407.16741",
-      "venue": "arXiv 2024",
-      "year": 2024,
-      "category": "Code & Software Agents",
-      "desc": "Open-source autonomous coding agent with sandboxed execution and browser access",
-      "code_url": "https://github.com/OpenHands/OpenHands",
-      "sources": [
-        "seed"
-      ],
-      "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2407.16741",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
-        "numerical_results": "not-audited"
-      }
-    },
-    {
       "name": "OpenHands",
       "arxiv_id": "2407.16741",
-      "venue": "NeurIPS 2025",
+      "venue": "ICLR 2025",
       "year": 2025,
       "category": "Code & Software Agents",
-      "desc": "Platform for autonomous software agents with sandboxed code execution and multi-agent collaboration",
+      "desc": "Provides an environment for software agents to write code, execute commands and browse the web.",
       "code_url": "https://github.com/OpenHands/OpenHands",
       "sources": [
-        "seed"
+        "https://arxiv.org/abs/2407.16741",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2407.16741",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "checked_at": "2026-12-29",
+        "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html",
+        "status": "official-proceedings-and-arxiv-reviewed",
+        "venue": "proceedings",
+        "technical_claims": "author-description",
         "numerical_results": "not-audited"
-      }
+      },
+      "aliases": [
+        "OpenDevin"
+      ]
     },
     {
       "name": "Qwen2.5-Coder",
@@ -1003,15 +972,17 @@
       "desc": "Agent-Computer Interface: LLM agent that autonomously resolves GitHub issues with custom ACI",
       "code_url": "https://github.com/SWE-agent/SWE-agent",
       "sources": [
-        "seed"
+        "https://arxiv.org/abs/2405.15793",
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/5a7c947568c1b1328ccc5230172e1e7c-Abstract-Conference.html"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2405.15793",
-        "venue": "seed-verified",
+        "checked_at": "2026-12-29",
+        "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/5a7c947568c1b1328ccc5230172e1e7c-Abstract-Conference.html",
+        "venue": "proceedings",
         "technical_claims": "seed-summary",
-        "numerical_results": "not-audited"
+        "numerical_results": "not-audited",
+        "status": "official-proceedings-and-arxiv-reviewed",
+        "verified_scope": "Paper identity and venue checked. No independent replication."
       }
     },
     {
@@ -1023,15 +994,17 @@
       "desc": "Agent-Computer Interface design: structured file viewer and search for autonomous coding",
       "code_url": "https://github.com/SWE-agent/SWE-agent",
       "sources": [
-        "seed-expansion"
+        "https://arxiv.org/abs/2405.15793",
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/5a7c947568c1b1328ccc5230172e1e7c-Abstract-Conference.html"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2405.15793",
-        "venue": "seed-verified",
+        "checked_at": "2026-12-29",
+        "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/5a7c947568c1b1328ccc5230172e1e7c-Abstract-Conference.html",
+        "venue": "proceedings",
         "technical_claims": "seed-summary",
-        "numerical_results": "not-audited"
+        "numerical_results": "not-audited",
+        "status": "official-proceedings-and-arxiv-reviewed",
+        "verified_scope": "Paper identity and venue checked. No independent replication."
       }
     },
     {
@@ -2034,24 +2007,26 @@
       }
     },
     {
-      "name": "GPT-4-Agent",
+      "name": "GPT-4",
       "arxiv_id": "2303.08774",
-      "venue": "OpenAI 2023",
+      "venue": "OpenAI technical report (2023)",
       "year": 2023,
       "category": "Foundation & Architecture",
-      "desc": "GPT-4 as generalist agent: tool-use, code execution, and multi-step reasoning via API",
+      "desc": "Accepts text and image inputs and produces text. Tool execution depends on the surrounding application.",
       "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "https://arxiv.org/abs/2303.08774"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
+        "checked_at": "2026-12-29",
         "source_url": "https://arxiv.org/abs/2303.08774",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "technical_claims": "author-description",
         "numerical_results": "not-audited"
-      }
+      },
+      "aliases": [
+        "GPT-4-Agent"
+      ]
     },
     {
       "name": "Generative Agents",
@@ -2216,21 +2191,21 @@
     },
     {
       "name": "PlanGPT",
-      "arxiv_id": "",
-      "venue": "Unverified",
+      "arxiv_id": "2402.19273",
+      "venue": "arXiv 2024 (preprint)",
       "year": 2024,
-      "category": "Foundation & Architecture",
-      "desc": "Customizing LLMs for planning: task decomposition and resource-aware scheduling",
+      "category": "Knowledge & RAG Agents",
+      "desc": "Combines local retrieval with a language model specialized for urban and spatial planning.",
       "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "https://arxiv.org/abs/2402.19273"
       ],
       "evidence": {
-        "metadata": "source-review-needed",
-        "checked_at": "2026-12-11",
-        "source_url": "",
-        "venue": "unverified",
-        "technical_claims": "unverified-seed-description",
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2402.19273",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
         "numerical_results": "not-audited"
       }
     },
@@ -2738,24 +2713,28 @@
       }
     },
     {
-      "name": "AgentScope-Mem",
+      "name": "AgentScope (memory module)",
       "arxiv_id": "2402.14034",
-      "venue": "ICML 2024",
+      "venue": "arXiv 2024 (preprint)",
       "year": 2024,
       "category": "Memory & Context",
-      "desc": "AgentScope memory module: short-term + long-term + working memory with retrieval",
+      "desc": "Provides memory for agents, including self-critique during semantic error checking.",
       "code_url": "https://github.com/agentscope-ai/agentscope",
       "sources": [
-        "seed-expansion-3"
+        "https://arxiv.org/abs/2402.14034",
+        "https://arxiv.org/html/2402.14034"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
+        "checked_at": "2026-12-29",
         "source_url": "https://arxiv.org/abs/2402.14034",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "status": "official-paper-reviewed",
+        "venue": "publication-venue-unverified",
+        "technical_claims": "author-description",
         "numerical_results": "not-audited"
-      }
+      },
+      "aliases": [
+        "AgentScope-Mem"
+      ]
     },
     {
       "name": "CoALA",
@@ -2982,21 +2961,21 @@
     },
     {
       "name": "REMEMBERER",
-      "arxiv_id": "",
-      "venue": "Unverified",
-      "year": 2024,
+      "arxiv_id": "2306.07929",
+      "venue": "arXiv 2023 (preprint)",
+      "year": 2023,
       "category": "Memory & Context",
-      "desc": "Experience-based memory: agent stores and retrieves past task solutions for transfer",
+      "desc": "Reuses experiences across episodes and task goals with a long-term memory for an LLM agent.",
       "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "https://arxiv.org/abs/2306.07929"
       ],
       "evidence": {
-        "metadata": "source-review-needed",
-        "checked_at": "2026-12-11",
-        "source_url": "",
-        "venue": "unverified",
-        "technical_claims": "unverified-seed-description",
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2306.07929",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
         "numerical_results": "not-audited"
       }
     },
@@ -3108,20 +3087,21 @@
     {
       "name": "AgentScope",
       "arxiv_id": "2402.14034",
-      "venue": "ICML 2024",
+      "venue": "arXiv 2024 (preprint)",
       "year": 2024,
       "category": "Multi-Agent Systems",
-      "desc": "Flexible multi-agent platform from Alibaba: distributed agents with message hub and GUI",
+      "desc": "Organizes multi-agent applications around message exchange, built-in agents and service functions.",
       "code_url": "https://github.com/agentscope-ai/agentscope",
       "sources": [
-        "seed-expansion"
+        "https://arxiv.org/abs/2402.14034",
+        "https://arxiv.org/html/2402.14034"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
+        "checked_at": "2026-12-29",
         "source_url": "https://arxiv.org/abs/2402.14034",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "status": "official-paper-reviewed",
+        "venue": "publication-venue-unverified",
+        "technical_claims": "author-description",
         "numerical_results": "not-audited"
       }
     },
@@ -3269,24 +3249,29 @@
       }
     },
     {
-      "name": "Encouraging Divergent Thinking",
-      "arxiv_id": "",
-      "venue": "Unverified",
+      "name": "MAD (Encouraging Divergent Thinking)",
+      "arxiv_id": "2305.19118",
+      "venue": "EMNLP 2024",
       "year": 2024,
       "category": "Multi-Agent Systems",
-      "desc": "Multi-agent debate encourages divergent thinking: improving creativity and factuality",
+      "desc": "Uses competing agents to explore alternative reasoning paths in translation and arithmetic tasks.",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "https://arxiv.org/abs/2305.19118",
+        "https://aclanthology.org/2024.emnlp-main.992/"
       ],
       "evidence": {
-        "metadata": "source-review-needed",
-        "checked_at": "2026-12-11",
-        "source_url": "",
-        "venue": "unverified",
-        "technical_claims": "unverified-seed-description",
-        "numerical_results": "not-audited"
-      }
+        "checked_at": "2026-12-29",
+        "source_url": "https://aclanthology.org/2024.emnlp-main.992/",
+        "status": "official-proceedings-and-arxiv-reviewed",
+        "venue": "proceedings",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited",
+        "verified_scope": "Paper identity and venue checked. No independent replication."
+      },
+      "aliases": [
+        "Encouraging Divergent Thinking"
+      ]
     },
     {
       "name": "EvoAgent",
@@ -3335,7 +3320,7 @@
       "year": 2024,
       "category": "Multi-Agent Systems",
       "desc": "MetaGPT for multi-agent collaboration with standardized operating procedures",
-      "code_url": "https://github.com/FoundationAgents/MetaGPT",
+      "code_url": "",
       "sources": [
         "seed-expansion"
       ],
@@ -3345,7 +3330,8 @@
         "source_url": "",
         "venue": "unverified",
         "technical_claims": "unverified-seed-description",
-        "numerical_results": "not-audited"
+        "numerical_results": "not-audited",
+        "candidate_project_url": "https://github.com/FoundationAgents/MetaGPT"
       }
     },
     {
@@ -3378,37 +3364,40 @@
       "desc": "Improving factuality and reasoning via multi-agent debate with increasing number of agents",
       "code_url": "",
       "sources": [
-        "seed"
+        "https://arxiv.org/abs/2305.14325",
+        "https://proceedings.mlr.press/v235/du24e.html"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2305.14325",
-        "venue": "seed-verified",
+        "checked_at": "2026-12-29",
+        "source_url": "https://proceedings.mlr.press/v235/du24e.html",
+        "venue": "proceedings",
         "technical_claims": "seed-summary",
-        "numerical_results": "not-audited"
+        "numerical_results": "not-audited",
+        "status": "official-proceedings-and-arxiv-reviewed",
+        "verified_scope": "Paper identity and venue checked. No independent replication."
       }
     },
     {
-      "name": "Sakana AI Merge",
+      "name": "Evolutionary Optimization of Model Merging Recipes",
       "arxiv_id": "2403.13187",
       "venue": "arXiv 2024 (publication venue unverified)",
       "year": 2024,
-      "category": "Multi-Agent Systems",
-      "desc": "Evolutionary model merging: merge multiple agents/models via evolutionary optimization",
+      "category": "Foundation & Architecture",
+      "desc": "Searches for ways to combine existing model parameters and layers using evolutionary optimization.",
       "code_url": "",
       "sources": [
-        "seed-expansion",
         "https://arxiv.org/abs/2403.13187"
       ],
       "evidence": {
-        "metadata": "official-arxiv-identity-checked",
-        "checked_at": "2026-12-11",
+        "checked_at": "2026-12-29",
         "source_url": "https://arxiv.org/abs/2403.13187",
-        "venue": "publication-venue-unverified",
-        "technical_claims": "seed-summary",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "technical_claims": "author-description",
         "numerical_results": "not-audited"
-      }
+      },
+      "aliases": [
+        "Sakana AI Merge"
+      ]
     },
     {
       "name": "Scaling Laws for Agents",
@@ -3841,26 +3830,6 @@
       }
     },
     {
-      "name": "ASB",
-      "arxiv_id": "2412.14470",
-      "venue": "arXiv 2024",
-      "year": 2024,
-      "category": "Safety, Alignment & Evaluation",
-      "desc": "Agent-SafetyBench: 10 hazard categories, 200 scenarios, 3815 test cases, dual evaluation",
-      "code_url": "",
-      "sources": [
-        "seed-expansion"
-      ],
-      "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2412.14470",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
-        "numerical_results": "not-audited"
-      }
-    },
-    {
       "name": "ASB-Eval",
       "arxiv_id": "",
       "venue": "Unverified",
@@ -3904,22 +3873,25 @@
     {
       "name": "Agent-SafetyBench",
       "arxiv_id": "2412.14470",
-      "venue": "arXiv 2024",
+      "venue": "arXiv 2024 (preprint)",
       "year": 2024,
       "category": "Safety, Alignment & Evaluation",
-      "desc": "Comprehensive agent safety benchmark: 10 hazard types, 200 scenarios, 3815 test cases",
+      "desc": "Tests eight safety risk categories in 2,000 cases across 349 interaction environments.",
       "code_url": "",
       "sources": [
-        "seed"
+        "https://arxiv.org/abs/2412.14470"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
+        "checked_at": "2026-12-29",
         "source_url": "https://arxiv.org/abs/2412.14470",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
         "numerical_results": "not-audited"
-      }
+      },
+      "aliases": [
+        "ASB"
+      ]
     },
     {
       "name": "AgentBench",
@@ -3963,41 +3935,41 @@
     },
     {
       "name": "AgentDAM",
-      "arxiv_id": "",
-      "venue": "Unverified",
+      "arxiv_id": "2503.09780",
+      "venue": "arXiv 2025 (preprint)",
       "year": 2025,
       "category": "Safety, Alignment & Evaluation",
-      "desc": "Dialogue attack and mitigation: indirect prompt injection defense for tool-use agents",
+      "desc": "Measures whether web agents limit personal data use to what a task requires.",
       "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "https://arxiv.org/abs/2503.09780"
       ],
       "evidence": {
-        "metadata": "source-review-needed",
-        "checked_at": "2026-12-11",
-        "source_url": "",
-        "venue": "unverified",
-        "technical_claims": "unverified-seed-description",
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2503.09780",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
         "numerical_results": "not-audited"
       }
     },
     {
       "name": "AgentMonitor",
-      "arxiv_id": "",
-      "venue": "Unverified",
-      "year": 2025,
-      "category": "Safety, Alignment & Evaluation",
-      "desc": "Zero-preparation run-time monitoring for LLM agent safety with anomaly detection",
+      "arxiv_id": "2408.14972",
+      "venue": "arXiv 2024 (preprint)",
+      "year": 2024,
+      "category": "Multi-Agent Systems",
+      "desc": "Aggregates agent inputs and outputs into statistics for predicting multi-agent system performance.",
       "code_url": "",
       "sources": [
-        "seed"
+        "https://arxiv.org/abs/2408.14972"
       ],
       "evidence": {
-        "metadata": "source-review-needed",
-        "checked_at": "2026-12-11",
-        "source_url": "",
-        "venue": "unverified",
-        "technical_claims": "unverified-seed-description",
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2408.14972",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
         "numerical_results": "not-audited"
       }
     },
@@ -4171,39 +4143,24 @@
       "venue": "ICLR 2024",
       "year": 2024,
       "category": "Safety, Alignment & Evaluation",
-      "desc": "Identifying risks of LLM agents with an LLM emulator: 144 tool-use risk scenarios",
+      "desc": "Uses a simulated tool environment and a risk evaluator to analyze agent failures in 144 original test cases.",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "https://arxiv.org/abs/2309.15817",
+        "https://proceedings.iclr.cc/paper_files/paper/2024/hash/7274ed909a312d4d869cc328ad1c5f04-Abstract-Conference.html"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2309.15817",
-        "venue": "seed-verified",
+        "checked_at": "2026-12-29",
+        "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/7274ed909a312d4d869cc328ad1c5f04-Abstract-Conference.html",
+        "venue": "proceedings",
         "technical_claims": "seed-summary",
-        "numerical_results": "not-audited"
-      }
-    },
-    {
-      "name": "ToolEmu-Risk",
-      "arxiv_id": "2309.15817",
-      "venue": "ICLR 2024",
-      "year": 2024,
-      "category": "Safety, Alignment & Evaluation",
-      "desc": "Emulated tool-use risk assessment: 144 scenarios, 11 risk types, mitigation via constrained generation",
-      "code_url": "",
-      "sources": [
-        "seed-expansion"
-      ],
-      "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2309.15817",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
-        "numerical_results": "not-audited"
-      }
+        "numerical_results": "not-audited",
+        "status": "official-proceedings-and-arxiv-reviewed",
+        "verified_scope": "Paper identity and venue checked. No independent replication."
+      },
+      "aliases": [
+        "ToolEmu-Risk"
+      ]
     },
     {
       "name": "TrustAgent",
@@ -4231,17 +4188,18 @@
       "venue": "EMNLP 2023",
       "year": 2023,
       "category": "Tool Use & Function Calling",
-      "desc": "Comprehensive benchmark for tool-augmented LLMs with 73 API tools and 314 tool-use dialogues",
+      "desc": "Tests planning, retrieval and API calls using 73 tools and 314 dialogues containing 753 calls.",
       "code_url": "",
       "sources": [
-        "seed"
+        "https://arxiv.org/abs/2304.08244",
+        "https://aclanthology.org/2023.emnlp-main.187/"
       ],
       "evidence": {
-        "metadata": "seed-verified",
-        "checked_at": "2026-10-28",
-        "source_url": "https://arxiv.org/abs/2304.08244",
-        "venue": "seed-verified",
-        "technical_claims": "seed-summary",
+        "checked_at": "2026-12-29",
+        "source_url": "https://aclanthology.org/2023.emnlp-main.187/",
+        "status": "official-proceedings-and-arxiv-reviewed",
+        "venue": "proceedings",
+        "technical_claims": "author-description",
         "numerical_results": "not-audited"
       }
     },
@@ -4408,24 +4366,27 @@
       }
     },
     {
-      "name": "TeOLA",
-      "arxiv_id": "",
-      "venue": "Unverified",
+      "name": "Teola",
+      "arxiv_id": "2407.00326",
+      "venue": "arXiv 2024 (preprint)",
       "year": 2024,
-      "category": "Tool Use & Function Calling",
-      "desc": "Hierarchical tool retrieval for multi-step agent reasoning with tool-document alignment",
+      "category": "Agent Frameworks & Infrastructure",
+      "desc": "Models LLM applications as dataflow graphs to schedule fine-grained operations across modules.",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "https://arxiv.org/abs/2407.00326"
       ],
       "evidence": {
-        "metadata": "source-review-needed",
-        "checked_at": "2026-12-11",
-        "source_url": "",
-        "venue": "unverified",
-        "technical_claims": "unverified-seed-description",
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2407.00326",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
         "numerical_results": "not-audited"
-      }
+      },
+      "aliases": [
+        "TeOLA"
+      ]
     },
     {
       "name": "Tool-Bench-2",
@@ -4571,43 +4532,48 @@
       }
     },
     {
-      "name": "ToolNET",
-      "arxiv_id": "",
-      "venue": "Unverified",
+      "name": "ToolNet",
+      "arxiv_id": "2403.00839",
+      "venue": "arXiv 2024 (preprint)",
       "year": 2024,
       "category": "Tool Use & Function Calling",
-      "desc": "Neural tool network: dynamic tool graph construction and traversal",
+      "desc": "Uses a directed graph of tools and weighted transitions to select candidates for the next tool call.",
       "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "https://arxiv.org/abs/2403.00839"
       ],
       "evidence": {
-        "metadata": "source-review-needed",
-        "checked_at": "2026-12-11",
-        "source_url": "",
-        "venue": "unverified",
-        "technical_claims": "unverified-seed-description",
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2403.00839",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
         "numerical_results": "not-audited"
-      }
+      },
+      "aliases": [
+        "ToolNET"
+      ]
     },
     {
       "name": "ToolPlanner",
-      "arxiv_id": "",
-      "venue": "Unverified",
+      "arxiv_id": "2409.14826",
+      "venue": "EMNLP 2024",
       "year": 2024,
       "category": "Tool Use & Function Calling",
-      "desc": "Tool planning with graph-based dependency resolution and conflict avoidance",
+      "desc": "Combines path planning and two forms of feedback to train tool use at different instruction granularities.",
       "code_url": "",
       "sources": [
-        "seed-expansion-3"
+        "https://arxiv.org/abs/2409.14826",
+        "https://aclanthology.org/2024.emnlp-main.1018/"
       ],
       "evidence": {
-        "metadata": "source-review-needed",
-        "checked_at": "2026-12-11",
-        "source_url": "",
-        "venue": "unverified",
-        "technical_claims": "unverified-seed-description",
-        "numerical_results": "not-audited"
+        "checked_at": "2026-12-29",
+        "source_url": "https://aclanthology.org/2024.emnlp-main.1018/",
+        "status": "official-proceedings-and-arxiv-reviewed",
+        "venue": "proceedings",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited",
+        "verified_scope": "Paper identity and venue checked. No independent replication."
       }
     },
     {
@@ -4692,21 +4658,21 @@
     },
     {
       "name": "AndroidArena",
-      "arxiv_id": "",
-      "venue": "Unverified",
+      "arxiv_id": "2402.06596",
+      "venue": "arXiv 2024 (preprint)",
       "year": 2024,
       "category": "Web & GUI Agents",
-      "desc": "Mobile GUI agent benchmark: 302 tasks across 101 Android apps, intent-action evaluation",
+      "desc": "Evaluates Android agents on operating-system tasks involving changing actions and cooperation between apps.",
       "code_url": "",
       "sources": [
-        "seed-expansion"
+        "https://arxiv.org/abs/2402.06596"
       ],
       "evidence": {
-        "metadata": "source-review-needed",
-        "checked_at": "2026-12-11",
-        "source_url": "",
-        "venue": "unverified",
-        "technical_claims": "unverified-seed-description",
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2402.06596",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
         "numerical_results": "not-audited"
       }
     },
@@ -5246,23 +5212,27 @@
     {
       "name": "WebRL",
       "arxiv_id": "2411.02337",
-      "venue": "arXiv 2024 (publication venue unverified)",
+      "venue": "ICLR 2025",
       "year": 2025,
       "category": "Web & GUI Agents",
-      "desc": "Self-evolving web agent: trajectory self-improvement and dynamic web environment adaptation",
+      "desc": "Trains web agents with online reinforcement learning and an evolving task curriculum.",
       "code_url": "https://github.com/THUDM/WebRL",
       "sources": [
-        "seed-expansion",
-        "https://arxiv.org/abs/2411.02337"
+        "https://arxiv.org/abs/2411.02337",
+        "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c66e1fcc9691aae706250638f36f681b-Abstract-Conference.html"
       ],
       "evidence": {
-        "metadata": "official-arxiv-identity-checked",
-        "checked_at": "2026-12-11",
-        "source_url": "https://arxiv.org/abs/2411.02337",
-        "venue": "publication-venue-unverified",
-        "technical_claims": "seed-summary",
-        "numerical_results": "not-audited"
-      }
+        "checked_at": "2026-12-29",
+        "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c66e1fcc9691aae706250638f36f681b-Abstract-Conference.html",
+        "status": "official-proceedings-and-arxiv-reviewed",
+        "venue": "proceedings",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited",
+        "verified_scope": "Paper identity and venue checked. No independent replication."
+      },
+      "aliases": [
+        "WebRL-Text"
+      ]
     },
     {
       "name": "WebRL-2",
@@ -5281,27 +5251,6 @@
         "source_url": "",
         "venue": "unverified",
         "technical_claims": "unverified-seed-description",
-        "numerical_results": "not-audited"
-      }
-    },
-    {
-      "name": "WebRL-Text",
-      "arxiv_id": "2411.02337",
-      "venue": "arXiv 2024 (publication venue unverified)",
-      "year": 2025,
-      "category": "Web & GUI Agents",
-      "desc": "WebRL: trajectory-based self-evolving web agent with iterative trajectory bootstrapping",
-      "code_url": "https://github.com/THUDM/WebRL",
-      "sources": [
-        "seed-expansion",
-        "https://arxiv.org/abs/2411.02337"
-      ],
-      "evidence": {
-        "metadata": "official-arxiv-identity-checked",
-        "checked_at": "2026-12-11",
-        "source_url": "https://arxiv.org/abs/2411.02337",
-        "venue": "publication-venue-unverified",
-        "technical_claims": "seed-summary",
         "numerical_results": "not-audited"
       }
     },
@@ -7314,6 +7263,1311 @@
         "technical_claims": "author-description",
         "numerical_results": "not-audited"
       }
+    },
+    {
+      "name": "CRANE",
+      "arxiv_id": "2612.42946",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Embodied & Robotics Agents",
+      "desc": "Uses a wrist camera and a VLM to plan, guide and verify arm motions through high-level functions.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.42946"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.42946",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-29",
+      "published": "2026-12-26"
+    },
+    {
+      "name": "Cyrene",
+      "arxiv_id": "2612.42782",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Memory & Context",
+      "desc": "Keeps rules outside compressed history and checks tool calls against facts linked to their source turns.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.42782"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.42782",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-29",
+      "published": "2026-12-26"
+    },
+    {
+      "name": "POINSOT",
+      "arxiv_id": "2612.42774",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Embodied & Robotics Agents",
+      "desc": "Uses five body targets to generate demonstrations and control a humanoid policy trained in simulation.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.42774"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.42774",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-29",
+      "published": "2026-12-26"
+    },
+    {
+      "name": "Reversibility Classes",
+      "arxiv_id": "2611.22075",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Tool Use & Function Calling",
+      "desc": "Classifies tool actions by reversibility, argument values and the prior state needed to undo them.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2611.22075"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2611.22075",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-11-18",
+      "published": "2026-11-17"
+    },
+    {
+      "name": "GapLeak",
+      "arxiv_id": "2611.22223",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Safety, Alignment & Evaluation",
+      "desc": "Evaluates unnecessary personal data disclosure by web agents filling out ordinary forms.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2611.22223"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2611.22223",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-11-18",
+      "published": "2026-11-17"
+    },
+    {
+      "name": "HindAudit",
+      "arxiv_id": "2611.22241",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Safety, Alignment & Evaluation",
+      "desc": "Separates hindsight in simulator inputs, retrospective context and the case text shown to clinical agents.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2611.22241"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2611.22241",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-11-18",
+      "published": "2026-11-17"
+    },
+    {
+      "name": "Ramulus",
+      "arxiv_id": "2612.41435",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Multi-Agent Systems",
+      "desc": "Records research claims in a persistent tree that agents can hand over across research sessions.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.41435"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.41435",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-26",
+      "published": "2026-12-24"
+    },
+    {
+      "name": "RSI-Galaxy",
+      "arxiv_id": "2612.41368",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Foundation & Architecture",
+      "desc": "Evolves prompts, plans, tools and memory around a fixed execution loop and distills the resulting behavior.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.41368"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.41368",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-26",
+      "published": "2026-12-24"
+    },
+    {
+      "name": "GroundedRUA",
+      "arxiv_id": "2612.41331",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Embodied & Robotics Agents",
+      "desc": "Checks feasibility and execution using onboard observations and local robot state with a frozen model.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.41331"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.41331",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-26",
+      "published": "2026-12-24"
+    },
+    {
+      "name": "World2Code",
+      "arxiv_id": "2612.41084",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "World Models & Simulation",
+      "desc": "Combines generated video with executable code that maintains a persistent world state.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.41084"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.41084",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-26",
+      "published": "2026-12-24"
+    },
+    {
+      "name": "ForeGuard",
+      "arxiv_id": "2612.41074",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Safety, Alignment & Evaluation",
+      "desc": "Uses task goals and predicted consequences to assess proposed actions in embodied environments.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.41074"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.41074",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-26",
+      "published": "2026-12-24"
+    },
+    {
+      "name": "GCL-MAD",
+      "arxiv_id": "2612.41017",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Multi-Agent Systems",
+      "desc": "Organizes debate into structured claims and assumptions so agents can localize disagreements.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.41017"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.41017",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-26",
+      "published": "2026-12-24"
+    },
+    {
+      "name": "SplatWorlds",
+      "arxiv_id": "2612.40948",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "World Models & Simulation",
+      "desc": "Separates static 3D Gaussian scenes from dynamic robot interactions to vary visual training environments.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.40948"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.40948",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-26",
+      "published": "2026-12-24"
+    },
+    {
+      "name": "Aircraft Conceptual Design Chat (ACDC)",
+      "arxiv_id": "2612.40937",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Knowledge & RAG Agents",
+      "desc": "Retrieves engineering knowledge to link stakeholder requirements with aircraft design variables.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.40937"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.40937",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-26",
+      "published": "2026-12-24"
+    },
+    {
+      "name": "BenchSage",
+      "arxiv_id": "2612.40707",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Agent Frameworks & Infrastructure",
+      "desc": "Turns natural-language evaluation requests into executable benchmarks with separate review and verification.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.40707"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.40707",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-26",
+      "published": "2026-12-24"
+    },
+    {
+      "name": "MEM-GEPA",
+      "arxiv_id": "2612.40020",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Memory & Context",
+      "desc": "Records what changed between parent and child instructions and how each edit affected objectives.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.40020"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.40020",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-26",
+      "published": "2026-12-23"
+    },
+    {
+      "name": "DiffScope",
+      "arxiv_id": "2612.39844",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Safety, Alignment & Evaluation",
+      "desc": "Holds the model fixed while comparing how coding harnesses respond to irrelevant work alongside a required task.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.39844"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.39844",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-26",
+      "published": "2026-12-23"
+    },
+    {
+      "name": "ELPAC",
+      "arxiv_id": "2612.39676",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Multi-Agent Systems",
+      "desc": "Optimizes agent communication for sender length, receiver effort and decoding cost.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.39676"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.39676",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-25",
+      "published": "2026-12-23"
+    },
+    {
+      "name": "SKIM",
+      "arxiv_id": "2612.39037",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Memory & Context",
+      "desc": "Selects observations, plans, feedback and experience records for a frozen embodied policy.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.39037"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.39037",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-25",
+      "published": "2026-12-23"
+    },
+    {
+      "name": "MemReVeil",
+      "arxiv_id": "2612.38307",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "World Models & Simulation",
+      "desc": "Extrapolates hidden scene changes into text and a predicted frame for out-of-view video generation.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.38307"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.38307",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-25",
+      "published": "2026-12-23"
+    },
+    {
+      "name": "Litchi",
+      "arxiv_id": "2612.38163",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "World Models & Simulation",
+      "desc": "Uses coding agents to build and calibrate simulations at different spatial and temporal scales.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.38163"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.38163",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-25",
+      "published": "2026-12-23"
+    },
+    {
+      "name": "InsightLeak",
+      "arxiv_id": "2612.36803",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Safety, Alignment & Evaluation",
+      "desc": "Measures whether shared reasoning libraries expose source tasks even with little verbatim overlap.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.36803"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.36803",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-25",
+      "published": "2026-12-22"
+    },
+    {
+      "name": "Code as Memory",
+      "arxiv_id": "2612.36366",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "World Models & Simulation",
+      "desc": "Updates compact scene code during exploration and holds it fixed for subsequent rendering.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.36366"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.36366",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-25",
+      "published": "2026-12-22"
+    },
+    {
+      "name": "ProcEvo",
+      "arxiv_id": "2612.36225",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Multi-Agent Systems",
+      "desc": "Compares states before and after each agent call to assign credit when revising orchestration.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.36225"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.36225",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-25",
+      "published": "2026-12-22"
+    },
+    {
+      "name": "Intent2Query",
+      "arxiv_id": "2612.36222",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Planning & Reasoning",
+      "desc": "Translates natural-language intent into executable temporal and spatial queries over multi-agent trajectories.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.36222"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.36222",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-25",
+      "published": "2026-12-22"
+    },
+    {
+      "name": "PaperTrail",
+      "arxiv_id": "2612.34765",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Knowledge & RAG Agents",
+      "desc": "Trains research agents on verified tool traces for tasks requiring visual references and combined evidence.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.34765"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.34765",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-23",
+      "published": "2026-12-21"
+    },
+    {
+      "name": "WeaveMem",
+      "arxiv_id": "2612.34096",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Memory & Context",
+      "desc": "Pairs anchor frames with compact tokens for intervening changes in demonstration and execution histories.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.34096"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.34096",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-23",
+      "published": "2026-12-21"
+    },
+    {
+      "name": "KiroLean",
+      "arxiv_id": "2612.33911",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Agent Frameworks & Infrastructure",
+      "desc": "Connects Lean models of agent workflows to implementations through differential tests and counterexample replay.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.33911"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.33911",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-23",
+      "published": "2026-12-21"
+    },
+    {
+      "name": "Hinge",
+      "arxiv_id": "2612.23859",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Code & Software Agents",
+      "desc": "Compares continuations from the same pre-compaction history to train long-horizon coding agents.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.23859"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.23859",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-16",
+      "published": "2026-12-15"
+    },
+    {
+      "name": "CoCo-Alpha",
+      "arxiv_id": "2612.23219",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Foundation & Architecture",
+      "desc": "Models financial signal search as a partially observed task with an agent learning from prior interactions.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.23219"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.23219",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-16",
+      "published": "2026-12-14"
+    },
+    {
+      "name": "JiT-World",
+      "arxiv_id": "2612.22951",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "World Models & Simulation",
+      "desc": "Projects agent-generated 3D boxes into image space to condition streaming video on changing viewpoints.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.22951"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.22951",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-15",
+      "published": "2026-12-14"
+    },
+    {
+      "name": "Agentic-DocVQA",
+      "arxiv_id": "2612.21446",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Knowledge & RAG Agents",
+      "desc": "Selects pages hierarchically and coordinates tools to answer questions about documents.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.21446"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.21446",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-15",
+      "published": "2026-12-14"
+    },
+    {
+      "name": "Onus",
+      "arxiv_id": "2612.21080",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Tool Use & Function Calling",
+      "desc": "Uses independent judges to propose tool-agent changes and paired tests to decide which edits to retain.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.21080"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.21080",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-15",
+      "published": "2026-12-13"
+    },
+    {
+      "name": "ColorGUI",
+      "arxiv_id": "2612.18323",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Web & GUI Agents",
+      "desc": "Combines knowledge-conditioned planning, action generation and asynchronous memory compression on mobile devices.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.18323"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.18323",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-14",
+      "published": "2026-12-11"
+    },
+    {
+      "name": "RoMem",
+      "arxiv_id": "2612.17124",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Multi-Agent Systems",
+      "desc": "Assigns raw records to agent roles and uses collaboration traces to derive shared knowledge.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.17124"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.17124",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-11",
+      "published": "2026-12-10"
+    },
+    {
+      "name": "FigArchitect",
+      "arxiv_id": "2612.16979",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Agent Frameworks & Infrastructure",
+      "desc": "Links scientific requirements to editable figure components and checks revisions against rendered previews.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.16979"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.16979",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-11",
+      "published": "2026-12-10"
+    },
+    {
+      "name": "SkillWeave",
+      "arxiv_id": "2612.41207",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Memory & Context",
+      "desc": "Updates skills, supporting facts and applicability conditions using batches of conversational feedback.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.41207"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.41207",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-29",
+      "published": "2026-12-24"
+    },
+    {
+      "name": "Remnant",
+      "arxiv_id": "2612.41075",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Memory & Context",
+      "desc": "Measures how copies, derived records and inference affect recovery of deleted facts in agent memory.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.41075"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.41075",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-29",
+      "published": "2026-12-24"
+    },
+    {
+      "name": "DuplexOne",
+      "arxiv_id": "2612.40869",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Foundation & Architecture",
+      "desc": "Aligns speech, live screen input, tool calls and GUI control on a shared real-time timeline.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.40869"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.40869",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-29",
+      "published": "2026-12-24"
+    },
+    {
+      "name": "Scout-and-Probe",
+      "arxiv_id": "2612.39801",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Safety, Alignment & Evaluation",
+      "desc": "Monitors multi-agent behavior using a normal calibration window and a majority-normal assumption.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.39801"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.39801",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-26",
+      "published": "2026-12-23"
+    },
+    {
+      "name": "PeakShift",
+      "arxiv_id": "2612.38940",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Agent Frameworks & Infrastructure",
+      "desc": "Predicts peak host memory demand and uses runtime feedback to schedule concurrent agents.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.38940"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.38940",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-29",
+      "published": "2026-12-23"
+    },
+    {
+      "name": "Interrogate, Then Read (ITR)",
+      "arxiv_id": "2612.38798",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Tool Use & Function Calling",
+      "desc": "Lets an agent ask typed questions about a tool observation before reading the full output.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.38798"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.38798",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-29",
+      "published": "2026-12-23"
+    },
+    {
+      "name": "maPO-Exec",
+      "arxiv_id": "2612.38064",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Knowledge & RAG Agents",
+      "desc": "Maps multi-robot execution logs into a knowledge graph of events and inferred relationships.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.38064"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.38064",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-29",
+      "published": "2026-12-22"
+    },
+    {
+      "name": "SmolVLA-MoE",
+      "arxiv_id": "2610.30732",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Embodied & Robotics Agents",
+      "desc": "Replaces dense action layers with sparsely routed experts for multitask robotic manipulation.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2610.30732"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2610.30732",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-10-29",
+      "published": "2026-10-22"
+    },
+    {
+      "name": "AgentTriage",
+      "arxiv_id": "2610.30738",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Safety, Alignment & Evaluation",
+      "desc": "Links diagnostic claims to replayable runtime events and abstains when required evidence is missing.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2610.30738"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2610.30738",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-10-29",
+      "published": "2026-10-22"
+    },
+    {
+      "name": "UniGuard",
+      "arxiv_id": "2610.30742",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Safety, Alignment & Evaluation",
+      "desc": "Aligns guardrail training examples across prompts, responses, conversations and agent traces.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2610.30742"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2610.30742",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-10-29",
+      "published": "2026-10-22"
+    },
+    {
+      "name": "Trace2World",
+      "arxiv_id": "2610.30792",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "World Models & Simulation",
+      "desc": "Compiles interaction traces into executable app environments and checks them by replaying source workflows.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2610.30792"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2610.30792",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-10-29",
+      "published": "2026-10-22"
+    },
+    {
+      "name": "DRILL",
+      "arxiv_id": "2610.30814",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "World Models & Simulation",
+      "desc": "Trains a world model using policy returns after an update on imagined rollouts.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2610.30814"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2610.30814",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-10-29",
+      "published": "2026-10-22"
+    },
+    {
+      "name": "Agent-Venus-35BA3B",
+      "arxiv_id": "",
+      "venue": "Official model card",
+      "year": 2026,
+      "category": "Foundation & Architecture",
+      "desc": "Adapts Qwen4-35B-A3B for multimodal work with files, browsers, desktop applications and tools.",
+      "code_url": "",
+      "sources": [
+        "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+        "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B/blob/f9604f120965577fa23fd3197cc1bd4ceaa011bd/README.md"
+      ],
+      "discovered_at": "2026-12-28",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+        "status": "official-model-card-reviewed",
+        "repository_created_at": "2026-12-22T08:24:24.000Z",
+        "revision": "f9604f120965577fa23fd3197cc1bd4ceaa011bd",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      }
+    },
+    {
+      "name": "Agent-Venus-125BA6B",
+      "arxiv_id": "",
+      "venue": "Official model card",
+      "year": 2026,
+      "category": "Foundation & Architecture",
+      "desc": "Adapts Qwen3.8-Flash-Next for multimodal tasks involving tools, files, browsers and desktop applications.",
+      "code_url": "",
+      "sources": [
+        "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
+        "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B/blob/828b875dd47e297239e270d345e760f31ff36b6c/README.md"
+      ],
+      "discovered_at": "2026-12-28",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
+        "status": "official-model-card-reviewed",
+        "repository_created_at": "2026-12-22T08:24:08.000Z",
+        "revision": "828b875dd47e297239e270d345e760f31ff36b6c",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      }
+    },
+    {
+      "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+      "arxiv_id": "",
+      "venue": "Official model card",
+      "year": 2026,
+      "category": "Foundation & Architecture",
+      "desc": "Trains a mixture-of-experts model on coding environments including terminals and front-end development.",
+      "code_url": "",
+      "sources": [
+        "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B/blob/382ac0c782af4bf77e1648df08cbfd219b99dcf1/README.md"
+      ],
+      "discovered_at": "2026-12-21",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "status": "official-model-card-reviewed",
+        "repository_created_at": "2026-12-18T05:31:50.000Z",
+        "revision": "382ac0c782af4bf77e1648df08cbfd219b99dcf1",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      }
+    },
+    {
+      "name": "Neutrino-2",
+      "arxiv_id": "",
+      "venue": "Official model card",
+      "year": 2026,
+      "category": "Foundation & Architecture",
+      "desc": "Uses a compressed, looped reasoning model as a local backend for the Fermion Collider agent.",
+      "code_url": "",
+      "sources": [
+        "https://huggingface.co/FermionResearch/Neutrino-2",
+        "https://huggingface.co/FermionResearch/Neutrino-2/blob/1c3d929300a9c4629a469b33ca6c247f81939990/README.md"
+      ],
+      "discovered_at": "2026-12-28",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://huggingface.co/FermionResearch/Neutrino-2",
+        "status": "official-model-card-reviewed",
+        "repository_created_at": "2026-12-23T13:48:21.000Z",
+        "revision": "1c3d929300a9c4629a469b33ca6c247f81939990",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      }
+    },
+    {
+      "name": "Nanbeige4.3-3B",
+      "arxiv_id": "",
+      "venue": "Official model card",
+      "year": 2026,
+      "category": "Foundation & Architecture",
+      "desc": "Uses a looped Transformer for coding, tool use and research with a selectable non-thinking mode.",
+      "code_url": "",
+      "sources": [
+        "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+        "https://huggingface.co/Nanbeige/Nanbeige4.3-3B/blob/1839e48bbb22c1991b1b7ff53122a26d981fc82d/README.md"
+      ],
+      "discovered_at": "2026-12-14",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+        "status": "official-model-card-reviewed",
+        "repository_created_at": "2026-12-08T01:40:01.000Z",
+        "revision": "1839e48bbb22c1991b1b7ff53122a26d981fc82d",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      }
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "arxiv_id": "",
+      "venue": "Official model announcement",
+      "year": 2026,
+      "category": "Foundation & Architecture",
+      "desc": "Supports parallel tool calls in long-running coding and computer-use workflows.",
+      "code_url": "",
+      "sources": [
+        "https://api-docs.deepseek.com/news/news261214/"
+      ],
+      "published": "2026-12-14",
+      "discovered_at": "2026-12-29",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://api-docs.deepseek.com/news/news261214/",
+        "status": "issuer-model-announcement-reviewed",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      }
+    },
+    {
+      "name": "π1",
+      "arxiv_id": "",
+      "venue": "Official model announcement",
+      "year": 2026,
+      "category": "Embodied & Robotics Agents",
+      "desc": "Pretrains on robot actions alongside language, images and video for long-horizon manipulation.",
+      "code_url": "",
+      "sources": [
+        "https://www.pi.website/blog/pi1"
+      ],
+      "published": "2026-12-16",
+      "discovered_at": "2026-12-29",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://www.pi.website/blog/pi1",
+        "status": "issuer-model-announcement-reviewed",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      }
+    },
+    {
+      "name": "StackEvolve",
+      "arxiv_id": "2612.16914",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Code & Software Agents",
+      "desc": "Coordinates coding agents using hardware measurements and verified records of prior optimization experiments.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.16914"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.16914",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "discovery_title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-11",
+      "published": "2026-12-10"
+    },
+    {
+      "name": "TopDown method (TDM)",
+      "arxiv_id": "2612.21269",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Code & Software Agents",
+      "desc": "Compares outputs inferred from a specification with those inferred by tracing code without executing it.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.21269"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.21269",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "discovery_title": "Beyond the Verdict: Strengthening LLM Code Judges with Specification-Driven Evidence",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-15",
+      "published": "2026-12-14"
+    },
+    {
+      "name": "AIRun",
+      "arxiv_id": "2612.21382",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Agent Frameworks & Infrastructure",
+      "desc": "Refines MCP observability tools using incident traces, clarified tool descriptions and asynchronous execution.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.21382"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.21382",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "discovery_title": "Preprint Open AIRun: A Production Framework for Failure-Driven MCP Tool Evolution",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-15",
+      "published": "2026-12-14"
+    },
+    {
+      "name": "AtomHarness",
+      "arxiv_id": "2612.22959",
+      "venue": "arXiv 2026 (preprint)",
+      "year": 2026,
+      "category": "Embodied & Robotics Agents",
+      "desc": "Splits robot tasks into short actions with checkable effects and assigns them to motion controllers.",
+      "code_url": "",
+      "sources": [
+        "https://arxiv.org/abs/2612.22959"
+      ],
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.22959",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "discovery_title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+        "venue": "preprint",
+        "technical_claims": "author-description",
+        "numerical_results": "not-audited"
+      },
+      "discovered_at": "2026-12-15",
+      "published": "2026-12-14"
     }
   ]
 }

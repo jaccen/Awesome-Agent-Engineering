@@ -28,7 +28,7 @@ Use the optional `prompt` field in both languages for an original practice exerc
 | Rule | Requirement |
 |------|-------------|
 | A1 | Method name self-stated in title/abstract or repo README |
-| A2 | arXiv ID (if any) verified reachable via the arXiv API |
+| A2 | arXiv ID (if any) check the ID, title, first submission and abstract via the official API or abstract page |
 | A3 | GitHub/code URL (if any) live and points to the real project |
 | A4 | Venue (if any) from the paper's official metadata, not guessed |
 | A5 | Description is a one-line technical summary, no hype words |
@@ -49,11 +49,18 @@ Use the optional `prompt` field in both languages for an original practice exerc
 Daily arXiv scans and weekly industry trend scans run automatically. If you want to **manually trigger** a scan:
 
 ```bash
-python scripts/daily_arxiv_scan.py          # discover new Agent papers
-python scripts/weekly_industry_scan.py      # find repositories and models for review
+python scripts/daily_arxiv_scan.py 3 --output-dir .temp/arxiv
+python scripts/review_arxiv_candidates.py --limit 5 --output-dir .temp/review
+python scripts/weekly_industry_scan.py --output-dir .temp/weekly
 python scripts/sync_carriers.py             # refresh current Markdown counts
 python scripts/validate_kb.py               # validate knowledge base integrity
 ```
+
+Manual discovery uses a separate directory to protect Actions snapshots. The daily and weekly scans return 10 when they find candidates, 0 for a complete empty scan and 2 for an incomplete run. Weekly JSON keeps all returned candidates after deduplication. Markdown lists up to 50 repositories and 30 models.
+
+The review command checks the oldest archived IDs missing from the paper and method catalogs. It reads dated Markdown and JSON in the repository reports, leaves existing reports intact and never changes a catalog. A zero exit status covers the selected metadata only. Record source dates, first discovery, access restrictions and unresolved items in the dated review before advancing coverage.
+
+Run `python -m unittest discover -s tests` for offline tests.
 
 ### 5. Style Guide
 

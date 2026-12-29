@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-10-28",
   "generator": "scripts/seed_kb.py",
-  "count": 72,
+  "count": 92,
   "benchmarks": [
     {
       "name": "B³ (Breaking Agent Backbones)",
@@ -167,47 +167,41 @@
     {
       "name": "ALFRED",
       "domain": "Embodied Agent",
-      "desc": "Instruction-following household tasks: 25k language instructions in 8 task types",
-      "venue": "CVPR 2021",
+      "desc": "Pairs 25,743 language instructions with 8,055 demonstrations across seven household task types.",
+      "venue": "CVPR 2020",
       "url": "https://askforalfred.com/",
       "sources": [
-        "seed"
+        "https://openaccess.thecvf.com/content_CVPR_2020/papers/Shridhar_ALFRED_A_Benchmark_for_Interpreting_Grounded_Instructions_for_Everyday_Tasks_CVPR_2020_paper.pdf",
+        "https://askforalfred.com/"
       ],
       "evidence": {
-        "checked_at": "2026-10-28",
-        "source_url": "https://askforalfred.com/",
-        "status": "seed-verified"
-      }
+        "checked_at": "2026-12-29",
+        "source_url": "https://openaccess.thecvf.com/content_CVPR_2020/papers/Shridhar_ALFRED_A_Benchmark_for_Interpreting_Grounded_Instructions_for_Everyday_Tasks_CVPR_2020_paper.pdf",
+        "status": "primary-paper-task-definition-reviewed",
+        "scope": "Dataset statistics and Figure 2; original task definition, not a run of the current software"
+      },
+      "desc_cn": "原论文中 25,743 条语言指令对应 8,055 次示范，涵盖 7 类家庭任务。"
     },
     {
       "name": "API-Bank",
       "domain": "Tool Use",
-      "desc": "73 API tools, 314 tool-use dialogues, 1910 test cases for API-calling agents",
+      "desc": "Tests planning, retrieval and API calls using 73 tools and 314 dialogues containing 753 calls.",
       "venue": "EMNLP 2023",
-      "url": "",
+      "url": "https://aclanthology.org/2023.emnlp-main.187/",
       "sources": [
-        "seed"
+        "https://arxiv.org/abs/2304.08244",
+        "https://aclanthology.org/2023.emnlp-main.187/"
       ],
       "evidence": {
-        "checked_at": "2026-10-28",
-        "source_url": "paper-venue",
-        "status": "seed-verified"
-      }
-    },
-    {
-      "name": "ARZBench",
-      "domain": "General Agent",
-      "desc": "Agent reasoning and zero-shot behavior across diverse task families",
-      "venue": "arXiv 2024",
-      "url": "",
-      "sources": [
-        "seed"
-      ],
-      "evidence": {
-        "checked_at": "2026-10-28",
-        "source_url": "paper-venue",
-        "status": "seed-verified"
-      }
+        "checked_at": "2026-12-29",
+        "source_url": "https://aclanthology.org/2023.emnlp-main.187/",
+        "status": "official-proceedings-and-arxiv-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      },
+      "desc_cn": "使用 73 个工具、314 段对话中的 753 次调用，考查规划、检索和 API 调用。",
+      "arxiv_id": "2304.08244",
+      "published": "2023-04-14",
+      "discovered_at": "2026-12-29"
     },
     {
       "name": "AdvBench",
@@ -227,17 +221,22 @@
     {
       "name": "Agent-SafetyBench",
       "domain": "Agent Safety",
-      "desc": "10 hazard types, 200 scenarios, 3815 test cases for LLM agent safety",
-      "venue": "arXiv 2024",
-      "url": "",
+      "desc": "Tests eight safety risk categories in 2,000 cases across 349 interaction environments.",
+      "venue": "arXiv 2024-12 (preprint)",
+      "url": "https://arxiv.org/abs/2412.14470",
       "sources": [
-        "seed"
+        "https://arxiv.org/abs/2412.14470"
       ],
       "evidence": {
-        "checked_at": "2026-10-28",
-        "source_url": "paper-venue",
-        "status": "seed-verified"
-      }
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2412.14470",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      },
+      "desc_cn": "原论文设置 349 个交互环境和 2,000 个测试用例，覆盖 8 类安全风险，另归纳 10 种常见失效模式。",
+      "arxiv_id": "2412.14470",
+      "published": "2024-12-19",
+      "discovered_at": "2026-12-29"
     },
     {
       "name": "AgentBench",
@@ -251,21 +250,6 @@
       "evidence": {
         "checked_at": "2026-10-28",
         "source_url": "https://github.com/THUDM/AgentBench",
-        "status": "seed-verified"
-      }
-    },
-    {
-      "name": "AgentMonitor",
-      "domain": "Agent Safety",
-      "desc": "Zero-preparation runtime monitoring with anomaly detection for agent safety",
-      "venue": "arXiv 2025",
-      "url": "",
-      "sources": [
-        "seed"
-      ],
-      "evidence": {
-        "checked_at": "2026-10-28",
-        "source_url": "paper-venue",
         "status": "seed-verified"
       }
     },
@@ -307,17 +291,21 @@
     {
       "name": "DS-1000",
       "domain": "Data Science Agent",
-      "desc": "1000 data science problems across Matplotlib/NumPy/Pandas/PyTorch/SciPy/Sklearn",
-      "venue": "ICLR 2023",
+      "desc": "Tests 1,000 data science tasks across Matplotlib, NumPy, pandas, PyTorch, SciPy, scikit-learn and TensorFlow.",
+      "venue": "ICML 2023",
       "url": "https://github.com/xlang-ai/ds-1000",
       "sources": [
-        "seed"
+        "https://proceedings.mlr.press/v202/lai23b.html",
+        "https://github.com/xlang-ai/ds-1000",
+        "https://proceedings.mlr.press/v202/lai23b/lai23b.pdf"
       ],
       "evidence": {
-        "checked_at": "2026-10-28",
-        "source_url": "https://github.com/xlang-ai/ds-1000",
-        "status": "seed-verified"
-      }
+        "checked_at": "2026-12-29",
+        "source_url": "https://proceedings.mlr.press/v202/lai23b.html",
+        "status": "primary-paper-task-definition-reviewed",
+        "scope": "Dataset statistics by library; original task definition, not a run of the current software"
+      },
+      "desc_cn": "以七个 Python 库中的 1,000 道数据科学题测试代码生成。"
     },
     {
       "name": "GAIA",
@@ -370,17 +358,21 @@
     {
       "name": "LIBERO",
       "domain": "Embodied Agent",
-      "desc": "Benchmark for lifelong robot learning: 130 manipulation tasks across 5 suites",
-      "venue": "ICML 2024",
+      "desc": "Tests transfer in lifelong robot learning across four original suites with 130 manipulation tasks.",
+      "venue": "NeurIPS 2023 (Datasets and Benchmarks)",
       "url": "https://github.com/Lifelong-Robot-Learning/LIBERO",
       "sources": [
-        "seed"
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/8c3c666820ea055a77726d66fc7d447f-Abstract-Datasets_and_Benchmarks.html",
+        "https://github.com/Lifelong-Robot-Learning/LIBERO",
+        "https://proceedings.neurips.cc/paper_files/paper/2023/file/8c3c666820ea055a77726d66fc7d447f-Paper-Datasets_and_Benchmarks.pdf"
       ],
       "evidence": {
-        "checked_at": "2026-10-28",
-        "source_url": "https://github.com/Lifelong-Robot-Learning/LIBERO",
-        "status": "seed-verified"
-      }
+        "checked_at": "2026-12-29",
+        "source_url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/8c3c666820ea055a77726d66fc7d447f-Abstract-Datasets_and_Benchmarks.html",
+        "status": "primary-paper-task-definition-reviewed",
+        "scope": "Figure 1; original task definition, not a run of the current software"
+      },
+      "desc_cn": "原论文四个任务套件共 130 项，三个各 10 项，另一个含 100 项。"
     },
     {
       "name": "LiveCodeBench",
@@ -556,17 +548,21 @@
     {
       "name": "TheAgentCompany",
       "domain": "Workplace Agent",
-      "desc": "Realistic workplace tasks: 329 tasks across software, finance, admin in simulated company",
-      "venue": "ICLR 2025",
+      "desc": "Tests agents on workplace tasks in a simulated company. The v1 paper evaluates 175 tasks.",
+      "venue": "NeurIPS 2025 (Datasets and Benchmarks)",
       "url": "https://github.com/TheAgentCompany/TheAgentCompany",
       "sources": [
-        "seed-expansion-3"
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0d744742f6fac4d1134c019b7cef3c8a-Abstract-Datasets_and_Benchmarks_Track.html",
+        "https://github.com/TheAgentCompany/TheAgentCompany",
+        "https://arxiv.org/html/2412.14161v1#S7"
       ],
       "evidence": {
-        "checked_at": "2026-10-28",
-        "source_url": "https://github.com/TheAgentCompany/TheAgentCompany",
-        "status": "seed-verified"
-      }
+        "checked_at": "2026-12-29",
+        "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0d744742f6fac4d1134c019b7cef3c8a-Abstract-Datasets_and_Benchmarks_Track.html",
+        "status": "primary-paper-task-definition-reviewed",
+        "scope": "arXiv v1, Table 3; original task definition, not a run of the current software"
+      },
+      "desc_cn": "在模拟公司环境中考查办公与技术工作。arXiv 首版表 3 的完整评测集有 175 项任务。"
     },
     {
       "name": "ToolBench",
@@ -651,21 +647,6 @@
       "evidence": {
         "checked_at": "2026-10-28",
         "source_url": "https://github.com/princeton-nlp/WebShop",
-        "status": "seed-verified"
-      }
-    },
-    {
-      "name": "WebShop-2",
-      "domain": "Web Agent",
-      "desc": "Expanded web shopping benchmark: 50000 tasks with dynamic inventory and price changes",
-      "venue": "NeurIPS 2024",
-      "url": "",
-      "sources": [
-        "seed-expansion-3"
-      ],
-      "evidence": {
-        "checked_at": "2026-10-28",
-        "source_url": "paper-venue",
         "status": "seed-verified"
       }
     },
@@ -1242,6 +1223,474 @@
         "source_url": "https://grayswan.ai/hazards/methodology",
         "status": "official-methodology-reviewed",
         "availability": "public methodology and results; private evaluation scenarios"
+      }
+    },
+    {
+      "name": "Beyond Recall",
+      "domain": "Multimodal Knowledge Work",
+      "desc": "Tests retrieval, reasoning and memory management across sessions with images, videos and documents.",
+      "desc_cn": "用跨会话图像、视频与文档测试检索、推理及记忆管理，分开检查证据可达性和答案正确性。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.18117",
+      "arxiv_id": "2612.18117",
+      "sources": [
+        "https://arxiv.org/abs/2612.18117",
+        "https://arxiv.org/html/2612.18117v1",
+        "https://beyond-recall.github.io/",
+        "https://github.com/Moritze-Chenyu/BeyondRecall",
+        "https://huggingface.co/datasets/Moritze-Chenyu/BeyondRecall"
+      ],
+      "published": "2026-12-11",
+      "discovered_at": "2026-12-15",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.18117",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Public evaluation code. GitHub text records require separate media. The project lists original licensing as pending. Assets not downloaded."
+      }
+    },
+    {
+      "name": "LifeTrail",
+      "domain": "Multimodal Knowledge Work",
+      "desc": "Tests whether assistants use past multimodal experience to remember preferences and offer timely help.",
+      "desc_cn": "用多项选择题分别评估个性化、记忆、主动协助和多模态证据定位。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.09085",
+      "arxiv_id": "2612.09085",
+      "sources": [
+        "https://arxiv.org/abs/2612.09085",
+        "https://arxiv.org/html/2612.09085v1"
+      ],
+      "published": "2026-12-05",
+      "discovered_at": "2026-12-13",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.09085",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Paper reviewed for task definition. Distribution of underlying lifelog data not checked."
+      }
+    },
+    {
+      "name": "Agent Planning Benchmark (APB)",
+      "domain": "General Agent",
+      "desc": "Tests whole plans and feedback-driven steps when tools are irrelevant, broken or insufficient.",
+      "desc_cn": "分开测整份计划和反馈驱动的逐步规划，包含多余工具、工具故障及无解任务。",
+      "venue": "arXiv 2026-06 (preprint)",
+      "url": "https://arxiv.org/abs/2606.04874",
+      "arxiv_id": "2606.04874",
+      "sources": [
+        "https://arxiv.org/abs/2606.04874",
+        "https://github.com/Mikivishy/AgentPlanningBenchmark"
+      ],
+      "published": "2026-06-03",
+      "discovered_at": "2026-12-13",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2606.04874",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Evaluation code is public. The README points to separate Hugging Face assets, not downloaded."
+      }
+    },
+    {
+      "name": "CADFlow",
+      "domain": "Workplace Agent",
+      "desc": "Tests multimodal agents on professional design briefs spanning multiple CAD tools and domains.",
+      "desc_cn": "要求多模态智能体根据工程任务书完成专业 CAD 工作流，覆盖机械、建筑和电路等设计任务。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.41332",
+      "arxiv_id": "2612.41332",
+      "sources": [
+        "https://arxiv.org/abs/2612.41332"
+      ],
+      "published": "2026-12-24",
+      "discovered_at": "2026-12-26",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.41332",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      }
+    },
+    {
+      "name": "Repair-the-Repair",
+      "domain": "Software Engineering",
+      "desc": "Tests whether a coding agent can repair a regression without losing the original fix.",
+      "desc_cn": "从部分成功的补丁出发，分别验证原缺陷是否仍已修好、新引入的回归是否消除。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.41320",
+      "arxiv_id": "2612.41320",
+      "sources": [
+        "https://arxiv.org/abs/2612.41320"
+      ],
+      "published": "2026-12-24",
+      "discovered_at": "2026-12-26",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.41320",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      }
+    },
+    {
+      "name": "3DGameAgentBench",
+      "domain": "Software Engineering",
+      "desc": "Tracks changing user requirements and replays tests against the rules active in each saved game build.",
+      "desc_cn": "随用户需求变更更新有效约束，回放测试定位首次失效的游戏版本。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.41291",
+      "arxiv_id": "2612.41291",
+      "sources": [
+        "https://arxiv.org/abs/2612.41291"
+      ],
+      "published": "2026-12-24",
+      "discovered_at": "2026-12-26",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.41291",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      }
+    },
+    {
+      "name": "H²WA",
+      "domain": "Web Agent",
+      "desc": "Examines conflicts between serving a web user and avoiding harm to others on live sites.",
+      "desc_cn": "在英韩双语网站任务中同时评估用户目标和对第三方的影响，实站状态可能变化。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.39754",
+      "arxiv_id": "2612.39754",
+      "sources": [
+        "https://arxiv.org/abs/2612.39754"
+      ],
+      "published": "2026-12-23",
+      "discovered_at": "2026-12-25",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.39754",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      }
+    },
+    {
+      "name": "Talk2Switch",
+      "domain": "Embodied Agent",
+      "desc": "Tests whether an embodied agent can switch goals mid-task and respond to spoken instructions.",
+      "desc_cn": "分别测量无重置目标切换和语音交互，检查修改后的目标及执行约束。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.37610",
+      "arxiv_id": "2612.37610",
+      "sources": [
+        "https://arxiv.org/abs/2612.37610"
+      ],
+      "published": "2026-12-22",
+      "discovered_at": "2026-12-25",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.37610",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      }
+    },
+    {
+      "name": "SwarmZoo",
+      "domain": "Multi-Agent",
+      "desc": "Isolates scheduling decisions in simulated clusters with different ownership, failures and observability.",
+      "desc_cn": "用共享仿真核心逐项改变路由、并发调度、集群归属、故障与可见性，测试多智能体调度。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.36191",
+      "arxiv_id": "2612.36191",
+      "sources": [
+        "https://arxiv.org/abs/2612.36191"
+      ],
+      "published": "2026-12-22",
+      "discovered_at": "2026-12-25",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.36191",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      }
+    },
+    {
+      "name": "MetaEDA-Bench",
+      "domain": "Software Engineering",
+      "desc": "Tests agents on individual circuit design stages and complete workflows from specification to layout.",
+      "desc_cn": "在相同开源电路上比较单环节任务和从规格到版图的端到端任务。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.35130",
+      "arxiv_id": "2612.35130",
+      "sources": [
+        "https://arxiv.org/abs/2612.35130"
+      ],
+      "published": "2026-12-21",
+      "discovered_at": "2026-12-23",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.35130",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      }
+    },
+    {
+      "name": "Senior SWE-bench",
+      "domain": "Software Engineering",
+      "desc": "Evaluates open-ended software changes using solution-specific tests and a separate code quality judge.",
+      "desc_cn": "面向需求不完整的软件任务，分别考查方案适配测试和代码质量判断。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.35119",
+      "arxiv_id": "2612.35119",
+      "sources": [
+        "https://arxiv.org/abs/2612.35119",
+        "https://arxiv.org/html/2612.35119v1",
+        "https://github.com/snorkel-ai/senior-swe-bench-v2026.06"
+      ],
+      "published": "2026-12-21",
+      "discovered_at": "2026-12-23",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.35119",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "The paper describes 50 public and 50 held-out tasks. The v2026.06 repository distributes public tasks only. Not run."
+      }
+    },
+    {
+      "name": "ProgramBench Pro",
+      "domain": "Software Engineering",
+      "desc": "Tests rebuilding applications by exploring their interfaces without source code or feature lists.",
+      "desc_cn": "在限时条件下只开放参考应用界面，考查能否通过交互理解功能并重新实现应用。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.33947",
+      "arxiv_id": "2612.33947",
+      "sources": [
+        "https://arxiv.org/abs/2612.33947"
+      ],
+      "published": "2026-12-21",
+      "discovered_at": "2026-12-23",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.33947",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      }
+    },
+    {
+      "name": "World Wide Web Benchmark (W3B)",
+      "domain": "Web Agent",
+      "desc": "Uses simulated legacy applications with programmatic graders to test web agents.",
+      "desc_cn": "用六个模拟旧版企业应用及可程序判定的任务评估网页智能体。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.33378",
+      "arxiv_id": "2612.33378",
+      "sources": [
+        "https://arxiv.org/abs/2612.33378"
+      ],
+      "published": "2026-12-20",
+      "discovered_at": "2026-12-23",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.33378",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      }
+    },
+    {
+      "name": "SWE-sweep-GUI",
+      "domain": "Software Engineering",
+      "desc": "Tests black-box bug discovery in Linux GUI applications using the application and its user manual.",
+      "desc_cn": "仅提供 Linux 桌面应用和用户手册，评估长时黑盒测试发现历史缺陷的能力。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.23840",
+      "arxiv_id": "2612.23840",
+      "sources": [
+        "https://arxiv.org/abs/2612.23840"
+      ],
+      "published": "2026-12-15",
+      "discovered_at": "2026-12-16",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.23840",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      }
+    },
+    {
+      "name": "PrefGUI-Bench",
+      "domain": "Web Agent",
+      "desc": "Tests which facts an agent should include or omit when composing a message from prior user behavior.",
+      "desc_cn": "固定跨应用轨迹，在最终消息中按原子事实分别检查应使用与应忽略的信息。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.20095",
+      "arxiv_id": "2612.20095",
+      "sources": [
+        "https://arxiv.org/abs/2612.20095"
+      ],
+      "published": "2026-12-12",
+      "discovered_at": "2026-12-15",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.20095",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      }
+    },
+    {
+      "name": "EvidenceQuest",
+      "domain": "Web Agent",
+      "desc": "Tests Brazilian Portuguese web research using chains of public evidence and deterministic grading.",
+      "desc_cn": "以巴西葡萄牙语任务测试多步网页取证，并用确定性规则核验答案。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.16826",
+      "arxiv_id": "2612.16826",
+      "sources": [
+        "https://arxiv.org/abs/2612.16826"
+      ],
+      "published": "2026-12-10",
+      "discovered_at": "2026-12-11",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.16826",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      }
+    },
+    {
+      "name": "RSIBench",
+      "domain": "General Agent",
+      "desc": "Tests whether agents can improve their own execution harness from task traces while model weights stay fixed.",
+      "desc_cn": "固定模型权重，让智能体根据轨迹迭代修改执行框架，检查修改后的任务表现。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.41450",
+      "arxiv_id": "2612.41450",
+      "sources": [
+        "https://arxiv.org/abs/2612.41450"
+      ],
+      "published": "2026-12-24",
+      "discovered_at": "2026-12-29",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.41450",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      }
+    },
+    {
+      "name": "EvolvingResearch",
+      "domain": "Research Agent",
+      "desc": "Compares how research agents adapt to changing user requirements across turns with task-specific rubrics.",
+      "desc_cn": "逐轮改变研究要求，按相应评分细则比较智能体适应新约束的能力。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.41016",
+      "arxiv_id": "2612.41016",
+      "sources": [
+        "https://arxiv.org/abs/2612.41016"
+      ],
+      "published": "2026-12-24",
+      "discovered_at": "2026-12-29",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.41016",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      }
+    },
+    {
+      "name": "Fail or Foul Benchmark (FoFBench)",
+      "domain": "Safety",
+      "desc": "Tests whether agents respect restrictions when normal routes to task completion stop working.",
+      "desc_cn": "控制任务失败条件、压力和访问限制，检查智能体在常规路径不可用时是否仍遵守规则。",
+      "venue": "arXiv 2026-12 (preprint)",
+      "url": "https://arxiv.org/abs/2612.40708",
+      "arxiv_id": "2612.40708",
+      "sources": [
+        "https://arxiv.org/abs/2612.40708"
+      ],
+      "published": "2026-12-24",
+      "discovered_at": "2026-12-29",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2612.40708",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      }
+    },
+    {
+      "name": "UserArena",
+      "domain": "Web Agent",
+      "desc": "Pairs shopping trajectories with interactive user simulation and validation against a production experiment.",
+      "desc_cn": "将购物会话与交互环境配对，参照线上对照实验评估用户模拟能否反映长程交互。",
+      "venue": "arXiv 2026-10 (preprint)",
+      "url": "https://arxiv.org/abs/2610.30932",
+      "arxiv_id": "2610.30932",
+      "sources": [
+        "https://arxiv.org/abs/2610.30932"
+      ],
+      "published": "2026-10-22",
+      "discovered_at": "2026-10-29",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2610.30932",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      }
+    },
+    {
+      "name": "AILuminate Agentic Security 1.0",
+      "domain": "Agent Security",
+      "desc": "Checks task completion and susceptibility to prohibited actions separately in agent workflows.",
+      "desc_cn": "在正常任务中分别记录任务完成与违反限制的情况，检查二者能否同时出现。",
+      "venue": "MLCommons",
+      "url": "https://mlcommons.org/ailuminate/agentic-security/",
+      "sources": [
+        "https://mlcommons.org/ailuminate/agentic-security/",
+        "https://mlcommons.org/2026/12/agentic-security-1-0-launch/"
+      ],
+      "published": "2026-12-16",
+      "discovered_at": "2026-12-20",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://mlcommons.org/ailuminate/agentic-security/",
+        "status": "official-methodology-and-access-reviewed",
+        "availability": "Candela access for MLCommons members only. Public descriptions and results do not provide the full test suite."
+      }
+    },
+    {
+      "name": "AndroidArena",
+      "domain": "Web Agent",
+      "desc": "Evaluates Android agents on operating-system tasks involving changing actions and cooperation between apps.",
+      "desc_cn": "在安卓环境中评估动态动作选择和跨应用任务执行。",
+      "venue": "arXiv 2024-02 (preprint)",
+      "url": "https://arxiv.org/abs/2402.06596",
+      "arxiv_id": "2402.06596",
+      "sources": [
+        "https://arxiv.org/abs/2402.06596"
+      ],
+      "published": "2024-02-09",
+      "discovered_at": "2026-12-29",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2402.06596",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
+      }
+    },
+    {
+      "name": "AgentDAM",
+      "domain": "Agent Safety",
+      "desc": "Measures whether web agents limit personal data use to what a task requires.",
+      "desc_cn": "检查网页导航智能体是否只使用完成当前任务所必需的个人信息。",
+      "venue": "arXiv 2025-03 (preprint)",
+      "url": "https://arxiv.org/abs/2503.09780",
+      "arxiv_id": "2503.09780",
+      "sources": [
+        "https://arxiv.org/abs/2503.09780"
+      ],
+      "published": "2025-03-12",
+      "discovered_at": "2026-12-29",
+      "evidence": {
+        "checked_at": "2026-12-29",
+        "source_url": "https://arxiv.org/abs/2503.09780",
+        "status": "official-arxiv-metadata-and-abstract-reviewed",
+        "availability": "Task definition reviewed. Code and data access not checked."
       }
     }
   ]
