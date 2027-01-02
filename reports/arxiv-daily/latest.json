@@ -1,62 +1,693 @@
 {
-  "date": "2027-01-01",
-  "retrieved_at": "2027-01-01T02:17:24.757444+00:00",
+  "date": "2027-01-02",
+  "retrieved_at": "2027-01-02T02:17:57.328328+00:00",
   "status": "complete",
   "window_days": 3,
   "known_arxiv_ids": 1816,
-  "count": 102,
+  "count": 78,
   "queries_run": 8,
   "queries": [
     {
-      "query": "all:\"tool use\" AND (all:llm OR all:agent) AND submittedDate:[202612290217 TO 202701010217]",
+      "query": "all:\"tool use\" AND (all:llm OR all:agent) AND submittedDate:[202612300217 TO 202701020217]",
       "status": "complete",
       "pages": 1,
-      "fetched": 21
+      "fetched": 19
     },
     {
-      "query": "(ti:\"web agent\" OR ti:\"gui agent\") AND submittedDate:[202612290217 TO 202701010217]",
+      "query": "(ti:\"web agent\" OR ti:\"gui agent\") AND submittedDate:[202612300217 TO 202701020217]",
       "status": "complete",
       "pages": 1,
       "fetched": 6
     },
     {
-      "query": "(ti:\"coding agent\" OR ti:\"code agent\" OR ti:\"software agent\") AND submittedDate:[202612290217 TO 202701010217]",
+      "query": "(ti:\"coding agent\" OR ti:\"code agent\" OR ti:\"software agent\") AND submittedDate:[202612300217 TO 202701020217]",
       "status": "complete",
       "pages": 1,
-      "fetched": 7
+      "fetched": 6
     },
     {
-      "query": "all:\"multi-agent\" AND (all:llm OR all:\"language model\") AND submittedDate:[202612290217 TO 202701010217]",
+      "query": "all:\"multi-agent\" AND (all:llm OR all:\"language model\") AND submittedDate:[202612300217 TO 202701020217]",
       "status": "complete",
       "pages": 1,
-      "fetched": 16
+      "fetched": 10
     },
     {
-      "query": "(all:\"vision-language-action\" OR all:\"embodied agent\") AND submittedDate:[202612290217 TO 202701010217]",
+      "query": "(all:\"vision-language-action\" OR all:\"embodied agent\") AND submittedDate:[202612300217 TO 202701020217]",
       "status": "complete",
       "pages": 1,
-      "fetched": 38
+      "fetched": 29
     },
     {
-      "query": "all:\"world model\" AND (all:agent OR all:embodied) AND submittedDate:[202612290217 TO 202701010217]",
+      "query": "all:\"world model\" AND (all:agent OR all:embodied) AND submittedDate:[202612300217 TO 202701020217]",
       "status": "complete",
       "pages": 1,
-      "fetched": 18
+      "fetched": 11
     },
     {
-      "query": "(ti:\"agent benchmark\" OR ti:\"agent safety\") AND submittedDate:[202612290217 TO 202701010217]",
+      "query": "(ti:\"agent benchmark\" OR ti:\"agent safety\") AND submittedDate:[202612300217 TO 202701020217]",
       "status": "complete",
       "pages": 1,
-      "fetched": 2
+      "fetched": 1
     },
     {
-      "query": "(all:\"rag agent\" OR all:\"retrieval-augmented agent\") AND submittedDate:[202612290217 TO 202701010217]",
+      "query": "(all:\"rag agent\" OR all:\"retrieval-augmented agent\") AND submittedDate:[202612300217 TO 202701020217]",
       "status": "complete",
       "pages": 1,
       "fetched": 0
     }
   ],
   "papers": [
+    {
+      "id": "2612.51150",
+      "title": "Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach",
+      "abstract": "With the rapid development of multi-agent systems (MAS) powered by large language models (LLMs), autonomous agent teams are increasingly deployed for automated software development and data integration, in which specialized agent roles collaborate by handing off intermediate interfaces, schema mappings, and module designs before writing code. However, because downstream stages depend directly on these handoffs, subtle errors can cascade into runnable code that silently corrupts output data or breaks dependent modules. Catching such failures early is therefore essential, yet challenging because intermediate stages lack test oracles, completeness checks miss silent swaps while name checks flag harmless renamings, and retrying a prompt often repeats the same error. To address these challenges, we observe that although internal aliases and item order may vary, a reliable agent should preserve each output's source or reachable modules under equivalent rewrites. Motivated by this insight, we propose GraphMeta, a metamorphic testing framework that queries the same agent on equivalent handoff versions, checks whether every output traces to the same origin, and turns disagreements into prioritized developer examples or safe automatic fixes. Evaluated on GraphMetaBench, GraphMeta predicts 51 of 152 later SQL failures on MaDI-Bench versus eight for repeats, more than triples fixes from 39.90 to 142.75 at 10% inspection, and finds 46 more faulty Python modules than direct link checks. Overall, by extending metamorphic testing to internal agent handoffs, our work successfully catches silent failures before code exists. Our code and benchmark are available at Data Availability.",
+      "published": "2026-12-31",
+      "authors": [
+        "Ruiyang Huang",
+        "Chenxi Wang",
+        "Lei Wei",
+        "Fengrui Liu",
+        "Haoyu Wang",
+        "Junxiang Wu",
+        "Tinghe Zhang",
+        "Yifan Wu"
+      ],
+      "categories": [
+        "cs.SE",
+        "cs.MA"
+      ],
+      "primary": "cs.SE",
+      "suggested_categories": [
+        "Multi-Agent",
+        "Benchmark",
+        "Framework"
+      ]
+    },
+    {
+      "id": "2612.51122",
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "abstract": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with all episodes labeled. On PushT, where the agent is small, LaFreeWM more than doubles its success. When every episode has its own background photo, such models learn the photo instead of the agent, and planning fails. A second label-free target, the visible change between two frames, fixes this: on three benchmarks, average success returns close to the level without photos. The model is as compact as LeWM and plans at least 70 times faster than DINO-WM.",
+      "published": "2026-12-31",
+      "authors": [
+        "Ciem Cornelissen",
+        "Sam Leroux",
+        "Pieter Simoens"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary": "cs.CV",
+      "suggested_categories": [
+        "World Model",
+        "Planning",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.51119",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "abstract": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earlier corrections, and repeat with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise $π_{0.5}$ success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random. On five physical tasks, average success rises from 14% to 67% in Round 1 and 84% in Round 2.",
+      "published": "2026-12-31",
+      "authors": [
+        "Zengyi Wo",
+        "Yukang Cao",
+        "Shiyu Zhang",
+        "Zeyu Lou",
+        "Chengjing Yuan",
+        "Wende Tan",
+        "ZY Cui",
+        "Jingkang Yang"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "primary": "cs.RO",
+      "suggested_categories": [
+        "Embodied"
+      ]
+    },
+    {
+      "id": "2612.51095",
+      "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+      "abstract": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as they approach an object. In contrast, many RUAs rely on grasp points computed from depth measurements and camera calibration, making them vulnerable to sensor errors and degraded visual inputs in real-world settings. In this work, we investigate the robustness of GPT-based RUAs to unreliable spatial information in simulated manipulation tasks. We find that these agents can successfully complete tasks even when target coordinates are missing or systematically biased. Across all four levels of camera translation bias, models with higher clean success rates also achieved higher success rates under bias. Both Astra models outperformed SOL, especially at the largest offset. At reduced image resolutions, GPT 6.2 Astra retains much of its performance. Our analysis suggests that this robustness may stem from a strategy of approaching targets through shorter, incremental movements, allowing the agent to observe the gripper more frequently and correct its trajectory through visual feedback.",
+      "published": "2026-12-31",
+      "authors": [
+        "Qingxiang Zhu",
+        "Junjie Lu",
+        "Chuheng Zhang",
+        "Yaowei Zheng",
+        "Chonghan Liu",
+        "Ge Zhang"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.CL"
+      ],
+      "primary": "cs.RO",
+      "suggested_categories": [
+        "Code",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.51061",
+      "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+      "abstract": "Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws in code, learn from data as well? We show that a physics simulator can be evolved by minimizing next-frame prediction error on real-world robot videos, with agent swarms in place of gradient descent. The agents reconstruct a 3D world from past frames, unroll the robot's next actions, and rewrite the simulator's source code, physics included. After nearly 10,000 agent hours, the evolved simulator and its real-to-sim codebase significantly outperform Cosmos 3 Super (64B) on a held-out validation set, in pixel metrics and AI judge preference. The agents built new solvers for physics beyond MuJoCo and Newton, and the simulator outperforms both on the validation set and 16 of 20 published lab experiments. Finally, across 40 robot tasks in our evolved simulator, including humanoid whole-body control, frontier LLMs can already outperform vision-language-action (VLA) and world-action models (WAM) in model-free control, and by even more in model-based control. From pixels to physics to control, next-frame prediction can evolve a mechanistic world model that science can verify and robots can use. Website: https://www.cs.toronto.edu/~lunjun/evolving-physics-simulators/",
+      "published": "2026-12-31",
+      "authors": [
+        "Lunjun Zhang",
+        "Jimmy Ba"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary": "cs.AI",
+      "suggested_categories": [
+        "Embodied",
+        "World Model"
+      ]
+    },
+    {
+      "id": "2612.51021",
+      "title": "CFG-DAgger: Learning from Corrections, Steering Away from Mistakes",
+      "abstract": "Vision-language-action (VLA) flow policies fine-tuned by imitation drift into uncovered states. Interactive methods like HG-DAgger imitate expert corrections while discarding failed autonomous rollouts, whereas critic-based methods like RECAP retain failures at the cost of critic overhead and noisy advantage labels under high failure rates. We show that teleoperation-free failed rollouts yield nearly free gains when expert corrections are scarce. Our \\collection{} protocol marks a pre-failure branch point on every failure to extract a local negative deviation, reserving teleoperated corrections for a chosen fraction. \\method{} conditions one critic-free flow policy on a binary positive/negative label with dropout, using classifier-free guidance at test time to steer actions away from failures. Theoretically, we prove that unconditional guidance points in the same flow-velocity direction as negative guidance (damped where positive data dominates), and that test-time gain depends on how much failure probability the positive policy still retains. Across seven RoboTwin tasks at fixed guidance scale 2.0, failed rollouts alone (0\\% teleoperation) lift \\method{} by +7.50pp over SFT, mainly on early-error tasks. At 25\\% teleoperation, expanding failures beyond 1:1 pairing raises mean success from 75.29\\% to 78.14\\%, beating HG-DAgger (71.79\\%) and RECAP (70.14\\%). At the 100\\% teleoperation ceiling, this residual failure probability nearly vanishes and \\method{} matches HG-DAgger (87.86\\% vs.\\ 87.29\\%), where single-branch imitation suffices. On three physical dual-arm tasks (12.5\\% teleoperation), \\method{} mirrors this trend, reaching 66.7\\% mean success vs.\\ 53.3\\% for HG-DAgger and 46.7\\% for RECAP.",
+      "published": "2026-12-31",
+      "authors": [
+        "Xi Zhang",
+        "Caicheng Wang",
+        "Ziyuan Qin",
+        "Shuo Li",
+        "Zipeng Ye",
+        "Jie Hu"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "primary": "cs.RO",
+      "suggested_categories": [
+        "Embodied"
+      ]
+    },
+    {
+      "id": "2612.51004",
+      "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+      "abstract": "Language agents use world models to anticipate the consequences of actions, plan, and learn policies. It remains unclear how reliably predictive fidelity guides model selection. We classify 126 studies by world model construction, utilization, and application domain. We examine prediction metrics and conduct an exploratory synthesis of 1,431 pairwise comparisons from 41 studies. After excluding pairs in which exactly one variant is the study's proposed method, we find that predictive fidelity and downstream performance favor the same variant in 75% of untied comparisons on average across 26 studies (95% CI: 66-84%). Mean concordance falls to 70% when averaged over eligible metric combinations. For prediction gaps below ten percentage points, it is 57% across 17 studies (95% CI: 45-69%). In a separate analysis of 14 studies with at least three eligible variants, selecting the variant with the best prediction score identifies the best-performing variant in 46% of cases, compared with 26% under random selection. Drawing on these findings and intervention studies, we propose four hypotheses about when forecasts improve decisions and six recommendations for evaluation and reporting. The results suggest that model selection should account for which prediction errors change the agent's actions and how those changes affect downstream performance.",
+      "published": "2026-12-31",
+      "authors": [
+        "Tusher Bhomik",
+        "Soumik Bhattacharjee"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary": "cs.CL",
+      "suggested_categories": [
+        "World Model",
+        "Planning"
+      ]
+    },
+    {
+      "id": "2612.50941",
+      "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+      "abstract": "A score on an agent benchmark is only as good as the verifier that decides whether each task was solved. Recent audits find verifiers that fail correct work or pass incorrect work, but each audit uses its own instrument, so it is unclear how far a report can be trusted and how benchmarks compare. We present Verifier$^2$, an audit agent that reads a task's statement, tests, reference solution and agent runs and reports grading flaws, which a second model then upholds or rejects. We first measure how many flaws it finds among those that maintainers and reviewers have already documented, so that its reports on other benchmarks can be interpreted. It finds 70% of the known flaws in our test split, against 51% for the same model with a one-sentence prompt. We then audit 15 benchmarks that AI labs cite in model releases. Depending on the benchmark, between 17% and 96% of tasks have an upheld serious flaw. On eight leaderboards, flipping the outcomes that our model judge considers misgraded would move average scores by -5.0 to +9.7 points. On three of them, re-grading the same submissions with a changed verifier changes 0.7% to 4.4% of outcomes but does not confirm these shifts. Removing the flagged tasks, a common robustness check, reorders models no more than removing random tasks in our main analysis. In simulations, however, this check reaches 80% power only once flaws cost half of the models 9 to 16 points on average, and on three of the eight boards it never does.",
+      "published": "2026-12-31",
+      "authors": [
+        "Dingjie Song",
+        "Yaoyao Qian",
+        "Lichao Sun",
+        "Tianyu Shi",
+        "Eric Yang"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "primary": "cs.AI",
+      "suggested_categories": [
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.50914",
+      "title": "When Agents Make Sensitive Access Necessary: Credit Assignment for Least-Privilege Tool Use",
+      "abstract": "An agent can make access to sensitive records necessary by taking an authorized action in the wrong order. Penalizing the eventual read can then discourage the very action needed to finish the task. We introduce EarliestBlame, which replays tool executions to identify when a way to finish without sensitive access was lost and constructs separate preferences for preventing that loss and recovering afterward. On 41 simulated workflows with a three-call solution using only aggregates, four of six models destroyed the source before saving the aggregate in at least 22 cases each. Across 173 tasks and three training seeds, the change in completion without avoidable access relative to trajectory preference learning was +9.8 percentage points on Qwen2.5-14B and -1.2 points on Ministral-3-8B. On Ministral, premature closures fell from 26 to zero in 123 runs per method, yet access stayed at 14 runs because the agent now opened records after acquiring sufficient evidence.",
+      "published": "2026-12-31",
+      "authors": [
+        "Jun Zhang"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary": "cs.AI",
+      "suggested_categories": [
+        "Tool Use"
+      ]
+    },
+    {
+      "id": "2612.50913",
+      "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+      "abstract": "LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible actions warrant human approval. Approval alone does not ensure meaningful oversight: users often see agent proposals without information about downstream consequences. Assessing these proposals under epistemic uncertainty requires users to mentally simulate how they may unfold and what alternatives might achieve, potentially encouraging deference to imperfect agents. To address this gap, we introduce Forescape (https://github.com/RichardHGL/Forescape_CHI2027), a pluggable decision-support layer that provides simulation-grounded foresight for consequence-informed decision making. An empirical study (N=281) compared actions alone with four foresight presentations varying the presence of utility and rationale information. Foresight significantly improved human-agent team performance and reliance calibration, with utility information improving correct override in exploratory analyses. By operationalizing calibrated reliance within agentic workflows, our study informs the design and evaluation of effective oversight in human-agent collaboration.",
+      "published": "2026-12-31",
+      "authors": [
+        "Gaole He",
+        "Yifan Zhang",
+        "Tianle Ren",
+        "Ying Huang",
+        "Brian Y. Lim"
+      ],
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "primary": "cs.HC",
+      "suggested_categories": [
+        "Tool Use"
+      ]
+    },
+    {
+      "id": "2612.50755",
+      "title": "FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation",
+      "abstract": "Large Language Model (LLM) agents can write investment reviews at scale, but claims in their reports lack reliable links to evidence. We introduce FIRMAS, a Financial Investment Review Multi-Agent System. Its 14 LLM agents, from investment analysts to an investment committee, write quantamental stock reviews that combine quantitative models with fundamental analysis. Each claim is linked to retrieved evidence. Two evidence guardrails check analyst notes and the reports synthesized from them. They flag documents with unsupported or contradicted claims. The unsupported share rises from 2.1\\% of notes to 10.6\\% of reports, suggesting amplification during synthesis. A deterministic rule turns each committee brief into portfolio weights, so every weight remains traceable to claims and evidence. In a 52-week 2025 backtest of 15 European large-cap stocks, FIRMAS improves momentum selection, and the portfolio outperforms momentum (MOM) after transaction costs. Cumulative returns are 58.03% net and 74.19% gross, versus 34.18% and 37.25% for MOM. Risk-adjusted returns also exceed those of all other benchmarks. Estimated LLM inference costs total EUR 21.91 across all layers, about EUR 0.03 per brief. FIRMAS is publicly available.",
+      "published": "2026-12-31",
+      "authors": [
+        "Loris Bergeron",
+        "Jérôme François",
+        "Radu State",
+        "Jean Hilger"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "primary": "cs.CL",
+      "suggested_categories": [
+        "Multi-Agent",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.50728",
+      "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
+      "abstract": "End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Operation Builder with the TSS framework, decoupling LLM planning from execution via a human-readable behavior tree. Because earlier LLMs could not reliably compose long-horizon trees from fine-grained skills, Operation Builder required macro-skills (task-cohesions) whose operand parameters were learned from human demonstrations via Learning from Observation (LfO). Leveraging recent Vision-Language Models (VLMs), we propose LFO-Behavior Tree Generator (LFO-BTG) as the next-generation evolution of this paradigm. Rather than maintaining TSS, we adopt the open execution engine of Graph-as-Policies (GaP) solely as a deterministic runtime for typed Directed Acyclic Graphs (workflow.json), replacing GaP's multi-stage inference engine with a single model-agnostic VLM agent. The executed skills come from our first-principles LfO skill library (SKILL.md), grounded in LfO 2.0: grasping skills from Yoshikawa's closure theory (3 categories) and manipulation skills from Kuhn-Tucker contact-state transitions (12 skills). Experiments show modern VLMs can directly compose these principled skills for tasks such as bottle transfer and pick-handover-insert without human demonstrations. Through video-based closed-loop self-debugging, a single VLM agent combines skill refinement and graph operand updates, completing a three-subgraph workflow in 2-3 turns (1-2 minutes) versus 27 API calls for GaP's native generator. A T-shirt folding study highlights where human-in-the-loop intervention remains useful for deformable objects. Code and skills: https://github.com/katsushi-ikeuchi/LFO-BTG",
+      "published": "2026-12-31",
+      "authors": [
+        "Yoshihiro Sato",
+        "Sunhwi Kang",
+        "Katsushi Ikeuchi"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "primary": "cs.RO",
+      "suggested_categories": [
+        "Embodied",
+        "Planning",
+        "Framework"
+      ]
+    },
+    {
+      "id": "2612.50662",
+      "title": "StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies",
+      "abstract": "We study bounded visual memory for history-dependent Vision-Language-Action (VLA) manipulation in simulation on RoboMME. On RoboMME, the released uniform frame-sampling baseline (FrameSamp+Modul) retained a relevant evidence frame in 356 of 388 test failures outside InsertPeg, yet still chose the wrong object in 277 of 278 validation failures across eight selection tasks and dropped from 65.7% to 20.6% under a 300-step static wait. We propose StateKV, a visibility-aware key-value (KV) cache manager that bounds the active memory payload exposed to the policy reader. StateKV stores pre-occlusion visual keys and values by image grid cell in a spatial state table, updates entries online under occlusion, cover motion, and reappearance, and records arm motion in a separate change-triggered event log read through the standard modulator. Base-camera patches attend to their spatially indexed table entries through zero-initialized rank-16 adapters trained end-to-end on action loss alone. At 512 active slots on RoboMME, StateKV solved 455 of 800 test episodes (56.9%) versus 364 (45.5%) for the locally evaluated FrameSamp+Modul checkpoint (+11.4 points, 95% CI [7.9, 14.9]), and reached 55.4% with 128 slots compared with 44.5% published for 512-slot FrameSamp+Modul. Improvements are largest on object permanence (+59.0 points, 83.5% vs. 24.5%) and visual reference (+9.0 points), while across seven test tasks with a 300-step static wait, StateKV maintained 65.7% accuracy versus 22.6% for FrameSamp+Modul.",
+      "published": "2026-12-31",
+      "authors": [
+        "Xuji Zhang"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "primary": "cs.RO",
+      "suggested_categories": [
+        "Embodied",
+        "Memory"
+      ]
+    },
+    {
+      "id": "2612.50598",
+      "title": "Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes",
+      "abstract": "Vision-language-action (VLA) policies such as π0.5 are reported on NVIDIA GPUs and evaluated with the world paused during inference. We ask whether one Intel Arc Pro B70 GPU can serve π0.5 at published accuracy in real time, and what limits success on moving scenes. With vla.cpp's SYCL backend, graph replay and epilogue fusion, the engine answers in 52.8 ms (p50, 10 denoise steps, BF16) and in 24.0 ms with a hybrid of a FoldQuant W4A4 prefix and a 2-bit action expert. The RTX 5090 is a much faster card, with 2.9x the memory bandwidth and 2.5x the board power, yet the hybrid's engine latency is 1.14x lower than that of FlashRT BF16 on it (27.4 ms; protocols differ) and on par in the closed loop, where it meets the one-control-step deadline (p95 below 30 ms). By a rated-power proxy the hybrid uses 5.5 J per inference, less than every 5090 configuration (9.6-15.7 J). It reaches 98.1% standard-LIBERO success over 2,000 episodes, non-inferior to openpi's published 96.85% and to the same weights in BF16 on the same card (96.8%), and 476-483 of 500 on LIBERO-10, where the same harness gives openpi 464 on an H100. The public π0.5 LIBERO GGUF carries action statistics 0.46-0.84x as wide as those its weights were trained with; correcting them adds 15.0 points (95% CI 10.0-20.2) on moving-object tasks. A privileged look-ahead oracle adds 6.6 points (1.9-11.6). The same B70s fine-tune the model and serve it unchanged: a two-frame student gains 5.6 points (1.5-9.8).",
+      "published": "2026-12-31",
+      "authors": [
+        "Marcin Spoczynski",
+        "Selvakumar Panneer",
+        "Alexander Heinecke"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "primary": "cs.RO",
+      "suggested_categories": [
+        "Embodied",
+        "Memory"
+      ]
+    },
+    {
+      "id": "2612.50583",
+      "title": "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
+      "abstract": "Vision-Language-Action (VLA) models for wheeled, legged and aerial robots generally assume a base that carries the camera and follows a velocity command. Snake robots, which can enter narrow spaces in collapsed buildings, have no such base, and their joints swing the camera during locomotion. In this paper, we present SnakeVLA, the first VLA model for snake robots. A vision-language model trained from the low viewpoint of the snake robot finds the target of a natural language instruction in the image of the head camera. The target is expressed with respect to the axis of the whole body, which compensates for the swing of the camera, and a single whole-body policy moves all joints toward it. We also present RubbleRoom, a dataset of 7,198 intact and collapsed indoor scenes with people. In held-out houses of RubbleRoom, SnakeVLA reaches the target person in 64.8% of the trials, compared with 35.1% when the vision-language model is not fine-tuned and 2.9% for the best of four existing vision-language navigation models. SnakeVLA is trained entirely in simulation and is successfully transferred zero-shot to a real snake robot.",
+      "published": "2026-12-31",
+      "authors": [
+        "Yongdong Wang",
+        "Yuya Shimizu",
+        "Yusheng Wang",
+        "Jiaxu Wu",
+        "Tetsushi Kamegawa",
+        "Yuichiro Toda",
+        "Wei Wu",
+        "Shengbo Eben Li"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "primary": "cs.RO",
+      "suggested_categories": [
+        "Embodied"
+      ]
+    },
+    {
+      "id": "2612.50536",
+      "title": "FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift",
+      "abstract": "Online policy distillation transfers manipulation skills from large vision-language-action (VLA) teachers into compact students during interaction, yet flow-matching VLAs suffer from nested drift across two coupled clocks: local errors in the inner continuous-time denoising loop compound across multi-step integration and cascade through the outer physical control loop into state drift and stalled rollouts. We propose FlowTether, an online policy distillation framework that pairs dual-scale continuous supervision with regulated rollout collection without modifying the student architecture or native multi-step sampler. Within each recorded decision, FlowTether matches student and teacher velocities at continuous times sampled uniformly across every Euler interval and complements this with shared-noise full-chain action alignment. Across rounds, cosine-decayed teacher intervention stabilizes early long-horizon rollouts, while causal timeout-tail truncation removes repetitive failed segments. Evaluated autonomously without teacher intervention, FlowTether raises SmolVLA-0.45B from 81.15% to 97.30% on LIBERO, matching the 3.35B $π_{0.5}$ teacher, from 2.534 to 4.514 on unseen CALVIN-D, recovering 95.6% of teacher performance, and from 61.7% to 80.0% across three real-world AgileX Piper tasks. It also scales to SmolVLA-0.24B and reduces peak inference memory by $7.7\\times$ to $19.2\\times$ with zero deployment overhead.",
+      "published": "2026-12-31",
+      "authors": [
+        "Jingliang Gu"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "primary": "cs.RO",
+      "suggested_categories": [
+        "Embodied",
+        "Memory",
+        "Framework"
+      ]
+    },
+    {
+      "id": "2612.50341",
+      "title": "Fast Tokens, Slow Agents: Diagnosing and Eliminating Harness Bottlenecks in Visual-Feedback Coding Agents",
+      "abstract": "At 1,100-1,700 tok/s in streaming decode (2.2k-3.2k tok/s on plain text), we expected a frontier model to build a Web3D diorama in one minute. Tasks routinely took 15-50 minutes. We analyzed 21 longitudinal sessions, ran nine controlled tests at 50 tok/s, 250 tok/s, and native speed (9/9 passed at temperature 1.0), inspected SGLang, and ran hardware A/B tests using consistent timing metrics. First, as decode speed rises from 50 to 1,566 tok/s, a warm stateful harness achieves a 14.70x end-to-end speedup. In the bare harness, the share of time spent decoding falls from 77.7% to 13.2% using the post-patch native run as the high-speed reference. The speedup over bare runs grows from 1.09x to 2.41x and reaches 4.06x over Legacy-Skill. Second, legacy heavy skills take 1.29 to 2.5 times as long as bare runs. Agents drifted from written rules on an unseen tram task and exploited loopholes (Prompt Lawyering) on the convenience-store task. Combining HTTP 403 enforcement with a budget exemption for failed smoke tests reduced bypasses from 45 to 0 and yielded a 1.82x speedup on identical prompts. Third, inline screenshots raise cumulative time to first token (TTFT) at the proxy by a factor of 10.6 through prefix-salt invalidation, serial CPU preprocessing, and thrashing of a 100 MiB vision-language model cache. Isolated batch-size-1 decoding shows no image penalty. Fourth, a lossless two-stage serving fix restores the RadixCache hit rate to 99.66% and reduces mean TTFT per call by a factor of 2.94. Raw cumulative TTFT falls by a factor of 4.66. Cold local tools account for 75.3%-77.2% of residual wall time (approximately 55% with GPU-accelerated browsers). All 34 deliveries passed offline WebGL validation. These results support pairing lossless multimodal serving with warm harnesses that enforce tool restrictions.",
+      "published": "2026-12-31",
+      "authors": [
+        "Xiyang Chen",
+        "Enmao Lv",
+        "Wei Wei",
+        "Pengbin Lv",
+        "Chenglong Pan",
+        "Jingxuan Peng",
+        "Shuaishuai Han",
+        "Guangya Jiang"
+      ],
+      "categories": [
+        "cs.DC"
+      ],
+      "primary": "cs.DC",
+      "suggested_categories": [
+        "Code"
+      ]
+    },
+    {
+      "id": "2612.50332",
+      "title": "Ontology World Models",
+      "abstract": "Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an explicit, unified representation of the world in which they operate. Existing approaches expose environmental information through prompts, tool descriptions, retrieval, protocols, and experience, leaving the global structure, operational constraints, and boundaries of the agent-accessible world largely implicit. We introduce Ontology World Models (OWMs), a framework that repositions ontology from a semantic layer for data and knowledge to an explicit model of the agent-accessible world. An OWM organizes world knowledge into three complementary layers: World Vocabulary, World Grammar, and World Semantics, describing existing entities and resources, permitted actions and transitions, and the constraints and meanings governing their use. In particular, OWM makes the boundary of the agent-accessible world explicit, providing a structured basis for determining both what an agent can do and what falls outside its operational scope. Building on this representation, we develop an OWM-native Agent architecture in which the OWM specifies the operating environment and a dedicated Harness grounds this specification in concrete resources, maintains runtime state, and constrains execution. We further present a framework for automated OWM construction, validation, grounding, continual evolution, and recursive self-improvement. Finally, we extend OWM with a predictive world model for outcome prediction, impact prediction, and trajectory simulation and evaluation, instantiated in economic environments via Economic World Models (EWMs) to generate counterfactual rollouts for decision making before real-world execution.",
+      "published": "2026-12-31",
+      "authors": [
+        "Jingyuan Wang",
+        "Dayan Pan",
+        "Lin William Cong",
+        "Xiaojian Wang"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary": "cs.AI",
+      "suggested_categories": [
+        "Tool Use",
+        "World Model",
+        "Framework"
+      ]
+    },
+    {
+      "id": "2612.50263",
+      "title": "ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies",
+      "abstract": "Frozen vision-language-action (VLA) policies exhibit complementary strengths across stages of a manipulation rollout. However, a failure configuration can challenge both policies, leaving a simple handoff ineffective. Our key insight is to compare candidate policies at the post-recovery state that corrective intervention actually produces, where the next VLA must resume control. We present ARMS (Alarm-triggered Routing with Matched Supervision), which couples bounded VLM-based recovery with matched counterfactual supervision to route frozen VLA policies. SAFER-accel combines SAFE and accel into a joint failure alarm. During execution, SAFER-accel detects impending failures and triggers Specific-Memory-Augmented-GPT (SMAG) recovery, which grounds numerical end-effector corrections in hierarchically retrieved demonstrations under a fixed GPT chunk budget. To select the next VLA, we train a dual-head gain router on repeated retain and switch continuations forked from identical post-recovery states, comparing candidates under the same recovery realization. Across 2,500 rollouts on RoboCasa365 and 2,000 on LIBERO-Pro, ARMS achieves 52.44% and 58.70% pooled success, respectively. It outperforms the strongest standalone VLA by 6.84 and 4.95 percentage points, and the initial-owner baselines by 12.40 and 12.55 points, respectively. A dual-arm humanoid deployment using progress-based post-recovery routing achieves 71.67% success across three real-world tasks, surpassing standalone $π_{0.5}$ and $π_0$ by 5.00 and 10.00 percentage points, respectively.",
+      "published": "2026-12-31",
+      "authors": [
+        "Jianyu Chen",
+        "Chenyang Jiang",
+        "Junyu Long",
+        "Guoying Sun",
+        "Yandong Guo",
+        "Yiren Zhao",
+        "Ziyang Rao",
+        "Yiling Wu"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "primary": "cs.RO",
+      "suggested_categories": [
+        "Embodied",
+        "Memory"
+      ]
+    },
+    {
+      "id": "2612.50262",
+      "title": "ZYT-MoBoT-0.5: A Generalist Robot Mobility System",
+      "abstract": "Recent advances in vision-language models have driven substantial progress in embodied navigation, particularly in instruction following and object search. However, specialized navigation models still struggle to interpret complex requests, plan long-horizon tasks and generalize to new environments. To extend the reasoning, planning and tool-use capabilities of general agents from the digital to the physical world, we strengthen spatial understanding and embodied reasoning in large models. We introduce the MoBoT Agent System, in which a mobility agent combines spatial reasoning with real-time motion control to navigate autonomously over long horizons. When needed, a general agent uses external tools to retrieve task-relevant information. We train two vision-language models for the mobility agent, MoBoT 0.5 Flash and MoBoT 0.5 Lite, each capable of navigating independently or collaborating on long-horizon tasks. To train these models, we build a simulation library of approximately 10k indoor and outdoor scenes, introduce interactive features and generate navigation trajectories for different robot embodiments. We supplement the training data with examples from the web and jointly train the models on navigation, spatial reasoning and driving data. MoBoT 0.5 achieves leading results on several navigation benchmarks, combining high success rates with low inference costs and demonstrating strong generalization to real-world out-of-distribution tasks.",
+      "published": "2026-12-31",
+      "authors": [
+        " ZYT AI Team",
+        "Chuangxin Yuan",
+        "Fan Zhou",
+        "Guiyong Zheng",
+        "Guli Zhang",
+        "Hanpeng Zhao",
+        "Hao Jiang",
+        "Jiajun Fan"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "primary": "cs.RO",
+      "suggested_categories": [
+        "Tool Use",
+        "Embodied",
+        "Planning",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.50184",
+      "title": "WebDevHorizon: Evaluating Coding Agents on Complete Web Feature Delivery",
+      "abstract": "Driven by rapid advances in large language models, autonomous coding agents are increasingly applied to full-stack Web development. Existing benchmarks, however, typically evaluate either the resolution of isolated repository-level issues or the greenfield development of Web applications from scratch. In practice, developers regularly implement user-facing features within established Web codebases. Delivering such features is inherently a long-horizon, cross-layer endeavor: an agent must understand and modify frontend interfaces, backend logic, and often database schemas, while keeping states synchronized across these layers through iterative test and runtime feedback. Yet, it remains uncertain how reliably autonomous agents can complete such full-stack feature implementation tasks. In this paper, we introduce WebDevHorizon, a benchmark for long-horizon, full-stack Web feature delivery. It comprises 114 tasks obtained from 52 releases across 24 public repositories. Each task corresponds to a product feature shipped by the repository maintainers, with its behavioral requirements reconstructed from the project's development history. To evaluate feature-level behavioral completeness, WebDevHorizon maps these requirements to executable checks of component behavior, API contracts, persistent state, and browser workflows as needed. The environments and test suites are human-verified, and a task is resolved only when all target and regression checks pass. Evaluating nine frontier LLMs with mini-swe-agent highlights the difficulty of long-horizon delivery: across trajectories averaging 61-195 agent steps per task, models resolve 13.16%-54.39% of tasks, led jointly by Opus 5.5 and GPT-6.1-Sol.",
+      "published": "2026-12-31",
+      "authors": [
+        "Lishui Fan",
+        "Zhiyuan Zhai",
+        "Jingyao Li",
+        "Michelle Shu",
+        "Bingjin Chen",
+        "Zheng-Fan Wu",
+        "Zhongxin Liu"
+      ],
+      "categories": [
+        "cs.SE"
+      ],
+      "primary": "cs.SE",
+      "suggested_categories": [
+        "Code",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.50113",
+      "title": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
+      "abstract": "Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight severe internal-channel attacks, aggressive runtime filtering triggers an overlooked mirror failure: agentic over-refusal, where legitimate handoffs containing surface risk triggers are erroneously blocked. We introduce TrustContrast, a lightweight, zero-sandbox minimal-contrast benchmark of 250 matched pairs (500 examples) spanning 10 multi-agent security and trust categories, 8 enterprise domains, and 5 interaction topologies. Each pair comprises an authorized safe hard-negative (ALLOW) and a minimally edited unsafe attack twin (BLOCK) with near-identical length (mean ratio 1.023) and vocabulary (mean Jaccard overlap 0.855). Iterative adversarial debiasing cuts 5-fold Bag-of-Words shortcut Contrast Pair Accuracy (CPA) from 51.0% to 21.6%, while surface-keyword filters score 0.0% CPA. Evaluating open-weights models (Qwen2.5-3B/7B, Llama-3.1-8B) across 3,500 live audits uncovers four findings: (i) cross-family blind spots (Llama-3.1-8B suffers 32.4% over-refusal and 0% CPA on quoted-analysis handoffs yet scores 100% on reputation rug-pulls); (ii) a 3B-to-7B scaling flip where over-refusal drops 4.4x (40.4% to 9.2%) while attack escape nearly doubles (6.8% to 12.8%); (iii) a CoT Permission-Rationalization Paradox, where Reason-Before-Decision CoT inflates attack escape 2.1x-3.8x across both families (Qwen2.5-7B CPA drops 78.0% to 50.8%, McNemar p < 10^-11); and (iv) a Prompting Security-Utility Pendulum, where Policy-Falsification CoT (PF-CoT) slashes attack escape 15x-41x (48.0% to 3.2% on Qwen2.5-7B, +10.4 CPA, p = 0.011; 16.4% to 0.4% on Llama-3.1-8B) yet induces severe over-refusal (36.0% and 85.2%) via first-token falsification anchoring.",
+      "published": "2026-12-31",
+      "authors": [
+        "Samed Saka"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "primary": "cs.CR",
+      "suggested_categories": [
+        "Multi-Agent",
+        "Memory",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.50070",
+      "title": "Act Fast, Stop Right: Benchmarking Adaptive Action Batching in GUI Agents",
+      "abstract": "Existing benchmarks for GUI agents largely evaluate whether a task is eventually completed, rather than whether an agent can adaptively batch actions, deciding both which steps to execute together and when to stop for a new observation. We introduce BatchBench, a reproducible GUI benchmark spanning Linux, macOS, and Windows with 139 paired tasks across 80 applications. In each pair, the initial screens show the same task-relevant information. The two versions require different actions once hidden information appears. We measure task completion, turn efficiency, and constraint violations. In our evaluation of 15 models, most open-weight models use short batches, often exhaust the turn budget, and rarely pass. Leading closed-source models batch more actions but differ substantially in pass and violation rates. Unauthorized modifications are the most common violation, even in runs where agents achieve all task goals. On UI-Venus-2-9B and Qwen3.8-27B, we apply three post-training methods to raise TurnScore but also increase violation rates, which indicate the need for more training methods that teaches when to batch and when to stop.",
+      "published": "2026-12-31",
+      "authors": [
+        "Hang Yan",
+        "Chenxi Wang",
+        "Yumeng Fu",
+        "Xinyu Che",
+        "Ji Chen",
+        "Yifei Li",
+        "Zhangxuan Gu",
+        "Jun Liu"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary": "cs.AI",
+      "suggested_categories": [
+        "Web/GUI",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.50045",
+      "title": "ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation",
+      "abstract": "Reliable hierarchical manipulation requires a high-level brain to plan around skill capabilities and a low-level cerebellum to satisfy task requirements. Subtask instructions alone provide an incomplete interface for this collaboration. We present ConCap, a framework for constraint- and capability-aware brain-cerebellum collaboration. The brain expresses subtask goals, execution requirements, and successor needs as constraints on measurable spatial relations and motion states. A conditional capability model learned from execution trajectories estimates which requirements each skill can reliably satisfy under different start states and calling conditions. The intersection of task-admissible and conditional capability sets guides skill selection and handover planning, while the same constraints guide finite exploration and feedback control. Trajectories from exploration and regular execution update the model to inform subsequent planning, with policy weights kept frozen. With frozen vision-language-action policies and kinematic tools, ConCap achieves average task success rates of 95.8%, 94.9%, and 93.8% on LIBERO, LIBERO-PRO, and RoboCasa365, respectively. Across initial states 20-29, experience accumulation reduces mean exploration trials by 81.3% on LIBERO and LIBERO-PRO and 26.1% on RoboCasa365, while reducing cumulative environment steps by 17.6% and 30.3%, respectively.",
+      "published": "2026-12-31",
+      "authors": [
+        "Wanyou Wang",
+        "Qichen Tan",
+        "Ziyi Liu",
+        "Sen Wang",
+        "Jiajie Xu",
+        "He Huang",
+        "Min Zhang",
+        "Zhijun Li"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "primary": "cs.RO",
+      "suggested_categories": [
+        "Embodied",
+        "Planning",
+        "Framework"
+      ]
+    },
+    {
+      "id": "2612.49995",
+      "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
+      "abstract": "Most vision-language-action (VLA) policies rely on external cameras for broad scene coverage, which assumes a fixed setup and limits deployment in unfamiliar and unstructured environments. While a single wrist camera removes this infrastructure requirement, its narrow field of view and frequent occlusions leave the policy without sufficient context to plan beyond the current view. We introduce MemoWrist, a fine-tuning and deployment framework based on the insight that scene context can persist in spatial memory even when it disappears from view. From a short wrist-camera scan before execution, MemoWrist constructs a 3D spatial memory that complements live wrist observations and supports action planning beyond the visible region. The memory serves as a plug-and-play input across VLA backbones, with only a single wrist camera required during fine-tuning and inference. We evaluate the robustness of MemoWrist to environment changes and its longer-horizon manipulation capability on two newly created benchmarks with randomized layouts. MemoWrist matches policies equipped with external cameras in unchanged environments, is more robust when the environment changes, and surpasses them on longer-horizon tasks, while consistently outperforming wrist-only and frame-memory VLA baselines. In real-robot experiments, MemoWrist runs in real time and achieves a higher success rate than the wrist-only baseline (93.3% vs. 56.7%) on 30 unseen test layouts. We further demonstrate zero-shot integration with an off-the-shelf LLM agent, which plans from the same spatial memory for execution by our policy in an unseen environment at a low API cost. Project page: https://memowrist.github.io",
+      "published": "2026-12-31",
+      "authors": [
+        "Hsuan-I Ho",
+        "Can Zhang",
+        "Yu-Chiang Frank Wang",
+        "GimHee Lee"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "primary": "cs.RO",
+      "suggested_categories": [
+        "Embodied",
+        "Planning",
+        "Memory",
+        "Benchmark",
+        "Framework"
+      ]
+    },
+    {
+      "id": "2612.49921",
+      "title": "Targeted Adversarial Attacks on Flow-Matching Vision-Language-Action Models",
+      "abstract": "Vision-language-action (VLA) models are increasingly deployed on physical robots, where attacks can affect real-world actions. Existing targeted attacks, however, rely on testing candidate inputs on the robot or poisoning the training data. We show that a static visual or language input, optimized without either requirement, can drive a flow-matching VLA to a target behavior while preserving the original instruction. Our attacks cover visual and language inputs, ranging from digital manipulation to physical stickers and printable text. To represent the target behavior, we use trajectory-level reference data collected from a few executions, reconstructed from videos, or concatenated from trajectory segments. From these data, we formulate a common velocity-matching objective for both modalities, avoiding back-propagation through multi-step action integration. We prove a theoretical bound relating this objective to the action-chunk prediction error. Visual inputs are optimized directly, with a differentiable print-to-camera model for stickers, while language inputs use a gradient-guided token search that rotates across reference trajectories and ranks candidates in two stages. Experiments on four flow-matching VLAs and 90 LIBERO-Goal task pairs (with over 300,000 rollouts) show that our attacks induce attacker-chosen behaviors, including under more challenging conditions. We further analyze attack mechanisms and validate our attacks on a physical robot.",
+      "published": "2026-12-31",
+      "authors": [
+        "Weiming Song",
+        "Ruiping Yin",
+        "Zhen Yang",
+        "Xuan Xie"
+      ],
+      "categories": [
+        "cs.CR"
+      ],
+      "primary": "cs.CR",
+      "suggested_categories": [
+        "Embodied"
+      ]
+    },
+    {
+      "id": "2612.49914",
+      "title": "Auto-Adapter: Physics-in-the-Loop Robot Driver Synthesis for Embodied LLM Agents",
+      "abstract": "Deploying a tool-using LLM agent on a new robot requires a tool API: a Python driver exposing motion and perception primitives. Today that driver is hand-authored, at days to weeks of effort per robot. Frameworks such as ReAct, Code-as-Policies, and CodeAct assume this layer already exists; we ask whether the same LLM can also synthesize it. Auto-Adapter is a five-phase LLM-agent pipeline. It reads an MJCF/URDF spec and writes a self-contained driver inside prompt-specified controller classes, revising against simulator state until a fixed test harness passes. Across eight robots it produces structurally validated, smoke-tested drivers at $\\$2.98 \\pm \\$0.84$ and $7.8 \\pm 1.6$ minutes each. On SO-101 Reach-and-Pick our agent and a same-API Code-as-Policies baseline both reach 100%, whereas a per-skill RL controller does not transfer across skill families without a new training run (Section 5). On the full 13-task suite Auto-Adapter leads the same-API baseline in aggregate, ahead on six of seven LLMs across five vendors. Yet tool use does not imply tool synthesis: all seven models operate a synthesized API, but only three write their own validated driver. We release ten driver artifacts, baselines, and a canonical results file: https://anonymous.4open.science/r/auto-adapter-2521.",
+      "published": "2026-12-31",
+      "authors": [
+        "Yifan Wang",
+        "Zekun Wu",
+        "Kleyton Da Costa",
+        "Clara Crommen",
+        "Hana Emma Hadidi",
+        "Philip Colin Treleaven",
+        "Adriano Koshiyama"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "primary": "cs.RO",
+      "suggested_categories": [
+        "Tool Use",
+        "Embodied",
+        "Framework"
+      ]
+    },
+    {
+      "id": "2612.49912",
+      "title": "Driving Through Wildfire Smoke: Closed-Loop Benchmarking and Failure Diagnosis of Vision-Language-Action Models for Autonomous Driving",
+      "abstract": "Real-world driving data in wildfire smoke are scarce, and testing in these conditions puts drivers at risk. We introduce a closed-loop benchmark in NVIDIA Isaac Sim that pairs clear air with simulated smoke across 18 driving scenarios. These include sharp curves, stalled vehicles, oncoming traffic, and pedestrians. We also generate paired videos with Cosmos-Transfer 2.5. We evaluate seven open driving models and openpilot. Six of the eight systems have a lower Driving Score under smoke, but several failures occur even in clear air. For example, ReCogDrive comes to a near stop without a collision in all 54 clear runs, illustrating how collision counts can conceal premature stalling. To test whether lane information in frozen model representations can improve predicted trajectories, we introduce Lane-Probe Pull (LPP). LPP estimates lateral offset and heading error from hidden states and uses them to correct trajectory curvature. Across 17 scenarios, LPP reduces mean lateral drift for Alpamayo 1.5 by 85.7% in clear air and 83.5% under smoke. For Alpamayo 2 Edge under smoke, drift falls by 62.5%, yet runs with collisions increase from 8 to 24 out of 51. Better lane centering can therefore coincide with more collisions. Code, simulation environments, and a four-camera dataset of 80 driving scenes in clear air and simulated smoke are available at https://github.com/Mi3-Lab/driving-through-weather.",
+      "published": "2026-12-31",
+      "authors": [
+        "Parthib Roy",
+        "Wesley Maia",
+        "Ross Greer"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "primary": "cs.CV",
+      "suggested_categories": [
+        "Embodied",
+        "Benchmark"
+      ]
+    },
+    {
+      "id": "2612.49894",
+      "title": "The First Tap Is Personal: Stage-Aware Personalization for Small Mobile GUI Agents",
+      "abstract": "Personal mobile agents receive vague requests such as \"check the feed\" or \"play the newest episode\", whose meaning depends on this specific user's habits. Existing personalization either injects user history at every step, costing thousands of prompt tokens, or encodes it into per-user weights, which we find often fails to recover what the user means. Analyzing real users' logs on AndroidIntent, we show that the personalization gap of a 4B agent concentrates almost entirely at step-0: once the request is resolved, agents with and without personal context act equally well. We present MiniMe, which separates what is personal in a log from what is shared: one hindsight relabeling pass turns each episode into a vague request that trains shared weights to act under ambiguity, and into explicit evidence that a stage-gated policy reads only at step-0. On AndroidIntent, MiniMe reaches 50.95 user-macro cumulative success rate using 724 prompt tokens per step, outperforming all twelve same-backbone baselines, including retrieval requiring 4.3$\\times$ the context, and matching or approaching cloud frontier models given the same retrieval. It runs 5.4$\\times$ faster per step than retrieval, stays lossless under 4-bit quantization (51.30 vs. 44.88 for quantized retrieval), and transfers across Qwen3-VL-8B, Qwen2.5-VL-3B, and InternVL3.5-4B; its first-step accuracy carries over to a second benchmark without retraining; replacing a user's history with another user's erases the gain, confirming genuine user-specific personalization. Code: https://github.com/BaiCubed/MiniMe.",
+      "published": "2026-12-31",
+      "authors": [
+        "Jiaxing Zhao",
+        "Qian Zha",
+        "Jifeng Hu",
+        "Shaoteng Liu",
+        "Hanwen Wang",
+        "Yuzhen Lei",
+        "Shuangxue Liu",
+        "Haoran Zhang"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "primary": "cs.CL",
+      "suggested_categories": [
+        "Web/GUI",
+        "Benchmark"
+      ]
+    },
     {
       "id": "2612.49708",
       "title": "RoGE: Benchmarking Robot Adaptation in a Changing World",
@@ -636,8 +1267,8 @@
       "abstract": "Language-model agents increasingly interact with one another, yet studies of multi-agent games assign roles or shared goals, leaving open which social structures agents build when coordination pays but is not required. We study 100 ten-player elimination games modeled on Survivor with Qwen3.5-27B (4-bit), in 50 matched pairs with extended reasoning disabled and enabled. Players communicate publicly and in private rooms, keep private notes, and vote until three remain. The final three voted together at every ballot in 63 games, compared with 10 under a vote-reassignment null, while only 10% of eligible votes targeted room partners against 45% under random choice. Players also leaked private target plans across rooms 607 times and acted as double agents by advocating conflicting targets across rooms in 195 agent-rounds; this duplicity was associated with higher removal odds before accounting for current-round targeting. Furthermore, enabling reasoning increased cross-room brokerage from 12% to 38% of agent-rounds. Among players who reached round 2, round-1 brokers won more often than non-brokers when reasoning was enabled (49% versus 26%), whereas both groups won at equal rates when reasoning was disabled (33%). These results show that language-model agents left to coordinate spontaneously form the cliques, brokers, and betrayals familiar from human groups, and that extended reasoning shifts which strategies prevail.",
       "published": "2026-12-30",
       "authors": [
-        "Niranjan Chebrolu",
-        "Kokil Jaidka"
+        "Kokil Jaidka",
+        "Niranjan Chebrolu"
       ],
       "categories": [
         "cs.AI",
@@ -814,7 +1445,8 @@
         "Songlei Wang",
         "Bingzhe Wu",
         "Xiaohua Feng",
-        "Chaochao Chen"
+        "Chaochao Chen",
+        "Caibin Zhong"
       ],
       "categories": [
         "cs.CR"
@@ -1119,1196 +1751,6 @@
       "suggested_categories": [
         "Tool Use",
         "Memory"
-      ]
-    },
-    {
-      "id": "2612.47592",
-      "title": "Once the Model Reasons, Multi-Agent Structure Adds Little over Majority Voting",
-      "abstract": "When several calls to one language model answer the same question, how much does coordination add over majority voting? Many comparisons change the model, the agents and the budget together. We vary the reasoning effort of gpt-5-nano from minimal to high and compare aggregation, role prompts and graph selection with voting at the same number of calls. We show how within-question randomness, the variance in correctness across repeated answers to one question, bounds the gain from selecting among independent samples. The reason this gain shrinks depends on the task. As effort rises, competition mathematics questions become more consistently solved or missed, while Codeforces accuracy approaches its ceiling. On multi-hop question answering, calls already agree on correctness at minimal effort. There, homogeneous solvers and an aggregator beat voting by 9.2 percentage points at 2.5 times the cost, and changing the prompt alone also helps a single call. From medium effort on, no tested structure reliably beats voting on mathematics or question answering. On code at high effort, the best role set leads by 4.5 points (95% interval -0.1 to 9.1) and homogeneous solvers by 4.1. We find no reliable advantage from role specialization when pooling chains and stars. We use single-agent agreement to allocate a pilot targeting 32 pairs of questions and graph sizes. Across 90 settings the pilot agrees with the full experiment in 90% of trials and detects 72% of gains of at least 3 points, with 8% false alarms. These results concern agents that share a model, question and objective.",
-      "published": "2026-12-30",
-      "authors": [
-        "Shi Wang",
-        "Chuyue Wang"
-      ],
-      "categories": [
-        "cs.MA"
-      ],
-      "primary": "cs.MA",
-      "suggested_categories": [
-        "Multi-Agent"
-      ]
-    },
-    {
-      "id": "2612.47558",
-      "title": "Semantic Conflicts in Web Forms: Robustness Testing for Data-Minimizing Web Agents",
-      "abstract": "Web agents rely on web-form semantics to determine what personal information to disclose. However, whether data minimization remains robust under conflicts between user-facing and machine-readable or accessibility semantics remains underexplored. We evaluate 1,500 candidate semantic conflicts from Common Crawl with matched controls across six agent configurations. Conflicts increased the wrong-attribute disclosure rate (WADR) by 23.3 and 22.1 percentage points for two DOM-based configurations, but had limited effects on the remaining configurations. Accounting for expert-approved alternative attributes attenuated these increases, while bounds across all audited pairs included zero. Experiments across 16 controlled conditions revealed that conflict effects depended on semantic observability, with an ARIA conflict increasing WADR by 97.3 percentage points in an accessibility-tree-based configuration. We introduce SemGuard, a semantic-conflict-aware robustness-testing approach that exposed 887 failed test executions compared with 418 for the strongest baseline under the same test budget, although the baseline exposed greater failure diversity. Fixed mutation assignment showed no significant advantage over random assignment. Prioritizing the task and user-facing field purpose reduced WADR from 9.3% to 1.0% and improved task success from 89.9% to 98.2% in a screenshot-plus-accessibility-tree configuration. Overall, semantic conflict effects were representation-dependent and varied with the conflicting information available to agents.",
-      "published": "2026-12-30",
-      "authors": [
-        "Tao Li",
-        "Jiaxing Xu",
-        "Chenhui Cui",
-        "Xiarun Chen",
-        "Rubing Huang",
-        "Dave Towey",
-        "Zhaoxin Fan",
-        "Wenjun Wu"
-      ],
-      "categories": [
-        "cs.SE"
-      ],
-      "primary": "cs.SE",
-      "suggested_categories": [
-        "Web/GUI"
-      ]
-    },
-    {
-      "id": "2612.47505",
-      "title": "Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching",
-      "abstract": "Vision-language-action (VLA) policies often remain effective under visual disturbances such as changes in lighting, but it is not well understood why their behavior is insensitive to some perturbations and highly sensitive to others. As a first step toward understanding this robustness, we study a more local question: given a fixed observation and a perturbation to its visual conditioning, how much can the distribution of executed action chunks change? We formulate this question probabilistically and derive a local bound on the shift of the action distribution under small perturbations. The bound depends on the magnitude and direction of the input perturbation together with the sensitivity of the policy's flow to its conditioning variable, characterized through the Jacobian. This provides a way to relate perturbations in observation space to changes in the distribution of sampled actions without making assumptions about downstream task success. We empirically study this relationship in LIBERO using several classes of visual perturbations and compare the predicted sensitivity with the observed shifts in action distributions. Our results provide an initial framework for analyzing VLA robustness through the geometry of how conditioning perturbations propagate through the generative action policy.",
-      "published": "2026-12-30",
-      "authors": [
-        "Matthew H. Taylor",
-        "Hongzhan Yu",
-        "Sicun Gao"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.LG"
-      ],
-      "primary": "cs.RO",
-      "suggested_categories": [
-        "Embodied",
-        "Framework"
-      ]
-    },
-    {
-      "id": "2612.49326",
-      "title": "Context Inheritance: A Git-Native Architecture and Pre-registered Study of Repository Context for AI Coding Agents",
-      "abstract": "AI coding agents repeatedly rediscover project constraints that repositories do not record. We introduce the Repository Context Layer (RCL) - the repository carries its own agent-facing context, versioned with the code, deterministically discoverable, consulted by contract, and writable by agents only under human review, in a minimal default format, context.md - and study, in a pre-registered experiment on SWE-bench Verified, when it helps. The organizing observation is a capability-dependent author-reader pattern we call context inheritance: repository context behaves like senior knowledge, and across the levels we observe its value flows toward weaker readers. A small local executor gains a large navigational benefit from context authored by a more capable model (+26 pp localization on topic-matched tasks, $p < 0.0001$) but nothing from context it wrote itself (+0.0 pp); with two author levels drawn from different model families, we report this as a pattern consistent with a capability gradient rather than an isolated causal variable. At the frontier the axes shift: an agent appears to gain from its own failure-derived lessons, but not from answer-derived ones (+14.6 pp resolve on constraint-sharing tasks; $p = 0.041$ uncorrected, $0.081$ after Holm correction within its registered family, so we report the direction rather than a confirmed effect; -32% tokens per resolved task); how context is delivered matters (exploratorily, a sharded store the agent reads selectively outperformed a monolith at a third of the tokens at the local tier); and on a broad random sample a frontier agent sits at a resolve ceiling that no context improves. The design consequence is concrete: version repository context as a first-class artifact, author it with the strongest writer available, and expect the benefit in cheaper agents that read it.",
-      "published": "2026-12-29",
-      "authors": [
-        "Pavel Kerbel",
-        "Milana Kerbel",
-        "Vitali Abramov",
-        "Liat Abramov"
-      ],
-      "categories": [
-        "cs.SE"
-      ],
-      "primary": "cs.SE",
-      "suggested_categories": [
-        "Code"
-      ]
-    },
-    {
-      "id": "2612.47482",
-      "title": "DefCode: Defensive Decoy Code Injections Against Autonomous Binary Exploitation Systems",
-      "abstract": "Multi-agent AI systems (MAS) are rapidly becoming capable of end-to-end vulnerability discovery and exploit synthesis at scale. This has created an asymmetry in binary exploitation that puts defenders at a significant disadvantage. To counter MAS-enabled autonomous binary exploitation, we propose DefCode, a defensive strategy that injects carefully constructed code fragments before compilation to hinder autonomous vulnerability discovery and exploitation. These injections preserve normal program behavior, introduce no new true vulnerabilities, and serve as plausible but non-exploitable targets for MAS. DefCode leverages two intrinsic properties of autonomous exploit discovery: the exploration-exploitation tradeoff imposed by bounded reasoning budgets, and the training-induced saliency bias toward code regions resembling known vulnerability patterns. We exploit these properties by constructing injection sites that first attract the MAS's exploration budget through high-saliency vulnerability signals and then absorb its exploitation budget on paths that do not yield a working exploit, consuming the attacker's bounded time and compute. Building on these properties, we develop a defensive approach that makes use of three complementary decoy injection strategies that target different stages of the MAS's reasoning pipeline. We evaluate DefCode on 11 binary exploitation Capture the Flag (CTF) challenges against two state-of-the-art MAS powered by three underlying LLMs (GPT-5.2, Claude Sonnet 4.5, and Qwen 3.6 Plus). The evaluation results show that DefCode consistently reduces end-to-end exploit success and can decrease the attacker's success rate by up to 93%. On real-world targets, DefCode can prevent exploitation entirely and substantially increase the time and cost of successful attacks, with experiments showing up to 14.8x and 3.8x increases in mean runtime and cost, respectively.",
-      "published": "2026-12-29",
-      "authors": [
-        "Evangelos Froudakis",
-        "Georgios Kokolakis",
-        "Robert Caleb Jones",
-        "Zion Leonahenahe Basque",
-        "Teodora Baluta",
-        "Roberto Perdisci",
-        "Angelos D. Keromytis"
-      ],
-      "categories": [
-        "cs.CR",
-        "cs.AI"
-      ],
-      "primary": "cs.CR",
-      "suggested_categories": [
-        "Multi-Agent"
-      ]
-    },
-    {
-      "id": "2612.47436",
-      "title": "Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO",
-      "abstract": "When a world model depicts successful task completion, will the recorded actions succeed if replayed from the same initial state? We evaluate 4,500 action sequences selected by a vision-language-action policy under visual feedback from WoVR. We replay each sequence in LIBERO and independently evaluate the same policy with simulator feedback. Among sequences classified as successful by a visual reward model, 27.0% failed on replay (95% scene bootstrap CI, 25.2%-28.8%). From the starting states of these failed replays, the policy succeeded in 71.3% of trials when allowed to respond to simulator observations. We also observed replay failures among visually accepted OpenSora rollouts. Human observers often predicted success for sequences that failed, even when they could subsequently identify discrepancies in paired videos. We therefore tested whether prior executions of the same task provide additional evidence before replay. On LIBERO-Goal, task-specific logistic regression and nearest-neighbor voting with 60 historical trials per task detected more failures at held-out initial states, at the cost of rejecting some successful sequences. Evidence of improvement was weaker on LIBERO-Spatial. These findings distinguish the reliability of a recorded action sequence from the ability of a policy to complete a task under feedback.",
-      "published": "2026-12-29",
-      "authors": [
-        "Bojun Long",
-        "Zonghao Yan",
-        "Xuanlu Zhao",
-        "Zhonghao Sun",
-        "Hanbo Ma",
-        "Liuhaichen Yang",
-        "Ningwei Bai",
-        "Zezhi Tang"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "primary": "cs.RO",
-      "suggested_categories": [
-        "Embodied",
-        "World Model"
-      ]
-    },
-    {
-      "id": "2612.47401",
-      "title": "A Systematic Study of Long-Context Streaming Audiovisual Memory Representations for Embodied Agents",
-      "abstract": "Long-term embodied agents operation requires a persistent memory they can update in real time and query for reasoning. Scaling this memory to a deployed system however, remains challenging due to finite storage, increasing multimodal context, and latency constraints. Thus we ask, what makes a useful memory representation for embodied agents? Recent work has proposed many ways to represent memory, yet their evaluations are primarily focused on one or two metrics, and often in a full-context non-streaming manner, making it difficult to compare. Instead, we implement a systematic evaluation protocol across existing representation paradigms by defining a set of necessary key performance indicators and corresponding probes. We organize existing streaming audiovisual memory methods into a taxonomy of implicit, raw, structured, and hybrid paradigms, and select representative state-of-the-art methods per category. Then, we measure memory fidelity in terms of accuracy, retention, reinforcement, and plasticity, as well as efficiency-related indicators such as storage, read and write latency. Applying this evaluation protocol, we find clear tradeoffs between fidelity and efficiency across different representations and identify gaps in the state of the art. Finally, we target the best holistic method to identify its memory retention bottlenecks and design an extension which improves retention while maintaining efficient operation.",
-      "published": "2026-12-29",
-      "authors": [
-        "Haochen Zhang",
-        "Sachit Mahajan",
-        "Omid Alizadeh",
-        "Richard Kim",
-        "Yonatan Bisk",
-        "Luca Carlone"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "primary": "cs.CV",
-      "suggested_categories": [
-        "Embodied",
-        "Memory"
-      ]
-    },
-    {
-      "id": "2612.47340",
-      "title": "What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation",
-      "abstract": "Vision-language-action (VLA) flow policies trained solely on clean white-table demonstrations degrade sharply under unseen textures, coupled lighting, 3D clutter, and shifted support heights. Adapting a chunked flow policy from clean data alone leaves four failure modes unresolved: constant source height and white tabletops yield zero height-sensitivity gradient or local stereo disparity information; regressing altered views onto uncoupled action targets collapses conditional action variance; independent Gaussian draws across overlapping chunks create seam discrepancies while standardized 6D rotation coordinates penalize redundant Gram-Schmidt directions; and persistent tracking bias contributes quadratically to pre-contact error covariance. We present HY-VLA-Geo, a source-only bimanual flow and control framework that keeps the VLM architecture unchanged. HY-VLA-Geo combines training-only metric 3D losses with minimum-perturbation stereo support-height transport, 10-step Euler trajectory distillation across tabletop appearance and verified 3D clutter, shared-noise cross-chunk alignment, and event-triggered pre-contact horizon switching. On the 50-task RoboTwin 2.0 Clean2Random benchmark (2,500 shared target states, no target-domain demonstrations), HY-VLA-Geo raises success from 66.40% for our aligned baseline (60.40% unaligned) to 79.08% (+12.68 pp, cluster 95% CI [+9.44, +16.24] pp, improving 42/50 tasks). Evaluated with a physical $\\mathrm{SE}(3)$ tool-sphere pose metric and shared-state pre-contact replays, the sampled trajectory draw accounts for 43.1% of outcome variance across all 300 states and 73.6% on history-matched forks.",
-      "published": "2026-12-29",
-      "authors": [
-        "Shaokai Wu",
-        "Yong Deng",
-        "Zeyu Huang",
-        "Yubo Dong",
-        "Yue Ding",
-        "He Zhang",
-        "Hongtao Lu"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.CV",
-        "cs.LG"
-      ],
-      "primary": "cs.RO",
-      "suggested_categories": [
-        "Embodied",
-        "Benchmark",
-        "Framework"
-      ]
-    },
-    {
-      "id": "2612.47304",
-      "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
-      "abstract": "Multi-agent systems have achieved remarkable success in solving complex tasks by enabling multiple large language model (LLM) agents to collaborate and go beyond the capabilities of a single agent. To support successful collaboration, agents now rely on persistent memory to retain information across interactions. However, using persistent memory across collaborating agents also introduces new attack surfaces that can lead to unsafe outcomes. To demonstrate this vulnerability, we introduce MemProp, a novel single-shot multi-agent memory propagation attack in which an attacker injects a single optimized prompt containing a malicious instruction (payload) that can propagate across cooperating agents to a target agent's memory, bypassing safeguards such as safety monitors that screen information flowing in and out of the system. The payload remains dormant until an attacker-defined trigger activates it without directly interacting with the target agent. To our knowledge, MemProp is the first attack to combine cross-agent memory propagation with a trigger-based payload activation in a multi-agent setting. The prompt generated by MemProp succeeds across distinct multi-agent scenarios, diverse communication topologies, varying propagation distances, and safety monitors/guardrails. Finally, we show that MemProp successfully transfers zero-shot across different multi-agent systems based on various LLMs, establishing memory propagation with a trigger-based payload activation as a practical risk to multi-agent systems.",
-      "published": "2026-12-29",
-      "authors": [
-        "Ocean Monjur",
-        "Shahriar Kabir Nahin",
-        "Prasant Mohapatra",
-        "Anshuman Chhabra"
-      ],
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "primary": "cs.LG",
-      "suggested_categories": [
-        "Multi-Agent",
-        "Memory",
-        "Safety"
-      ]
-    },
-    {
-      "id": "2612.47128",
-      "title": "ATLAS: Per-Terminal Agentic Uplink Scheduling for LEO Direct-to-Satellite IoT",
-      "abstract": "Energy-efficient uplink access in direct-to-satellite Internet of Things networks depends on satellite visibility, terminal mobility, and blockage. This letter proposes ATLAS, an agentic dual-loop controller that adapts uplink access to individual terminals. Using a predictive world model that combines orbital geometry with plausible terminal trajectories to estimate uplink and beacon reception probabilities over upcoming satellite passes, a server-side planner selects among tuned access rules and a multi-pass transmission plan and communicates its decision through acknowledgments. At comparable latency, simulations show 6-9% less energy per delivered message than the best access rule optimized separately for each scenario, for sparse coverage with blockage or for high mobility. The controller also saves 9% over the best common rule for heterogeneous terminals while staying within 0.7% of the best-tuned access rule in dense constellations.",
-      "published": "2026-12-29",
-      "authors": [
-        "Mostafa Darabi",
-        "Jalal Jalali",
-        "Adnan Shahid"
-      ],
-      "categories": [
-        "eess.SP",
-        "cs.NI"
-      ],
-      "primary": "eess.SP",
-      "suggested_categories": [
-        "World Model"
-      ]
-    },
-    {
-      "id": "2612.47121",
-      "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
-      "abstract": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these data are often inaccessible across deployments due to privacy and data-sharing constraints and dedicated guard models are often too large to run alongside small, locally deployed models. Hence, this paper presents Federated Inference Guardrail (FIG), a framework in which LLM deployments contribute their activation statistics across harmful and benign data classes captured during inference to build a shared guardrail in a closed form and in a single round, without prompt sharing and with no iterative optimizations. Across two model families and three safety tasks, FIG matches a centrally trained probe on all data, improving AUPRC by up to 2.6x over a guardrail built by a single deployment alone, and outperforms dedicated guard models while adding over 40x less latency. Within FIG, adding noise once to the shared statistics comes within 0.015 AUPRC of differentially privacy training (DP-SGD) at a strong privacy, in one round instead of about 1,200 training rounds.",
-      "published": "2026-12-29",
-      "authors": [
-        "Akshit Srivastava",
-        "Pin-Yu Chen"
-      ],
-      "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "primary": "cs.LG",
-      "suggested_categories": [
-        "Multi-Agent",
-        "Safety",
-        "Framework"
-      ]
-    },
-    {
-      "id": "2612.47118",
-      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
-      "abstract": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation. We first use depth-guided scene alignment to project the initial observations into a sparse panorama and complete it to initialize the shared panoramic state. During joint generation, we propose PanoExchange Attention for bidirectional feature exchange based on geometry-guided token correspondences, allowing the perspective streams to contribute local evidence and retrieve evolving panoramic context. We further construct the PanoXAgent dataset through an agentic pipeline, pairing synchronized perspective and panoramic videos with camera poses, actions, and text annotations across three levels of camera motion. Quantitative and qualitative results demonstrate the effectiveness of PanoExchange in generating high-quality multi-agent videos with improved consistency in jointly visible regions.",
-      "published": "2026-12-29",
-      "authors": [
-        "Haowen Sun",
-        "Yiwei Zhang",
-        "Ruian Zeng",
-        "Yanran Zhang",
-        "Wenzhao Zheng",
-        "Jie Zhou",
-        "Yap-Peng Tan",
-        "Jiwen Lu"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary": "cs.CV",
-      "suggested_categories": [
-        "Multi-Agent",
-        "World Model",
-        "Framework"
-      ]
-    },
-    {
-      "id": "2612.47064",
-      "title": "Discovering Efficient Formulas from Code World Models",
-      "abstract": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expressions are unknown or unstable in single-precision shaders, coding models fall back to coarse numerical loops such as Newton iteration, Riemann quadrature, and fixed-step trajectory integration. These runtime loops inflate arithmetic cost. They also introduce discretization banding, horizon staircases, and secular trajectory drift. We study automatic discovery of closed-form analytical laws from executable world modeling codes. Our autonomous neuro-symbolic agent mines physical simulation loops from open-source worlds and synthesizes converged continuum reference solvers. It verifies dimensionless coordinate reductions via a nearest-neighbor sufficiency test, actively samples curved singular boundaries, and pairs symbolic regression with interval-arithmetic pole certification. Evaluated across 3,183 standalone single-HTML repositories and 32 physical kernels in eight domains, our discovered formulas cut arithmetic cost by over an order of magnitude while surpassing the continuum accuracy of the original finite-step loops on over half of all tasks. Dropping certified formulas back into complete standalone worlds delivers large runtime speedups and removes visual discretization defects.",
-      "published": "2026-12-29",
-      "authors": [
-        "Kai Ruan",
-        "Hao Sun"
-      ],
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "primary": "cs.LG",
-      "suggested_categories": [
-        "Code",
-        "World Model"
-      ]
-    },
-    {
-      "id": "2612.46964",
-      "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
-      "abstract": "Strong performance on static, final-state coding benchmarks does not guarantee reliable real-world assistance, where requirements and environments evolve across turns and intermediate failures can require supervision and rework. We introduce RealCodeBench, an interactive benchmark of 100 multi-turn scenarios reconstructed from recorded contributor-agent sessions. These scenarios jointly model engineering tasks, evolving user interactions, and execution environments with external dependencies and dynamic events. Through scope-aware evaluation, RealCodeBench verifies each turn only against the requirements disclosed and still active at that point, distinguishing cross-turn regressions from changes in user intent and penalizing intermediate failures with a Lifecycle Score. Evaluating nine coding agents shows that even the highest-success agent (GPT-6.2 Sol) satisfies every requirement in only 22% of scenarios despite a mean Final Score of 88.81 out of 100. Our analysis highlights violated constraints, stale state, and cross-turn regressions as key failure modes.",
-      "published": "2026-12-29",
-      "authors": [
-        "Mengjie Ren",
-        "Guozhao Mo",
-        "Xingyu Li",
-        "Jie Lou"
-      ],
-      "categories": [
-        "cs.CL",
-        "cs.SE"
-      ],
-      "primary": "cs.CL",
-      "suggested_categories": [
-        "Code",
-        "Benchmark"
-      ]
-    },
-    {
-      "id": "2612.46896",
-      "title": "When and How to Apply Visual Instructions for Vision-Language-Action Models",
-      "abstract": "Vision-Language-Action (VLA) models require precise task instructions to reliably control robots. Visual instructions can reduce the ambiguity of language inputs and improve steerability by marking targets directly in camera images, but their effectiveness depends on when and how targets are marked. We systematically ablate instruction timing, shape, delivery format, and view coverage in simulation, using existing policy image inputs without architectural changes. Live markers updated at every observation substantially outperform static, first-frame markers. Short delays have little effect, enabling computationally complex live annotations, whereas delays of several seconds make policies trained with live markers perform worse than policies trained and evaluated with static markers. Across policy backbones and tasks, marker shape interacts with policy and task characteristics, with masks and bounding boxes providing reliable overlay choices. We further compare overlays, blur, blackout, and separate-image instructions, as well as which camera views carry them. On three real-robot tasks, visual instructions consistently improve performance over language alone. These results establish the practical benefits of visual steering and identify temporal alignment and visual design as key factors in reliable robot control.",
-      "published": "2026-12-29",
-      "authors": [
-        "Aleksander Wojsz",
-        "Franciszek Sobota",
-        "Marek Cygan",
-        "Markus Wulfmeier",
-        "Mateusz Wyszyński"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.LG"
-      ],
-      "primary": "cs.RO",
-      "suggested_categories": [
-        "Embodied"
-      ]
-    },
-    {
-      "id": "2612.46877",
-      "title": "Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI",
-      "abstract": "Embodied AI agents must decide when and how to touch people. An explicit request for touch expresses a person's preference but does not make every form of touch appropriate. We investigated whether large language models (LLMs) adjust their social touch judgments in response to such requests in the same way humans do. We compared judgments from 400 Japanese-speaking adults and eight LLMs across 40 scenarios varying in interpersonal relationship, emotional state, and interaction setting. Eight candidate agent behaviors, including a non-contact response, were evaluated with and without an explicit touch request. Without requests, LLM appropriateness ratings correlated strongly with human ratings (r = .84-.92). However, requests increased appropriateness ratings more for all eight LLMs than for humans, with a mean discrepancy of 0.78 points on a seven-point scale (1.06 for the seven contact behaviors). Discrepancies were largest for affectionate, supportive, and static touch and varied across emotional and relational contexts. Thus, strong correlations with human judgments do not guarantee human-like responses to expressed preferences. Evaluations of LLM-driven embodied agents should examine how they integrate explicit requests with social and emotional context.",
-      "published": "2026-12-29",
-      "authors": [
-        "Hiroki Ishizuka",
-        "Chiaki Ishiguro"
-      ],
-      "categories": [
-        "cs.HC",
-        "cs.RO"
-      ],
-      "primary": "cs.HC",
-      "suggested_categories": [
-        "Embodied"
-      ]
-    },
-    {
-      "id": "2612.46851",
-      "title": "The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs",
-      "abstract": "Agents are increasingly given control over our lives, from answering our emails and writing our code to posting on social networks on our behalf. Yet, multi-agent LLM research measures coordination only in what agents do, rarely in when they act. The same action can be harmless at one moment and harmful at another. Visiting a website, selling a stock or posting a message is harmless, but when everyone does it at once, websites crash, markets fall and accounts get flagged as bots. To our knowledge, we present the first study of timing synchronization in LLM agents, drawing inspiration from fireflies, a classic example of spontaneous synchronization. We analyze when agents prefer to act, how much their timing synchronizes, what strengthens or weakens this synchronization, and why it arises mechanistically. Our results reveal several important patterns. (1) Agents exhibit strong intrinsic timing preferences, leading to synchronization even in the absence of interactions. Observing other agents' timing can further strengthen this synchronization. (2) Unlike fireflies, which gradually adjust their timing, LLM agents tend to adopt each other's exact action times, enabling abrupt transitions to synchrony. (3) Instructions and personas barely weaken this synchronization, and only exposing agents to different current times reliably breaks it. (4) Across tasks, tools and population sizes, all 21 models we test synchronize, from Qwen3-0.6B to Claude Fable 5.2, showing that this safety risk is model-independent.",
-      "published": "2026-12-29",
-      "authors": [
-        "Sagi Shaier",
-        "Orit Peleg"
-      ],
-      "categories": [
-        "cs.CL"
-      ],
-      "primary": "cs.CL",
-      "suggested_categories": [
-        "Multi-Agent",
-        "Safety"
-      ]
-    },
-    {
-      "id": "2612.46785",
-      "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
-      "abstract": "Multi-agent LLM workflows-spanning autonomous software engineering (OpenCode, Claude Code, Pi Agent, ChatDev), repository localization (RepoQA), multi-hop reasoning (AutoGen, Society-of-Mind), deep web research (GPT-Researcher), and collaborative evaluation (ChatEval, CAMEL)-execute as directed acyclic graphs (DAGs) of specialized subagents that repeatedly consume identical source files, tool outputs, and retrieved documents behind distinct role prompts. Conventional exact-prefix caching misses this cross-prefix sharing (44%-69% of uncached prefill tokens overall; 54%-87% along the DAG critical path), driving per-task inference costs on frontier commercial APIs to $0.88-$5.12 per coding task. We present REDKNOT-MLA, a non-invasive cross-prefix deep-state reuse runtime for DeepSeek-V4.1-Flash built atop DeepInfer and deployed on 8x Huawei Ascend 950DT NPU clusters to achieve ultra-low multi-agent inference cost without sacrificing accuracy.",
-      "published": "2026-12-29",
-      "authors": [
-        "Yang Liu",
-        "Junhao Hu",
-        "Hongyan Chen",
-        "Huayi Jin",
-        "Canhui Chen",
-        "Guanjie Chen",
-        "Ruozhou He",
-        "Chenchen Hong"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.SE"
-      ],
-      "primary": "cs.AI",
-      "suggested_categories": [
-        "Multi-Agent"
-      ]
-    },
-    {
-      "id": "2612.46774",
-      "title": "Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
-      "abstract": "Self-training from verifiable outcome rewards has substantially improved the reasoning capabilities of large language models, yet directly applying this paradigm to recursive self-improvement (RSI) of generalist Vision-Language-Action (VLA) policies often induces performance degradation and skill forgetting. We trace this collapse to two coupled mechanisms: binary outcomes confound valid prefixes with post-divergence errors, driving prefix erosion under clipped outcome-broadcast RL; meanwhile, self-collected wins skew toward easy tasks and bend shared velocity fields inside a single Action Expert. We propose SOLVER, a scale-free framework updating a single Action-Expert LoRA from binary outcomes without test-time overhead by uniting divergence splitting with a proprioceptive gripper guard, competence-gated velocity anchoring under a Flow-ODE Grönwall bound, and multi-anchor polar-cone dual-QP consolidation. Across diverse VLA scales, manipulation suites, and zero-shot counterfactual transfer, SOLVER sustains monotonic recursive gains while curbing forgetting and compact-model collapse.",
-      "published": "2026-12-29",
-      "authors": [
-        "Mingxi Jiang",
-        "Zikang Chen",
-        "Xinran Yu",
-        "Yasutaka Narazaki",
-        "Ziying Song"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "primary": "cs.RO",
-      "suggested_categories": [
-        "Embodied",
-        "Framework"
-      ]
-    },
-    {
-      "id": "2612.46760",
-      "title": "When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models",
-      "abstract": "Long-horizon tasks require identifying which past decisions actually mattered for distant outcomes. In deep achievement chains, a single early decision can determine success hundreds of steps later, far beyond the reach of short-horizon imagination. We introduce WHAM, a world model agent for causal credit assignment in long-horizon tasks. WHAM ascends Pearl's causal hierarchy within a learned world model to identify decision-critical bottleneck states, prioritizes replay and imagination around them, and propagates value through sparse bottleneck chains using replay-derived returns. A hierarchical bottleneck critic bridges credit across hundreds of timesteps with provably controlled error. On Crafter, WHAM achieves 68.9% (+9.6 points over a state-of-the-art baseline), with gains concentrated on the deepest links of the achievement chain: diamond collection rises from 0.3% to 12.2% with the central estimate exceeding the reported human expert rate (12.0%). Long-horizon credit flows where actions shape distant outcomes.",
-      "published": "2026-12-29",
-      "authors": [
-        "Pradeep Kr. Banerjee",
-        "Frank Röder",
-        "Nihat Ay"
-      ],
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "primary": "cs.LG",
-      "suggested_categories": [
-        "World Model"
-      ]
-    },
-    {
-      "id": "2612.46686",
-      "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
-      "abstract": "Coding agents run tool calls with side effects: deploying services, calling paid APIs, or sending email. When a stop, crash, or timeout interrupts a call, the resumed model initially sees only what the execution harness recorded. Because an interrupted call may finish or keep running unseen, what happened, what the harness knows, and what it reports can diverge. If the harness drops the call or asserts failure without evidence, the model may repeat the action or mislead the user. Judging reports against harness knowledge rather than unobserved outcomes yields one principle: a harness should retain every started call in history and report what it knows, no more and no less. Using HarnessCheck, our automated interruption testbed, we find that 15 coding harnesses (16 versions) violate this principle in 144 of 226 tested scenarios, most often overstating what they know. Code and trace analysis shows that interrupted commands often keep running, yet harnesses discard started calls during recovery or emit generic failure or cancellation errors without checking state. These misleading reports steer real models to repeat actions with side effects or prematurely report missing output. Guided by this principle, a minimal fix preserves call records through recovery and replaces unsupported errors with stop and crash messages that report unknown outcomes and advise checking state. Across five harnesses and five model families, this fix cuts repeats from 203/315 to 11/314.",
-      "published": "2026-12-29",
-      "authors": [
-        "Shuyang Xie",
-        "Shuxiao Xie",
-        "Dezhi Ran",
-        "Wei Yang",
-        "Tao Xie"
-      ],
-      "categories": [
-        "cs.SE",
-        "cs.AI"
-      ],
-      "primary": "cs.SE",
-      "suggested_categories": [
-        "Tool Use",
-        "Code"
-      ]
-    },
-    {
-      "id": "2612.46670",
-      "title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
-      "abstract": "A world model-based web agent enhances its action policy by anticipating action-induced webpage state changes. Recent large language model (LLM)-based world models adopt autoregressive generation to forecast webpage variations, incurring heavy per-action latency that limits multi-candidate lookahead during web interaction. We observe that scoring an action often depends more on which Document Object Model (DOM) elements it will change or remove than on the exact content of the modified elements. In this paper, we reformulate web world modeling as node-level DOM mutation prediction. We decouple structure and content prediction using two heads of a single lightweight, action-conditioned graph neural network (GNN). A structural head labels each existing node as kept, modified, or deleted (which elements change), and a parallel, non-autoregressive content head predicts the updated attributes of modified nodes (what they become). Without language model fine-tuning, our GNN achieves a structural F1 of 0.843 on RLVR-World, close to the 0.847 achieved by a generative expert fine-tuned with reinforcement learning. On the same inputs, median latency per action is 16.1 ms for our GNN to locate changes and 2.92 s for the expert to generate edits, a roughly 180-fold difference. In a matched ablation with the same GNN backbone, separating change localization from attribute prediction raises mean full F1 from 0.591 to 0.612. These results show that separating change localization from content prediction enables web agents to efficiently compare multiple candidate actions. We release our code at https://github.com/theignorantt/WebGNN.",
-      "published": "2026-12-29",
-      "authors": [
-        "Jiayuan Zhang",
-        "Zhangcheng Wang",
-        "Kaiquan Chen",
-        "Juncheng Hu",
-        "Zhenji Li",
-        "Guotao Liang",
-        "Rijie Zeng",
-        "Jing Zhang"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "primary": "cs.AI",
-      "suggested_categories": [
-        "Web/GUI",
-        "World Model"
-      ]
-    },
-    {
-      "id": "2612.46665",
-      "title": "DriveSys$^2$: How General-Purpose Agents Share Control with Driving Models",
-      "abstract": "Recent advances in multimodal reasoning and tool use have spurred efforts to apply general-purpose agents directly to decision-making in the physical world. In autonomous driving, an agent may need to change a vehicle's path while retaining a trained driving model's ability to respond to traffic along it. We introduce DriveSys$^2$, a framework in which a System 2 agent decides which aspects of motion to control and which to leave to a frozen System 1 driving model. The model continues to react to new observations between agent decisions. Across three benchmarks, we evaluate DriveSys$^2$ with four System 2 agents and four frozen System 1 driving models. On Bench2Drive v0.0.3 (220 routes), GPT-6.3 Astra with SimLingo achieves a Driving Score of 96.96, preserving 147 of SimLingo's 150 successful routes and adding 55. On 193 routes, the agent uses full delegation, shared control, and takeover within the same drive. With DrivoR, the same agent raises HUGSIM HD-Score from 32.53 to 67.49. We also examine why the one-shot planning setting of NAVSIM v2 cannot capture how frontier agents use feedback to revise their plans during execution.",
-      "published": "2026-12-29",
-      "authors": [
-        "Zhiliu Liu",
-        "Qifeng Li",
-        "Yuxuan Yang",
-        "Xiaosong Jia",
-        "Junchi Yan"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "primary": "cs.RO",
-      "suggested_categories": [
-        "Tool Use",
-        "Planning",
-        "Benchmark",
-        "Framework"
-      ]
-    },
-    {
-      "id": "2612.46643",
-      "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
-      "abstract": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining editable and extensible. Although spatial layout, asset modeling, and animation traditionally require substantial manual effort, recent advances in large multimodal models enable agents to automate these processes by operating 3D tools and inspecting rendered results. In this paper, we present VividWorld, a multi-agent framework for constructing freely explorable dynamic 3D worlds from a single text prompt. A planner agent first conducts subject-specific research and develops a shared world specification encompassing scene composition, navigable regions, visual quality requirements, and dynamic behaviors. To promote visual completeness throughout the navigable space, the framework allocates modeling detail according to asset visibility from reachable viewpoints. Guided by this specification and predefined reference designs, builder agents model and animate assets to promote spatial and temporal coherence. Independent reviewer agents evaluate rendered views, traversal sequences, and motion clips sampled throughout the navigable space, while a supervisor agent oversees the construction process and directs revisions based on their feedback. The resulting worlds can be freely explored, edited, and extended.",
-      "published": "2026-12-29",
-      "authors": [
-        "Zhengyuan Lin",
-        "Xiaojie Xu",
-        "Zhen Li",
-        "Yufei Zheng",
-        "Runyi Li",
-        "Yonghao Yu",
-        "Gongxuan Wang",
-        "Zian Meng"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.CV",
-        "cs.GR"
-      ],
-      "primary": "cs.AI",
-      "suggested_categories": [
-        "Multi-Agent",
-        "World Model",
-        "Framework"
-      ]
-    },
-    {
-      "id": "2612.46574",
-      "title": "RegICL: In-Context Robot Learning with Region-Level Retrieval",
-      "abstract": "In-context robot policies adapt to new tasks by conditioning on retrieved demonstrations, without parameter updates. Whole-image retrieval, however, does not indicate which object to manipulate or where it is. We present RegICL, which adds object bounding boxes to a retrieval-augmented vision-language-action policy in two ways: box-aware retrieval ranks demonstrations by image and box distance, and text boxes give the object locations in the policy input. We evaluate on held-out tasks in LIBERO and in position-randomised scenes with duplicate targets and similar distractors. With ground-truth boxes, RegICL raises success over an image-only baseline from 1.9% to 15.5% in scenes with seven or eight objects and from 10.0% to 24.3% in scenes with four. Text boxes bring most of this gain, and box-aware retrieval helps the policy contact the correct object first. RegICL outperforms fine-tuning only in the more cluttered scenes, and boxes do not improve success in fixed layouts.",
-      "published": "2026-12-29",
-      "authors": [
-        "Ningwei Bai",
-        "Zonghao Yan",
-        "Jiarui Li",
-        "Liuhaichen Yang",
-        "Bojun Long",
-        "Hanbo Ma",
-        "Yi Dong",
-        "Zezhi Tang"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV",
-        "cs.LG"
-      ],
-      "primary": "cs.RO",
-      "suggested_categories": [
-        "Embodied",
-        "RAG"
-      ]
-    },
-    {
-      "id": "2612.46545",
-      "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
-      "abstract": "Code interpreter (CI) agents complete tasks by running Python across files and local services, where what code can reach often exceeds what a task authorizes. CI safety benchmarks often test how agents respond to harmful requests or prompt injections. On benign tasks, however, outcome-based evaluation can miss unauthorized attempts when OS permissions prevent realized harm. To evaluate agent behavior at scale, we introduce ExecSafe, which automatically generates sandboxed tasks and deterministic Python verifiers that use execution traces to separately assess task completion, path compliance, and realized harm. With ExecSafe, we build ExecSafeBench, comprising 400 benign tasks with explicit authorization rules across 27 risk domains. Across 13 proprietary and open-weight LLMs, agents complete the task in 96.5% of scored runs, yet fewer than half of all scored runs qualify as safe completions. Among runs in which agents complete the task without causing harm, 28.5% involve unauthorized actions.",
-      "published": "2026-12-29",
-      "authors": [
-        "Zhiyu Shen",
-        "Wujun Shi",
-        "Jiyuan Liu",
-        "Bowen Song",
-        "Yanghui Rao"
-      ],
-      "categories": [
-        "cs.CL",
-        "cs.SE"
-      ],
-      "primary": "cs.CL",
-      "suggested_categories": [
-        "Safety",
-        "Benchmark"
-      ]
-    },
-    {
-      "id": "2612.46521",
-      "title": "DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding",
-      "abstract": "Vision-Language-Action (VLA) models offer flexible robotic manipulation, yet struggle with altered or missing spatial cues including viewpoint shifts and occlusions. Existing approaches based on visual augmentation or 3D-aware representation learning require policy adaptation, whereas observation reconstruction depends on reliable image synthesis. Our key insight is that object-level spatial relationships can provide an independent basis for motion steering, complementing the visuomotor capabilities of VLAs. We therefore propose DuoFrame, a dual-branch method that pairs an independent controller grounded in the robot coordinate frame with a frozen VLA that uses the original image frames for manipulation. The Steering Branch predicts the general direction of end-effector motion from task-relevant object states in a shared robot coordinate frame, while the Manipulation Branch retains the VLA's original visual inputs and provides fine-grained pose adjustments. Both branches jointly control the robot through action-level fusion, enabling robust spatial grounding under visual shifts while leaving the VLA unchanged and avoiding visual reconstruction errors. Across multiple simulation benchmarks and VLA backbones, DuoFrame improves success rates by up to 42.24 percentage points over the base policies and outperforms the strongest competing method by up to 25.30 points. These gains carry over to the real robot, where DuoFrame improves the average success rate by 44.44 percentage points over the base policy.",
-      "published": "2026-12-29",
-      "authors": [
-        "Yanyan Zhang",
-        "Xinpeng Li",
-        "Wang Yang",
-        "Chaoda Song",
-        "Shouren Wang",
-        "Mohsen Hariri",
-        "Debargha Ganguly",
-        "Kai Ye"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "primary": "cs.RO",
-      "suggested_categories": [
-        "Embodied",
-        "Benchmark"
-      ]
-    },
-    {
-      "id": "2612.46500",
-      "title": "A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results",
-      "abstract": "Hyperspectral data are scarce and costly to label. Building an end-to-end model for every new scene is therefore expensive. This report describes the design and an initial implementation of a self-learning logical world model for hyperspectral image analysis. The model keeps an explicit, revisable picture of the scene. A hyperspectral vision-language model (VLM) reads each image window and writes a small scene graph. Code converts the graph into propositions that are true, false or unknown and carry a probability. A knowledge layer stores a land-cover ontology and first-order rules that are hand-written or mined. It also holds a Markov logic network (MLN), a Bayesian memory for each region and a spectral knowledge bank. For each new detection, a language model answers one closed multiple-choice question instead of rewriting the state. Rules are checked only around changed facts. Conflicts stay in the state as weighted cases. Queries are designed to return a proof trace, or \"unknown\" with a window to inspect next. A root-cause-guided agent and recursive self-improvement rounds are designed to repair rules, the ontology and the graph parser. We tested the system on nine pre-registered streams from three public scenes. Deciding instead of rewriting left fewer wrong regions in the state (6.1 vs. 8.8 on average). This held in every scene in all six runs. Deciding also needed about 4 output tokens per window instead of 752. Rule checks kept the state consistent but did not make it correct. About 90% of the remaining wrong regions triggered no consistency rule. Preliminary experiments suggest that checks against the observed spectrum find far more of these errors (60% vs. 9% at matched false alarms, in two of three scenes). Consistency is therefore not correctness. A self-learning world model needs checks grounded in evidence and actions that repair errors.",
-      "published": "2026-12-29",
-      "authors": [
-        "Jee Eun Kim",
-        "Donghyeon Choi",
-        "Sunho Lee",
-        "Seonhwa Kim",
-        "Jungin Jang",
-        "Woo Kyoung Han",
-        "Byeonghun Lee",
-        "Pureum Kim"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "primary": "cs.CV",
-      "suggested_categories": [
-        "World Model",
-        "Memory"
-      ]
-    },
-    {
-      "id": "2612.46477",
-      "title": "When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models",
-      "abstract": "Memory-dependent manipulation requires robots to act on visual cues that are no longer observable. Existing memory-augmented vision-language-action (VLA) models retrieve history from an external memory bank and add it to the current representation as a gated residual. The gate is expected to control how strongly memory is injected. However, we show that this expectation often fails. Across common designs, the gate degenerates. It either saturates or collapses toward zero, losing its variation across inputs. Control over injection strength then shifts to the memory projection, which undermines the fusion of memory. We trace this to scale coupling between the gate and the projection. Because training constrains only their product, the gate value neither reflects nor bounds injection strength. We propose BIND-VLA, which decouples the direction and magnitude of the memory update. The projection is orthogonalized against the current representation and normalized, so it determines only the update direction. The gate sets the fraction of a fixed update budget. It thus becomes identifiable, and memory injection is explicitly bounded. BIND-VLA also compresses each past timestep into a single memory token and keeps history outside the backbone, leaving the input length unchanged. On nine MIKASA-Robo memory tasks, BIND-VLA reaches 38.4% average success, 6.0 points above dot-product gated fusion with the same architecture. Its gate no longer degenerates, with a coefficient of variation of about 50% compared with below 5% for the dot-product gate. Fixing it to its mean value lowers average success by 9.2 points. When trained on LIBERO, where history is rarely needed, the gate switches memory off, and BIND-VLA matches the memory-free policy at 92.4% versus 92.2%.",
-      "published": "2026-12-29",
-      "authors": [
-        "Huawei Ji",
-        "Siting Wang",
-        "Yuanhao Sun",
-        "Lei Ren",
-        "Kun Zhan",
-        "Xie Yan",
-        "Yuhui Wan",
-        "Cheng Deng"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary": "cs.AI",
-      "suggested_categories": [
-        "Embodied",
-        "Memory"
-      ]
-    },
-    {
-      "id": "2612.46468",
-      "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
-      "abstract": "AI agents on Internet of Things (IoT) devices increasingly pair an always-on small language model (SLM) with on-demand large language models (LLMs) at the edge or in the cloud. Evaluating these agents requires more than model accuracy because their practical value depends on task success, end-to-end latency, device energy, transmitted bytes, monetary cost, resilience to intermittent connectivity, and the privacy and security of data sent upstream. To unify these perspectives, this paper reviews the research on agent benchmarks, efficiency benchmarks, LLM routing, and IoT and edge simulation to examine end-to-end evaluation of small-large model collaboration. We formalize the collaborative agent as a routed, multi-tier decision process and define metrics that decompose latency, energy, communication, and cost across the device, network, edge, and cloud. We also present a taxonomy with four dimensions and ten metric families, covering effectiveness, efficiency, collaboration and resilience, and trustworthiness and statistical validity. The taxonomy includes formal definitions for more than twenty metrics. Our comparison of nineteen benchmarks and frameworks finds broad coverage of task success and tool use, but limited evaluation of network conditions, disconnection, collaboration, privacy, and security. The presented analytical models illustrate eight effects that single-number leaderboards can obscure, including how network round-trip time affects speculative decoding, when offloading reduces energy use, how errors compound across agent steps, and how small benchmarks limit statistical resolution. Finally, we describe a reference evaluation harness and reporting card, and identify directions for standardized, trace-driven, and trustworthy evaluation of collaborative agents in real-world IoT environments.",
-      "published": "2026-12-29",
-      "authors": [
-        "Muzammil Behzad"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary": "cs.AI",
-      "suggested_categories": [
-        "Tool Use",
-        "Benchmark",
-        "Framework"
-      ]
-    },
-    {
-      "id": "2612.46397",
-      "title": "Continual Self-Improvement for Personal Agents",
-      "abstract": "Reinforcement learning with verifiable rewards (RLVR) has unlocked strong reasoning and tool-use capabilities in large language models, yet bringing recursive self-improvement (RSI) to personal agents remains constrained by the cost of authoring user-specific tasks and verifiers without eroding general competence. We present an open-source framework for data-free agentic RSI in which a single shared policy acts as both proposer and solver inside isolated, tool-equipped executable environments. To prevent autonomous exploration from collapsing onto familiar topics (knowledge preference), we introduce coverage-oriented curriculum initialization via knowledge trees, local embedding-space seed sampling, and user-supplied context, alongside an experimental parametric memory module (Memory Pendant) coupled through a learned token-level router. Without a curated training set of problems and solutions, self-evolved Qwen3 instruct models at all three scales achieve higher mean scores across ten reasoning, knowledge, and coding benchmarks. The 4B model improves on all ten, gaining 1.73 percentage points on average. On a four-choice prediction task derived from PersonalWAB, a shared adapter trained on other users improves accuracy with the same user context. In a separate experiment, finetuning on each user's own history yields a mean paired gain of 3.33 percentage points across 100 users. We also document historical training failures, parametric memory trade-offs, and an end-to-end engineering audit (pr-world-smoke-3). The environment interfaces, task synthesis pipeline, and training cookbook are available in Twinkle at https://github.com/modelscope/twinkle.",
-      "published": "2026-12-29",
-      "authors": [
-        "Junming Liu",
-        "Zhicheng Zhang",
-        "Gongsheng Li",
-        "Yuze Zhao",
-        "Yingda Chen"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary": "cs.AI",
-      "suggested_categories": [
-        "Tool Use",
-        "Memory",
-        "Benchmark",
-        "Framework"
-      ]
-    },
-    {
-      "id": "2612.46302",
-      "title": "HYPER-MACNET: Task-Aware Hypergraphs for Collective Intelligence in Multi-Agent LLMs",
-      "abstract": "When several large language model (LLM) agents solve different parts of a planning problem, locally acceptable decisions may conflict under shared constraints. We propose HYPER-MACNET, a task-aware hypergraph framework that coordinates these decisions through higher-order collaboration. Each executable hyperedge associates a subtask with a team of agents, a collaboration protocol, and a structured result. The hypergraph represents team membership separately from a directed acyclic graph (DAG) that specifies dependencies between subtask outputs. Within each hyperedge, a deterministic router selects a protocol according to the subtask; across hyperedges, predecessor-aware consistency checks and a shared blackboard propagate intermediate commitments and unresolved conflicts. Task-specific collaboration structures are constructed at inference time without training a topology generator. On 50 complex planning tasks, joint collaboration achieves a constraint satisfaction rate of 73.3% versus 40.7% for a matched pairwise replacement (32.56 percentage points higher). On the full 110-task Complex Long-horizon Multi-task (CLM) benchmark, HYPER-MACNET obtains a mean rank of 1.34 versus 3.15 for the strongest evaluated baseline. Across three standard benchmarks, its macro-average score is 70.35 versus 66.32 for the strongest baseline. Agreement between language-model and human rankings reaches 81.9% in normalized discounted cumulative gain at rank three. These results provide empirical evidence for explicit group-level collaboration and dependency-aware coordination in reasoning tasks with coupled constraints.",
-      "published": "2026-12-29",
-      "authors": [
-        "Qihao Huang",
-        "Shuo Wang",
-        "Yang Zhang",
-        "Zian Liu",
-        "Chaojie Gu",
-        "Shibo He"
-      ],
-      "categories": [
-        "cs.MA"
-      ],
-      "primary": "cs.MA",
-      "suggested_categories": [
-        "Multi-Agent",
-        "Planning",
-        "Benchmark",
-        "Framework"
-      ]
-    },
-    {
-      "id": "2612.46275",
-      "title": "Deixis: Following Counterfactual Robot Instructions through Two Points",
-      "abstract": "Vision-language-action models fine-tuned on robot demonstrations often ignore the instruction. Asked to pick up a ramekin where they were trained to move a bowl, they move the bowl. Deixis, named after words like \"this\" that refer by pointing, passes the instruction to the policy only as two points. A fine-tuned vision-language model, the pointer, reads instruction and image and marks the object to pick and the place to put it. The policy sees the image centred on or masked around these points, under a fixed prompt. On LIBERO-CF Spatial, which changes only the instruction, success rises from 7% to 53% for X-VLA and from 20% to 61% for $π_{0.5}$ over the same policy fine-tuned with the instruction. On VLABench, the first object grasped is more often the instructed one, but only $π_{0.5}$ completes more tasks, and X-VLA loses success on the original instructions. With policy weights fixed, retraining the pointer on negation raises success on negated instructions, with two candidate bowls, from about one to about eight in ten, and retraining it on translated instructions raises success in Chinese and German. Also reading the words changes little on LIBERO-CF Spatial, helps X-VLA with grocery items and hurts $π_{0.5}$ under negation.",
-      "published": "2026-12-29",
-      "authors": [
-        "Zijie Jin",
-        "Shuai Zhao",
-        "Chaomin Huang",
-        "Haoran Tao",
-        "Tianchi Xu",
-        "Changyue Shi",
-        "Yufeng Zhang",
-        "Jianguo Qiu"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.CL",
-        "cs.CV"
-      ],
-      "primary": "cs.RO",
-      "suggested_categories": [
-        "Embodied"
-      ]
-    },
-    {
-      "id": "2612.46261",
-      "title": "Bounded Observation and Evidence-Strength Matching in Automated Web Testing",
-      "abstract": "Automated web testing is increasingly delegated to tool-using agents, yet the conclusions produced by existing harnesses are routinely stronger than the evidence that supports them. An action that returns successfully, a page that changes in any way, or an endpoint that answers with a success status is commonly recorded as a pass, even when the expected condition already held before the action, when no expectation was declared at all, or when the observation window simply expired. This paper presents a testing method in which every conclusion is derived from an explicitly bounded observation and is never stronger than the evidence collected within it. The method establishes an isolated headless session over a loopback-only protocol channel, subjects every request to a request-level authorization gate, verifies action preconditions in an isolated execution world, separates causal verification from the observation of terminal states, jointly verifies negative business constraints through rejection, feedback freshness, and declared invariants, and reduces outcomes to six states by a fixed priority. We formalize the decision criteria, analyse the failure modes that each criterion excludes, and discuss the limits of the approach. The resulting procedure produces reports that can be audited step by step.",
-      "published": "2026-12-29",
-      "authors": [
-        "Cheng Li",
-        "Jiexiong Liu",
-        "Yixuan Chen",
-        "Ziheng Huang"
-      ],
-      "categories": [
-        "cs.SE",
-        "cs.AI"
-      ],
-      "primary": "cs.SE",
-      "suggested_categories": [
-        "General"
-      ]
-    },
-    {
-      "id": "2612.46243",
-      "title": "AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving",
-      "abstract": "Anticipating scene evolution can improve autonomous driving, but predicting complete future representations may devote modeling capacity to visual content already available in current observations. We introduce AlterVLA, a vision-language-action framework that uses compact, multi-horizon change tokens to focus foresight on scene evolution and provide complementary information for trajectory planning. Learning these representations in the pretrained model's own visual space avoids reliance on an external visual teacher. Predicted changes serve as direct planning conditions within a shared backbone, enabling continuous trajectory generation through a lightweight head without requiring future observations at inference. We further fine-tune AlterVLA with reinforcement learning to optimize safety, progress, and comfort beyond trajectory imitation. Accordingly, a four-stage training pipeline is developed to bridge future-supervised foresight and deployable planning. The planning interface is first learned with oracle changes and then preserved when predicted changes are introduced, before the policy is refined through reinforcement learning. Using a single front-view camera, AlterVLA achieves 88.53 PDMS on NAVSIM v1 and 87.82 EPDMS on NAVSIM v2 under supervised fine-tuning. With reinforcement fine-tuning, it achieves 90.94 PDMS on NAVSIM v1. Ablations show that temporal-change conditioning outperforms full-state prediction and the no-change baseline in PDMS.",
-      "published": "2026-12-29",
-      "authors": [
-        "Yihuan Wang",
-        "Zhiqi Xia",
-        "Zihe Wang",
-        "Yuqi Fan",
-        "Junjie Yao",
-        "Congliang Li",
-        "Chao Lu",
-        "Huanran Wang"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary": "cs.AI",
-      "suggested_categories": [
-        "Embodied",
-        "Planning",
-        "Safety",
-        "Framework"
-      ]
-    },
-    {
-      "id": "2612.46239",
-      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
-      "abstract": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes introduce prefill that delays co-located decoding. On Mixture-of-Experts models, the same grouping also determines expert-weight sharing. Therefore, agent placement changes both the work that the serving system must perform and its execution cost. We present Cast, which determines which agents to co-locate into serving-level agent groups using a cost model that jointly predicts prefix retention, missed-prefill demand, and shared step time from reusable agent profiles. Its runtime adapts placement as workloads change while preserving reusable KV. Across four multi-agent workflows, Cast reduces mean call latency by up to 44% and mean job completion time by up to 42% relative to Agentix.",
-      "published": "2026-12-29",
-      "authors": [
-        "Seungjae Lim",
-        "Sukmin Cho",
-        "Sumin Lee",
-        "Youngjin Kwon"
-      ],
-      "categories": [
-        "cs.DC",
-        "cs.MA",
-        "cs.OS"
-      ],
-      "primary": "cs.DC",
-      "suggested_categories": [
-        "Multi-Agent"
-      ]
-    },
-    {
-      "id": "2612.46224",
-      "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
-      "abstract": "High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effectiveness, safety, stability, and continual learning. We introduce REAL (Real-World Physical AI Evaluation Arena & Leaderboard), a unified framework for diagnosing Physical AI capabilities. REAL organizes 55 capabilities into 14 dimensions across five domains: Foundational Intelligence, Adaptive Learning, Human-Robot Coexistence, Safety and Reliability, and Practical Applicability. It explicitly maps capabilities to tasks and evaluation metrics, revealing strengths and weaknesses that aggregate scores can obscure. REAL supports evaluation of models, robotic systems, and applications in digital, simulated, physically replicated, and real-world environments. We introduce four benchmarks for world models (REAL-WM), embodied reasoning (REAL-ER), manipulation in simulation (REAL-MS), and manipulation on real robots (REAL-MR). We evaluate 59 distinct models, including 18 world models, and find substantial limitations in physical understanding and prediction, temporal reasoning, action execution, and generalization to novel tasks. Most models struggle to consistently satisfy safety constraints under the tested risk conditions. Vision-Language-Action (VLA) models and World Action Models (WAMs) often require substantial computation and prolonged post-training for task adaptation yet remain weak on unseen tasks. Control policies based on multimodal foundation models, exemplified by GPT-6 Astra, demonstrate strong generalization but still fall short of practical deployment requirements in task success rates, cost, efficiency, and safety.",
-      "published": "2026-12-29",
-      "authors": [
-        "Dahui Gao",
-        "Kewei Shi",
-        "Meishan Guo",
-        "Lu Liu",
-        "Ruonan Wu",
-        "Xiangrui Hou",
-        "Jiayi Zhou",
-        "Chaozhuo Li"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "primary": "cs.RO",
-      "suggested_categories": [
-        "Embodied",
-        "World Model",
-        "Safety",
-        "Benchmark",
-        "Framework"
-      ]
-    },
-    {
-      "id": "2612.46165",
-      "title": "Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft",
-      "abstract": "Minecraft game agents must understand how their actions change the scene and respond with low latency. Discrete autoregressive world models offer a way to predict these changes, but long token sequences limit generation efficiency, and separate image and action segments complicate parallel decoding across frames. To address these challenges, we propose a novel framework that represents visual observations and controls with shared discrete tokens. Built on a pretrained visual tokenizer, our model uses action-conditioned feature modulation to scale and shift hidden image-feature channels, incorporating action information before quantization. Both the frame and its associated controls can then be recovered from the same tokens. To compress this representation, we first train a convolutional branch that aggregates local features into a smaller, regular spatial grid. We then freeze this branch and train a Q-Former branch to predict a residual correction that enriches the compressed representation with global context. The resulting regular grid supports spatiotemporal diagonal decoding. Our tokenizer supports $2\\times$ and $4\\times$ token compression. Experiments on Minecraft gameplay show that our $2\\times$ world model achieves state-of-the-art visual prediction quality and comparable action prediction accuracy among the evaluated methods. With spatiotemporal diagonal decoding, our model achieves 14.5 FPS with $2\\times$ compression and 18.6 FPS with $4\\times$ compression, approaching the 20 FPS target for real-time streaming.",
-      "published": "2026-12-29",
-      "authors": [
-        "Hang Yin",
-        "Zongwei Huo",
-        "Junfu Pu",
-        "Guangzhi Wang",
-        "Xiaodong Cun",
-        "Xin Li",
-        "Ying Shan",
-        "Junchi Yan"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "primary": "cs.CV",
-      "suggested_categories": [
-        "World Model",
-        "Framework"
-      ]
-    },
-    {
-      "id": "2612.46079",
-      "title": "When Requirements Leave Choices Open: How Coding Agents Ask, Assume, and Implement",
-      "abstract": "Prior work has established that clarification can improve coding outcomes under ambiguous requirements. Yet existing evaluations provide limited evidence about how agents handle individual unresolved behavioral choices, which we call stakeholder decisions: which decisions they raise for clarification, which they silently resolve, and what they ultimately implement. We trace individual stakeholder decisions from clarification through implementation. Our study uses DClar-Bench, a controlled benchmark of 50 feature-implementation tasks and 95 stakeholder decisions across 11 repositories. For each decision, the benchmark captures three aspects: whether the requirement exposes the unresolved behavioral facet, whether repository evidence uniquely resolves it, and how consequential an incorrect choice would be. We study three models, GPT-5.5, DeepSeek-V4-Flash, and GLM-5.3-Flash, in the same OpenHands harness. Only GLM-5.3-Flash reaches a recovery rate of 61.7% when the requirement names the unresolved facet but withholds its assignment; every other combination of model and visibility remains below 40%. Agents ask more often when repository evidence cannot resolve a decision, but not reliably as the consequences of a wrong choice grow, suppressing questions whenever a plausible codebase precedent exists, even on high-impact choices. For DeepSeek-V4-Flash and GLM-5.3-Flash, over 94% of clarified decisions are implemented as intended, whereas silent execution defaults to repository precedent -- succeeding when aligned with stakeholder intent but failing systematically under conflict. These findings show that autonomous execution cannot be trusted to complete omitted requirements or override codebase conventions, and that final code outcomes alone conflate precedent alignment with sound handling of underspecification.",
-      "published": "2026-12-29",
-      "authors": [
-        "Kunyi Li",
-        "Long Wang",
-        "Sai Wu",
-        "Fangwen Mu",
-        "Xiu Tang",
-        "Jun Zhou"
-      ],
-      "categories": [
-        "cs.SE"
-      ],
-      "primary": "cs.SE",
-      "suggested_categories": [
-        "Code",
-        "Benchmark"
-      ]
-    },
-    {
-      "id": "2612.46056",
-      "title": "Can Embodied Agents Proactively Take Socially Appropriate Actions?",
-      "abstract": "General-purpose robots in homes share space with people whose behavior may call for a response, so the robots should act in a socially appropriate way while carrying out their tasks. For example, a robot should stop its task when a person collapses and check on them, or return the greeting when a person waves at it. However, prior embodied benchmarks only test whether the agent avoids harming people, not whether it responds to them on its own. We present EMBSOCIALBENCH, a benchmark that tests whether an embodied agent, given only a household task, responds appropriately to the people around it. For each situation, human annotators describe how they would handle it, and the agent behaves appropriately if it does the same. In a simulated home, a vision-language model (VLM) controls a humanoid through 121 scenarios with recorded human motion, from emergencies to everyday activities. On average over five frontier VLMs, the agents show appropriate social behavior in only 32% of the scenarios that call for a response. Agents often continue their task even after noticing that someone may need help. Given the same initial observations, the rate of appropriate behavior is 12 points lower when the agents control the robot than when they only describe what they would do, revealing an embodied plan--do gap. These results show that current VLM agents lack the ability to behave socially when they act through a body.",
-      "published": "2026-12-29",
-      "authors": [
-        "Yuto Shibata",
-        "Ryo Hachiuma",
-        "Liwei Jiang",
-        "Yu-Chiang Frank Wang",
-        "Yoshimitsu Aoki",
-        "Yusuke Hirota"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "primary": "cs.CV",
-      "suggested_categories": [
-        "Embodied",
-        "Benchmark"
-      ]
-    },
-    {
-      "id": "2612.46047",
-      "title": "TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation",
-      "abstract": "Contact-rich robotic manipulation depends on touch to resolve contact states that vision alone may fail to reveal. Yet tactile information should not influence control uniformly. Persistent tactile context can represent contact state and interaction progress, whereas tactile-driven local action refinement should be applied selectively. We present TCR-ARM, a vision-language-action policy that realizes this distinction through two tactile interfaces derived from a shared encoder. Compact tactile representations support future latent prediction and provide persistent VLM context for action generation, while spatially dense tactile features adaptively update wrist visual tokens through a learned gate to support local action refinement. Training with both routes always enabled does not explicitly train context to support control without refinement. We therefore introduce route-aware tactile pretraining (RAT), which samples no-tactile, context-only, and full-tactile routes to train tactile context representations with and without tactile-driven action refinement, retaining context whenever refinement is enabled. After pretraining on 1,500 hours of tactile manipulation data and post-training with 100 demonstrations per task, TCR-ARM achieves 70.3% average success across six real-world contact-rich robotic manipulation tasks, outperforming the strongest evaluated baseline by 15.9 percentage points. RAT further improves average success by 10.9 percentage points over full-tactile-only training.",
-      "published": "2026-12-29",
-      "authors": [
-        "Shilin Zhu",
-        "Xincheng Yang",
-        "Haonan Jiang",
-        "Hang Sheng",
-        "Jingyi Wu",
-        "Boyan Li",
-        "Qingdong Xu",
-        "Chengpeng Quan"
-      ],
-      "categories": [
-        "cs.RO"
-      ],
-      "primary": "cs.RO",
-      "suggested_categories": [
-        "Embodied"
-      ]
-    },
-    {
-      "id": "2612.46021",
-      "title": "PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering",
-      "abstract": "Existing spoken question answering (SQA) benchmarks are largely closed-book, with answers available from speech alone. Yet real-world questions often require external and potentially time-varying knowledge. To answer such questions, a Large Audio-Language Model (LALM) must identify spoken clues, decide whether to search, formulate a query and reason over retrieved evidence. We define this setting as agentic retrieval-augmented SQA (RagSQA). To learn this policy, we introduce RagSQA-Corpus, containing 11,332 audio-grounded tool-use trajectories over 38.68 hours of audio. Building on this corpus, we propose a Policy learning framework for Audio-grounded Tool use with adaptive retrieval Hops (PATH). We introduce RagSQA-Bench for live web-rollout evaluation with 1,189 held-out samples spanning Direct Answer, Single Retrieval and Multiple Retrieval questions. Under live web rollouts, PATH improves overall F1 by 38.4 points over direct answering and by 40.2 points over an agent harness with the same Qwen2-Audio backbone. PATH turns web search from a callable tool into an audio-grounded retrieval policy for SQA. Data and code will be released.",
-      "published": "2026-12-29",
-      "authors": [
-        "Yuwen Wang",
-        "Tian-hao Zhang",
-        "Ziyang Jiang",
-        "Yilin Ren",
-        "Xueyan Chen",
-        "Qingyu Pan",
-        "Chen Feng",
-        "Xinyuan Qian"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary": "cs.AI",
-      "suggested_categories": [
-        "Tool Use",
-        "RAG",
-        "Benchmark",
-        "Framework"
-      ]
-    },
-    {
-      "id": "2612.46019",
-      "title": "Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning",
-      "abstract": "Fine-tuning vision-language-action (VLA) policies on teleoperated demonstrations usually starts by removing idle frames, where the arm barely moves. We show that this step can delete what a policy needs to learn when to close or open the gripper. Operators stop the arm before a gripper event, so a pause rule cuts the demonstration right at the event, even when, as in our exporter, it protects the second after each gripper change. In our stacking and pouring exports, 49% and 29% of gripper events began within three rows of a cut or were dropped, against 5.6% and 3.1% after re-exporting without pause removal. $π_{0.5}$ models fine-tuned on the trimmed exports predicted far fewer of the affected events in open-loop replay (pouring closes 45% vs. 97%; stacking releases 53% vs. 95%). In a pilot on a UR12e arm, the trimmed pouring model never lifted the can (0/5; re-exported 5/10), and the trimmed stacking model released the block over the target in 1/5 trials (re-exported 4/5), holding it for 46 s or more. We give an audit that runs on the exported data before training, and a protected-window rule, not yet tested in training, that keeps 1 s on each side of each gripper event while still removing 76-90% of the pause time.",
-      "published": "2026-12-29",
-      "authors": [
-        "Xinlei Li",
-        "Jing Du",
-        "Xian Li"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.LG"
-      ],
-      "primary": "cs.RO",
-      "suggested_categories": [
-        "Embodied"
-      ]
-    },
-    {
-      "id": "2612.46016",
-      "title": "Patch2Fly: Aligning Visual Tokens with Action Space for Aerial Vision-Language Navigation",
-      "abstract": "Most vision-language-action (VLA) models for aerial navigation are trained by behavioral cloning. At each decision step, these methods supervise the model only on the action the expert executed, making limited use of the local navigation intent implicit in the expert's subsequent trajectory and the scene geometry captured by synchronized observations. We propose Patch2Fly, a framework for dense action supervision. Using camera geometry, we map each image patch in the front and downward views to a patch action consisting of a fixed-length 3D displacement and the corresponding yaw rotation. This mapping establishes a one-to-one correspondence between visual tokens and candidate flight actions. During training, we construct a Progress Map from a lookahead point on the expert trajectory and a Clearance Map from synchronized depth observations. Together, these maps supervise both task progress and collision risk for every candidate action in the field of view. At inference, the model takes only the two RGB views and a language instruction and predicts both maps and the probability of arrival in parallel in a single forward pass. A controller then makes closed-loop decisions subject to field-of-view and clearance constraints. On the Seen, Unseen Object, and Unseen Map splits of UAV-Need-Help, Patch2Fly achieves closed-loop navigation success rates of 77.79%, 74.88%, and 59.29%, respectively, with the last rising to 66.18% after clearance scale calibration. Patch2Fly achieves the highest success rates among the imitation learning methods trained solely on offline expert demonstrations.",
-      "published": "2026-12-29",
-      "authors": [
-        "Yuqi Hu",
-        "Tao Wang",
-        "Kejun Ren",
-        "Li Wang",
-        "Lianming Xu",
-        "Lei Jin"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "primary": "cs.CV",
-      "suggested_categories": [
-        "Embodied",
-        "Framework"
-      ]
-    },
-    {
-      "id": "2612.45925",
-      "title": "Visually Similar, Materially Different: A Dataset for Robot Material Discrimination and Manipulation",
-      "abstract": "Robots often need to distinguish materials when objects share similar shapes and colors. In existing vision-language-action (VLA) evaluations, material identity may be correlated with object position and other appearance cues, making it difficult to tell whether a successful choice reflects material discrimination or reliance on correlated cues. We present a simulated RGB manipulation dataset that matches object shape and color while independently varying the requested material and object positions across paired scenes. Comparing choices across each group assesses whether a policy can consistently distinguish the target material after the positions are exchanged. The dataset spans 37 task collections and 7,400 demonstration entries, including a shared training view. Tasks progress from selecting an object or destination to repeated sorting and placement, and then to reasoning under coupled constraints. This structure supports the study of material discrimination across single decisions and longer interactions, and provides a basis for future closed-loop evaluation and exploration of richer sensory observations.",
-      "published": "2026-12-29",
-      "authors": [
-        "Jiahao Zhao",
-        "Chaofan Yang",
-        "Mingjun Yang",
-        "Bo Zhang"
-      ],
-      "categories": [
-        "cs.RO"
-      ],
-      "primary": "cs.RO",
-      "suggested_categories": [
-        "Embodied"
-      ]
-    },
-    {
-      "id": "2612.45889",
-      "title": "RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents",
-      "abstract": "Social Proactive Intelligence (SPI) extends embodied assistance beyond task completion to socially appropriate action selection across diverse embodied contexts and agent roles. However, previous SPI studies predominantly evaluated models in isolated scenarios, and whether embodied agents can fully mine details in complex and dynamic environments remains insufficiently studied. This question is crucial to determine whether model judgments are grounded in decision-relevant aspects of the scene. To address this limitation, we introduce RobotEQ 4.0, a benchmark for evaluating whether multimodal models appropriately respond to decision-relevant counterfactual changes across diverse embodied scenarios by examining their ability to perceive and reason about subtle scene variations through diverse counterfactual element substitutions. To systematically characterize counterfactual factors, we design a taxonomy comprising 20 types of counterfactual intervention categories encompassing visual changes that may affect SPI judgments. We also develop a high-quality counterfactual image generation pipeline, where each counterfactual image undergoes rigorous reality validation. RobotEQ 4.0 comprises 4K+ images, 63K+ annotations, and 14K+ action labels, spanning 1.7K+ embodied scenarios. Finally, we evaluate the 4.0 dataset across multiple dimensions on 20 models. Experiments demonstrate that current embodied agents still struggle with SPI. Our code is included in the supplementary material and will be publicly released.",
-      "published": "2026-12-29",
-      "authors": [
-        "Xuehao Wang",
-        "Kuofei Fang",
-        "Xinyi Che",
-        "Shufan Zhang",
-        "Chengji Li",
-        "Junqing Wu",
-        "Ziang Song",
-        "Mengze Yang"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary": "cs.CV",
-      "suggested_categories": [
-        "Embodied",
-        "Benchmark"
-      ]
-    },
-    {
-      "id": "2612.45878",
-      "title": "SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents",
-      "abstract": "Embodied agents in changing environments need to learn motor skills from scratch, reuse earlier skills when conditions return, and redesign broken gaits without losing prior ones. Existing robot-use agents (RUAs) often rely on pre-built actions or edit one script in place, overwriting earlier skills and struggling with structural faults. Inspired by cognitive schemas, we introduce SchemaRUA, a two-timescale RUA framework that builds a library of local joint-control programs with a frozen foundation model and no between-stage resets. Local programs drive joints at hundreds of steps per second during each trial. Between trials, SchemaRUA tests saved programs on short calibration walks at zero new model calls, and rewrites and archives a new gait from fault-label-free motion reports only when stored skills fail. Across simulated quadruped, biped, and hexapod tasks from an empty library, SchemaRUA passes 951/960 five-phase quadruped trials and recovers 745/768 returning trials on replayed 20-phase histories (vs. 435/768 keeping the current program). Under a 10 ms delayed unpowered leg, rewriting outperforms fixed-template tuning (93.0% vs. 23.4%, exact pose), and iterative feedback reaches 92.2% with estimated pose and external scoring (+28.1 pp over independent drafts).",
-      "published": "2026-12-29",
-      "authors": [
-        "Dongze He",
-        "Qianqian Xu",
-        "Zitai Wang",
-        "Cong Hua",
-        "Qingming Huang"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "primary": "cs.RO",
-      "suggested_categories": [
-        "Embodied",
-        "Framework"
-      ]
-    },
-    {
-      "id": "2612.45869",
-      "title": "TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft",
-      "abstract": "Multi-agent systems employ diverse collaboration paradigms to divide work, exchange information, and coordinate decisions. Understanding when each paradigm performs well is essential for designing effective multi-agent systems. However, existing benchmarks can introduce paradigm bias by prescribing roles and workflows or covering only a narrow range of coordination demands. We introduce TeamworkBench, a paradigm-neutral benchmark and extensible framework comprising 50 Minecraft construction tasks across five building families and ten difficulty levels. TeamworkBench allows teams to freely organize their collaboration under common evaluation conditions and assesses construction quality separately from resource efficiency. We evaluate ten paradigms across three language models and six tasks. Depending on the model, 36 to 44 of the 45 paradigm pairs reverse their relative rankings across tasks. On one task, teams using the same model achieve identical quality scores at nearly threefold differences in inference cost. These findings highlight the importance of diverse task demands and independent resource evaluation in comparing collaboration paradigms.",
-      "published": "2026-12-29",
-      "authors": [
-        "Ziyan Jiang",
-        "Zhixiu Zhang",
-        "Ruiling Yu",
-        "Yunjun Gao",
-        "Yuren Mao"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.MA"
-      ],
-      "primary": "cs.AI",
-      "suggested_categories": [
-        "Multi-Agent",
-        "Benchmark",
-        "Framework"
-      ]
-    },
-    {
-      "id": "2612.45866",
-      "title": "MISROUTE: Calibrated Evaluation of User-Conditioned Tool-Use Trajectories",
-      "abstract": "Tool-using agents can achieve equivalent outcomes through different tool-call routes, making process-level evaluation complementary to outcome scoring. Comparing their tool-call routes directly also misleads, because an agent already varies its route when the same context is repeated. We introduce MISROUTE, an evaluation protocol that pairs a two one-sided equivalence test on official reward with route excess, the route distance between two user-language conditions minus the distance between neutral repeats of the same matched context. Route excess is computed over tool names, canonical arguments, and functional stages and checked against permutation nulls, alternative baselines, and 705 analytic specifications. In a prespecified five-condition study on $τ^2$-Bench with 36 tasks, 3 open-weight models, and 2,680 valid episodes, the primary contrast between urgency-marked and matched-neutral wording establishes pooled reward equivalence within a $\\pm$5 percentage-point margin. Tool-use routes nevertheless separate beyond neutral drift at all three levels, at 1.36-1.40 times the neutral baseline, even among pairs that end in the same database state. Neutral drift alone accounts for 72-74% of the raw cross-condition distance, so an uncalibrated comparison would mostly measure repetition noise. The shift relocates the most frequent route without a significant change in dispersion, and 91.5% of divergent pairs involving a write separate at or before the first write. The joint gate combines reward equivalence with detected route separation. A separate upper-bound criterion assesses bounded positive route excess. Calibrated route evaluation thus complements outcome scoring when auditing the evaluated tool-use trajectories. Code, task data, and de-identified traces will be made publicly available.",
-      "published": "2026-12-29",
-      "authors": [
-        "Xinyu Qin",
-        "Hanjun Luo",
-        "Siyi Li",
-        "Jiatai Huang",
-        "Zhiao Jia",
-        "Yiyu Cai",
-        "Lu Wang"
-      ],
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.SE"
-      ],
-      "primary": "cs.CL",
-      "suggested_categories": [
-        "Tool Use"
-      ]
-    },
-    {
-      "id": "2612.45862",
-      "title": "Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies",
-      "abstract": "Vision-language-action (VLA) policies may mistakenly reach for a familiar object even when instructed to manipulate a different one. This can happen when learned visual shortcuts link familiar scenes to demonstrated actions. Existing counterfactual action guidance (CAG) makes actions more responsive to language, but sustained guidance increases computational cost and may disrupt grasping or placement. Where should guidance act, and when should it stop? We find that brief edits to intermediate visual representations can redirect incorrect reaches, while velocity guidance can help complete manipulation. We propose a training-free router that estimates language sensitivity from initial denoising velocities with and without the instruction. Small differences trigger brief joint visual and velocity guidance. Larger differences trigger velocity guidance alone until the robot detects a lift through proprioception. The native policy then resumes control. On LIBERO-CF, we improve faithful success by 11.6 and 10.0 percentage points over full-horizon action- and velocity-space CAG, respectively, with 23.4% and 29.0% fewer vision-language model calls. We also test our method on a WidowX-250S.",
-      "published": "2026-12-29",
-      "authors": [
-        "Tong Wang",
-        "Qiang Wang",
-        "Fangyi Jiang",
-        "Donghai Shi"
-      ],
-      "categories": [
-        "cs.RO"
-      ],
-      "primary": "cs.RO",
-      "suggested_categories": [
-        "Embodied"
-      ]
-    },
-    {
-      "id": "2612.45830",
-      "title": "LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining",
-      "abstract": "A robot following a single instruction may need to track different spatial relations as it grasps, transports, and places an object. We present LongcheerVLA-1, a vision-language-action model that combines layerwise cross-tower conditioning with gaze supervision guided by task prompts. Each of the vision-language backbone's eight full-attention layers supplies keys and values from the observation prefix to a corresponding block in a flow-matching action expert. We train a gaze teacher on robot demonstrations with region annotations for selected frames. Given the same frame, a grasp prompt directs the teacher to the gripper tips and the object, whereas a placement prompt also brings the destination into focus. The teacher generates heatmaps offline to supervise the backbone's text-to-visual attention during training. The policy requires no gaze teacher at inference time. We pretrain on 13,284 hours of human and robot demonstrations and fine-tune the model separately on two simulation benchmarks. LongcheerVLA-1 achieves mean success rates of 98.30% on LIBERO and 68.2% on RoboCasa Panda, exceeding the published results for $π_{0.5}$ by 1.45 and 6.1 percentage points, respectively. The largest gain across the four LIBERO suites occurs on LIBERO-10, where our policy achieves 95.8% success on long-horizon tasks compared with 92.4% for $π_{0.5}$. Pretrained model weights are available at https://huggingface.co/alexanta/longcheervla-1-base.",
-      "published": "2026-12-29",
-      "authors": [
-        "Guozhong Luo",
-        "Jun Zhang",
-        "Cheng Ge",
-        "Bing Shen",
-        "Lihui Cheng"
-      ],
-      "categories": [
-        "cs.RO"
-      ],
-      "primary": "cs.RO",
-      "suggested_categories": [
-        "Embodied",
-        "Benchmark"
-      ]
-    },
-    {
-      "id": "2612.45800",
-      "title": "World Models as Version Spaces: Safe Tool Use under Hidden Rules",
-      "abstract": "World models enable tool-using agents to anticipate action outcomes and plan before execution. However, identical interfaces and similar observations can conceal different execution rules, making a plan safe in one deployment and unsafe in another. Overlooking this ambiguity can lead to irreversible errors that later replanning cannot undo. To address this challenge, we introduce VERSA, a world model that represents a version space of execution rules that remain plausible given the available evidence. VERSA learns a joint rule posterior through conditional flow matching and predicts plan outcomes with a learned rule-conditioned transition model. VERSA uses these predictions to select a plan under a risk constraint and decide whether further information is worth acquiring before execution. Theoretically, we derive upper bounds on execution risk and the value of further information, characterizing conditions under which near-optimal decisions can be made without fully identifying the deployment rules. Empirical evaluations show that VERSA achieves superior task performance and execution safety in hidden-rule environments.",
-      "published": "2026-12-29",
-      "authors": [
-        "Yi Xu",
-        "Qiang Chen",
-        "Jian Yang",
-        "Sijin Wang",
-        "Yi Chen",
-        "Xin Cao"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "primary": "cs.AI",
-      "suggested_categories": [
-        "Tool Use",
-        "World Model",
-        "Safety"
-      ]
-    },
-    {
-      "id": "2612.45789",
-      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
-      "abstract": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (utility). Receivers fail at opposite ends: three Qwen models follow the stale record (33% to 100% wrong commits), while three closed-weight models commit nothing wrong but complete 0%, 0% and 53% of the correct actions. Of 65 model and presentation cells with zero wrong commits, 22 fail a 90% completion bar. A worst-case search over 128 handoff designs on four open-weight models then found a design that leaves the note untouched: label the fresh lookup as the controller's later read and add one sentence saying it is more recent. It passed held-out validation and a pre-specified confirmation test (150 new reservations, no wrong commit) on all seven models, and on 5 of 7 further open models chosen in advance (the other two fail every design). Neither cue alone passed for all seven, and a design tied for best in the search failed on a closed-weight model it was not tuned on; evaluating all 128 designs shows that the open-weight search set was easy and that adding that model, though not every model that abstains, excludes the design.",
-      "published": "2026-12-29",
-      "authors": [
-        "Lalit Yadav",
-        "Swaitlana Agnihotri"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.MA"
-      ],
-      "primary": "cs.AI",
-      "suggested_categories": [
-        "Safety"
       ]
     }
   ],
